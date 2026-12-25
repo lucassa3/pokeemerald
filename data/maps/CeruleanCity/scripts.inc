@@ -233,56 +233,17 @@ CeruleanCity_Text_GymSign:
 	.string "LEADER: MISTY\l"
 	.string "The Tomboyish Mermaid!$"
 
-CeruleanCity_EventScript_WestGuard::
-	msgbox CeruleanCity_Text_WestRoadClosed, MSGBOX_NPC
-	end
-
-CeruleanCity_EventScript_EastGuard::
-	msgbox CeruleanCity_Text_EastRoadClosed, MSGBOX_NPC
-	end
-
 CeruleanCity_EventScript_CaveSwimmer::
 	msgbox CeruleanCity_Text_CaveWaterClosed, MSGBOX_NPC
 	end
-
-CeruleanCity_Text_WestRoadClosed:
-	.string "Shh! ROUTE 4 is closed.\p"
-	.string "The CLEFAIRY came down from MT. MOON\n"
-	.string "to dance last night.\p"
-	.string "They fell asleep in the road.\p"
-	.string "Nobody has the heart to move them.$"
 
 CeruleanCity_Movement_StepRight:
 	walk_right
 	step_end
 
-CeruleanCity_EventScript_WestRoadClosed::
-	lockall
-	msgbox CeruleanCity_Text_WestRoadClosed, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_PLAYER, CeruleanCity_Movement_StepRight
-	waitmovement 0
-	releaseall
-	end
-
-CeruleanCity_Text_EastRoadClosed:
-	.string "ROUTE 9 is closed. The lights are out in\n"
-	.string "ROCK TUNNEL.\p"
-	.string "They've always been out.\p"
-	.string "But now there's a form for it.$"
-
 CeruleanCity_Movement_StepLeft:
 	walk_left
 	step_end
-
-CeruleanCity_EventScript_EastRoadClosed::
-	lockall
-	msgbox CeruleanCity_Text_EastRoadClosed, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_PLAYER, CeruleanCity_Movement_StepLeft
-	waitmovement 0
-	releaseall
-	end
 
 CeruleanCity_Text_CaveWaterClosed:
 	.string "Whoa, turn around!\n"
@@ -295,6 +256,68 @@ CeruleanCity_EventScript_CaveWaterClosed::
 	msgbox CeruleanCity_Text_CaveWaterClosed, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_PLAYER, CeruleanCity_Movement_StepRight
+	waitmovement 0
+	releaseall
+	end
+
+CeruleanCity_Text_Route9NotYet:
+	.string "ROUTE 9 leads to ROCK TUNNEL. The\n"
+	.string "lights are out in there.\p"
+	.string "They've always been out. But now\n"
+	.string "there's a form for it.\p"
+	.string "“Three badges: BOULDER, CASCADE and\n"
+	.string "THUNDER. And something to see by.”\p"
+	.string "I don't write the form. I only hold it.$"
+
+CeruleanCity_Text_Route9Open:
+	.string "BOULDER, CASCADE, THUNDER… That's all\n"
+	.string "three!\p"
+	.string "Nobody has ever filled in the whole\n"
+	.string "form. I'll have to find out where it\l"
+	.string "goes.\p"
+	.string "LAVENDER TOWN is on the other side.\n"
+	.string "Mind the dark!$"
+
+CeruleanCity_Text_Route9Later:
+	.string "Is it dark in there? It says here that\n"
+	.string "it's dark.$"
+
+CeruleanCity_EventScript_Route9Guard::
+	lock
+	faceplayer
+	goto_if_eq VAR_ROUTE_9_STATE, 1, CeruleanCity_EventScript_Route9GuardLater
+	goto_if_unset FLAG_KANTO_BADGE01_GET, CeruleanCity_EventScript_Route9GuardNotYet
+	goto_if_unset FLAG_KANTO_BADGE02_GET, CeruleanCity_EventScript_Route9GuardNotYet
+	goto_if_unset FLAG_KANTO_BADGE03_GET, CeruleanCity_EventScript_Route9GuardNotYet
+	msgbox CeruleanCity_Text_Route9Open, MSGBOX_DEFAULT
+	setvar VAR_ROUTE_9_STATE, 1
+	release
+	end
+
+CeruleanCity_EventScript_Route9GuardNotYet::
+	msgbox CeruleanCity_Text_Route9NotYet, MSGBOX_DEFAULT
+	release
+	end
+
+CeruleanCity_EventScript_Route9GuardLater::
+	msgbox CeruleanCity_Text_Route9Later, MSGBOX_DEFAULT
+	release
+	end
+
+CeruleanCity_EventScript_Route9Trigger::
+	lockall
+	goto_if_unset FLAG_KANTO_BADGE01_GET, CeruleanCity_EventScript_Route9TurnBack
+	goto_if_unset FLAG_KANTO_BADGE02_GET, CeruleanCity_EventScript_Route9TurnBack
+	goto_if_unset FLAG_KANTO_BADGE03_GET, CeruleanCity_EventScript_Route9TurnBack
+	msgbox CeruleanCity_Text_Route9Open, MSGBOX_DEFAULT
+	setvar VAR_ROUTE_9_STATE, 1
+	releaseall
+	end
+
+CeruleanCity_EventScript_Route9TurnBack::
+	msgbox CeruleanCity_Text_Route9NotYet, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_PLAYER, CeruleanCity_Movement_StepLeft
 	waitmovement 0
 	releaseall
 	end

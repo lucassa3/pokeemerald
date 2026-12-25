@@ -406,6 +406,7 @@ def render(io, pal, vram, oam):
                     show[y][x1:x2] = [H(0x48) >> (8 * w) & 0x1F] * (x2 - x1)
     layers = []
     objs = {p: {} for p in range(4)}
+    glass = {}  # See-through sprites, such as fog
     if disp & 0x1000:
         sizes = [[(8, 8), (16, 16), (32, 32), (64, 64)], [(16, 8), (32, 8), (32, 16), (64, 32)], [(8, 16), (8, 32), (16, 32), (32, 64)]]
         for i in range(127, -1, -1):
@@ -431,7 +432,9 @@ def render(io, pal, vram, oam):
                         c = vram[0x10000 + (t & 0x3FF) * 32 + (ty & 7) * 4 + (tx & 7) // 2]
                         c = c >> 4 if tx & 1 else c & 15
                         c = c and 256 + (a2 >> 12) * 16 + c
-                    if c:
+                    if c and a0 >> 10 & 3 == 1:
+                        glass[x0 + x, y0 + y] = c
+                    elif c:
                         # Lower OAM index wins over priority between sprites
                         for p in range(4):
                             objs[p].pop((x0 + x, y0 + y), None)
@@ -477,7 +480,12 @@ def render(io, pal, vram, oam):
             if show[y][x] & 0x10:
                 W[y][x] = c
     rgb = [tuple((c >> s & 31) * 255 // 31 for s in (0, 5, 10)) for c in pal]
-    return [[rgb[c] for c in row] for row in W]
+    out = [[rgb[c] for c in row] for row in W]
+    a, b = min(H(0x52) & 31, 16), min(H(0x52) >> 8 & 31, 16)
+    for (x, y), c in glass.items():
+        if show[y][x] & 0x10:
+            out[y][x] = tuple(min(255, (s * a + t * b) // 16) for s, t in zip(rgb[c], out[y][x]))
+    return out
 
 
 def write_png(path, px, scale=1):
@@ -578,7 +586,8 @@ def squash(s):
 def music(g, m):
     want = data(m)[0]['music']
     g.wait(lambda: g.music(), 600, what='music in ' + m)
-    check(g.music() == want and g.audible(), '%s plays %s' % (m, g.music()))
+    heard = any((g.step('', 1, 20), g.audible())[1] for _ in range(20))  # Lavender's song starts with silences
+    check(g.music() == want and heard, '%s plays %s' % (m, g.music()))
 
 
 def reach(j, free):

@@ -616,6 +616,11 @@ string generate_layout_headers_text(Json layouts_data) {
             text << "\t.byte " << json_to_string(layout, "border_width") << "\n"
                  << "\t.byte " << json_to_string(layout, "border_height") << "\n"
                  << "\t.2byte 0\n";
+        } else { // 2x2 unless the layout says otherwise
+            bool own_border = layout["border_width"].is_number() && layout["border_height"].is_number();
+            text << "\t.byte " << (own_border ? json_to_string(layout, "border_width") : "2") << "\n"
+                 << "\t.byte " << (own_border ? json_to_string(layout, "border_height") : "2") << "\n"
+                 << "\t.2byte 0\n";
         }
         text << "\n";
     }

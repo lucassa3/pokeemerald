@@ -57,6 +57,28 @@ WW GWH#WWW
 WW  ###WWW
 WWWWBWWWWW
 WWWWWWWWWW""",
+    'pewter': """
+..........
+. .SSS  ..
+.  # #H ..
+.  #### ..
+.  G#M  ..
+.   ##### 
+.  P#   ..
+.H  #   ..
+.   #   ..
+.... .....""",
+    'lavender': """
+.... .....
+.... .SSS.
+. P# .SSS.
+.  #  #  .
+   ####  .
+   H#    .
+.   #### .
+.   #  M .
+. H #H   .
+.... .....""",
     'indigo_plateau': """
 ..........
 ..........
@@ -154,8 +176,7 @@ def layout(frlg):
     assert len(rows) == HEIGHT
     out = '// Written by porting/region_map.py\n\nstatic const mapsec_u8_t sRegionMap_MapSectionLayout_Kanto[MAP_HEIGHT][MAP_WIDTH] =\n{\n'
     for r in rows:
-        # Emerald has no squares of their own for the Pokémon Centers of Routes 4 and 10
-        s = [n.strip().replace('_POKECENTER', '') for n in r.split(',') if n.strip()]
+        s = [n.strip() for n in r.split(',') if n.strip()]
         out += '    {' + ', '.join(s + ['MAPSEC_NONE'] * (WIDTH - len(s))) + '},\n'
     return out + '};\n'
 

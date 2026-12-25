@@ -66,6 +66,7 @@ struct FlyDestination
     mapsec_u16_t mapSecId;
     u16 visitedFlag;
     u16 healLocation;
+    bool8 onRoute; // A Pokémon Center on a route. Only the Fly map marks it, once it has been visited
 };
 
 // All that is different between the maps of two regions
@@ -357,15 +358,17 @@ static const struct FlyDestination sFlyDestinations_Kanto[] =
 {
     {MAPSEC_PALLET_TOWN, FLAG_VISITED_PALLET_TOWN, HEAL_LOCATION_NONE}, // Not ported yet
     {MAPSEC_VIRIDIAN_CITY, FLAG_VISITED_VIRIDIAN_CITY, HEAL_LOCATION_NONE}, // Not ported yet
-    {MAPSEC_PEWTER_CITY, FLAG_VISITED_PEWTER_CITY, HEAL_LOCATION_NONE}, // Not ported yet
+    {MAPSEC_PEWTER_CITY, FLAG_VISITED_PEWTER_CITY, HEAL_LOCATION_PEWTER_CITY},
     {MAPSEC_CERULEAN_CITY, FLAG_VISITED_CERULEAN_CITY, HEAL_LOCATION_CERULEAN_CITY},
-    {MAPSEC_LAVENDER_TOWN, FLAG_VISITED_LAVENDER_TOWN, HEAL_LOCATION_NONE}, // Not ported yet
+    {MAPSEC_LAVENDER_TOWN, FLAG_VISITED_LAVENDER_TOWN, HEAL_LOCATION_LAVENDER_TOWN},
     {MAPSEC_VERMILION_CITY, FLAG_VISITED_VERMILION_CITY, HEAL_LOCATION_VERMILION_CITY},
     {MAPSEC_CELADON_CITY, FLAG_VISITED_CELADON_CITY, HEAL_LOCATION_NONE}, // Not ported yet
     {MAPSEC_FUCHSIA_CITY, FLAG_VISITED_FUCHSIA_CITY, HEAL_LOCATION_NONE}, // Not ported yet
     {MAPSEC_CINNABAR_ISLAND, FLAG_VISITED_CINNABAR_ISLAND, HEAL_LOCATION_NONE}, // Not ported yet
     {MAPSEC_INDIGO_PLATEAU, FLAG_VISITED_INDIGO_PLATEAU, HEAL_LOCATION_INDIGO_PLATEAU},
     {MAPSEC_SAFFRON_CITY, FLAG_VISITED_SAFFRON_CITY, HEAL_LOCATION_NONE}, // Not ported yet
+    {MAPSEC_ROUTE_4_POKECENTER, FLAG_VISITED_ROUTE4_POKEMON_CENTER, HEAL_LOCATION_ROUTE4, .onRoute = TRUE},
+    {MAPSEC_ROUTE_10_POKECENTER, FLAG_VISITED_ROUTE10_POKEMON_CENTER, HEAL_LOCATION_ROUTE10, .onRoute = TRUE},
 };
 
 static const struct RegionMapInfo sRegionMapInfos[REGION_COUNT] =
@@ -1432,13 +1435,26 @@ static u8 GetMapsecType(mapsec_u16_t mapSecId)
         destination = GetFlyDestination(mapSecId);
         if (destination == NULL)
             return MAPSECTYPE_ROUTE;
+        if (destination->onRoute && (sFlyMap == NULL || !FlagGet(destination->visitedFlag)))
+            return MAPSECTYPE_ROUTE;
         return FlagGet(destination->visitedFlag) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
     }
 }
 
 mapsec_u16_t GetRegionMapSecIdAt(u16 x, u16 y)
 {
-    return GetMapSecIdAt(x, y);
+    mapsec_u16_t mapSecId = GetMapSecIdAt(x, y);
+
+    // For the Pokédex, a Pokémon Center's square is part of its route
+    switch (mapSecId)
+    {
+    case MAPSEC_ROUTE_4_POKECENTER:
+        return MAPSEC_ROUTE_4;
+    case MAPSEC_ROUTE_10_POKECENTER:
+        return MAPSEC_ROUTE_10;
+    default:
+        return mapSecId;
+    }
 }
 
 static mapsec_u16_t CorrectSpecialMapSecId_Internal(mapsec_u16_t mapSecId)
@@ -2084,6 +2100,9 @@ static void CreateFlyDestIcons(void)
 
     for (i = 0; i < info->numFlyDestinations; i++)
     {
+        if (info->flyDestinations[i].onRoute && !FlagGet(info->flyDestinations[i].visitedFlag))
+            continue;
+
         mapSecId = info->flyDestinations[i].mapSecId;
         GetMapSecDimensions(mapSecId, &x, &y, &width, &height);
         x = (x + MAPCURSOR_X_MIN) * 8 + 4;

@@ -33,7 +33,8 @@ WARP_TILES = re.compile(r'_ARROW_WARP$|ANIMATED_DOOR$|LADDER$|ESCALATOR$')
 CLOSED = re.compile('Closed')  # Triggers with this in their script's name turn the player back
 # Sprites that keep their Emerald number on Kanto's maps; anything else there must be OBJ_EVENT_GFX_FRLG_*
 SPRITES = {'OBJ_EVENT_GFX_' + n for n in ('ITEM_BALL', 'CUTTABLE_TREE', 'BREAKABLE_ROCK', 'PUSHABLE_BOULDER', 'LORELEI', 'BRUNO', 'AGATHA',
-                                          'LANCE', 'BLUE', 'PROF_OAK', 'RED', 'LEAF', 'SCOTT')}
+                                          'LANCE', 'BLUE', 'PROF_OAK', 'RED', 'LEAF', 'SCOTT', 'STEVEN')}
+ARRIVALS = re.compile('VermilionCity$|SSAnne|IndigoPlateau_Exterior|PokemonLeague')  # Where ships and scripts bring the player
 problems = []
 
 
@@ -147,11 +148,15 @@ class Map:
         a = self.attributes[t >= 512]
         return Map.behaviors[a[t % 512] & 0xFF] if t % 512 < len(a) else ''
 
+    def closed(self):
+        return {(c['x'], c['y']) for c in self.j['coord_events'] if CLOSED.search(c.get('script', ''))}
+
     def reach(self, seeds):
         """Tiles one can get to from these, on foot or surfing; elevation is ignored."""
         still = {(o['x'], o['y']) for o in self.j['object_events'] if o['flag'] == '0' and re.search('FACE|LOOK', o['movement_type'])}
-        closed = {(c['x'], c['y']) for c in self.j['coord_events'] if CLOSED.search(c.get('script', ''))}
-        free = lambda x, y: 0 <= x < self.w and 0 <= y < self.h and not self.blocks[y * self.w + x] >> 10 & 3 and (x, y) not in still
+        closed = self.closed()
+        free = lambda x, y: 0 <= x < self.w and 0 <= y < self.h and (not self.blocks[y * self.w + x] >> 10 & 3 or (x, y) in self.warps) and (x, y) not in still
+        ledges = {(0, 1): 'MB_JUMP_SOUTH', (0, -1): 'MB_JUMP_NORTH', (1, 0): 'MB_JUMP_EAST', (-1, 0): 'MB_JUMP_WEST'}
         todo = [p for p in seeds if p in self.warps or free(*p)]
         seen = set(todo)
         while todo:
@@ -160,6 +165,8 @@ class Map:
                 continue
             for dx, dy in STEPS:
                 p = x + dx, y + dy
+                if 0 <= p[0] < self.w and 0 <= p[1] < self.h and self.behavior(*p) == ledges[dx, dy]:
+                    p = x + 2 * dx, y + 2 * dy
                 if p not in seen and free(*p):
                     seen.add(p)
                     todo.append(p)
@@ -167,15 +174,20 @@ class Map:
 
 
 def world(maps):
-    """{map: tiles the player can get to}, walking from map to map from all the warps."""
+    """{map: tiles the player can get to}, walking from map to map from where the player arrives."""
     ids = {m.j['id']: m for m in maps}
-    seen, todo = {m.name: set() for m in maps}, [(m, m.warps) for m in maps]
+    seen, todo = {m.name: set() for m in maps}, [(m, m.warps) for m in maps if ARRIVALS.match(m.name)]
     while todo:
         m, seeds = todo.pop()
         new = m.reach(set(seeds) | seen[m.name]) - seen[m.name]
         if not new:
             continue
         seen[m.name] |= new
+        for w in m.j['warp_events']:
+            n = ids.get(w['dest_map'])
+            if (w['x'], w['y']) in new and (w['x'], w['y']) not in m.closed() and n and w['dest_warp_id'].isdigit() and int(w['dest_warp_id']) < len(n.j['warp_events']):
+                to = n.j['warp_events'][int(w['dest_warp_id'])]
+                todo.append((n, [(to['x'], to['y'])]))
         for c in m.j['connections'] or []:
             n = ids.get(c['map'])
             if n is None:
@@ -194,6 +206,8 @@ def check_maps():
     maps = [Map(name) for name in kanto]
     reachable, left_out = world(maps), json.loads(read(HERE, 'left_out.json'))
     check_towns(maps)
+    for name in sorted(n for n in reachable if not reachable[n]):
+        bad(name, 'there is no way to get there')
     for m in maps:
         name, seen = m.name, reachable[m.name]
         # Where FireRed goes on to a map that isn't ported yet, the edge must be out of sight or blend into the border

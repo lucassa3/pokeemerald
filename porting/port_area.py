@@ -143,7 +143,7 @@ def scripts(frlg, m):
     if len(read(path)) > 80:
         return
     parts = [read(frlg, 'data/maps', m, 'scripts.inc')]
-    for f in (os.path.join('data/maps', m, 'text.inc'), 'data/scripts/trainers.inc', 'data/scripts/fame_checker.inc'):
+    for f in (os.path.join('data/maps', m, 'text.inc'), 'data/scripts/trainers.inc', 'data/scripts/fame_checker.inc', 'data/scripts/item_ball_scripts.inc'):
         if os.path.exists(os.path.join(frlg, f)):
             parts.append(read(frlg, f))
     blocks, order = {}, []

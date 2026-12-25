@@ -23,6 +23,35 @@ gives a Soothe Bell instead of the Bike Voucher, and the S.S. Anne stays.
 Changed from FireRed on purpose: no rival or Rocket battles, no burglar, the bridge's five Trainers went home, the
 Day Care has no room, and House 4's man trades Berries for news of Hoenn.
 
+## Built: Pewter City and the way around western Kanto
+
+As in FireRed, Route 4's ledges only lead towards Cerulean. So the way to Pewter is Route 11, Diglett's Cave and Route 2
+(with Cut), and the way back is Route 3, Mt. Moon and Route 4. Viridian Forest is open too.
+
+1. Pewter's buildings and Gym. Brock (ace level 64) gives `FLAG_KANTO_BADGE01_GET` and TM39, and can't stop laughing.
+2. Steven is in the Museum (Moon Stone). A scientist there gives the Old Amber.
+3. In Mt. Moon, Miguel gives both fossils (`VAR_MT_MOON_FOSSILS_STATE`), and one Rocket is still digging. He and a newspaper
+   in Route 4's Pokémon Center point to Celadon's Game Corner, for Act 2.
+4. The old man lies on Route 2, south of the forest, and closes the way to Viridian until Act 4.
+
+Changed from FireRed on purpose: no guides who drag the player along, no ticket at the Museum, no battle with Miguel, one
+Rocket instead of four. Prof. Oak's aides give Leftovers (80 species caught) and a Lucky Egg (120). Move tutors teach as often as one likes.
+The fossils and the amber can't be revived before Cinnabar is ported.
+
+## Built: Lavender Town and the way there
+
+Cerulean's guard opens Route 9 once the player has the Boulder, Cascade and Thunder Badges (`VAR_ROUTE_9_STATE`). That is the
+step from Act 1 to Act 2. Misty points to Pewter until Brock is beaten.
+
+1. Routes 9, 10 and 8, Rock Tunnel (dark, as in FireRed) and the top of Route 12. The Route 10 aide gives an Everstone (60 species).
+2. The Power Plant: Zapdos (level 60) comes back until it is caught (`FLAG_CAUGHT_ZAPDOS`). An engineer hints at Johto's train.
+3. Lavender: Mr. Fuji on Red, with a picture frame turned to the wall (for Act 3). Cubone lives with him.
+4. Pokémon Tower: Channelers who got over last year, the healing zone (`VAR_PURIFIED_ZONE_STATE`), and on 7F the grave of
+   Cubone's mother, where Giovanni's flowers belong after Act 4. No rival, Rockets or ghost.
+
+Closed until later: the Underground Path to Celadon and Saffron's gate (both Act 2), and Route 12's boardwalk (Act 3). Route 12
+itself is ported and connected, but its Fishing House isn't.
+
 ## Built: the region map and Fly
 
 All the map screens (PokéNav, wall, Fly, Pokédex area page) get a region from `sRegionMapInfos` in `src/region_map.c`:
@@ -33,9 +62,9 @@ Kanto's map from FireRed's, and the PokéNav's close-ups of towns.
 ## Not there yet
 
 
-Routes 4, 9 and 11, Cerulean Cave and Saffron City (someone turns the player back, on land and on water, before the
+Celadon City, Route 12's boardwalk, Viridian City, Cerulean Cave and Saffron City (someone turns the player back, on land and on water, before the
 map's edge shows), the S.S. Anne's cabins, kitchen and decks, the Day Care, and Kanto
-badges on the Trainer Card. FireRed also lets one fly to the Pokémon Centers of Routes 4 and 10: decide when they are ported.
+badges on the Trainer Card.
 
 ## Adding an area
 

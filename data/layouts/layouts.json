@@ -4750,6 +4750,388 @@
       "secondary_tileset": "gTileset_FrlgSeaCottage",
       "border_filepath": "data/layouts/Route25_SeaCottage/border.bin",
       "blockdata_filepath": "data/layouts/Route25_SeaCottage/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE11",
+      "name": "Route11_Layout",
+      "width": 72,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgVermilionCity",
+      "border_filepath": "data/layouts/Route11/border.bin",
+      "blockdata_filepath": "data/layouts/Route11/map.bin"
+    },
+    {
+      "id": "LAYOUT_ENTRANCE_1F",
+      "name": "Entrance_1F_Layout",
+      "width": 13,
+      "height": 12,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgGenericBuilding2",
+      "border_filepath": "data/layouts/Entrance_1F/border.bin",
+      "blockdata_filepath": "data/layouts/Entrance_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_ENTRANCE_2F",
+      "name": "Entrance_2F_Layout",
+      "width": 13,
+      "height": 11,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgGenericBuilding2",
+      "border_filepath": "data/layouts/Entrance_2F/border.bin",
+      "blockdata_filepath": "data/layouts/Entrance_2F/map.bin"
+    },
+    {
+      "id": "LAYOUT_DIGLETTS_CAVE_SOUTH_ENTRANCE",
+      "name": "DiglettsCave_SouthEntrance_Layout",
+      "width": 10,
+      "height": 8,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgDiglettsCave",
+      "border_filepath": "data/layouts/DiglettsCave_SouthEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/DiglettsCave_SouthEntrance/map.bin"
+    },
+    {
+      "id": "LAYOUT_DIGLETTS_CAVE_B1F",
+      "name": "DiglettsCave_B1F_Layout",
+      "width": 85,
+      "height": 80,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgDiglettsCave",
+      "border_filepath": "data/layouts/DiglettsCave_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/DiglettsCave_B1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_DIGLETTS_CAVE_NORTH_ENTRANCE",
+      "name": "DiglettsCave_NorthEntrance_Layout",
+      "width": 10,
+      "height": 8,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgDiglettsCave",
+      "border_filepath": "data/layouts/DiglettsCave_NorthEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/DiglettsCave_NorthEntrance/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE2",
+      "name": "Route2_Layout",
+      "width": 24,
+      "height": 80,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgViridianCity",
+      "border_filepath": "data/layouts/Route2/border.bin",
+      "blockdata_filepath": "data/layouts/Route2/map.bin"
+    },
+    {
+      "id": "LAYOUT_FRLG_HOUSE2",
+      "name": "FrlgHouse2_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgGenericBuilding2",
+      "border_filepath": "data/layouts/FrlgHouse2/border.bin",
+      "blockdata_filepath": "data/layouts/FrlgHouse2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE2_ENTRANCE",
+      "name": "Route2_Entrance_Layout",
+      "width": 15,
+      "height": 12,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgGenericBuilding2",
+      "border_filepath": "data/layouts/Route2_Entrance/border.bin",
+      "blockdata_filepath": "data/layouts/Route2_Entrance/map.bin"
+    },
+    {
+      "id": "LAYOUT_VIRIDIAN_FOREST",
+      "name": "ViridianForest_Layout",
+      "width": 54,
+      "height": 69,
+      "border_width": 3,
+      "border_height": 2,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgViridianForest",
+      "border_filepath": "data/layouts/ViridianForest/border.bin",
+      "blockdata_filepath": "data/layouts/ViridianForest/map.bin"
+    },
+    {
+      "id": "LAYOUT_PEWTER_CITY",
+      "name": "PewterCity_Layout",
+      "width": 48,
+      "height": 40,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgPewterCity",
+      "border_filepath": "data/layouts/PewterCity/border.bin",
+      "blockdata_filepath": "data/layouts/PewterCity/map.bin"
+    },
+    {
+      "id": "LAYOUT_PEWTER_CITY_GYM",
+      "name": "PewterCity_Gym_Layout",
+      "width": 13,
+      "height": 16,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgPewterGym",
+      "border_filepath": "data/layouts/PewterCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/PewterCity_Gym/map.bin"
+    },
+    {
+      "id": "LAYOUT_PEWTER_CITY_MUSEUM_1F",
+      "name": "PewterCity_Museum_1F_Layout",
+      "width": 28,
+      "height": 11,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgMuseum",
+      "border_filepath": "data/layouts/PewterCity_Museum_1F/border.bin",
+      "blockdata_filepath": "data/layouts/PewterCity_Museum_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_PEWTER_CITY_MUSEUM_2F",
+      "name": "PewterCity_Museum_2F_Layout",
+      "width": 19,
+      "height": 10,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgMuseum",
+      "border_filepath": "data/layouts/PewterCity_Museum_2F/border.bin",
+      "blockdata_filepath": "data/layouts/PewterCity_Museum_2F/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE3",
+      "name": "Route3_Layout",
+      "width": 84,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgPewterCity",
+      "border_filepath": "data/layouts/Route3/border.bin",
+      "blockdata_filepath": "data/layouts/Route3/map.bin"
+    },
+    {
+      "id": "LAYOUT_MT_MOON_1F",
+      "name": "MtMoon_1F_Layout",
+      "width": 48,
+      "height": 40,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgCave",
+      "border_filepath": "data/layouts/MtMoon_1F/border.bin",
+      "blockdata_filepath": "data/layouts/MtMoon_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_MT_MOON_B1F",
+      "name": "MtMoon_B1F_Layout",
+      "width": 49,
+      "height": 40,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgCave",
+      "border_filepath": "data/layouts/MtMoon_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/MtMoon_B1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_MT_MOON_B2F",
+      "name": "MtMoon_B2F_Layout",
+      "width": 48,
+      "height": 40,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgCave",
+      "border_filepath": "data/layouts/MtMoon_B2F/border.bin",
+      "blockdata_filepath": "data/layouts/MtMoon_B2F/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE4",
+      "name": "Route4_Layout",
+      "width": 108,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgCeruleanCity",
+      "border_filepath": "data/layouts/Route4/border.bin",
+      "blockdata_filepath": "data/layouts/Route4/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE9",
+      "name": "Route9_Layout",
+      "width": 72,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgCeruleanCity",
+      "border_filepath": "data/layouts/Route9/border.bin",
+      "blockdata_filepath": "data/layouts/Route9/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE10",
+      "name": "Route10_Layout",
+      "width": 24,
+      "height": 80,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgLavenderTown",
+      "border_filepath": "data/layouts/Route10/border.bin",
+      "blockdata_filepath": "data/layouts/Route10/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROCK_TUNNEL_1F",
+      "name": "RockTunnel_1F_Layout",
+      "width": 48,
+      "height": 40,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgRockTunnel",
+      "border_filepath": "data/layouts/RockTunnel_1F/border.bin",
+      "blockdata_filepath": "data/layouts/RockTunnel_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROCK_TUNNEL_B1F",
+      "name": "RockTunnel_B1F_Layout",
+      "width": 48,
+      "height": 40,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgRockTunnel",
+      "border_filepath": "data/layouts/RockTunnel_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/RockTunnel_B1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_POWER_PLANT",
+      "name": "PowerPlant_Layout",
+      "width": 49,
+      "height": 40,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgPowerPlant",
+      "border_filepath": "data/layouts/PowerPlant/border.bin",
+      "blockdata_filepath": "data/layouts/PowerPlant/map.bin"
+    },
+    {
+      "id": "LAYOUT_LAVENDER_TOWN",
+      "name": "LavenderTown_Layout",
+      "width": 24,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgLavenderTown",
+      "border_filepath": "data/layouts/LavenderTown/border.bin",
+      "blockdata_filepath": "data/layouts/LavenderTown/map.bin"
+    },
+    {
+      "id": "LAYOUT_LAVENDER_TOWN_VOLUNTEER_POKEMON_HOUSE",
+      "name": "LavenderTown_VolunteerPokemonHouse_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgFanClubDaycare",
+      "border_filepath": "data/layouts/LavenderTown_VolunteerPokemonHouse/border.bin",
+      "blockdata_filepath": "data/layouts/LavenderTown_VolunteerPokemonHouse/map.bin"
+    },
+    {
+      "id": "LAYOUT_HOUSE5",
+      "name": "House5_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgGenericBuilding1",
+      "border_filepath": "data/layouts/House5/border.bin",
+      "blockdata_filepath": "data/layouts/House5/map.bin"
+    },
+    {
+      "id": "LAYOUT_POKEMON_TOWER_1F",
+      "name": "PokemonTower_1F_Layout",
+      "width": 24,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgPokemonTower",
+      "border_filepath": "data/layouts/PokemonTower_1F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonTower_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_POKEMON_TOWER_2F",
+      "name": "PokemonTower_2F_Layout",
+      "width": 24,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgPokemonTower",
+      "border_filepath": "data/layouts/PokemonTower_2F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonTower_2F/map.bin"
+    },
+    {
+      "id": "LAYOUT_POKEMON_TOWER_3F",
+      "name": "PokemonTower_3F_Layout",
+      "width": 24,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgPokemonTower",
+      "border_filepath": "data/layouts/PokemonTower_3F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonTower_3F/map.bin"
+    },
+    {
+      "id": "LAYOUT_POKEMON_TOWER_4F",
+      "name": "PokemonTower_4F_Layout",
+      "width": 24,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgPokemonTower",
+      "border_filepath": "data/layouts/PokemonTower_4F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonTower_4F/map.bin"
+    },
+    {
+      "id": "LAYOUT_POKEMON_TOWER_5F",
+      "name": "PokemonTower_5F_Layout",
+      "width": 24,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgPokemonTower",
+      "border_filepath": "data/layouts/PokemonTower_5F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonTower_5F/map.bin"
+    },
+    {
+      "id": "LAYOUT_POKEMON_TOWER_6F",
+      "name": "PokemonTower_6F_Layout",
+      "width": 24,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgPokemonTower",
+      "border_filepath": "data/layouts/PokemonTower_6F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonTower_6F/map.bin"
+    },
+    {
+      "id": "LAYOUT_POKEMON_TOWER_7F",
+      "name": "PokemonTower_7F_Layout",
+      "width": 24,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgPokemonTower",
+      "border_filepath": "data/layouts/PokemonTower_7F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonTower_7F/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE8",
+      "name": "Route8_Layout",
+      "width": 72,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgLavenderTown",
+      "border_filepath": "data/layouts/Route8/border.bin",
+      "blockdata_filepath": "data/layouts/Route8/map.bin"
+    },
+    {
+      "id": "LAYOUT_SAFFRON_CITY_EAST_WEST_ENTRANCE",
+      "name": "SaffronCity_EastWestEntrance_Layout",
+      "width": 13,
+      "height": 9,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgGenericBuilding2",
+      "border_filepath": "data/layouts/SaffronCity_EastWestEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/SaffronCity_EastWestEntrance/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE12",
+      "name": "Route12_Layout",
+      "width": 24,
+      "height": 120,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgLavenderTown",
+      "border_filepath": "data/layouts/Route12/border.bin",
+      "blockdata_filepath": "data/layouts/Route12/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE12_NORTH_ENTRANCE_1F",
+      "name": "Route12_NorthEntrance_1F_Layout",
+      "width": 11,
+      "height": 13,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgGenericBuilding2",
+      "border_filepath": "data/layouts/Route12_NorthEntrance_1F/border.bin",
+      "blockdata_filepath": "data/layouts/Route12_NorthEntrance_1F/map.bin"
     }
   ]
 }

@@ -261,3 +261,36 @@ const u16 gMetatileAttributes_FrlgUndergroundPath[] = INCBIN_U16("data/tilesets/
 
 const u16 gMetatiles_FrlgSeaCottage[] = INCBIN_U16("data/tilesets/secondary/frlg_sea_cottage/metatiles.bin");
 const u16 gMetatileAttributes_FrlgSeaCottage[] = INCBIN_U16("data/tilesets/secondary/frlg_sea_cottage/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgDiglettsCave[] = INCBIN_U16("data/tilesets/secondary/frlg_digletts_cave/metatiles.bin");
+const u16 gMetatileAttributes_FrlgDiglettsCave[] = INCBIN_U16("data/tilesets/secondary/frlg_digletts_cave/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgViridianCity[] = INCBIN_U16("data/tilesets/secondary/frlg_viridian_city/metatiles.bin");
+const u16 gMetatileAttributes_FrlgViridianCity[] = INCBIN_U16("data/tilesets/secondary/frlg_viridian_city/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgViridianForest[] = INCBIN_U16("data/tilesets/secondary/frlg_viridian_forest/metatiles.bin");
+const u16 gMetatileAttributes_FrlgViridianForest[] = INCBIN_U16("data/tilesets/secondary/frlg_viridian_forest/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgPewterCity[] = INCBIN_U16("data/tilesets/secondary/frlg_pewter_city/metatiles.bin");
+const u16 gMetatileAttributes_FrlgPewterCity[] = INCBIN_U16("data/tilesets/secondary/frlg_pewter_city/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgPewterGym[] = INCBIN_U16("data/tilesets/secondary/frlg_pewter_gym/metatiles.bin");
+const u16 gMetatileAttributes_FrlgPewterGym[] = INCBIN_U16("data/tilesets/secondary/frlg_pewter_gym/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgMuseum[] = INCBIN_U16("data/tilesets/secondary/frlg_museum/metatiles.bin");
+const u16 gMetatileAttributes_FrlgMuseum[] = INCBIN_U16("data/tilesets/secondary/frlg_museum/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgCave[] = INCBIN_U16("data/tilesets/secondary/frlg_cave/metatiles.bin");
+const u16 gMetatileAttributes_FrlgCave[] = INCBIN_U16("data/tilesets/secondary/frlg_cave/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgLavenderTown[] = INCBIN_U16("data/tilesets/secondary/frlg_lavender_town/metatiles.bin");
+const u16 gMetatileAttributes_FrlgLavenderTown[] = INCBIN_U16("data/tilesets/secondary/frlg_lavender_town/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgRockTunnel[] = INCBIN_U16("data/tilesets/secondary/frlg_rock_tunnel/metatiles.bin");
+const u16 gMetatileAttributes_FrlgRockTunnel[] = INCBIN_U16("data/tilesets/secondary/frlg_rock_tunnel/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgPowerPlant[] = INCBIN_U16("data/tilesets/secondary/frlg_power_plant/metatiles.bin");
+const u16 gMetatileAttributes_FrlgPowerPlant[] = INCBIN_U16("data/tilesets/secondary/frlg_power_plant/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgPokemonTower[] = INCBIN_U16("data/tilesets/secondary/frlg_pokemon_tower/metatiles.bin");
+const u16 gMetatileAttributes_FrlgPokemonTower[] = INCBIN_U16("data/tilesets/secondary/frlg_pokemon_tower/metatile_attributes.bin");

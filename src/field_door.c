@@ -300,6 +300,9 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
 #define METATILE_Frlg_VermilionCity_SSAnneWarp     0x2E1
 #define METATILE_Frlg_SSAnne_Door                  0x281
 #define METATILE_Frlg_CeruleanCity_Door            0x298
+#define METATILE_Frlg_ViridianCity_Door            0x299
+#define METATILE_Frlg_PewterCity_Door              0x2CE
+#define METATILE_Frlg_LavenderTown_Door            0x2A2
 
 static const u8 sDoorAnimTiles_FrlgSlidingDouble[] = INCGFX_U8("graphics/door_anims/frlg_sliding_double.png", ".4bpp");
 static const u16 sDoorNullPaletteFrlg1[16] = {};
@@ -318,6 +321,15 @@ static const u16 sDoorNullPaletteFrlg7[16] = {};
 
 static const u8 sDoorAnimTiles_FrlgCeruleanCityDoor[] = INCGFX_U8("graphics/door_anims/frlg_cerulean.png", ".4bpp");
 static const u16 sDoorNullPaletteFrlg8[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgViridianCityDoor[] = INCGFX_U8("graphics/door_anims/frlg_viridian.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg9[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgPewterCityDoor[] = INCGFX_U8("graphics/door_anims/frlg_pewter.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg10[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgLavenderTownDoor[] = INCGFX_U8("graphics/door_anims/frlg_lavender.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg11[16] = {};
 
 static const struct DoorAnimFrame sFrlgSmallDoorOpenAnimFrames[] =
 {
@@ -345,6 +357,12 @@ static const u8 sDoorAnimPalettes_FrlgSSAnne[] = {7, 7, 7, 7, 7, 7, 7, 7};
 
 static const u8 sDoorAnimPalettes_FrlgCeruleanCityDoor[] = {12, 12, 12, 12, 12, 12, 12, 12};
 
+static const u8 sDoorAnimPalettes_FrlgViridianCityDoor[] = {8, 8, 8, 8, 8, 8, 8, 8};
+
+static const u8 sDoorAnimPalettes_FrlgPewterCityDoor[] = {8, 8, 8, 8, 8, 8, 8, 8};
+
+static const u8 sDoorAnimPalettes_FrlgLavenderTownDoor[] = {9, 9, 9, 9, 9, 9, 9, 9};
+
 static const struct DoorGraphics sFrlgDoorAnimGraphicsTable[] =
 {
     {METATILE_Frlg_General_SlidingDoubleDoor,   DOOR_SOUND_SLIDING, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgSlidingDouble, sDoorAnimPalettes_FrlgSlidingDouble},
@@ -355,6 +373,9 @@ static const struct DoorGraphics sFrlgDoorAnimGraphicsTable[] =
     {METATILE_Frlg_VermilionCity_SSAnneWarp,    DOOR_SOUND_NORMAL,  DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgPokemonFanClub, sDoorAnimPalettes_FrlgVermilion},
     {METATILE_Frlg_SSAnne_Door,                 DOOR_SOUND_NORMAL,  1,                  sDoorAnimTiles_FrlgSSAnne, sDoorAnimPalettes_FrlgSSAnne},
     {METATILE_Frlg_CeruleanCity_Door, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgCeruleanCityDoor, sDoorAnimPalettes_FrlgCeruleanCityDoor},
+    {METATILE_Frlg_ViridianCity_Door, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgViridianCityDoor, sDoorAnimPalettes_FrlgViridianCityDoor},
+    {METATILE_Frlg_PewterCity_Door, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgPewterCityDoor, sDoorAnimPalettes_FrlgPewterCityDoor},
+    {METATILE_Frlg_LavenderTown_Door, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgLavenderTownDoor, sDoorAnimPalettes_FrlgLavenderTownDoor},
     {},
 };
 

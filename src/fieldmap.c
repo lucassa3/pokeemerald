@@ -48,7 +48,15 @@ static const struct MapConnection *GetIncomingConnection(u8 direction, s32 x, s3
 static bool8 IsPosInIncomingConnectingMap(u8 direction, s32 x, s32 y, const struct MapConnection *connection);
 static bool8 IsCoordInIncomingConnectingMap(s32 coord, s32 srcMax, s32 destMax, s32 offset);
 
-#define GetBorderBlockAt(x, y) (gMapHeader.mapLayout->border[((x + 1) & 1) + (((y + 1) & 1) << 1)] | MAPGRID_IMPASSABLE)
+// Borders are 2x2 metatiles unless the layout says otherwise. x and y can be a little below 0
+static inline u16 GetBorderBlockAt(s32 x, s32 y)
+{
+    const struct MapLayout *layout = gMapHeader.mapLayout;
+
+    x = (x - MAP_OFFSET + 8 * layout->borderWidth) % layout->borderWidth;
+    y = (y - MAP_OFFSET + 8 * layout->borderHeight) % layout->borderHeight;
+    return layout->border[x + y * layout->borderWidth] | MAPGRID_IMPASSABLE;
+}
 
 #define AreCoordsWithinMapGridBounds(x, y) (x >= 0 && x < gBackupMapLayout.width && y >= 0 && y < gBackupMapLayout.height)
 
