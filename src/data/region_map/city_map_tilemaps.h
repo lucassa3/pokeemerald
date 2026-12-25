@@ -21,5 +21,6 @@ const u32 gPokenavCityMap_Mossdeep_1[] = INCGFX_U32("graphics/pokenav/region_map
 const u32 gPokenavCityMap_Mossdeep_0[] = INCGFX_U32("graphics/pokenav/region_map/city_maps/mossdeep_0.bin", ".lz");
 const u32 gPokenavCityMap_Petalburg_0[] = INCGFX_U32("graphics/pokenav/region_map/city_maps/petalburg_0.bin", ".lz");
 const u32 gPokenavCityMap_Cerulean_0[] = INCGFX_U32("graphics/pokenav/region_map/city_maps/cerulean_0.bin", ".lz");
+const u32 gPokenavCityMap_Pewter_0[] = INCGFX_U32("graphics/pokenav/region_map/city_maps/pewter_0.bin", ".lz");
 const u32 gPokenavCityMap_Vermilion_0[] = INCGFX_U32("graphics/pokenav/region_map/city_maps/vermilion_0.bin", ".lz");
 const u32 gPokenavCityMap_IndigoPlateau_0[] = INCGFX_U32("graphics/pokenav/region_map/city_maps/indigo_plateau_0.bin", ".lz");

@@ -58,6 +58,10 @@ static const u8 LandmarkName_AlteringCave[] = _("ALTERING CAVE");
 static const u8 LandmarkName_DesertUnderpass[] = _("DESERT UNDERPASS");
 static const u8 LandmarkName_TrainerHill[] = _("TRAINER HILL");
 static const u8 LandmarkName_NuggetBridge[] = _("NUGGET BRIDGE");
+static const u8 LandmarkName_ViridianForest[] = _("VIRIDIAN FOREST");
+static const u8 LandmarkName_DiglettsCave[] = _("DIGLETT'S CAVE");
+static const u8 LandmarkName_MtMoon[] = _("MT. MOON");
+static const u8 LandmarkName_PokemonCenter[] = _("POKéMON CENTER");
 static const u8 LandmarkName_SeaCottage[] = _("SEA COTTAGE");
 static const u8 LandmarkName_UndergroundPath[] = _("UNDERGROUND PATH");
 
@@ -103,6 +107,10 @@ static const struct Landmark Landmark_AlteringCave = {LandmarkName_AlteringCave,
 static const struct Landmark Landmark_DesertUnderpass = {LandmarkName_DesertUnderpass, FLAG_LANDMARK_DESERT_UNDERPASS};
 static const struct Landmark Landmark_TrainerHill = {LandmarkName_TrainerHill, FLAG_LANDMARK_TRAINER_HILL};
 static const struct Landmark Landmark_NuggetBridge = {LandmarkName_NuggetBridge, -1};
+static const struct Landmark Landmark_ViridianForest = {LandmarkName_ViridianForest, -1};
+static const struct Landmark Landmark_DiglettsCave = {LandmarkName_DiglettsCave, -1};
+static const struct Landmark Landmark_MtMoon = {LandmarkName_MtMoon, -1};
+static const struct Landmark Landmark_KantoPokemonCenter = {LandmarkName_PokemonCenter, -1};
 static const struct Landmark Landmark_SeaCottage = {LandmarkName_SeaCottage, -1};
 static const struct Landmark Landmark_UndergroundPath = {LandmarkName_UndergroundPath, -1};
 static const struct Landmark Landmark_KantoDayCare = {LandmarkName_PokemonDayCare, -1};
@@ -343,6 +351,31 @@ static const struct Landmark *const Landmarks_MtChimney_2[]  =
     NULL,
 };
 
+static const struct Landmark *const Landmarks_Route4PokemonCenter_0[]  =
+{
+    &Landmark_KantoPokemonCenter,
+    &Landmark_MtMoon,
+    NULL,
+};
+
+static const struct Landmark *const Landmarks_Route2_0[]  =
+{
+    &Landmark_DiglettsCave,
+    NULL,
+};
+
+static const struct Landmark *const Landmarks_Route2_1[]  =
+{
+    &Landmark_ViridianForest,
+    NULL,
+};
+
+static const struct Landmark *const Landmarks_Route11_0[]  =
+{
+    &Landmark_DiglettsCave,
+    NULL,
+};
+
 static const struct Landmark *const Landmarks_Route5_0[]  =
 {
     &Landmark_KantoDayCare,
@@ -426,9 +459,13 @@ static const struct LandmarkList sLandmarkLists[] =
     {MAPSEC_ROUTE_134, 1, Landmarks_OceanCurrent},
     {MAPSEC_ROUTE_134, 2, Landmarks_Route134_2},
     {MAPSEC_MT_CHIMNEY, 2, Landmarks_MtChimney_2},
+    {MAPSEC_ROUTE_4_POKECENTER, 0, Landmarks_Route4PokemonCenter_0},
+    {MAPSEC_ROUTE_2, 0, Landmarks_Route2_0},
+    {MAPSEC_ROUTE_2, 1, Landmarks_Route2_1},
     {MAPSEC_ROUTE_5, 0, Landmarks_Route5_0},
     {MAPSEC_ROUTE_5, 1, Landmarks_Route5_1},
     {MAPSEC_ROUTE_6, 0, Landmarks_Route6_0},
+    {MAPSEC_ROUTE_11, 0, Landmarks_Route11_0},
     {MAPSEC_ROUTE_24, 1, Landmarks_Route24_1},
     {MAPSEC_ROUTE_25, 1, Landmarks_Route25_1},
     {MAPSEC_NONE, 0, NULL},

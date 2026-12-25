@@ -233,10 +233,6 @@ CeruleanCity_Text_GymSign:
 	.string "LEADER: MISTY\l"
 	.string "The Tomboyish Mermaid!$"
 
-CeruleanCity_EventScript_WestGuard::
-	msgbox CeruleanCity_Text_WestRoadClosed, MSGBOX_NPC
-	end
-
 CeruleanCity_EventScript_EastGuard::
 	msgbox CeruleanCity_Text_EastRoadClosed, MSGBOX_NPC
 	end
@@ -245,25 +241,9 @@ CeruleanCity_EventScript_CaveSwimmer::
 	msgbox CeruleanCity_Text_CaveWaterClosed, MSGBOX_NPC
 	end
 
-CeruleanCity_Text_WestRoadClosed:
-	.string "Shh! ROUTE 4 is closed.\p"
-	.string "The CLEFAIRY came down from MT. MOON\n"
-	.string "to dance last night.\p"
-	.string "They fell asleep in the road.\p"
-	.string "Nobody has the heart to move them.$"
-
 CeruleanCity_Movement_StepRight:
 	walk_right
 	step_end
-
-CeruleanCity_EventScript_WestRoadClosed::
-	lockall
-	msgbox CeruleanCity_Text_WestRoadClosed, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_PLAYER, CeruleanCity_Movement_StepRight
-	waitmovement 0
-	releaseall
-	end
 
 CeruleanCity_Text_EastRoadClosed:
 	.string "ROUTE 9 is closed. The lights are out in\n"

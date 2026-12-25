@@ -156,35 +156,8 @@ VermilionCity_EventScript_StayInVermilion::
 	release
 	end
 
-VermilionCity_EventScript_EastRoadClosed::
-	lockall
-	msgbox VermilionCity_Text_Route11Closed, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_PLAYER, VermilionCity_Movement_StepLeft
-	waitmovement 0
-	releaseall
-	end
-
-@ The water beside the road, so the player can't surf around the guard
-VermilionCity_EventScript_EastWaterClosed::
-	lockall
-	msgbox VermilionCity_Text_Route11ClosedBySea, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_PLAYER, VermilionCity_Movement_StepLeft
-	waitmovement 0
-	releaseall
-	end
-
-VermilionCity_Movement_StepLeft:
-	walk_left
-	step_end
-
 VermilionCity_EventScript_NorthGuard::
 	msgbox VermilionCity_Text_NorthGuard, MSGBOX_NPC
-	end
-
-VermilionCity_EventScript_EastGuard::
-	msgbox VermilionCity_Text_Route11Closed, MSGBOX_NPC
 	end
 
 VermilionCity_EventScript_Woman::
@@ -313,18 +286,6 @@ VermilionCity_Text_WelcomeAboard:
 
 VermilionCity_Text_EnjoyYourStay:
 	.string "Enjoy your stay in KANTO!$"
-
-VermilionCity_Text_Route11Closed:
-	.string "Sorry! ROUTE 11 is closed.\p"
-	.string "DIGLETT have dug up the road.\n"
-	.string "We fill in one hole…\p"
-	.string "…And three of them come up to\n"
-	.string "thank us.$"
-
-VermilionCity_Text_Route11ClosedBySea:
-	.string "Hey! I can see you out there!\p"
-	.string "ROUTE 11 is closed.\n"
-	.string "That goes for swimmers, too!$"
 
 VermilionCity_Text_GrimerMultipliesInSludge:
 	.string "We're careful about pollution\n"

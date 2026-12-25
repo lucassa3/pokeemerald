@@ -62,7 +62,8 @@ def port_layout(frlg, layout_id, layouts):
         layout_id, prefix = prefixed, 'Frlg'
     dirs = tileset_dirs()
     new = {'id': layout_id, 'name': prefix + src['name'], 'width': src['width'], 'height': src['height']}
-    assert src['border_width'] == src['border_height'] == 2, layout_id
+    if (src['border_width'], src['border_height']) != (2, 2):  # Emerald's own are all 2x2 and don't say so
+        new.update(border_width=src['border_width'], border_height=src['border_height'])
     for key in ('primary_tileset', 'secondary_tileset'):
         new[key] = src[key].replace('gTileset_', 'gTileset_Frlg')
         assert new[key] in dirs, 'register %s first' % new[key]

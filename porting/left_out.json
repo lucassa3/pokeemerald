@@ -2,11 +2,7 @@
   "Route23": [
     "down"
   ],
-  "VermilionCity": [
-    "right"
-  ],
   "CeruleanCity": [
-    "left",
     "right"
   ],
   "Route5": [
@@ -14,5 +10,11 @@
   ],
   "Route6": [
     "up"
+  ],
+  "Route11": [
+    "right"
+  ],
+  "Route2": [
+    "down"
   ]
 }

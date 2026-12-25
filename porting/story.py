@@ -159,3 +159,50 @@ def trade(m, name, trade_id, flag, ask, no, wrong, thanks, after):
     script(m, 'DeclineTrade', f'msgbox {m}_Text_TradeNo, MSGBOX_DEFAULT\nrelease\nend')
     script(m, 'NotRequestedMon', f'bufferspeciesname STR_VAR_1, VAR_0x8009\nmsgbox {m}_Text_TradeWrong, MSGBOX_DEFAULT\nrelease\nend')
     script(m, 'AlreadyTraded', f'msgbox {m}_Text_TradeAfter, MSGBOX_DEFAULT\nrelease\nend')
+
+
+def tutor(m, name, move, ask, no, which, thanks):
+    """Someone who teaches a move, as often as one likes. The moves are TUTOR_MOVE_* in include/constants/party_menu.h."""
+    for k, t in (('Ask', ask), ('No', no), ('Which', which), ('Thanks', thanks)):
+        say(m, name + k, t)
+    script(m, name, f'''lock
+        faceplayer
+        msgbox {m}_Text_{name}Ask, MSGBOX_YESNO
+        goto_if_eq VAR_RESULT, NO, {m}_EventScript_{name}Declined
+        msgbox {m}_Text_{name}Which, MSGBOX_DEFAULT
+        setvar VAR_0x8005, {move}
+        special ChooseMonForMoveTutor
+        lock
+        faceplayer
+        goto_if_eq VAR_RESULT, FALSE, {m}_EventScript_{name}Declined
+        msgbox {m}_Text_{name}Thanks, MSGBOX_DEFAULT
+        release
+        end''')
+    script(m, name + 'Declined', f'msgbox {m}_Text_{name}No, MSGBOX_DEFAULT\nrelease\nend')
+
+
+def aide(m, name, species, item, flag, ask, few, thanks, after):
+    """One of Prof. Oak's aides, with a gift for owning a number of species. In the texts: STR_VAR_1 is how many are needed, STR_VAR_2
+    the gift and STR_VAR_3 how many the player owns."""
+    for k, t in (('Ask', ask), ('Few', few), ('Thanks', thanks), ('After', after)):
+        say(m, name + k, t)
+    script(m, name, f'''lock
+        faceplayer
+        goto_if_set {flag}, {m}_EventScript_{name}After
+        call {m}_EventScript_{name}Numbers
+        msgbox {m}_Text_{name}Ask, MSGBOX_DEFAULT
+        goto_if_lt VAR_0x8006, {species}, {m}_EventScript_{name}Few
+        msgbox {m}_Text_{name}Thanks, MSGBOX_DEFAULT
+        giveitem {item}
+        goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+        setflag {flag}
+        release
+        end''')
+    script(m, name + 'Numbers', f'''setvar VAR_0x8004, 1  @ The National Pokédex
+        specialvar VAR_RESULT, ScriptGetPokedexInfo
+        buffernumberstring STR_VAR_1, {species}
+        bufferitemname STR_VAR_2, {item}
+        buffernumberstring STR_VAR_3, VAR_0x8006
+        return''')
+    script(m, name + 'Few', f'msgbox {m}_Text_{name}Few, MSGBOX_DEFAULT\nrelease\nend')
+    script(m, name + 'After', f'msgbox {m}_Text_{name}After, MSGBOX_DEFAULT\nrelease\nend')

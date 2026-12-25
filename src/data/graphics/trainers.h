@@ -294,6 +294,14 @@ const u32 gTrainerFrontPic_LeaderLtSurge[] = INCGFX_U32("graphics/trainers/front
 const u32 gTrainerPalette_LeaderLtSurge[] = INCGFX_U32("graphics/trainers/front_pics/leader_lt_surge.png", ".gbapal.lz");
 const u32 gTrainerFrontPic_Engineer[] = INCGFX_U32("graphics/trainers/front_pics/engineer.png", ".4bpp.lz");
 const u32 gTrainerPalette_Engineer[] = INCGFX_U32("graphics/trainers/front_pics/engineer.png", ".gbapal.lz");
+const u32 gTrainerFrontPic_RocketGruntM[] = INCGFX_U32("graphics/trainers/front_pics/rocket_grunt_m.png", ".4bpp.lz");
+const u32 gTrainerPalette_RocketGruntM[] = INCGFX_U32("graphics/trainers/front_pics/rocket_grunt_m.png", ".gbapal.lz");
+const u32 gTrainerFrontPic_SuperNerd[] = INCGFX_U32("graphics/trainers/front_pics/super_nerd.png", ".4bpp.lz");
+const u32 gTrainerPalette_SuperNerd[] = INCGFX_U32("graphics/trainers/front_pics/super_nerd.png", ".gbapal.lz");
+const u32 gTrainerFrontPic_LeaderBrock[] = INCGFX_U32("graphics/trainers/front_pics/leader_brock.png", ".4bpp.lz");
+const u32 gTrainerPalette_LeaderBrock[] = INCGFX_U32("graphics/trainers/front_pics/leader_brock.png", ".gbapal.lz");
+const u32 gTrainerFrontPic_Gamer[] = INCGFX_U32("graphics/trainers/front_pics/gamer.png", ".4bpp.lz");
+const u32 gTrainerPalette_Gamer[] = INCGFX_U32("graphics/trainers/front_pics/gamer.png", ".gbapal.lz");
 const u32 gTrainerFrontPic_LeaderMisty[] = INCGFX_U32("graphics/trainers/front_pics/leader_misty.png", ".4bpp.lz");
 const u32 gTrainerPalette_LeaderMisty[] = INCGFX_U32("graphics/trainers/front_pics/leader_misty.png", ".gbapal.lz");
 

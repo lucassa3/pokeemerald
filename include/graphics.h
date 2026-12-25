@@ -2969,6 +2969,10 @@ extern const u32 gTrainerFrontPic_EliteFourLance[];
 extern const u32 gTrainerFrontPic_ChampionBlue[];
 extern const u32 gTrainerFrontPic_LeaderLtSurge[];
 extern const u32 gTrainerFrontPic_Engineer[];
+extern const u32 gTrainerFrontPic_RocketGruntM[];
+extern const u32 gTrainerFrontPic_SuperNerd[];
+extern const u32 gTrainerFrontPic_LeaderBrock[];
+extern const u32 gTrainerFrontPic_Gamer[];
 extern const u32 gTrainerFrontPic_LeaderMisty[];
 
 extern const u32 gTrainerPalette_Hiker[];
@@ -3071,6 +3075,10 @@ extern const u32 gTrainerPalette_EliteFourLance[];
 extern const u32 gTrainerPalette_ChampionBlue[];
 extern const u32 gTrainerPalette_LeaderLtSurge[];
 extern const u32 gTrainerPalette_Engineer[];
+extern const u32 gTrainerPalette_RocketGruntM[];
+extern const u32 gTrainerPalette_SuperNerd[];
+extern const u32 gTrainerPalette_LeaderBrock[];
+extern const u32 gTrainerPalette_Gamer[];
 extern const u32 gTrainerPalette_LeaderMisty[];
 
 extern const u8 gTrainerBackPic_Brendan[];

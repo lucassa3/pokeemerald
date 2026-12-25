@@ -100,6 +100,10 @@ const struct MonCoords gTrainerFrontPicCoords[] =
     [TRAINER_PIC_CHAMPION_BLUE] = {.size = 8, .y_offset = 1},
     [TRAINER_PIC_LEADER_LT_SURGE] = {.size = 8, .y_offset = 1},
     [TRAINER_PIC_ENGINEER] = {.size = 8, .y_offset = 1},
+    [TRAINER_PIC_ROCKET_GRUNT_M] = {.size = 8, .y_offset = 1},
+    [TRAINER_PIC_SUPER_NERD] = {.size = 8, .y_offset = 1},
+    [TRAINER_PIC_LEADER_BROCK] = {.size = 8, .y_offset = 1},
+    [TRAINER_PIC_GAMER] = {.size = 8, .y_offset = 1},
     [TRAINER_PIC_LEADER_MISTY] = {.size = 8, .y_offset = 1},
 };
 
@@ -207,6 +211,10 @@ const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
     TRAINER_SPRITE(CHAMPION_BLUE, gTrainerFrontPic_ChampionBlue, TRAINER_PIC_SIZE),
     TRAINER_SPRITE(LEADER_LT_SURGE, gTrainerFrontPic_LeaderLtSurge, TRAINER_PIC_SIZE),
     TRAINER_SPRITE(ENGINEER, gTrainerFrontPic_Engineer, TRAINER_PIC_SIZE),
+    TRAINER_SPRITE(ROCKET_GRUNT_M, gTrainerFrontPic_RocketGruntM, TRAINER_PIC_SIZE),
+    TRAINER_SPRITE(SUPER_NERD, gTrainerFrontPic_SuperNerd, TRAINER_PIC_SIZE),
+    TRAINER_SPRITE(LEADER_BROCK, gTrainerFrontPic_LeaderBrock, TRAINER_PIC_SIZE),
+    TRAINER_SPRITE(GAMER, gTrainerFrontPic_Gamer, TRAINER_PIC_SIZE),
     TRAINER_SPRITE(LEADER_MISTY, gTrainerFrontPic_LeaderMisty, TRAINER_PIC_SIZE),
 };
 
@@ -314,5 +322,9 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(CHAMPION_BLUE, gTrainerPalette_ChampionBlue),
     TRAINER_PAL(LEADER_LT_SURGE, gTrainerPalette_LeaderLtSurge),
     TRAINER_PAL(ENGINEER, gTrainerPalette_Engineer),
+    TRAINER_PAL(ROCKET_GRUNT_M, gTrainerPalette_RocketGruntM),
+    TRAINER_PAL(SUPER_NERD, gTrainerPalette_SuperNerd),
+    TRAINER_PAL(LEADER_BROCK, gTrainerPalette_LeaderBrock),
+    TRAINER_PAL(GAMER, gTrainerPalette_Gamer),
     TRAINER_PAL(LEADER_MISTY, gTrainerPalette_LeaderMisty),
 };

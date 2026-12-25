@@ -287,6 +287,7 @@
 #define VAR_OAKS_KANTO_STARTER                           (KANTO_VARS_START + 0x2) // Species of the starter Oak gave the player
 #define VAR_CLOSED_ROADS                                 (KANTO_VARS_START + 0x3) // Always 0. For the triggers of roads to maps that are not ported yet
 #define VAR_ROUTE_24_STATE                               (KANTO_VARS_START + 0x4) // 1: the recruiter on Nugget Bridge gave the player a Nugget
+#define VAR_MT_MOON_FOSSILS_STATE                        (KANTO_VARS_START + 0x5) // 1: Miguel gave both fossils away
 
 // Values for VAR_SS_ANNE_STATE
 #define SS_ANNE_NOT_BOARDED  0
