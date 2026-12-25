@@ -1,0 +1,670 @@
+# The Year After
+
+Approved story for the Kanto chapter. Built so far: the prologue and Vermilion City (see KANTO_PORT.md).
+
+## The idea in one paragraph
+
+FireRed is about a child leaving home. Emerald is about a child arriving at a new one. This chapter is about
+**the people who stayed**. It is one year after FireRed. Red is gone, and nobody knows where. His mother still sets
+his place at the table. The Gym in Viridian is locked again. A few Rockets still keep a chair ready for a boss who
+never told them it was over. You come to Kanto as a guest, and because you are only passing through, people tell you
+things and ask you to carry things. You don't save Kanto. Red did that. You help it stop holding its breath.
+
+**Why one year:** when the S.S. Anne leaves in FireRed, a man in Vermilion says she'll be back "about this time next
+year." She is. You're aboard.
+
+## Rules I wrote by
+
+1. **Red's story stays Red's.** Nobody calls you the new Red, and nothing he did is undone or repeated.
+2. **Red never speaks.** Not once.
+3. **No bigger threat than Groudon and Kyogre.** You already saved the world. This is smaller, and closer.
+4. **Giovanni isn't forgiven.** He takes one honest step. That's all he has earned.
+5. **Gen 3 voices.** Short lines, plain words, a joke before anything sad. No speeches.
+6. **Leave Gold and Silver possible.** Three years on, Blue runs Viridian Gym and Rockets still wait for Giovanni.
+   Nothing here contradicts that.
+
+## The shape: FireRed, walked backwards
+
+Red started in Pallet Town and sailed away from Vermilion. You sail **into** Vermilion and finish in Pallet Town. The
+first house in FireRed is the last house you visit. Then Route 1, Viridian, Route 22 and the League, the way he went.
+
+| Act | Towns | Gyms (ace level) | What it's about |
+|---|---|---|---|
+| Prologue | Petalburg, Slateport, S.S. Anne | none | Dad's locked door |
+| 1. The Harbor | Vermilion, Cerulean, Pewter | Surge 62, Misty 63, Brock 64 | A region that misses someone |
+| 2. The Tower | Lavender, Celadon, Saffron | Erika 65, Sabrina 67 | Those who were left behind |
+| 3. The South | Fuchsia, Cinnabar, Pallet | Koga 68, Blaine 70 | Parents, friends, a letter |
+| 4. The Door | Viridian, Route 22, Indigo Plateau | Giovanni 72, League 72–84 | Losing, and staying in the room |
+| Epilogue | Mt. Pyre, Pallet, Littleroot | Red 88 | The letter arrives |
+
+Inside an act, you choose the order. What keeps you out of Viridian until the end is FireRed's own first roadblock: the
+old man who hasn't had his coffee. This time you meet him from the other side.
+
+---
+
+## Prologue: Dad's locked door
+
+After you become Hoenn Champion, Dad is waiting in Petalburg Gym.
+
+```
+DAD: {PLAYER}. Good timing.
+PROF. BIRCH left this for you.
+
+It's from a colleague of his in
+KANTO. A PROF. OAK.
+
+He's arranged a cabin for you on
+the S.S. ANNE, out of SLATEPORT.
+
+…KANTO.
+I went there once, years ago.
+
+I wanted to challenge the GYM in
+VIRIDIAN CITY.
+
+The door was locked.
+I waited three days.
+
+I still think about that door.
+
+Go on, {PLAYER}.
+One of us ought to see it open.
+```
+
+On the S.S. Anne, the Captain is seasick. Of course he is. You rub his back.
+
+```
+CAPTAIN: Whew… Thank you.
+
+A boy did that for me, this time
+last year.
+
+Never said a word, that one.
+Best passenger I ever carried.
+```
+
+---
+
+## Act 1: The Harbor
+
+**Vermilion City.** Prof. Oak is on the dock in his lab coat, holding his hat against the wind. He gives you one
+Kanto starter, and the reason for the whole chapter.
+
+```
+OAK: I sent two children out from
+PALLET TOWN last year.
+
+One is the CHAMPION now. He's far
+too busy to call his sister.
+
+The other hasn't called at all.
+But then, he never was a talker.
+
+I'd asked them to finish something
+for me.
+
+A guide to every POKéMON in the
+world. That was my dream.
+
+It's rather rude to hand an old
+man's dream to a guest.
+
+But… Would you?
+```
+
+*In town:* the man with the building plot is still tamping the ground with his Machop. One year. No building. He's
+very happy with the progress.
+
+**Lt. Surge** is loud, and FireRed quietly tells us he's cautious. After the battle we learn why.
+
+```
+SURGE: Hey, kid! One question!
+Somebody know where you are?
+
+I ask everyone who comes through.
+
+In the war, that's the first thing
+we wrote down.
+
+Not your rank. Who to tell.
+```
+
+**Cerulean City.** The Nugget Bridge is empty except for the Rocket recruiter, who never left.
+
+```
+Congratulations!
+You beat our five…
+
+Oh. Right. They all went home.
+
+Here. Have a NUGGET anyway.
+
+By the way, how would you like to
+join TEAM ROCKET?
+
+…No? That's okay.
+You're the first to let me finish.
+```
+
+**Misty** asks every challenger what their policy is. One of them never answered.
+
+```
+MISTY: I asked RED that, too.
+He just looked at me!
+
+It drove me up the wall!
+
+…I've thought about it more than
+any answer I ever got.
+```
+
+At the Sea Cottage, Bill is delighted: you use Lanette's storage system, and he's her pen pal. He explains that the link
+between Kanto and Hoenn exists because Red carried two gems across the Sevii Islands. *You've been relying on Red since
+before you heard his name.*
+
+**Pewter City.** **Brock** is the one who stays so that others can go.
+
+```
+BROCK: Every TRAINER around here
+loses to me first.
+
+They cry. They go home.
+Then they come back.
+
+Somebody has to be the first wall.
+A wall that wanders off is no use.
+```
+
+FireRed says Brock rarely laughs but can't stop once he starts. He finally starts, right after handing you the badge, and
+he's still laughing if you come back an hour later.
+
+*Optional:* Steven is in the Pewter Museum, looking at a rock. He's been there since Tuesday.
+
+South of the forest, you meet the old man, flat on the road.
+
+```
+I absolutely forbid you from
+going through here!
+
+…
+
+I'm so sorry. He hasn't had
+his coffee yet.
+```
+
+---
+
+## Act 2: The Tower
+
+**Lavender Town.** Mr. Fuji's house is full of Pokémon nobody came back for. Cubone lives here now.
+
+```
+MR. FUJI: Everyone in this house
+was left by someone.
+
+People expect it to be a sad
+place.
+
+Come back at feeding time.
+```
+
+Ask him about Red:
+
+```
+MR. FUJI: He came to the TOWER
+before he went away.
+
+He stood by CUBONE's mother until
+the candles burned low.
+
+Then he pointed at my old map.
+
+I told him where I would go, if my
+legs were younger.
+```
+
+He won't tell you where. "That's his to say." (He almost smiles.)
+
+**Celadon City.** Someone has turned the lights back on under the Game Corner. The hideout is swept clean. The guards stand
+where guards stood last year. In Giovanni's office a chair is pulled out and the coffee is fresh. The man in charge is
+the Admin from Five Island, the one who swore he would find Giovanni. You beat him. He isn't angry, only embarrassed,
+like someone caught setting a table for a guest who isn't coming.
+
+**Erika** nods off mid-sentence, as ever. The white flowers in her Gym go to Lavender every week.
+
+```
+ERIKA: …Oh! Forgive me.
+I was having such a nice dream.
+
+Someone was very late, and I had
+kept the tea warm.
+
+I do hope they come.
+```
+
+**Saffron City.** Copycat opens with the greatest impression of her career.
+
+```
+COPYCAT: …
+
+COPYCAT: …
+
+COPYCAT: That wasn't you, silly!
+That was RED!
+
+He's the hardest one I know.
+
+I practice every day, so I won't
+forget how he goes.
+```
+
+Then **Silph Co.** The Rockets are back in the building, and it's all wrong: they hold the doors for the staff. The
+president let them in because they asked politely. There are six of them for eleven floors. As you climb, the Admin's
+voice comes over the speakers.
+
+```
+This is TEAM ROCKET.
+We have taken SILPH CO.
+
+BOSS. If you can hear this…
+We've got the building back.
+
+A guard on every floor.
+Just the way you taught us.
+
+…BOSS?
+
+We don't know what comes next.
+```
+
+You reach the top floor. He turns around in the president's chair.
+
+```
+ADMIN: …A kid.
+It's always a kid.
+```
+
+He loses. Nobody is arrested, and nobody cheers. They ride the elevator down together.
+
+**Sabrina** saw all of it coming, and says the thing that opens Act 3.
+
+```
+SABRINA: People ask me if someone
+is coming back.
+
+I can see it, sometimes.
+I no longer say.
+
+They would stop living until then.
+```
+
+---
+
+## Act 3: The South
+
+**Fuchsia City.** **Koga** is training his daughter. He hides behind the ninja laugh until she's out of earshot.
+
+```
+KOGA: Fwahahaha! …Is she gone?
+
+She nearly had me this morning.
+
+There is one last technique every
+parent must learn.
+
+To lose, and be glad of it.
+
+I have not mastered it!
+```
+
+(If you fought your own father in Petalburg, you know he has.)
+
+**Cinnabar Island.** The Gym still runs on quizzes. The last machine asks one that wasn't there before.
+
+```
+POKéMON QUIZ!
+
+A friend did something terrible,
+and meant well by it.
+
+Is he still your friend?
+```
+
+Yes or No, the door opens. **Blaine**, afterwards, with his dark glasses off:
+
+```
+BLAINE: Hah! That machine has no
+right answer! Nor do I!
+
+FUJI and I built something here
+once. He left. I stayed.
+
+A year I've been meaning to go see
+him. It's not a long boat ride!
+
+…It's the longest there is.
+```
+
+He gives you the photo from the lab, the two of them shoulder to shoulder with big grins. Bring it to Lavender, and next
+time you pass, two old men are sitting outside the Pokémon House.
+
+```
+BLAINE: Your tea is terrible!
+
+MR. FUJI: It always was.
+```
+
+*The diaries in the Mansion stay exactly as they are. We never explain Mewtwo. We only show two people who still think
+about it.*
+
+**Pallet Town.** You come in from the sea at the bottom of the map. The music starts. There are two houses and a lab.
+
+Daisy pours tea, grooms one of your Pokémon and gives you the second Kanto starter. Then you go next door.
+
+```
+MOM: Oh! Come in, come in.
+HOENN? You're far from home!
+
+Have you eaten? Sit, sit.
+There's a chair.
+
+…
+
+All boys leave home someday.
+It said so on TV.
+
+It never says what you do the
+day after.
+```
+
+She isn't sad at you. She's a good host. She shows you a postcard from Lilycove City with nothing written on it.
+
+```
+MOM: No message. Just the stamp.
+That's how I know it's from him.
+
+When he was small, I'd ask if he
+was hungry.
+
+He'd just look at the pot.
+
+…If you should run into him,
+would you give him this?
+
+It's nothing important.
+```
+
+**{PLAYER} received the LETTER.** The bag description reads: *"A letter to RED from his mother. It is sealed."* You can
+never open it, and the game never tells you what it says.
+
+```
+MOM: And call your own mother.
+She won't say so, but she waits.
+```
+
+---
+
+## Act 4: The Door
+
+Route 1 is just Route 1: Pidgey, Rattata and ledges, with Pokémon at level 50. Let the player walk it in peace.
+
+**Viridian City.** The old man has had his coffee, and he's a delight. People are gathered outside the Gym. There's a light
+on. Everyone has a theory, and nobody has tried the door.
+
+**It isn't locked.**
+
+Inside there are no trainers. The spin tiles turn for nobody. At the far end, in a plain coat, is **Giovanni**.
+
+```
+GIOVANNI: So. Someone finally
+tried the door.
+
+There is no TEAM ROCKET here.
+I came to train.
+
+You're from HOENN. NORMAN's child.
+You stand the way he does.
+
+A man once waited outside this GYM
+for three days.
+
+I was in here the entire time.
+I had business.
+
+He wanted nothing from me but
+a battle.
+
+I've forgotten the business.
+I remember him.
+
+…You've beaten him, I hear.
+What did he do, when he lost?
+```
+
+The game gives you no text box here. The camera waits, and he understands.
+
+```
+GIOVANNI: …He was glad.
+
+I have a child, too.
+Red hair. My glare.
+
+I was asked how the greatest
+TRAINER could lose once, and run.
+
+I gave no answer.
+I've not been asked again.
+
+Enough! In this room I am only a
+GYM LEADER. I was that first.
+
+Show me what he was so glad of!
+```
+
+He uses the full Gym Leader theme, not Rocket music. When you win:
+
+```
+GIOVANNI: …So that's how it feels.
+
+To lose, and stay in the room.
+```
+
+He gives you the Earth Badge. Then the Admin bursts in with the last few grunts behind him.
+
+```
+ADMIN: BOSS! It's really you!
+We kept everything ready for you!
+
+GIOVANNI: TEAM ROCKET is finished.
+
+ADMIN: You never told us that!
+Some kid told us!
+
+GIOVANNI: …No. I never did.
+
+I am telling you now.
+It's finished. Go home.
+
+ADMIN: …
+
+Then we'll wait. One year.
+Three years. We're good at it.
+```
+
+They go. Some of them, for the first time, look like they might actually go home. Giovanni stops beside you.
+
+```
+GIOVANNI: There is a grave in
+LAVENDER I have never visited.
+
+I told myself I had no right to.
+That was convenient.
+
+…Tell your father.
+The door is open.
+```
+
+*After this:*
+
+- **Lavender.** A Channeler in the Tower:
+
+```
+A man came at dawn with flowers
+for CUBONE's mother.
+
+CUBONE wouldn't go near him.
+
+He said that was as it should be.
+```
+
+- **Nugget Bridge.** The recruiter is back, out of uniform, at the end of a full line of trainers. "Beat us **six**
+  TRAINERS and win a fabulous prize!" He's having the time of his life.
+- **Petalburg.** Dad:
+
+```
+DAD: It was open?
+
+…What was he like?
+No. Don't tell me.
+
+MOM! Where's my good coat?
+```
+
+**Route 22.** Blue is leaning on the ledge where he used to ambush Red.
+
+```
+BLUE: Relax.
+I'm not here to battle.
+
+I used to wait for someone here.
+Then I'd act all surprised.
+
+I'd been standing here since six
+in the morning.
+
+So VIRIDIAN was open, huh?
+
+That GYM's been shut more than
+it's been open. Somebody ought…
+
+Never mind! Get up that mountain!
+I'll be in the last room.
+
+I'll try to act surprised.
+Smell ya later!
+```
+
+**Indigo Plateau.** The League you already have, with small edits. Blue's new first line, when you walk in:
+
+```
+BLUE: What? {PLAYER}!
+What a surprise to see you here!
+```
+
+He still gives you the last Kanto starter, and he still tells you about the mountain in Hoenn where Pokémon are laid to
+rest. Now you know who's standing on it, and you have something for him.
+
+---
+
+## Epilogue: The letter arrives
+
+**Mt. Pyre, the summit.** Fog. Red.
+
+```
+RED: …
+
+{PLAYER} held out the LETTER.
+
+RED looked at the handwriting.
+
+…
+
+RED read the letter.
+
+RED read it again.
+
+…
+
+RED tucked the letter inside
+his cap.
+
+RED is looking at you.
+Will you battle?
+```
+
+The battle and everything after it stay exactly as you have them.
+
+**Pallet Town**, the next time you visit:
+
+```
+MOM: {PLAYER}!
+The phone rang last night!
+
+I said hello. Nobody answered.
+I could hear wind.
+
+So I told him what I'd had for
+dinner.
+
+He stayed on until I finished.
+```
+
+**Pallet Town, the lab**, when the National Pokédex is complete:
+
+```
+OAK: Let me find my glasses…
+
+…
+
+Every page.
+
+The first one I ever drew was a
+PIDGEY. I got the feet wrong.
+
+{PLAYER}. When a dream comes true,
+do you know what you do next?
+
+You put the kettle on.
+And you tell someone.
+```
+
+He picks up the phone. "BLUE? It's your grandfather. No, nothing's wrong…"
+
+**Littleroot Town.** Your own front door. The last line of the chapter:
+
+```
+MOM: Oh! You're home!
+
+Have you eaten?
+```
+
+---
+
+## What's canon and what I invented
+
+**From FireRed and Emerald:** the S.S. Anne's yearly return; the seasick Captain; the coffee; the Machop; Surge's war
+and caution; Brock's laugh; Koga's daughter; Blaine and Fuji's photo; Giovanni's red-haired child; the Admin's vow to
+find him; "All boys leave home someday"; Bill's letter to Lanette; Norman being happy and a little sad to lose to you;
+Oak's dream of a complete guide.
+
+**From our game:** Blue as Champion, Red on Mt. Pyre, and the Kanto League.
+
+**Invented for this story:** Norman's three days in Viridian; Red's postcard and his mother's letter; the second Silph
+takeover; Blaine and Fuji's reunion; Giovanni's return and his visit to the grave.
+
+## What changes in the game you already have
+
+| Today | In this story |
+|---|---|
+| Scott ferries you to Indigo Plateau after Master Rank | You walk there with eight Kanto badges; Scott's call becomes a "good luck" after the eighth |
+| Blue meets you for the first time in the Champion's room | You meet him on Route 22 first, so his first lines change |
+| Red fights you as soon as you find him | If you carry the letter, he reads it first |
+| Blue gives you one Kanto starter | Oak gives the first, Daisy the second, Blue the last |
+
+Master Rank stays as it is, as a separate Hoenn challenge. A save that has already beaten Blue still gets the letter
+scene, because Red is still on the mountain.
+
+## Left for later
+
+The Sevii Islands (Lorelei's home, Celio, Moltres), Mewtwo in Cerulean Cave, the roaming beasts, and Celebi and Jirachi.
+Each deserves its own small story, and none is needed to finish this one.

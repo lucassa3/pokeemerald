@@ -871,12 +871,20 @@
 #define TRAINER_BLUE_EXHIBITION_VENUSAUR    866
 #define TRAINER_RED_EXHIBITION              867
 
-// NOTE: Each Trainer uses a flag to record whether they've been defeated. Trainers below MAX_TRAINERS_COUNT use the
-//       block at TRAINER_FLAGS_START; trainers from MAX_TRAINERS_COUNT on use TRAINER_FLAGS_EXTRA_START
-//       (see constants/flags.h), so up to TRAINER_FLAGS_EXTRA_COUNT more can be added without changing MAX_TRAINERS_COUNT,
-//       which would move every flag after the trainer flags and break existing saves
+// Kanto. From here on, defeat flags are in KANTO_TRAINER_FLAGS_START
+#define KANTO_TRAINERS_START                868
+#define TRAINER_LEADER_LT_SURGE             868
+#define TRAINER_SAILOR_DWAYNE               869
+#define TRAINER_ENGINEER_BAILY              870
+#define TRAINER_GENTLEMAN_TUCKER            871
 
-#define TRAINERS_COUNT                      868
+// NOTE: Each Trainer uses a flag to record whether they've been defeated. Trainers below MAX_TRAINERS_COUNT use the
+//       block at TRAINER_FLAGS_START, the Kanto League uses TRAINER_FLAGS_EXTRA_START and trainers from
+//       KANTO_TRAINERS_START on use KANTO_TRAINER_FLAGS_START (see constants/flags.h), so up to
+//       KANTO_TRAINER_FLAGS_COUNT Kanto trainers fit without changing MAX_TRAINERS_COUNT, which would move every
+//       flag after the trainer flags and break existing saves
+
+#define TRAINERS_COUNT                      872
 #define MAX_TRAINERS_COUNT                  864
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

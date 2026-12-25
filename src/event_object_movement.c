@@ -471,6 +471,14 @@ const u8 gInitialMovementTypeFacingDirections[] = {
 #define OBJ_EVENT_PAL_TAG_FRLG_NPC_WHITE          0x1124
 #define OBJ_EVENT_PAL_TAG_FRLG_NPC_PINK           0x1125
 #define OBJ_EVENT_PAL_TAG_FRLG_NPC_GREEN          0x1126
+#define OBJ_EVENT_PAL_TAG_FRLG_NPC_BLUE           0x1127
+#define OBJ_EVENT_PAL_TAG_FRLG_NPC_BLUE_REFLECTION  0x1128
+#define OBJ_EVENT_PAL_TAG_FRLG_NPC_PINK_REFLECTION  0x1129
+#define OBJ_EVENT_PAL_TAG_FRLG_NPC_GREEN_REFLECTION 0x112A
+#define OBJ_EVENT_PAL_TAG_FRLG_NPC_WHITE_REFLECTION 0x112B
+#define OBJ_EVENT_PAL_TAG_FRLG_METEORITE          0x112C
+#define OBJ_EVENT_PAL_TAG_FRLG_SEAGALLOP          0x112D
+#define OBJ_EVENT_PAL_TAG_FRLG_SS_ANNE            0x112E
 #define OBJ_EVENT_PAL_TAG_NONE                    0x11FF
 
 #include "data/object_events/object_event_graphics_info_pointers.h"
@@ -480,6 +488,7 @@ const u8 gInitialMovementTypeFacingDirections[] = {
 #include "data/object_events/base_oam.h"
 #include "data/object_events/object_event_subsprites.h"
 #include "data/object_events/object_event_graphics_info.h"
+#include "data/object_events/kanto_object_events.h"
 
 static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Npc1,                  OBJ_EVENT_PAL_TAG_NPC_1},
@@ -514,6 +523,14 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_FrlgNpcWhite,          OBJ_EVENT_PAL_TAG_FRLG_NPC_WHITE},
     {gObjectEventPal_FrlgNpcPink,           OBJ_EVENT_PAL_TAG_FRLG_NPC_PINK},
     {gObjectEventPal_FrlgNpcGreen,          OBJ_EVENT_PAL_TAG_FRLG_NPC_GREEN},
+    {gObjectEventPal_FrlgNpcBlue,           OBJ_EVENT_PAL_TAG_FRLG_NPC_BLUE},
+    {gObjectEventPal_FrlgNpcBlueReflection, OBJ_EVENT_PAL_TAG_FRLG_NPC_BLUE_REFLECTION},
+    {gObjectEventPal_FrlgNpcPinkReflection, OBJ_EVENT_PAL_TAG_FRLG_NPC_PINK_REFLECTION},
+    {gObjectEventPal_FrlgNpcGreenReflection, OBJ_EVENT_PAL_TAG_FRLG_NPC_GREEN_REFLECTION},
+    {gObjectEventPal_FrlgNpcWhiteReflection, OBJ_EVENT_PAL_TAG_FRLG_NPC_WHITE_REFLECTION},
+    {gObjectEventPal_FrlgMeteorite,         OBJ_EVENT_PAL_TAG_FRLG_METEORITE},
+    {gObjectEventPal_FrlgSeagallop,         OBJ_EVENT_PAL_TAG_FRLG_SEAGALLOP},
+    {gObjectEventPal_FrlgSsAnne,            OBJ_EVENT_PAL_TAG_FRLG_SS_ANNE},
     {gObjectEventPal_Deoxys,                OBJ_EVENT_PAL_TAG_DEOXYS},
     {gObjectEventPal_BirthIslandStone,      OBJ_EVENT_PAL_TAG_BIRTH_ISLAND_STONE},
     {gObjectEventPal_HoOh,                  OBJ_EVENT_PAL_TAG_HO_OH},
@@ -724,6 +741,20 @@ static const u16 sObjectPaletteTags3[] = {
     [PALSLOT_NPC_2_REFLECTION]  = OBJ_EVENT_PAL_TAG_NPC_2_REFLECTION,
     [PALSLOT_NPC_3_REFLECTION]  = OBJ_EVENT_PAL_TAG_NPC_3_REFLECTION,
     [PALSLOT_NPC_4_REFLECTION]  = OBJ_EVENT_PAL_TAG_NPC_4_REFLECTION,
+};
+
+// Kanto's maps use FRLG's NPC palettes, for the sprites in kanto_object_events.h
+static const u16 sObjectPaletteTagsKanto[] = {
+    [PALSLOT_PLAYER]            = OBJ_EVENT_PAL_TAG_BRENDAN,
+    [PALSLOT_PLAYER_REFLECTION] = OBJ_EVENT_PAL_TAG_BRENDAN_REFLECTION,
+    [PALSLOT_NPC_1]             = OBJ_EVENT_PAL_TAG_FRLG_NPC_BLUE,
+    [PALSLOT_NPC_2]             = OBJ_EVENT_PAL_TAG_FRLG_NPC_PINK,
+    [PALSLOT_NPC_3]             = OBJ_EVENT_PAL_TAG_FRLG_NPC_GREEN,
+    [PALSLOT_NPC_4]             = OBJ_EVENT_PAL_TAG_FRLG_NPC_WHITE,
+    [PALSLOT_NPC_1_REFLECTION]  = OBJ_EVENT_PAL_TAG_FRLG_NPC_BLUE_REFLECTION,
+    [PALSLOT_NPC_2_REFLECTION]  = OBJ_EVENT_PAL_TAG_FRLG_NPC_PINK_REFLECTION,
+    [PALSLOT_NPC_3_REFLECTION]  = OBJ_EVENT_PAL_TAG_FRLG_NPC_GREEN_REFLECTION,
+    [PALSLOT_NPC_4_REFLECTION]  = OBJ_EVENT_PAL_TAG_FRLG_NPC_WHITE_REFLECTION,
 };
 
 static const u16 *const sObjectPaletteTagSets[] = {
@@ -1955,6 +1986,19 @@ static void SetBerryTreeGraphics(struct ObjectEvent *objectEvent, struct Sprite 
     }
 }
 
+// Whether the current map is one of Kanto's, which use FRLG's sprites and NPC palettes
+bool32 IsPlayerInKanto(void)
+{
+    return gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_INDIGO_PLATEAU_EXTERIOR);
+}
+
+static const u16 *GetObjectPaletteTagSet(void)
+{
+    if (IsPlayerInKanto())
+        return sObjectPaletteTagsKanto;
+    return sObjectPaletteTagSets[sCurrentReflectionType];
+}
+
 const struct ObjectEventGraphicsInfo *GetObjectEventGraphicsInfo(u8 graphicsId)
 {
     u8 bard;
@@ -1970,6 +2014,9 @@ const struct ObjectEventGraphicsInfo *GetObjectEventGraphicsInfo(u8 graphicsId)
 
     if (graphicsId >= NUM_OBJ_EVENT_GFX)
         graphicsId = OBJ_EVENT_GFX_NINJA_BOY;
+
+    if (IsPlayerInKanto() && gKantoObjectEventGraphicsInfoPointers[graphicsId] != NULL)
+        return gKantoObjectEventGraphicsInfoPointers[graphicsId];
 
     return gObjectEventGraphicsInfoPointers[graphicsId];
 }
@@ -2576,12 +2623,12 @@ void InitObjectEventPalettes(u8 reflectionType)
     sCurrentReflectionType = reflectionType;
     if (reflectionType == 1)
     {
-        PatchObjectPaletteRange(sObjectPaletteTagSets[sCurrentReflectionType], PALSLOT_PLAYER, PALSLOT_NPC_4 + 1);
+        PatchObjectPaletteRange(GetObjectPaletteTagSet(), PALSLOT_PLAYER, PALSLOT_NPC_4 + 1);
         gReservedSpritePaletteCount = 8;
     }
     else
     {
-        PatchObjectPaletteRange(sObjectPaletteTagSets[sCurrentReflectionType], PALSLOT_PLAYER, PALSLOT_NPC_4_REFLECTION + 1);
+        PatchObjectPaletteRange(GetObjectPaletteTagSet(), PALSLOT_PLAYER, PALSLOT_NPC_4_REFLECTION + 1);
     }
 }
 
@@ -2590,7 +2637,7 @@ u16 GetObjectPaletteTag(u8 palSlot)
     u8 i;
 
     if (palSlot < PALSLOT_NPC_SPECIAL)
-        return sObjectPaletteTagSets[sCurrentReflectionType][palSlot];
+        return GetObjectPaletteTagSet()[palSlot];
 
     for (i = 0; sSpecialObjectReflectionPaletteSets[i].tag != OBJ_EVENT_PAL_TAG_NONE; i++)
     {

@@ -56,7 +56,7 @@ All FireRed blockdata; `frlg_maps.py verify` reports 0 differing blocks and pixe
 
 ## Known differences from FireRed
 - Hall of Fame: Ever Grande's (decided), with Oak.
-- NPC sprites are Emerald's (Gym Guy, Cooltrainers, receptionists); Kanto's Elite Four, Blue and Oak are FireRed's.
+- NPC sprites were Emerald's at first. Since the Vermilion port they are FireRed's too (see KANTO_PORT.md).
 - No Elite Four mugshot transitions for the Kanto battles.
 - `MB_ROCK_STAIRS` (slow stairs) and furniture flavor behaviors don't exist in Emerald (see `APPROXIMATE_BEHAVIORS`).
 - Battle backgrounds use Emerald's Elite Four arenas (Lorelei: Glacia's, Bruno: Sidney's, Agatha: Phoebe's,

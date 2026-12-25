@@ -7,7 +7,13 @@ SlateportCity_Harbor_OnTransition:
 	setvar VAR_TEMP_1, 0
 	call_if_eq VAR_SLATEPORT_HARBOR_STATE, 1, SlateportCity_Harbor_EventScript_ReadyAquaEscapeScene
 	call_if_set FLAG_SYS_GAME_CLEAR, SlateportCity_Harbor_EventScript_ShowSSTidal
+	setflag FLAG_HIDE_SLATEPORT_HARBOR_SS_ANNE_SAILOR
+	call_if_set FLAG_RECEIVED_ANNE_TICKET, SlateportCity_Harbor_EventScript_ShowSSAnneSailor
 	end
+
+SlateportCity_Harbor_EventScript_ShowSSAnneSailor::
+	clearflag FLAG_HIDE_SLATEPORT_HARBOR_SS_ANNE_SAILOR
+	return
 
 SlateportCity_Harbor_EventScript_ShowSSTidal::
 	clearflag FLAG_HIDE_SLATEPORT_CITY_HARBOR_SS_TIDAL
@@ -526,3 +532,57 @@ SlateportCity_Harbor_Text_HandedScannerToStern:
 SlateportCity_Harbor_Text_ThisWillHelpResearch:
 	.string "CAPT. STERN: Thanks, {PLAYER}{KUN}!\n"
 	.string "This will help our research a lot!$"
+
+@ The S.S. Anne to Vermilion City (Kanto). The first voyage is spent on board, until the Captain feels better
+SlateportCity_Harbor_EventScript_SSAnneSailor::
+	lock
+	faceplayer
+	goto_if_eq VAR_SS_ANNE_STATE, SS_ANNE_IN_VERMILION, SlateportCity_Harbor_EventScript_SSAnneSailAgain
+	msgbox SlateportCity_Harbor_Text_SSAnneFirstVoyage, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SlateportCity_Harbor_EventScript_SSAnneNotNow
+	msgbox SlateportCity_Harbor_Text_SSAnneWelcomeAboard, MSGBOX_DEFAULT
+	closemessage
+	setvar VAR_SS_ANNE_STATE, SS_ANNE_AT_SEA
+	playse SE_RG_SS_ANNE_HORN
+	delay 60
+	warpsilent MAP_SSANNE_1F_CORRIDOR, 19, 4
+	waitstate
+	release
+	end
+
+SlateportCity_Harbor_EventScript_SSAnneSailAgain::
+	msgbox SlateportCity_Harbor_Text_SSAnneSailAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SlateportCity_Harbor_EventScript_SSAnneNotNow
+	msgbox SlateportCity_Harbor_Text_SSAnneWelcomeAboard, MSGBOX_DEFAULT
+	closemessage
+	playse SE_RG_SS_ANNE_HORN
+	delay 60
+	warpsilent MAP_VERMILION_CITY, 23, 34
+	waitstate
+	release
+	end
+
+SlateportCity_Harbor_EventScript_SSAnneNotNow::
+	msgbox SlateportCity_Harbor_Text_SSAnneNotNow, MSGBOX_DEFAULT
+	release
+	end
+
+SlateportCity_Harbor_Text_SSAnneFirstVoyage:
+	.string "The S.S. ANNE sails for VERMILION\n"
+	.string "CITY, in the KANTO region!\p"
+	.string "Oh! {PLAYER}, is it?\n"
+	.string "PROF. OAK's guest! We've a cabin\l"
+	.string "ready for you.\p"
+	.string "Would you like to board?$"
+
+SlateportCity_Harbor_Text_SSAnneSailAgain:
+	.string "Good to see you, {PLAYER}!\p"
+	.string "Shall we sail to VERMILION CITY,\n"
+	.string "in the KANTO region?$"
+
+SlateportCity_Harbor_Text_SSAnneWelcomeAboard:
+	.string "Welcome to the S.S. ANNE!\p"
+	.string "We're casting off right away!$"
+
+SlateportCity_Harbor_Text_SSAnneNotNow:
+	.string "No hurry! She'll wait for you.$"

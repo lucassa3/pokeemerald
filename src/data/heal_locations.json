@@ -137,6 +137,12 @@
       "map": "MAP_INDIGO_PLATEAU_EXTERIOR",
       "x": 11,
       "y": 7
+    },
+    {
+      "id": "HEAL_LOCATION_VERMILION_CITY",
+      "map": "MAP_VERMILION_CITY",
+      "x": 15,
+      "y": 7
     }
   ]
 }

@@ -4,6 +4,7 @@
 #include "event_data.h"
 #include "event_object_movement.h"
 #include "field_camera.h"
+#include "field_control_avatar.h"
 #include "field_effect.h"
 #include "field_effect_helpers.h"
 #include "field_player_avatar.h"
@@ -1453,6 +1454,10 @@ static void HideShowWarpArrow(struct ObjectEvent *objectEvent)
     {
         if (sArrowWarpMetatileBehaviorChecks2[x](metatileBehavior) && direction == objectEvent->movementDirection)
         {
+            // Doorways to rooms not ported yet (porting/) have no warp, so no arrow either
+            if (!IsWarpEventAt(objectEvent->currentCoords.x, objectEvent->currentCoords.y, objectEvent->currentElevation))
+                break;
+
             // Show warp arrow if applicable
             x = objectEvent->currentCoords.x;
             y = objectEvent->currentCoords.y;

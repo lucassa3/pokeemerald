@@ -4500,6 +4500,106 @@
       "secondary_tileset": "gTileset_FrlgPokemonLeague",
       "border_filepath": "data/layouts/PokemonLeague_ChampionsRoom/border.bin",
       "blockdata_filepath": "data/layouts/PokemonLeague_ChampionsRoom/map.bin"
+    },
+    {
+      "id": "LAYOUT_VERMILION_CITY",
+      "name": "VermilionCity_Layout",
+      "width": 48,
+      "height": 40,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgVermilionCity",
+      "border_filepath": "data/layouts/VermilionCity/border.bin",
+      "blockdata_filepath": "data/layouts/VermilionCity/map.bin"
+    },
+    {
+      "id": "LAYOUT_VERMILION_CITY_GYM",
+      "name": "VermilionCity_Gym_Layout",
+      "width": 11,
+      "height": 21,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgVermilionGym",
+      "border_filepath": "data/layouts/VermilionCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/VermilionCity_Gym/map.bin"
+    },
+    {
+      "id": "LAYOUT_VERMILION_CITY_POKEMON_FAN_CLUB",
+      "name": "VermilionCity_PokemonFanClub_Layout",
+      "width": 12,
+      "height": 12,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgFanClubDaycare",
+      "border_filepath": "data/layouts/VermilionCity_PokemonFanClub/border.bin",
+      "blockdata_filepath": "data/layouts/VermilionCity_PokemonFanClub/map.bin"
+    },
+    {
+      "id": "LAYOUT_SSANNE_EXTERIOR",
+      "name": "SSAnne_Exterior_Layout",
+      "width": 70,
+      "height": 32,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgVermilionCity",
+      "border_filepath": "data/layouts/SSAnne_Exterior/border.bin",
+      "blockdata_filepath": "data/layouts/SSAnne_Exterior/map.bin"
+    },
+    {
+      "id": "LAYOUT_SSANNE_1F_CORRIDOR",
+      "name": "SSAnne_1F_Corridor_Layout",
+      "width": 31,
+      "height": 21,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgSSAnne",
+      "border_filepath": "data/layouts/SSAnne_1F_Corridor/border.bin",
+      "blockdata_filepath": "data/layouts/SSAnne_1F_Corridor/map.bin"
+    },
+    {
+      "id": "LAYOUT_SSANNE_2F_CORRIDOR",
+      "name": "SSAnne_2F_Corridor_Layout",
+      "width": 34,
+      "height": 16,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgSSAnne",
+      "border_filepath": "data/layouts/SSAnne_2F_Corridor/border.bin",
+      "blockdata_filepath": "data/layouts/SSAnne_2F_Corridor/map.bin"
+    },
+    {
+      "id": "LAYOUT_SSANNE_CAPTAINS_OFFICE",
+      "name": "SSAnne_CaptainsOffice_Layout",
+      "width": 9,
+      "height": 10,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgSSAnne",
+      "border_filepath": "data/layouts/SSAnne_CaptainsOffice/border.bin",
+      "blockdata_filepath": "data/layouts/SSAnne_CaptainsOffice/map.bin"
+    },
+    {
+      "id": "LAYOUT_FRLG_HOUSE1",
+      "name": "FrlgHouse1_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgGenericBuilding1",
+      "border_filepath": "data/layouts/FrlgHouse1/border.bin",
+      "blockdata_filepath": "data/layouts/FrlgHouse1/map.bin"
+    },
+    {
+      "id": "LAYOUT_FRLG_MART",
+      "name": "FrlgMart_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgMart",
+      "border_filepath": "data/layouts/FrlgMart/border.bin",
+      "blockdata_filepath": "data/layouts/FrlgMart/map.bin"
+    },
+    {
+      "id": "LAYOUT_FRLG_POKEMON_CENTER_1F",
+      "name": "FrlgPokemonCenter_1F_Layout",
+      "width": 15,
+      "height": 10,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgPokemonCenter",
+      "border_filepath": "data/layouts/FrlgPokemonCenter_1F/border.bin",
+      "blockdata_filepath": "data/layouts/FrlgPokemonCenter_1F/map.bin"
     }
   ]
 }

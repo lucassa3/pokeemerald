@@ -222,3 +222,21 @@ const u16 gMetatileAttributes_FrlgPokemonCenter[] = INCBIN_U16("data/tilesets/se
 
 const u16 gMetatiles_FrlgPokemonLeague[] = INCBIN_U16("data/tilesets/secondary/frlg_pokemon_league/metatiles.bin");
 const u16 gMetatileAttributes_FrlgPokemonLeague[] = INCBIN_U16("data/tilesets/secondary/frlg_pokemon_league/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgVermilionCity[] = INCBIN_U16("data/tilesets/secondary/frlg_vermilion_city/metatiles.bin");
+const u16 gMetatileAttributes_FrlgVermilionCity[] = INCBIN_U16("data/tilesets/secondary/frlg_vermilion_city/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgVermilionGym[] = INCBIN_U16("data/tilesets/secondary/frlg_vermilion_gym/metatiles.bin");
+const u16 gMetatileAttributes_FrlgVermilionGym[] = INCBIN_U16("data/tilesets/secondary/frlg_vermilion_gym/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgGenericBuilding1[] = INCBIN_U16("data/tilesets/secondary/frlg_generic_building_1/metatiles.bin");
+const u16 gMetatileAttributes_FrlgGenericBuilding1[] = INCBIN_U16("data/tilesets/secondary/frlg_generic_building_1/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgMart[] = INCBIN_U16("data/tilesets/secondary/frlg_mart/metatiles.bin");
+const u16 gMetatileAttributes_FrlgMart[] = INCBIN_U16("data/tilesets/secondary/frlg_mart/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgFanClubDaycare[] = INCBIN_U16("data/tilesets/secondary/frlg_fan_club_daycare/metatiles.bin");
+const u16 gMetatileAttributes_FrlgFanClubDaycare[] = INCBIN_U16("data/tilesets/secondary/frlg_fan_club_daycare/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgSSAnne[] = INCBIN_U16("data/tilesets/secondary/frlg_ss_anne/metatiles.bin");
+const u16 gMetatileAttributes_FrlgSSAnne[] = INCBIN_U16("data/tilesets/secondary/frlg_ss_anne/metatile_attributes.bin");

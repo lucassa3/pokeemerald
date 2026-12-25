@@ -1572,4 +1572,35 @@
 #define FLAG_TEMP_EVENT_TICKET_DELIVERED        FLAG_TEMP_4 // Pokémon Center 2F: one event ticket per visit
 #define FLAG_TEMP_HIDE_MIRAGE_ISLAND_BERRY_TREE FLAG_TEMP_11
 
+// Kanto. These are saved apart from the flags above, in SaveBlock1's kanto field, so they don't move any other flag
+#define KANTO_FLAGS_START               0x1000
+#define KANTO_FLAGS_COUNT               1024
+#define KANTO_FLAGS_END                 (KANTO_FLAGS_START + KANTO_FLAGS_COUNT - 1) // 0x13FF
+
+// One flag per trainer from KANTO_TRAINERS_START on (constants/opponents.h). Use the trainer's ID, not these
+#define KANTO_TRAINER_FLAGS_START       0x1400
+#define KANTO_TRAINER_FLAGS_COUNT       512
+#define KANTO_TRAINER_FLAGS_END         (KANTO_TRAINER_FLAGS_START + KANTO_TRAINER_FLAGS_COUNT - 1) // 0x15FF
+
+#define FLAG_KANTO_BADGE01_GET          (KANTO_FLAGS_START + 0x00) // Boulder Badge
+#define FLAG_KANTO_BADGE02_GET          (KANTO_FLAGS_START + 0x01) // Cascade Badge
+#define FLAG_KANTO_BADGE03_GET          (KANTO_FLAGS_START + 0x02) // Thunder Badge
+#define FLAG_KANTO_BADGE04_GET          (KANTO_FLAGS_START + 0x03) // Rainbow Badge
+#define FLAG_KANTO_BADGE05_GET          (KANTO_FLAGS_START + 0x04) // Soul Badge
+#define FLAG_KANTO_BADGE06_GET          (KANTO_FLAGS_START + 0x05) // Marsh Badge
+#define FLAG_KANTO_BADGE07_GET          (KANTO_FLAGS_START + 0x06) // Volcano Badge
+#define FLAG_KANTO_BADGE08_GET          (KANTO_FLAGS_START + 0x07) // Earth Badge
+
+#define FLAG_RECEIVED_ANNE_TICKET       (KANTO_FLAGS_START + 0x08) // Dad gave the player the S.S. Anne's ticket
+#define FLAG_HIDE_SLATEPORT_HARBOR_SS_ANNE_SAILOR (KANTO_FLAGS_START + 0x09)
+#define FLAG_HIDE_VERMILION_CITY_OAK    (KANTO_FLAGS_START + 0x0A)
+#define FLAG_RECEIVED_OAKS_KANTO_STARTER (KANTO_FLAGS_START + 0x0B)
+#define FLAG_FOUND_BOTH_VERMILION_GYM_SWITCHES (KANTO_FLAGS_START + 0x0C)
+#define FLAG_RECEIVED_TM34_FROM_LT_SURGE (KANTO_FLAGS_START + 0x0D)
+#define FLAG_HIDDEN_ITEM_VERMILION_CITY_MAX_ETHER (KANTO_FLAGS_START + 0x0E)
+#define FLAG_HIDDEN_ITEM_SSANNE_EXTERIOR_LAVA_COOKIE (KANTO_FLAGS_START + 0x0F)
+#define FLAG_RECEIVED_FAN_CLUB_GIFT     (KANTO_FLAGS_START + 0x10)
+#define FLAG_HIDE_SSANNE_GANGWAY_SAILOR (KANTO_FLAGS_START + 0x11) // Blocks the way out while the ship is at sea
+#define FLAG_VERMILION_NPC_TRADE_COMPLETED (KANTO_FLAGS_START + 0x12) // Farfetch'd for Spearow
+
 #endif // GUARD_CONSTANTS_FLAGS_H

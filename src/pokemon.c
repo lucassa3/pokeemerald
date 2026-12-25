@@ -11,6 +11,7 @@
 #include "battle_tower.h"
 #include "data.h"
 #include "event_data.h"
+#include "event_object_movement.h"
 #include "evolution_scene.h"
 #include "field_specials.h"
 #include "item.h"
@@ -6456,9 +6457,15 @@ u16 GetBattleBGM(void)
         else
             trainerClass = gTrainers[gTrainerBattleOpponent_A].trainerClass;
 
-        // The Kanto Exhibition plays FRLG's League themes
-        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL)) && IsKantoExhibitionTrainer(gTrainerBattleOpponent_A))
-            return trainerClass == TRAINER_CLASS_CHAMPION ? MUS_RG_VS_CHAMPION : MUS_RG_VS_GYM_LEADER;
+        // Kanto's trainers have FRLG's themes
+        if (!(gBattleTypeFlags & (BATTLE_TYPE_FRONTIER | BATTLE_TYPE_TRAINER_HILL)) && IsKantoTrainer(gTrainerBattleOpponent_A))
+        {
+            if (trainerClass == TRAINER_CLASS_CHAMPION)
+                return MUS_RG_VS_CHAMPION;
+            if (trainerClass == TRAINER_CLASS_LEADER || trainerClass == TRAINER_CLASS_ELITE_FOUR)
+                return MUS_RG_VS_GYM_LEADER;
+            return MUS_RG_VS_TRAINER;
+        }
 
         switch (trainerClass)
         {
@@ -6496,7 +6503,7 @@ u16 GetBattleBGM(void)
     }
     else
     {
-        return MUS_VS_WILD;
+        return IsPlayerInKanto() ? MUS_RG_VS_WILD : MUS_VS_WILD;
     }
 }
 
