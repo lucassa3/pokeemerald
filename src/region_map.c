@@ -58,6 +58,26 @@ enum {
     WIN_MAPSEC_NAME,
     WIN_MAPSEC_NAME_TALL, // For fly destinations with subtitles (just Ever Grande)
     WIN_FLY_TO_WHERE,
+    WIN_FLY_REGION, // Only once there are two
+};
+
+struct FlyDestination
+{
+    mapsec_u16_t mapSecId;
+    u16 visitedFlag;
+    u16 healLocation;
+};
+
+// All that is different between the maps of two regions
+struct RegionMapInfo
+{
+    const u8 *name;
+    const u32 *tiles;
+    const u32 *tilemap;
+    const mapsec_u8_t (*layout)[MAP_WIDTH];
+    const struct FlyDestination *flyDestinations;
+    u8 numFlyDestinations;
+    mapsec_u16_t portMapSecId; // Where the ship from the other region docks. The cursor starts here if the player is elsewhere
 };
 
 struct MultiNameFlyDest
@@ -91,6 +111,10 @@ static void RegionMap_SetBG2XAndBG2Y(s16 x, s16 y);
 static void InitMapBasedOnPlayerLocation(void);
 static void RegionMap_InitializeStateBasedOnSSTidalLocation(void);
 static u8 GetMapsecType(mapsec_u16_t mapSecId);
+static const struct FlyDestination *GetFlyDestination(mapsec_u16_t mapSecId);
+static void SetCursorToRegionStart(void);
+static void SetZoomedCursorPosition(void);
+static void SetPlayerIconVisibility(void);
 static mapsec_u16_t CorrectSpecialMapSecId_Internal(mapsec_u16_t mapSecId);
 static mapsec_u16_t GetTerraOrMarineCaveMapSecId(void);
 static void GetMarineCaveCoords(u16 *x, u16 *y);
@@ -108,7 +132,10 @@ static void VBlankCB_FlyMap(void);
 static void CB2_FlyMap(void);
 static void SetFlyMapCallback(void callback(void));
 static void DrawFlyDestTextWindow(void);
+static void DrawFlyMapTitle(void);
+static void CB_SwitchFlyMapRegion(void);
 static void LoadFlyDestIcons(void);
+static void DestroyFlyDestIcons(void);
 static void CreateFlyDestIcons(void);
 static void TryCreateRedOutlineFlyDestIcons(void);
 static void SpriteCB_FlyDestIcon(struct Sprite *sprite);
@@ -122,12 +149,15 @@ static const u32 sRegionMapCursorLargeGfxLZ[] = INCGFX_U32("graphics/pokenav/reg
 static const u16 sRegionMapBg_Pal[] = INCGFX_U16("graphics/pokenav/region_map/map.pal", ".gbapal");
 static const u32 sRegionMapBg_GfxLZ[] = INCGFX_U32("graphics/pokenav/region_map/map.png", ".8bpp.lz", "-num_tiles 233 -Wnum_tiles");
 static const u32 sRegionMapBg_TilemapLZ[] = INCGFX_U32("graphics/pokenav/region_map/map.bin", ".lz");
+static const u32 sRegionMapBgKanto_GfxLZ[] = INCGFX_U32("graphics/pokenav/region_map/kanto_map.png", ".8bpp.lz", "-num_tiles 179 -Wnum_tiles");
+static const u32 sRegionMapBgKanto_TilemapLZ[] = INCGFX_U32("graphics/pokenav/region_map/kanto_map.bin", ".lz");
 static const u16 sRegionMapPlayerIcon_BrendanPal[] = INCGFX_U16("graphics/pokenav/region_map/brendan_icon.png", ".gbapal");
 static const u8 sRegionMapPlayerIcon_BrendanGfx[] = INCGFX_U8("graphics/pokenav/region_map/brendan_icon.png", ".4bpp");
 static const u16 sRegionMapPlayerIcon_MayPal[] = INCGFX_U16("graphics/pokenav/region_map/may_icon.png", ".gbapal");
 static const u8 sRegionMapPlayerIcon_MayGfx[] = INCGFX_U8("graphics/pokenav/region_map/may_icon.png", ".4bpp");
 
 #include "data/region_map/region_map_layout.h"
+#include "data/region_map/region_map_layout_kanto.h"
 #include "data/region_map/region_map_entries.h"
 
 static const mapsec_u16_t sRegionMap_SpecialPlaceLocations[][2] =
@@ -159,6 +189,23 @@ static const mapsec_u16_t sRegionMap_SpecialPlaceLocations[][2] =
     {MAPSEC_ALTERING_CAVE,              MAPSEC_ROUTE_103},
     {MAPSEC_ARTISAN_CAVE,               MAPSEC_ROUTE_103},
     {MAPSEC_ABANDONED_SHIP,             MAPSEC_ROUTE_108},
+    {MAPSEC_VIRIDIAN_FOREST,            MAPSEC_ROUTE_2},
+    {MAPSEC_MT_MOON,                    MAPSEC_ROUTE_4},
+    {MAPSEC_S_S_ANNE,                   MAPSEC_VERMILION_CITY},
+    {MAPSEC_UNDERGROUND_PATH,           MAPSEC_ROUTE_5},
+    {MAPSEC_UNDERGROUND_PATH_2,         MAPSEC_ROUTE_7},
+    {MAPSEC_DIGLETTS_CAVE,              MAPSEC_ROUTE_11},
+    {MAPSEC_KANTO_VICTORY_ROAD,         MAPSEC_ROUTE_23},
+    {MAPSEC_ROCKET_HIDEOUT,             MAPSEC_CELADON_CITY},
+    {MAPSEC_SILPH_CO,                   MAPSEC_SAFFRON_CITY},
+    {MAPSEC_POKEMON_MANSION,            MAPSEC_CINNABAR_ISLAND},
+    {MAPSEC_KANTO_SAFARI_ZONE,          MAPSEC_FUCHSIA_CITY},
+    {MAPSEC_POKEMON_LEAGUE,             MAPSEC_INDIGO_PLATEAU},
+    {MAPSEC_ROCK_TUNNEL,                MAPSEC_ROUTE_10},
+    {MAPSEC_SEAFOAM_ISLANDS,            MAPSEC_ROUTE_20},
+    {MAPSEC_POKEMON_TOWER,              MAPSEC_LAVENDER_TOWN},
+    {MAPSEC_CERULEAN_CAVE,              MAPSEC_CERULEAN_CITY},
+    {MAPSEC_POWER_PLANT,                MAPSEC_ROUTE_10},
     {MAPSEC_NONE,                       MAPSEC_NONE}
 };
 
@@ -286,58 +333,61 @@ static const u32 sRegionMapFrameTilemapLZ[] = INCGFX_U32("graphics/pokenav/regio
 static const u16 sFlyTargetIcons_Pal[] = INCGFX_U16("graphics/pokenav/region_map/fly_target_icons.png", ".gbapal");
 static const u32 sFlyTargetIcons_Gfx[] = INCGFX_U32("graphics/pokenav/region_map/fly_target_icons.png", ".4bpp.lz");
 
-static const u8 sMapHealLocations[][3] =
+static const struct FlyDestination sFlyDestinations_Hoenn[] =
 {
-    [MAPSEC_LITTLEROOT_TOWN] = {MAP_GROUP(MAP_LITTLEROOT_TOWN), MAP_NUM(MAP_LITTLEROOT_TOWN), HEAL_LOCATION_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F},
-    [MAPSEC_OLDALE_TOWN] = {MAP_GROUP(MAP_OLDALE_TOWN), MAP_NUM(MAP_OLDALE_TOWN), HEAL_LOCATION_OLDALE_TOWN},
-    [MAPSEC_DEWFORD_TOWN] = {MAP_GROUP(MAP_DEWFORD_TOWN), MAP_NUM(MAP_DEWFORD_TOWN), HEAL_LOCATION_DEWFORD_TOWN},
-    [MAPSEC_LAVARIDGE_TOWN] = {MAP_GROUP(MAP_LAVARIDGE_TOWN), MAP_NUM(MAP_LAVARIDGE_TOWN), HEAL_LOCATION_LAVARIDGE_TOWN},
-    [MAPSEC_FALLARBOR_TOWN] = {MAP_GROUP(MAP_FALLARBOR_TOWN), MAP_NUM(MAP_FALLARBOR_TOWN), HEAL_LOCATION_FALLARBOR_TOWN},
-    [MAPSEC_VERDANTURF_TOWN] = {MAP_GROUP(MAP_VERDANTURF_TOWN), MAP_NUM(MAP_VERDANTURF_TOWN), HEAL_LOCATION_VERDANTURF_TOWN},
-    [MAPSEC_PACIFIDLOG_TOWN] = {MAP_GROUP(MAP_PACIFIDLOG_TOWN), MAP_NUM(MAP_PACIFIDLOG_TOWN), HEAL_LOCATION_PACIFIDLOG_TOWN},
-    [MAPSEC_PETALBURG_CITY] = {MAP_GROUP(MAP_PETALBURG_CITY), MAP_NUM(MAP_PETALBURG_CITY), HEAL_LOCATION_PETALBURG_CITY},
-    [MAPSEC_SLATEPORT_CITY] = {MAP_GROUP(MAP_SLATEPORT_CITY), MAP_NUM(MAP_SLATEPORT_CITY), HEAL_LOCATION_SLATEPORT_CITY},
-    [MAPSEC_MAUVILLE_CITY] = {MAP_GROUP(MAP_MAUVILLE_CITY), MAP_NUM(MAP_MAUVILLE_CITY), HEAL_LOCATION_MAUVILLE_CITY},
-    [MAPSEC_RUSTBORO_CITY] = {MAP_GROUP(MAP_RUSTBORO_CITY), MAP_NUM(MAP_RUSTBORO_CITY), HEAL_LOCATION_RUSTBORO_CITY},
-    [MAPSEC_FORTREE_CITY] = {MAP_GROUP(MAP_FORTREE_CITY), MAP_NUM(MAP_FORTREE_CITY), HEAL_LOCATION_FORTREE_CITY},
-    [MAPSEC_LILYCOVE_CITY] = {MAP_GROUP(MAP_LILYCOVE_CITY), MAP_NUM(MAP_LILYCOVE_CITY), HEAL_LOCATION_LILYCOVE_CITY},
-    [MAPSEC_MOSSDEEP_CITY] = {MAP_GROUP(MAP_MOSSDEEP_CITY), MAP_NUM(MAP_MOSSDEEP_CITY), HEAL_LOCATION_MOSSDEEP_CITY},
-    [MAPSEC_SOOTOPOLIS_CITY] = {MAP_GROUP(MAP_SOOTOPOLIS_CITY), MAP_NUM(MAP_SOOTOPOLIS_CITY), HEAL_LOCATION_SOOTOPOLIS_CITY},
-    [MAPSEC_EVER_GRANDE_CITY] = {MAP_GROUP(MAP_EVER_GRANDE_CITY), MAP_NUM(MAP_EVER_GRANDE_CITY), HEAL_LOCATION_EVER_GRANDE_CITY},
-    [MAPSEC_ROUTE_101] = {MAP_GROUP(MAP_ROUTE101), MAP_NUM(MAP_ROUTE101), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_102] = {MAP_GROUP(MAP_ROUTE102), MAP_NUM(MAP_ROUTE102), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_103] = {MAP_GROUP(MAP_ROUTE103), MAP_NUM(MAP_ROUTE103), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_104] = {MAP_GROUP(MAP_ROUTE104), MAP_NUM(MAP_ROUTE104), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_105] = {MAP_GROUP(MAP_ROUTE105), MAP_NUM(MAP_ROUTE105), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_106] = {MAP_GROUP(MAP_ROUTE106), MAP_NUM(MAP_ROUTE106), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_107] = {MAP_GROUP(MAP_ROUTE107), MAP_NUM(MAP_ROUTE107), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_108] = {MAP_GROUP(MAP_ROUTE108), MAP_NUM(MAP_ROUTE108), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_109] = {MAP_GROUP(MAP_ROUTE109), MAP_NUM(MAP_ROUTE109), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_110] = {MAP_GROUP(MAP_ROUTE110), MAP_NUM(MAP_ROUTE110), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_111] = {MAP_GROUP(MAP_ROUTE111), MAP_NUM(MAP_ROUTE111), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_112] = {MAP_GROUP(MAP_ROUTE112), MAP_NUM(MAP_ROUTE112), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_113] = {MAP_GROUP(MAP_ROUTE113), MAP_NUM(MAP_ROUTE113), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_114] = {MAP_GROUP(MAP_ROUTE114), MAP_NUM(MAP_ROUTE114), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_115] = {MAP_GROUP(MAP_ROUTE115), MAP_NUM(MAP_ROUTE115), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_116] = {MAP_GROUP(MAP_ROUTE116), MAP_NUM(MAP_ROUTE116), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_117] = {MAP_GROUP(MAP_ROUTE117), MAP_NUM(MAP_ROUTE117), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_118] = {MAP_GROUP(MAP_ROUTE118), MAP_NUM(MAP_ROUTE118), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_119] = {MAP_GROUP(MAP_ROUTE119), MAP_NUM(MAP_ROUTE119), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_120] = {MAP_GROUP(MAP_ROUTE120), MAP_NUM(MAP_ROUTE120), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_121] = {MAP_GROUP(MAP_ROUTE121), MAP_NUM(MAP_ROUTE121), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_122] = {MAP_GROUP(MAP_ROUTE122), MAP_NUM(MAP_ROUTE122), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_123] = {MAP_GROUP(MAP_ROUTE123), MAP_NUM(MAP_ROUTE123), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_124] = {MAP_GROUP(MAP_ROUTE124), MAP_NUM(MAP_ROUTE124), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_125] = {MAP_GROUP(MAP_ROUTE125), MAP_NUM(MAP_ROUTE125), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_126] = {MAP_GROUP(MAP_ROUTE126), MAP_NUM(MAP_ROUTE126), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_127] = {MAP_GROUP(MAP_ROUTE127), MAP_NUM(MAP_ROUTE127), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_128] = {MAP_GROUP(MAP_ROUTE128), MAP_NUM(MAP_ROUTE128), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_129] = {MAP_GROUP(MAP_ROUTE129), MAP_NUM(MAP_ROUTE129), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_130] = {MAP_GROUP(MAP_ROUTE130), MAP_NUM(MAP_ROUTE130), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_131] = {MAP_GROUP(MAP_ROUTE131), MAP_NUM(MAP_ROUTE131), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_132] = {MAP_GROUP(MAP_ROUTE132), MAP_NUM(MAP_ROUTE132), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_133] = {MAP_GROUP(MAP_ROUTE133), MAP_NUM(MAP_ROUTE133), HEAL_LOCATION_NONE},
-    [MAPSEC_ROUTE_134] = {MAP_GROUP(MAP_ROUTE134), MAP_NUM(MAP_ROUTE134), HEAL_LOCATION_NONE},
+    {MAPSEC_LITTLEROOT_TOWN, FLAG_VISITED_LITTLEROOT_TOWN, HEAL_LOCATION_NONE}, // By the player's house. See CB_ExitFlyMap
+    {MAPSEC_OLDALE_TOWN, FLAG_VISITED_OLDALE_TOWN, HEAL_LOCATION_OLDALE_TOWN},
+    {MAPSEC_DEWFORD_TOWN, FLAG_VISITED_DEWFORD_TOWN, HEAL_LOCATION_DEWFORD_TOWN},
+    {MAPSEC_LAVARIDGE_TOWN, FLAG_VISITED_LAVARIDGE_TOWN, HEAL_LOCATION_LAVARIDGE_TOWN},
+    {MAPSEC_FALLARBOR_TOWN, FLAG_VISITED_FALLARBOR_TOWN, HEAL_LOCATION_FALLARBOR_TOWN},
+    {MAPSEC_VERDANTURF_TOWN, FLAG_VISITED_VERDANTURF_TOWN, HEAL_LOCATION_VERDANTURF_TOWN},
+    {MAPSEC_PACIFIDLOG_TOWN, FLAG_VISITED_PACIFIDLOG_TOWN, HEAL_LOCATION_PACIFIDLOG_TOWN},
+    {MAPSEC_PETALBURG_CITY, FLAG_VISITED_PETALBURG_CITY, HEAL_LOCATION_PETALBURG_CITY},
+    {MAPSEC_SLATEPORT_CITY, FLAG_VISITED_SLATEPORT_CITY, HEAL_LOCATION_SLATEPORT_CITY},
+    {MAPSEC_MAUVILLE_CITY, FLAG_VISITED_MAUVILLE_CITY, HEAL_LOCATION_MAUVILLE_CITY},
+    {MAPSEC_RUSTBORO_CITY, FLAG_VISITED_RUSTBORO_CITY, HEAL_LOCATION_RUSTBORO_CITY},
+    {MAPSEC_FORTREE_CITY, FLAG_VISITED_FORTREE_CITY, HEAL_LOCATION_FORTREE_CITY},
+    {MAPSEC_LILYCOVE_CITY, FLAG_VISITED_LILYCOVE_CITY, HEAL_LOCATION_LILYCOVE_CITY},
+    {MAPSEC_MOSSDEEP_CITY, FLAG_VISITED_MOSSDEEP_CITY, HEAL_LOCATION_MOSSDEEP_CITY},
+    {MAPSEC_SOOTOPOLIS_CITY, FLAG_VISITED_SOOTOPOLIS_CITY, HEAL_LOCATION_SOOTOPOLIS_CITY},
+    {MAPSEC_EVER_GRANDE_CITY, FLAG_VISITED_EVER_GRANDE_CITY, HEAL_LOCATION_EVER_GRANDE_CITY}, // Or the Pokémon League. See CB_ExitFlyMap
+};
+
+static const struct FlyDestination sFlyDestinations_Kanto[] =
+{
+    {MAPSEC_PALLET_TOWN, FLAG_VISITED_PALLET_TOWN, HEAL_LOCATION_NONE}, // Not ported yet
+    {MAPSEC_VIRIDIAN_CITY, FLAG_VISITED_VIRIDIAN_CITY, HEAL_LOCATION_NONE}, // Not ported yet
+    {MAPSEC_PEWTER_CITY, FLAG_VISITED_PEWTER_CITY, HEAL_LOCATION_NONE}, // Not ported yet
+    {MAPSEC_CERULEAN_CITY, FLAG_VISITED_CERULEAN_CITY, HEAL_LOCATION_CERULEAN_CITY},
+    {MAPSEC_LAVENDER_TOWN, FLAG_VISITED_LAVENDER_TOWN, HEAL_LOCATION_NONE}, // Not ported yet
+    {MAPSEC_VERMILION_CITY, FLAG_VISITED_VERMILION_CITY, HEAL_LOCATION_VERMILION_CITY},
+    {MAPSEC_CELADON_CITY, FLAG_VISITED_CELADON_CITY, HEAL_LOCATION_NONE}, // Not ported yet
+    {MAPSEC_FUCHSIA_CITY, FLAG_VISITED_FUCHSIA_CITY, HEAL_LOCATION_NONE}, // Not ported yet
+    {MAPSEC_CINNABAR_ISLAND, FLAG_VISITED_CINNABAR_ISLAND, HEAL_LOCATION_NONE}, // Not ported yet
+    {MAPSEC_INDIGO_PLATEAU, FLAG_VISITED_INDIGO_PLATEAU, HEAL_LOCATION_INDIGO_PLATEAU},
+    {MAPSEC_SAFFRON_CITY, FLAG_VISITED_SAFFRON_CITY, HEAL_LOCATION_NONE}, // Not ported yet
+};
+
+static const struct RegionMapInfo sRegionMapInfos[REGION_COUNT] =
+{
+    [REGION_HOENN] = {
+        .name = gText_Hoenn,
+        .tiles = sRegionMapBg_GfxLZ,
+        .tilemap = sRegionMapBg_TilemapLZ,
+        .layout = sRegionMap_MapSectionLayout,
+        .flyDestinations = sFlyDestinations_Hoenn,
+        .numFlyDestinations = ARRAY_COUNT(sFlyDestinations_Hoenn),
+        .portMapSecId = MAPSEC_SLATEPORT_CITY
+    },
+    [REGION_KANTO] = {
+        .name = gText_Kanto,
+        .tiles = sRegionMapBgKanto_GfxLZ,
+        .tilemap = sRegionMapBgKanto_TilemapLZ,
+        .layout = sRegionMap_MapSectionLayout_Kanto,
+        .flyDestinations = sFlyDestinations_Kanto,
+        .numFlyDestinations = ARRAY_COUNT(sFlyDestinations_Kanto),
+        .portMapSecId = MAPSEC_VERMILION_CITY
+    }
 };
 
 static const u8 *const sEverGrandeCityNames[] =
@@ -411,6 +461,15 @@ static const struct WindowTemplate sFlyMapWindowTemplates[] =
         .height = 2,
         .paletteNum = 15,
         .baseBlock = 0x49
+    },
+    [WIN_FLY_REGION] = {
+        .bg = 0,
+        .tilemapLeft = 22,
+        .tilemapTop = 1,
+        .width = 7,
+        .height = 2,
+        .paletteNum = 15,
+        .baseBlock = 0x6E
     },
     DUMMY_WIN_TEMPLATE
 };
@@ -515,6 +574,8 @@ void InitRegionMapData(struct RegionMap *regionMap, const struct BgTemplate *tem
 {
     sRegionMap = regionMap;
     sRegionMap->initStep = 0;
+    sRegionMap->playerRegion = GetPlayerRegion();
+    sRegionMap->region = sRegionMap->playerRegion;
     sRegionMap->zoomed = zoomed;
     sRegionMap->inputCallback = zoomed == TRUE ? ProcessRegionMapInput_Zoomed : ProcessRegionMapInput_Full;
     if (template != NULL)
@@ -533,9 +594,12 @@ void InitRegionMapData(struct RegionMap *regionMap, const struct BgTemplate *tem
     }
 }
 
-void ShowRegionMapForPokedexAreaScreen(struct RegionMap *regionMap)
+// The area screen draws the map itself, but shares the player's icon and the layout
+void InitRegionMapForPokedexAreaScreen(struct RegionMap *regionMap, u8 region)
 {
     sRegionMap = regionMap;
+    sRegionMap->playerRegion = GetPlayerRegion();
+    sRegionMap->region = region;
     InitMapBasedOnPlayerLocation();
     sRegionMap->playerIconSpritePosX = sRegionMap->cursorPosX;
     sRegionMap->playerIconSpritePosY = sRegionMap->cursorPosY;
@@ -547,19 +611,19 @@ bool8 LoadRegionMapGfx(void)
     {
     case 0:
         if (sRegionMap->bgManaged)
-            DecompressAndCopyTileDataToVram(sRegionMap->bgNum, sRegionMapBg_GfxLZ, 0, 0, 0);
+            DecompressAndCopyTileDataToVram(sRegionMap->bgNum, sRegionMapInfos[sRegionMap->region].tiles, 0, 0, 0);
         else
-            LZ77UnCompVram(sRegionMapBg_GfxLZ, (u16 *)BG_CHAR_ADDR(2));
+            LZ77UnCompVram(sRegionMapInfos[sRegionMap->region].tiles, (u16 *)BG_CHAR_ADDR(2));
         break;
     case 1:
         if (sRegionMap->bgManaged)
         {
             if (!FreeTempTileDataBuffersIfPossible())
-                DecompressAndCopyTileDataToVram(sRegionMap->bgNum, sRegionMapBg_TilemapLZ, 0, 0, 1);
+                DecompressAndCopyTileDataToVram(sRegionMap->bgNum, sRegionMapInfos[sRegionMap->region].tilemap, 0, 0, 1);
         }
         else
         {
-            LZ77UnCompVram(sRegionMapBg_TilemapLZ, (u16 *)BG_SCREEN_ADDR(28));
+            LZ77UnCompVram(sRegionMapInfos[sRegionMap->region].tilemap, (u16 *)BG_SCREEN_ADDR(28));
         }
         break;
     case 2:
@@ -587,11 +651,7 @@ bool8 LoadRegionMapGfx(void)
         }
         else
         {
-            sRegionMap->scrollX = sRegionMap->cursorPosX * 8 - 0x34;
-            sRegionMap->scrollY = sRegionMap->cursorPosY * 8 - 0x44;
-            sRegionMap->zoomedCursorPosX = sRegionMap->cursorPosX;
-            sRegionMap->zoomedCursorPosY = sRegionMap->cursorPosY;
-            CalcZoomScrollParams(sRegionMap->scrollX, sRegionMap->scrollY, 0x38, 0x48, 0x80, 0x80, 0);
+            SetZoomedCursorPosition();
         }
         break;
     case 7:
@@ -616,6 +676,169 @@ bool8 LoadRegionMapGfx(void)
     }
     sRegionMap->initStep++;
     return TRUE;
+}
+
+static void SetZoomedCursorPosition(void)
+{
+    sRegionMap->scrollX = sRegionMap->cursorPosX * 8 - 0x34;
+    sRegionMap->scrollY = sRegionMap->cursorPosY * 8 - 0x44;
+    sRegionMap->zoomedCursorPosX = sRegionMap->cursorPosX;
+    sRegionMap->zoomedCursorPosY = sRegionMap->cursorPosY;
+    CalcZoomScrollParams(sRegionMap->scrollX, sRegionMap->scrollY, 0x38, 0x48, 0x80, 0x80, 0);
+}
+
+// The cursor starts on the player or, on a map of another region, on the port
+static void SetCursorToRegionStart(void)
+{
+    if (sRegionMap->region == sRegionMap->playerRegion)
+    {
+        sRegionMap->cursorPosX = sRegionMap->playerIconSpritePosX;
+        sRegionMap->cursorPosY = sRegionMap->playerIconSpritePosY;
+    }
+    else
+    {
+        const struct RegionMapLocation *port = &gRegionMapEntries[sRegionMapInfos[sRegionMap->region].portMapSecId];
+
+        sRegionMap->cursorPosX = port->x + MAPCURSOR_X_MIN;
+        sRegionMap->cursorPosY = port->y + MAPCURSOR_Y_MIN;
+    }
+    if (sRegionMap->zoomed)
+    {
+        SetZoomedCursorPosition();
+    }
+    else if (sRegionMap->cursorSprite != NULL)
+    {
+        sRegionMap->cursorSprite->x = 8 * sRegionMap->cursorPosX + 4;
+        sRegionMap->cursorSprite->y = 8 * sRegionMap->cursorPosY + 4;
+    }
+    sRegionMap->mapSecId = GetMapSecIdAt(sRegionMap->cursorPosX, sRegionMap->cursorPosY);
+    sRegionMap->mapSecType = GetMapsecType(sRegionMap->mapSecId);
+    GetMapName(sRegionMap->mapSecName, sRegionMap->mapSecId, MAP_NAME_LENGTH);
+    GetPositionOfCursorWithinMapSec();
+}
+
+u8 GetMapSecRegion(mapsec_u16_t mapSecId)
+{
+    if (mapSecId >= KANTO_MAPSEC_START && mapSecId <= KANTO_MAPSEC_END)
+        return REGION_KANTO;
+    return REGION_HOENN;
+}
+
+u8 GetPlayerRegion(void)
+{
+    mapsec_u16_t mapSecId = gMapHeader.regionMapSectionId;
+
+    // Elevators and such belong wherever the player came from
+    if (mapSecId == MAPSEC_DYNAMIC)
+        mapSecId = Overworld_GetMapHeaderByGroupAndId(gSaveBlock1Ptr->dynamicWarp.mapGroup, gSaveBlock1Ptr->dynamicWarp.mapNum)->regionMapSectionId;
+    return GetMapSecRegion(mapSecId);
+}
+
+u8 GetRegionOnMap(void)
+{
+    return sRegionMap->region;
+}
+
+// The map of another region shows up once the player has been to one of its towns
+bool8 IsRegionMapUnlocked(u8 region)
+{
+    u32 i;
+    const struct RegionMapInfo *info = &sRegionMapInfos[region];
+
+    if (region == REGION_HOENN || region == GetPlayerRegion())
+        return TRUE;
+    for (i = 0; i < info->numFlyDestinations; i++)
+    {
+        if (FlagGet(info->flyDestinations[i].visitedFlag))
+            return TRUE;
+    }
+    return FALSE;
+}
+
+u8 GetNextRegion(u8 region)
+{
+    do
+    {
+        if (++region >= REGION_COUNT)
+            region = 0;
+    } while (!IsRegionMapUnlocked(region));
+    return region;
+}
+
+bool8 CanSwitchRegionMap(void)
+{
+    u8 region = GetPlayerRegion();
+
+    return GetNextRegion(region) != region;
+}
+
+const u8 *GetRegionName(u8 region)
+{
+    return sRegionMapInfos[region].name;
+}
+
+// The region's name in a window of 7x2 tiles, after the button that changes it if there is anything to change to
+void PrintRegionMapTitle(u8 windowId, u8 region)
+{
+    const u8 *name = GetRegionName(region);
+    u8 x = 0;
+
+    FillWindowPixelBuffer(windowId, PIXEL_FILL(1));
+    if (CanSwitchRegionMap())
+    {
+        AddTextPrinterParameterized(windowId, FONT_NORMAL, gText_SwitchRegionButton, 0, 1, 0, NULL);
+        x = GetStringWidth(FONT_NORMAL, gText_SwitchRegionButton, 0) + 2;
+    }
+    AddTextPrinterParameterized(windowId, FONT_NORMAL, name, x + GetStringCenterAlignXOffset(FONT_NORMAL, name, 56 - x), 1, 0, NULL);
+}
+
+// The colors of the sea, so that one region sinks and the next one rises. palettes: what else is to fade with the map
+void StartRegionMapSwitch(u32 palettes)
+{
+    if (sRegionMap->cursorSprite != NULL)
+        palettes |= 0x10000 << sRegionMap->cursorSprite->oam.paletteNum;
+    if (sRegionMap->playerIconSprite != NULL)
+        palettes |= 0x10000 << sRegionMap->playerIconSprite->oam.paletteNum;
+    sRegionMap->switchPalettes = palettes | (7 << 7);
+    sRegionMap->switchState = 0;
+    BeginNormalPaletteFade(sRegionMap->switchPalettes, 0, 0, 16, RGB(19, 24, 31));
+}
+
+// Runs once a frame until it returns REGION_SWITCH_DONE. Palette fades are left to the caller's main loop
+u8 UpdateRegionMapSwitch(void)
+{
+    switch (sRegionMap->switchState)
+    {
+    case 0:
+        if (gPaletteFade.active)
+            return REGION_SWITCH_BUSY;
+        sRegionMap->region = GetNextRegion(sRegionMap->region);
+        sRegionMap->initStep = 0;
+        break;
+    case 1:
+    case 2:
+        // The first two steps of LoadRegionMapGfx: the tiles and the tilemap. The colors are the same
+        if (sRegionMap->bgManaged && FreeTempTileDataBuffersIfPossible())
+            return REGION_SWITCH_BUSY;
+        LoadRegionMapGfx();
+        break;
+    case 3:
+        if (sRegionMap->bgManaged && FreeTempTileDataBuffersIfPossible())
+            return REGION_SWITCH_BUSY;
+        SetCursorToRegionStart();
+        SetPlayerIconVisibility();
+        sRegionMap->switchState++;
+        return REGION_SWITCH_LOADED;
+    case 4:
+        BeginNormalPaletteFade(sRegionMap->switchPalettes, 0, 16, 0, RGB(19, 24, 31));
+        break;
+    case 5:
+        if (gPaletteFade.active)
+            return REGION_SWITCH_BUSY;
+        return REGION_SWITCH_DONE;
+    }
+    sRegionMap->switchState++;
+    return REGION_SWITCH_BUSY;
 }
 
 void BlendRegionMap(u16 color, u32 coeff)
@@ -679,6 +902,10 @@ static u8 ProcessRegionMapInput_Full(void)
     else if (JOY_NEW(B_BUTTON))
     {
         input = MAP_INPUT_B_BUTTON;
+    }
+    else if (JOY_NEW(SELECT_BUTTON) && CanSwitchRegionMap())
+    {
+        input = MAP_INPUT_SWITCH_REGION;
     }
     if (input == MAP_INPUT_MOVE_START)
     {
@@ -758,6 +985,10 @@ static u8 ProcessRegionMapInput_Zoomed(void)
     if (JOY_NEW(B_BUTTON))
     {
         input = MAP_INPUT_B_BUTTON;
+    }
+    if (JOY_NEW(SELECT_BUTTON) && CanSwitchRegionMap())
+    {
+        input = MAP_INPUT_SWITCH_REGION;
     }
     if (input == MAP_INPUT_MOVE_START)
     {
@@ -962,7 +1193,7 @@ static mapsec_u16_t GetMapSecIdAt(u16 x, u16 y)
     }
     y -= MAPCURSOR_Y_MIN;
     x -= MAPCURSOR_X_MIN;
-    return sRegionMap_MapSectionLayout[y][x];
+    return sRegionMapInfos[sRegionMap->region].layout[y][x];
 }
 
 static void InitMapBasedOnPlayerLocation(void)
@@ -1172,50 +1403,36 @@ static void RegionMap_InitializeStateBasedOnSSTidalLocation(void)
     sRegionMap->cursorPosY = gRegionMapEntries[sRegionMap->mapSecId].y + y + MAPCURSOR_Y_MIN;
 }
 
+static const struct FlyDestination *GetFlyDestination(mapsec_u16_t mapSecId)
+{
+    u32 i;
+    const struct RegionMapInfo *info = &sRegionMapInfos[GetMapSecRegion(mapSecId)];
+
+    for (i = 0; i < info->numFlyDestinations; i++)
+    {
+        if (info->flyDestinations[i].mapSecId == mapSecId)
+            return &info->flyDestinations[i];
+    }
+    return NULL;
+}
+
 static u8 GetMapsecType(mapsec_u16_t mapSecId)
 {
+    const struct FlyDestination *destination;
+
     switch (mapSecId)
     {
     case MAPSEC_NONE:
         return MAPSECTYPE_NONE;
-    case MAPSEC_LITTLEROOT_TOWN:
-        return FlagGet(FLAG_VISITED_LITTLEROOT_TOWN) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
-    case MAPSEC_OLDALE_TOWN:
-        return FlagGet(FLAG_VISITED_OLDALE_TOWN) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
-    case MAPSEC_DEWFORD_TOWN:
-        return FlagGet(FLAG_VISITED_DEWFORD_TOWN) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
-    case MAPSEC_LAVARIDGE_TOWN:
-        return FlagGet(FLAG_VISITED_LAVARIDGE_TOWN) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
-    case MAPSEC_FALLARBOR_TOWN:
-        return FlagGet(FLAG_VISITED_FALLARBOR_TOWN) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
-    case MAPSEC_VERDANTURF_TOWN:
-        return FlagGet(FLAG_VISITED_VERDANTURF_TOWN) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
-    case MAPSEC_PACIFIDLOG_TOWN:
-        return FlagGet(FLAG_VISITED_PACIFIDLOG_TOWN) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
-    case MAPSEC_PETALBURG_CITY:
-        return FlagGet(FLAG_VISITED_PETALBURG_CITY) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
-    case MAPSEC_SLATEPORT_CITY:
-        return FlagGet(FLAG_VISITED_SLATEPORT_CITY) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
-    case MAPSEC_MAUVILLE_CITY:
-        return FlagGet(FLAG_VISITED_MAUVILLE_CITY) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
-    case MAPSEC_RUSTBORO_CITY:
-        return FlagGet(FLAG_VISITED_RUSTBORO_CITY) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
-    case MAPSEC_FORTREE_CITY:
-        return FlagGet(FLAG_VISITED_FORTREE_CITY) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
-    case MAPSEC_LILYCOVE_CITY:
-        return FlagGet(FLAG_VISITED_LILYCOVE_CITY) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
-    case MAPSEC_MOSSDEEP_CITY:
-        return FlagGet(FLAG_VISITED_MOSSDEEP_CITY) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
-    case MAPSEC_SOOTOPOLIS_CITY:
-        return FlagGet(FLAG_VISITED_SOOTOPOLIS_CITY) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
-    case MAPSEC_EVER_GRANDE_CITY:
-        return FlagGet(FLAG_VISITED_EVER_GRANDE_CITY) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
     case MAPSEC_BATTLE_FRONTIER:
         return FlagGet(FLAG_LANDMARK_BATTLE_FRONTIER) ? MAPSECTYPE_BATTLE_FRONTIER : MAPSECTYPE_NONE;
     case MAPSEC_SOUTHERN_ISLAND:
         return FlagGet(FLAG_LANDMARK_SOUTHERN_ISLAND) ? MAPSECTYPE_ROUTE : MAPSECTYPE_NONE;
     default:
-        return MAPSECTYPE_ROUTE;
+        destination = GetFlyDestination(mapSecId);
+        if (destination == NULL)
+            return MAPSECTYPE_ROUTE;
+        return FlagGet(destination->visitedFlag) ? MAPSECTYPE_CITY_CANFLY : MAPSECTYPE_CITY_CANTFLY;
     }
 }
 
@@ -1451,7 +1668,7 @@ void CreateRegionMapPlayerIcon(u16 tileTag, u16 paletteTag)
     struct SpritePalette palette = {sRegionMapPlayerIcon_BrendanPal, paletteTag};
     struct SpriteTemplate template = {tileTag, paletteTag, &sRegionMapPlayerIconOam, sRegionMapPlayerIconAnimTable, NULL, gDummySpriteAffineAnimTable, SpriteCallbackDummy};
 
-    if (IsEventIslandMapSecId(gMapHeader.regionMapSectionId))
+    if (IsEventIslandMapSecId(gMapHeader.regionMapSectionId) || sRegionMap->region != sRegionMap->playerRegion)
     {
         sRegionMap->playerIconSprite = NULL;
         return;
@@ -1490,7 +1707,7 @@ static void HideRegionMapPlayerIcon(void)
 
 static void UnhideRegionMapPlayerIcon(void)
 {
-    if (sRegionMap->playerIconSprite != NULL)
+    if (sRegionMap->playerIconSprite != NULL && sRegionMap->region == sRegionMap->playerRegion)
     {
         if (sRegionMap->zoomed == TRUE)
         {
@@ -1509,6 +1726,12 @@ static void UnhideRegionMapPlayerIcon(void)
             sRegionMap->playerIconSprite->invisible = FALSE;
         }
     }
+}
+
+static void SetPlayerIconVisibility(void)
+{
+    HideRegionMapPlayerIcon();
+    UnhideRegionMapPlayerIcon();
 }
 
 #define sY       data[0]
@@ -1711,6 +1934,7 @@ void CB2_OpenFlyMap(void)
         PutWindowTilemap(WIN_FLY_TO_WHERE);
         FillWindowPixelBuffer(WIN_FLY_TO_WHERE, PIXEL_FILL(0));
         AddTextPrinterParameterized(WIN_FLY_TO_WHERE, FONT_NORMAL, gText_FlyToWhere, 0, 1, 0, NULL);
+        DrawFlyMapTitle();
         ScheduleBgCopyTilemapToVram(0);
         gMain.state++;
         break;
@@ -1818,6 +2042,16 @@ static void DrawFlyDestTextWindow(void)
 }
 
 
+static void DrawFlyMapTitle(void)
+{
+    if (CanSwitchRegionMap())
+    {
+        DrawStdFrameWithCustomTileAndPalette(WIN_FLY_REGION, FALSE, 101, 13);
+        PrintRegionMapTitle(WIN_FLY_REGION, sFlyMap->regionMap.region);
+        ScheduleBgCopyTilemapToVram(0);
+    }
+}
+
 static void LoadFlyDestIcons(void)
 {
     struct SpriteSheet sheet;
@@ -1838,7 +2072,8 @@ static void LoadFlyDestIcons(void)
 
 static void CreateFlyDestIcons(void)
 {
-    u16 canFlyFlag;
+    u32 i;
+    const struct RegionMapInfo *info = &sRegionMapInfos[sFlyMap->regionMap.region];
     mapsec_u16_t mapSecId;
     u16 x;
     u16 y;
@@ -1847,9 +2082,9 @@ static void CreateFlyDestIcons(void)
     u16 shape;
     u8 spriteId;
 
-    canFlyFlag = FLAG_VISITED_LITTLEROOT_TOWN;
-    for (mapSecId = MAPSEC_LITTLEROOT_TOWN; mapSecId <= MAPSEC_EVER_GRANDE_CITY; mapSecId++)
+    for (i = 0; i < info->numFlyDestinations; i++)
     {
+        mapSecId = info->flyDestinations[i].mapSecId;
         GetMapSecDimensions(mapSecId, &x, &y, &width, &height);
         x = (x + MAPCURSOR_X_MIN) * 8 + 4;
         y = (y + MAPCURSOR_Y_MIN) * 8 + 4;
@@ -1866,7 +2101,7 @@ static void CreateFlyDestIcons(void)
         {
             gSprites[spriteId].oam.shape = shape;
 
-            if (FlagGet(canFlyFlag))
+            if (FlagGet(info->flyDestinations[i].visitedFlag))
                 gSprites[spriteId].callback = SpriteCB_FlyDestIcon;
             else
                 shape += 3;
@@ -1874,7 +2109,17 @@ static void CreateFlyDestIcons(void)
             StartSpriteAnim(&gSprites[spriteId], shape);
             gSprites[spriteId].sIconMapSec = mapSecId;
         }
-        canFlyFlag++;
+    }
+}
+
+static void DestroyFlyDestIcons(void)
+{
+    u32 i;
+
+    for (i = 0; i < MAX_SPRITES; i++)
+    {
+        if (gSprites[i].inUse && gSprites[i].template == &sFlyDestIconSpriteTemplate)
+            DestroySprite(&gSprites[i]);
     }
 }
 
@@ -1892,7 +2137,7 @@ static void TryCreateRedOutlineFlyDestIcons(void)
 
     for (i = 0; sRedOutlineFlyDestinations[i][1] != MAPSEC_NONE; i++)
     {
-        if (FlagGet(sRedOutlineFlyDestinations[i][0]))
+        if (GetMapSecRegion(sRedOutlineFlyDestinations[i][1]) == sFlyMap->regionMap.region && FlagGet(sRedOutlineFlyDestinations[i][0]))
         {
             mapSecId = sRedOutlineFlyDestinations[i][1];
             GetMapSecDimensions(mapSecId, &x, &y, &width, &height);
@@ -1974,7 +2219,30 @@ static void CB_HandleFlyMapInput(void)
             sFlyMap->choseFlyLocation = FALSE;
             SetFlyMapCallback(CB_ExitFlyMap);
             break;
+        case MAP_INPUT_SWITCH_REGION:
+            m4aSongNumStart(SE_SELECT);
+            StartRegionMapSwitch(0x10000 << IndexOfSpritePaletteTag(TAG_FLY_ICON));
+            SetFlyMapCallback(CB_SwitchFlyMapRegion);
+            break;
         }
+    }
+}
+
+static void CB_SwitchFlyMapRegion(void)
+{
+    UpdatePaletteFade();
+    switch (UpdateRegionMapSwitch())
+    {
+    case REGION_SWITCH_LOADED:
+        DestroyFlyDestIcons();
+        CreateFlyDestIcons();
+        TryCreateRedOutlineFlyDestIcons();
+        DrawFlyMapTitle();
+        DrawFlyDestTextWindow();
+        break;
+    case REGION_SWITCH_DONE:
+        SetFlyMapCallback(CB_HandleFlyMapInput);
+        break;
     }
 }
 
@@ -2007,10 +2275,7 @@ static void CB_ExitFlyMap(void)
                     SetWarpDestinationToHealLocation(FlagGet(FLAG_LANDMARK_POKEMON_LEAGUE) && sFlyMap->regionMap.posWithinMapSec == 0 ? HEAL_LOCATION_EVER_GRANDE_CITY_POKEMON_LEAGUE : HEAL_LOCATION_EVER_GRANDE_CITY);
                     break;
                 default:
-                    if (sMapHealLocations[sFlyMap->regionMap.mapSecId][2] != HEAL_LOCATION_NONE)
-                        SetWarpDestinationToHealLocation(sMapHealLocations[sFlyMap->regionMap.mapSecId][2]);
-                    else
-                        SetWarpDestinationToMapWarp(sMapHealLocations[sFlyMap->regionMap.mapSecId][0], sMapHealLocations[sFlyMap->regionMap.mapSecId][1], WARP_ID_NONE);
+                    SetWarpDestinationToHealLocation(GetFlyDestination(sFlyMap->regionMap.mapSecId)->healLocation);
                     break;
                 }
                 ReturnToFieldFromFlyMapSelect();

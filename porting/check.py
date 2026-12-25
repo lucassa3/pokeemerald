@@ -3,7 +3,7 @@
 
     save    a vanilla Emerald save must open: same layout, same numbers, and no two names for one new flag or var
     maps    in gMapGroup_Kanto: map edges in sight, dead doors and stairs, broken warps, triggers on VAR_TEMP_*,
-            Emerald sprites that show wrong colors
+            Emerald sprites that show wrong colors, towns that the region map or Fly doesn't know
     text    new dialogue that doesn't fit its box
 
 Usage: check.py [save|maps|text]...
@@ -193,6 +193,7 @@ def check_maps():
     ids = {json.loads(read(p))['id']: p for p in glob.glob(os.path.join(ROOT, 'data/maps/*/map.json'))}
     maps = [Map(name) for name in kanto]
     reachable, left_out = world(maps), json.loads(read(HERE, 'left_out.json'))
+    check_towns(maps)
     for m in maps:
         name, seen = m.name, reachable[m.name]
         # Where FireRed goes on to a map that isn't ported yet, the edge must be out of sight or blend into the border
@@ -232,6 +233,28 @@ def check_maps():
             g = o['graphics_id']
             if not (g.startswith(('OBJ_EVENT_GFX_FRLG_', 'OBJ_EVENT_GFX_VAR_')) or g in SPRITES):
                 bad(name, '%s at %d,%d would show wrong colors: use a FireRed sprite' % (g, o['x'], o['y']))
+
+
+def check_towns(maps):
+    """A town of Kanto needs its place on the region map, its Fly landing spot, its flag and its close-up in the PokéNav."""
+    sections = {s['id']: s for s in json.loads(read(ROOT, 'src/data/region_map/region_map_sections.json'))['map_sections']}
+    layout = read(ROOT, 'src/data/region_map/region_map_layout_kanto.h')
+    destinations = dict(re.findall(r'\{(MAPSEC_\w+), \w+, (\w+)\}', read(ROOT, 'src/region_map.c')))
+    closeups = read(ROOT, 'src/data/region_map/city_map_entries.h')
+    for m in maps:
+        section = m.j['region_map_section']
+        if 'x' not in sections[section]:
+            bad(m.name, '%s has no position in region_map_sections.json' % section)
+        if m.j['map_type'] not in ('MAP_TYPE_TOWN', 'MAP_TYPE_CITY'):
+            continue
+        if section + ',' not in layout:
+            bad(m.name, '%s is not in region_map_layout_kanto.h' % section)
+        if destinations.get(section, 'HEAL_LOCATION_NONE') == 'HEAL_LOCATION_NONE':
+            bad(m.name, 'Fly has nowhere to land: give %s a heal location in sFlyDestinations_Kanto' % section)
+        if 'setflag FLAG_VISITED_' + section[7:] not in read(ROOT, 'data/maps', m.name, 'scripts.inc'):
+            bad(m.name, 'the map script on transition must set FLAG_VISITED_' + section[7:])
+        if section + ',' not in closeups:
+            bad(m.name, 'no close-up for the PokéNav: draw one in CITIES of region_map.py')
 
 
 # --- text ---

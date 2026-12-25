@@ -170,6 +170,8 @@ def scripts(frlg, m):
 
 def convert(body):
     body = re.sub(r'@.*\n', '\n', body)
+    # Towns one can fly to. The map screens and check.py have the rest (KANTO_PORT.md)
+    body = re.sub(r'\w+ FLAG_WORLD_MAP_(\w+_(?:TOWN|CITY|ISLAND)|INDIGO_PLATEAU)(?:_EXTERIOR)?[ \t]*$', r'setflag FLAG_VISITED_\1', body, flags=re.M)
     body = re.sub(r'^\s*(famechecker|textcolor|goto_if_questlog|call_if_questlog|special QuestLog_CutRecording|lockall_if_questlog|\w+ FLAG_WORLD_MAP_\w+).*\n', '', body, flags=re.M)
     body = re.sub(r'^(\s*msgbox \w+)\s*$', r'\1, MSGBOX_DEFAULT', body, flags=re.M)
     body = re.sub(r'\bMUS_(?!RG_|OBTAIN|HEAL|LEVEL)', 'MUS_RG_', body)

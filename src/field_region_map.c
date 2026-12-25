@@ -7,11 +7,13 @@
 #include "menu.h"
 #include "palette.h"
 #include "region_map.h"
+#include "sound.h"
 #include "strings.h"
 #include "text.h"
 #include "text_window.h"
 #include "window.h"
 #include "constants/rgb.h"
+#include "constants/songs.h"
 
 /*
  *  This is the type of map shown when interacting with the metatiles for
@@ -139,8 +141,6 @@ static void MCB2_FieldUpdateRegionMap(void)
 
 static void FieldUpdateRegionMap(void)
 {
-    u8 offset;
-
     switch (sFieldRegionMapHandler->state)
     {
         case 0:
@@ -151,8 +151,7 @@ static void FieldUpdateRegionMap(void)
             break;
         case 1:
             DrawStdFrameWithCustomTileAndPalette(WIN_TITLE, FALSE, 0x27, 0xd);
-            offset = GetStringCenterAlignXOffset(FONT_NORMAL, gText_Hoenn, 0x38);
-            AddTextPrinterParameterized(WIN_TITLE, FONT_NORMAL, gText_Hoenn, offset, 1, 0, NULL);
+            PrintRegionMapTitle(WIN_TITLE, sFieldRegionMapHandler->regionMap.region);
             ScheduleBgCopyTilemapToVram(0);
             DrawStdFrameWithCustomTileAndPalette(WIN_MAPSEC_NAME, FALSE, 0x27, 0xd);
             PrintRegionMapSecName();
@@ -181,6 +180,11 @@ static void FieldUpdateRegionMap(void)
                 case MAP_INPUT_B_BUTTON:
                     sFieldRegionMapHandler->state++;
                     break;
+                case MAP_INPUT_SWITCH_REGION:
+                    PlaySE(SE_SELECT);
+                    StartRegionMapSwitch(0);
+                    sFieldRegionMapHandler->state = 7;
+                    break;
             }
             break;
         case 5:
@@ -194,6 +198,18 @@ static void FieldUpdateRegionMap(void)
                 SetMainCallback2(sFieldRegionMapHandler->callback);
                 TRY_FREE_AND_SET_NULL(sFieldRegionMapHandler);
                 FreeAllWindowBuffers();
+            }
+            break;
+        case 7:
+            switch (UpdateRegionMapSwitch())
+            {
+                case REGION_SWITCH_LOADED:
+                    PrintRegionMapTitle(WIN_TITLE, sFieldRegionMapHandler->regionMap.region);
+                    PrintRegionMapSecName();
+                    break;
+                case REGION_SWITCH_DONE:
+                    sFieldRegionMapHandler->state = 4;
+                    break;
             }
             break;
     }

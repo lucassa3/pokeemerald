@@ -5,16 +5,29 @@
 #include "malloc.h"
 #include "palette.h"
 #include "pokedex_area_region_map.h"
+#include "region_map.h"
 
 static EWRAM_DATA u8 *sPokedexAreaMapBgNum = NULL;
 
 static const u16 ALIGNED(4) sPokedexAreaMap_Pal[] = INCGFX_U16("graphics/pokedex/region_map.pal", ".gbapal");
 static const u32 sPokedexAreaMap_Gfx[] = INCGFX_U32("graphics/pokedex/region_map.png", ".8bpp.lz", "-num_tiles 232 -Wnum_tiles");
 static const u32 sPokedexAreaMap_Tilemap[] = INCGFX_U32("graphics/pokedex/region_map.bin", ".lz");
+static const u32 sPokedexAreaMapKanto_Gfx[] = INCGFX_U32("graphics/pokedex/kanto_region_map.png", ".8bpp.lz", "-num_tiles 168 -Wnum_tiles");
+static const u32 sPokedexAreaMapKanto_Tilemap[] = INCGFX_U32("graphics/pokedex/kanto_region_map.bin", ".lz");
 static const u32 sPokedexAreaMapAffine_Gfx[] = INCGFX_U32("graphics/pokedex/region_map_affine.png", ".8bpp.lz", "-num_tiles 233 -Wnum_tiles");
 static const u32 sPokedexAreaMapAffine_Tilemap[] = INCGFX_U32("graphics/pokedex/region_map_affine.bin", ".lz");
 
-void LoadPokedexAreaMapGfx(const struct PokedexAreaMapTemplate *template)
+static const struct
+{
+    const u32 *tiles;
+    const u32 *tilemap;
+} sPokedexAreaMaps[REGION_COUNT] =
+{
+    [REGION_HOENN] = {sPokedexAreaMap_Gfx, sPokedexAreaMap_Tilemap},
+    [REGION_KANTO] = {sPokedexAreaMapKanto_Gfx, sPokedexAreaMapKanto_Tilemap}
+};
+
+void LoadPokedexAreaMapGfx(const struct PokedexAreaMapTemplate *template, u8 region)
 {
     u8 mode;
     void *tilemap;
@@ -24,8 +37,8 @@ void LoadPokedexAreaMapGfx(const struct PokedexAreaMapTemplate *template)
     if (mode == 0)
     {
         SetBgAttribute(template->bg, BG_ATTR_METRIC, 0);
-        DecompressAndCopyTileDataToVram(template->bg, sPokedexAreaMap_Gfx, 0, template->offset, 0);
-        tilemap = DecompressAndCopyTileDataToVram(template->bg, sPokedexAreaMap_Tilemap, 0, 0, 1);
+        DecompressAndCopyTileDataToVram(template->bg, sPokedexAreaMaps[region].tiles, 0, template->offset, 0);
+        tilemap = DecompressAndCopyTileDataToVram(template->bg, sPokedexAreaMaps[region].tilemap, 0, 0, 1);
         AddValToTilemapBuffer(tilemap, template->offset, 32, 32, FALSE); // template->offset is always 0, so this does nothing.
     }
     else
