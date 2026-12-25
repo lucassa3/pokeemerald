@@ -115,6 +115,8 @@ def main(frlg, *maps):
         new['connections'] = None
         new['object_events'] = []
         for o in m['object_events']:
+            if o.get('type') == 'clone':  # A neighbor's NPC, seen across the edge. Emerald has no such thing
+                continue
             o = {k: v for k, v in o.items() if k != 'type'}
             gfx = o['graphics_id']
             o['graphics_id'] = KEEP_GFX.get(gfx, gfx.replace('OBJ_EVENT_GFX_', 'OBJ_EVENT_GFX_FRLG_'))

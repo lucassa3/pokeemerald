@@ -946,3 +946,80 @@ const struct Tileset gTileset_FrlgSSAnne =
     .metatileAttributes = gMetatileAttributes_FrlgSSAnne,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_FrlgCeruleanCity =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgCeruleanCity,
+    .palettes = gTilesetPalettes_FrlgCeruleanCity,
+    .metatiles = gMetatiles_FrlgCeruleanCity,
+    .metatileAttributes = gMetatileAttributes_FrlgCeruleanCity,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgCeruleanGym =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgCeruleanGym,
+    .palettes = gTilesetPalettes_FrlgCeruleanGym,
+    .metatiles = gMetatiles_FrlgCeruleanGym,
+    .metatileAttributes = gMetatileAttributes_FrlgCeruleanGym,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgBikeShop =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgBikeShop,
+    .palettes = gTilesetPalettes_FrlgBikeShop,
+    .metatiles = gMetatiles_FrlgBikeShop,
+    .metatileAttributes = gMetatileAttributes_FrlgBikeShop,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgGenericBuilding2 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgGenericBuilding2,
+    .palettes = gTilesetPalettes_FrlgGenericBuilding2,
+    .metatiles = gMetatiles_FrlgGenericBuilding2,
+    .metatileAttributes = gMetatileAttributes_FrlgGenericBuilding2,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgBurgledHouse =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgBurgledHouse,
+    .palettes = gTilesetPalettes_FrlgBurgledHouse,
+    .metatiles = gMetatiles_FrlgBurgledHouse,
+    .metatileAttributes = gMetatileAttributes_FrlgBurgledHouse,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgUndergroundPath =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgUndergroundPath,
+    .palettes = gTilesetPalettes_FrlgUndergroundPath,
+    .metatiles = gMetatiles_FrlgUndergroundPath,
+    .metatileAttributes = gMetatileAttributes_FrlgUndergroundPath,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgSeaCottage =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgSeaCottage,
+    .palettes = gTilesetPalettes_FrlgSeaCottage,
+    .metatiles = gMetatiles_FrlgSeaCottage,
+    .metatileAttributes = gMetatileAttributes_FrlgSeaCottage,
+    .callback = NULL,
+};

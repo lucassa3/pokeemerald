@@ -42,6 +42,7 @@ METATILE_BYTES = 16
 
 # FRLG behaviors whose names don't exist in Emerald -> the Emerald behavior that does the same job
 APPROXIMATE_BEHAVIORS = {
+    'MB_BLUEPRINTS': 'MB_NORMAL',
     'MB_WARP_DOOR': 'MB_ANIMATED_DOOR',
     'MB_CAVE_DOOR': 'MB_NON_ANIMATED_DOOR',
     'MB_TRASH_BIN': 'MB_TRASH_CAN',

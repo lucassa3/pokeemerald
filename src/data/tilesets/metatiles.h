@@ -240,3 +240,24 @@ const u16 gMetatileAttributes_FrlgFanClubDaycare[] = INCBIN_U16("data/tilesets/s
 
 const u16 gMetatiles_FrlgSSAnne[] = INCBIN_U16("data/tilesets/secondary/frlg_ss_anne/metatiles.bin");
 const u16 gMetatileAttributes_FrlgSSAnne[] = INCBIN_U16("data/tilesets/secondary/frlg_ss_anne/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgCeruleanCity[] = INCBIN_U16("data/tilesets/secondary/frlg_cerulean_city/metatiles.bin");
+const u16 gMetatileAttributes_FrlgCeruleanCity[] = INCBIN_U16("data/tilesets/secondary/frlg_cerulean_city/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgCeruleanGym[] = INCBIN_U16("data/tilesets/secondary/frlg_cerulean_gym/metatiles.bin");
+const u16 gMetatileAttributes_FrlgCeruleanGym[] = INCBIN_U16("data/tilesets/secondary/frlg_cerulean_gym/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgBikeShop[] = INCBIN_U16("data/tilesets/secondary/frlg_bike_shop/metatiles.bin");
+const u16 gMetatileAttributes_FrlgBikeShop[] = INCBIN_U16("data/tilesets/secondary/frlg_bike_shop/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgGenericBuilding2[] = INCBIN_U16("data/tilesets/secondary/frlg_generic_building_2/metatiles.bin");
+const u16 gMetatileAttributes_FrlgGenericBuilding2[] = INCBIN_U16("data/tilesets/secondary/frlg_generic_building_2/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgBurgledHouse[] = INCBIN_U16("data/tilesets/secondary/frlg_burgled_house/metatiles.bin");
+const u16 gMetatileAttributes_FrlgBurgledHouse[] = INCBIN_U16("data/tilesets/secondary/frlg_burgled_house/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgUndergroundPath[] = INCBIN_U16("data/tilesets/secondary/frlg_underground_path/metatiles.bin");
+const u16 gMetatileAttributes_FrlgUndergroundPath[] = INCBIN_U16("data/tilesets/secondary/frlg_underground_path/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgSeaCottage[] = INCBIN_U16("data/tilesets/secondary/frlg_sea_cottage/metatiles.bin");
+const u16 gMetatileAttributes_FrlgSeaCottage[] = INCBIN_U16("data/tilesets/secondary/frlg_sea_cottage/metatile_attributes.bin");

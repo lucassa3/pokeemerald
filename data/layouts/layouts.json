@@ -4600,6 +4600,156 @@
       "secondary_tileset": "gTileset_FrlgPokemonCenter",
       "border_filepath": "data/layouts/FrlgPokemonCenter_1F/border.bin",
       "blockdata_filepath": "data/layouts/FrlgPokemonCenter_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_CERULEAN_CITY",
+      "name": "CeruleanCity_Layout",
+      "width": 48,
+      "height": 40,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgCeruleanCity",
+      "border_filepath": "data/layouts/CeruleanCity/border.bin",
+      "blockdata_filepath": "data/layouts/CeruleanCity/map.bin"
+    },
+    {
+      "id": "LAYOUT_CERULEAN_CITY_GYM",
+      "name": "CeruleanCity_Gym_Layout",
+      "width": 17,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgCeruleanGym",
+      "border_filepath": "data/layouts/CeruleanCity_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/CeruleanCity_Gym/map.bin"
+    },
+    {
+      "id": "LAYOUT_CERULEAN_CITY_BIKE_SHOP",
+      "name": "CeruleanCity_BikeShop_Layout",
+      "width": 11,
+      "height": 10,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgBikeShop",
+      "border_filepath": "data/layouts/CeruleanCity_BikeShop/border.bin",
+      "blockdata_filepath": "data/layouts/CeruleanCity_BikeShop/map.bin"
+    },
+    {
+      "id": "LAYOUT_CERULEAN_CITY_HOUSE1",
+      "name": "CeruleanCity_House1_Layout",
+      "width": 10,
+      "height": 10,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgGenericBuilding2",
+      "border_filepath": "data/layouts/CeruleanCity_House1/border.bin",
+      "blockdata_filepath": "data/layouts/CeruleanCity_House1/map.bin"
+    },
+    {
+      "id": "LAYOUT_CERULEAN_CITY_HOUSE2",
+      "name": "CeruleanCity_House2_Layout",
+      "width": 10,
+      "height": 9,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgBurgledHouse",
+      "border_filepath": "data/layouts/CeruleanCity_House2/border.bin",
+      "blockdata_filepath": "data/layouts/CeruleanCity_House2/map.bin"
+    },
+    {
+      "id": "LAYOUT_CERULEAN_CITY_HOUSE5",
+      "name": "CeruleanCity_House5_Layout",
+      "width": 11,
+      "height": 9,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgGenericBuilding2",
+      "border_filepath": "data/layouts/CeruleanCity_House5/border.bin",
+      "blockdata_filepath": "data/layouts/CeruleanCity_House5/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE5",
+      "name": "Route5_Layout",
+      "width": 48,
+      "height": 40,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgCeruleanCity",
+      "border_filepath": "data/layouts/Route5/border.bin",
+      "blockdata_filepath": "data/layouts/Route5/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE5_POKEMON_DAY_CARE",
+      "name": "Route5_PokemonDayCare_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgFanClubDaycare",
+      "border_filepath": "data/layouts/Route5_PokemonDayCare/border.bin",
+      "blockdata_filepath": "data/layouts/Route5_PokemonDayCare/map.bin"
+    },
+    {
+      "id": "LAYOUT_SAFFRON_CITY_NORTH_SOUTH_ENTRANCE",
+      "name": "SaffronCity_NorthSouthEntrance_Layout",
+      "width": 9,
+      "height": 11,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgGenericBuilding2",
+      "border_filepath": "data/layouts/SaffronCity_NorthSouthEntrance/border.bin",
+      "blockdata_filepath": "data/layouts/SaffronCity_NorthSouthEntrance/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE6",
+      "name": "Route6_Layout",
+      "width": 24,
+      "height": 40,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgVermilionCity",
+      "border_filepath": "data/layouts/Route6/border.bin",
+      "blockdata_filepath": "data/layouts/Route6/map.bin"
+    },
+    {
+      "id": "LAYOUT_UNDERGROUND_PATH_ENTRANCE",
+      "name": "UndergroundPath_Entrance_Layout",
+      "width": 13,
+      "height": 10,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgGenericBuilding2",
+      "border_filepath": "data/layouts/UndergroundPath_Entrance/border.bin",
+      "blockdata_filepath": "data/layouts/UndergroundPath_Entrance/map.bin"
+    },
+    {
+      "id": "LAYOUT_UNDERGROUND_PATH_NORTH_SOUTH_TUNNEL",
+      "name": "UndergroundPath_NorthSouthTunnel_Layout",
+      "width": 8,
+      "height": 63,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgUndergroundPath",
+      "border_filepath": "data/layouts/UndergroundPath_NorthSouthTunnel/border.bin",
+      "blockdata_filepath": "data/layouts/UndergroundPath_NorthSouthTunnel/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE24",
+      "name": "Route24_Layout",
+      "width": 24,
+      "height": 40,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgCeruleanCity",
+      "border_filepath": "data/layouts/Route24/border.bin",
+      "blockdata_filepath": "data/layouts/Route24/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE25",
+      "name": "Route25_Layout",
+      "width": 72,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgCeruleanCity",
+      "border_filepath": "data/layouts/Route25/border.bin",
+      "blockdata_filepath": "data/layouts/Route25/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE25_SEA_COTTAGE",
+      "name": "Route25_SeaCottage_Layout",
+      "width": 15,
+      "height": 11,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgSeaCottage",
+      "border_filepath": "data/layouts/Route25_SeaCottage/border.bin",
+      "blockdata_filepath": "data/layouts/Route25_SeaCottage/map.bin"
     }
   ]
 }

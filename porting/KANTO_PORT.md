@@ -13,16 +13,36 @@ The story is in [KANTO_STORY.md](KANTO_STORY.md), the League in [KANTO_LEAGUE_PO
 Changed from FireRed on purpose: people talk as if a year has passed, the Mart's stock suits a Champion, the Fan Club
 gives a Soothe Bell instead of the Bike Voucher, and the S.S. Anne stays.
 
-Not there yet: Routes 6 and 11 (guards turn the player back, on land and on water, before the map's edge shows), the
-ship's cabins and kitchen (closed doors), its lower deck and upper deck (sailors stand on the stairs), Kanto badges on the Trainer Card, and Fly within Kanto.
+## Built: Cerulean City, Routes 5, 6, 24 and 25
 
-## Adding a map
+1. Route 6 is open. The Underground Path leads under Saffron City to Route 5; the guards at Saffron's gates turn the player back.
+2. Cerulean's buildings and Gym. Misty (ace level 63) gives `FLAG_KANTO_BADGE02_GET` and TM03.
+3. On Nugget Bridge only the Rocket recruiter is left. He gives a Nugget (`VAR_ROUTE_24_STATE`); there is no battle.
+4. Bill, in the Sea Cottage, tells what Red's two gems did (`FLAG_MET_BILL_IN_SEA_COTTAGE`).
 
-1. `frlg_tilesets.py` for a tileset that isn't ported, then register it in `src/data/tilesets/{graphics,metatiles,headers}.h`.
-2. `frlg_port_map.py <pokefirered> <Map>...` copies the layout and events, and lists warps with nowhere to go yet.
-3. `frlg_maps.py verify <pokefirered> <FRLG_LAYOUT> <LAYOUT>` must report 0 differing blocks and pixels.
-4. Write `scripts.inc` and include it in `data/event_scripts.s`. New doors go in `sFrlgDoorAnimGraphicsTable`
-   (`src/field_door.c`). FireRed's Center and Mart signs need `sign` events in Emerald.
+Changed from FireRed on purpose: no rival or Rocket battles, no burglar, the bridge's five Trainers went home, the
+Day Care has no room, and House 4's man trades Berries for news of Hoenn.
+
+## Not there yet
+
+Routes 4, 9 and 11, Cerulean Cave and Saffron City (someone turns the player back, on land and on water, before the
+map's edge shows), the S.S. Anne's cabins, kitchen and decks, the Day Care, Kanto badges on the Trainer Card, and Fly within Kanto.
+
+## Adding an area
+
+1. `port_area.py <pokefirered> <trainer level> <Map>...` ports tilesets, doors, layouts, events, connections, scripts,
+   trainers, wild Pokémon and flags, and lists what is left to do by hand. It skips what is already there. Port a city
+   together with the routes around it. Gym Leaders' teams are written by hand, in `src/data/trainer_parties.h`.
+2. Rewrite what a year has changed. `story.py` has helpers for that: it wraps text to the dialogue box and writes
+   people, signs, trades and closed roads. Do this before step 1 registers trainers of battles you don't want: run
+   `port_area.tidy` and `port_area.scripts` first, then the story, then `port_area.main`.
+3. Close roads to maps that aren't ported with triggers on `VAR_CLOSED_ROADS`, in scripts with `Closed` in their name.
+   When the map behind is ported, remove the triggers. Add a heal location for a new Pokémon Center.
+4. `make` runs `check.py` first (`make check-port` alone takes under a second): saves stay compatible with vanilla,
+   warps lead somewhere, no unfinished edge shows, text fits its box. `left_out.json` is written by `port_area.py`.
+5. `frlg_maps.py verify <pokefirered> <FRLG_LAYOUT> <LAYOUT>` must report 0 differing blocks and pixels.
+6. Look at it: `playtest.py <Map>...`, and a short script for the story in `playtests/`. Never play battles there; set
+   the trainer's flag and test the talk and the gifts.
 
 ## Rules for Kanto maps
 

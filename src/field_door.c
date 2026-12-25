@@ -299,6 +299,7 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
 #define METATILE_Frlg_VermilionCity_Door           0x29E
 #define METATILE_Frlg_VermilionCity_SSAnneWarp     0x2E1
 #define METATILE_Frlg_SSAnne_Door                  0x281
+#define METATILE_Frlg_CeruleanCity_Door            0x298
 
 static const u8 sDoorAnimTiles_FrlgSlidingDouble[] = INCGFX_U8("graphics/door_anims/frlg_sliding_double.png", ".4bpp");
 static const u16 sDoorNullPaletteFrlg1[16] = {};
@@ -314,6 +315,9 @@ static const u8 sDoorAnimTiles_FrlgPokemonFanClub[] = INCGFX_U8("graphics/door_a
 static const u16 sDoorNullPaletteFrlg6[16] = {};
 static const u8 sDoorAnimTiles_FrlgSSAnne[] = INCGFX_U8("graphics/door_anims/frlg_ss_anne.png", ".4bpp");
 static const u16 sDoorNullPaletteFrlg7[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgCeruleanCityDoor[] = INCGFX_U8("graphics/door_anims/frlg_cerulean.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg8[16] = {};
 
 static const struct DoorAnimFrame sFrlgSmallDoorOpenAnimFrames[] =
 {
@@ -339,6 +343,8 @@ static const u8 sDoorAnimPalettes_FrlgGeneral[] = {2, 2, 2, 2, 2, 2, 2, 2};
 static const u8 sDoorAnimPalettes_FrlgVermilion[] = {9, 9, 9, 9, 9, 9, 9, 9};
 static const u8 sDoorAnimPalettes_FrlgSSAnne[] = {7, 7, 7, 7, 7, 7, 7, 7};
 
+static const u8 sDoorAnimPalettes_FrlgCeruleanCityDoor[] = {12, 12, 12, 12, 12, 12, 12, 12};
+
 static const struct DoorGraphics sFrlgDoorAnimGraphicsTable[] =
 {
     {METATILE_Frlg_General_SlidingDoubleDoor,   DOOR_SOUND_SLIDING, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgSlidingDouble, sDoorAnimPalettes_FrlgSlidingDouble},
@@ -348,6 +354,7 @@ static const struct DoorGraphics sFrlgDoorAnimGraphicsTable[] =
     {METATILE_Frlg_VermilionCity_Door,          DOOR_SOUND_NORMAL,  DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgVermilion, sDoorAnimPalettes_FrlgVermilion},
     {METATILE_Frlg_VermilionCity_SSAnneWarp,    DOOR_SOUND_NORMAL,  DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgPokemonFanClub, sDoorAnimPalettes_FrlgVermilion},
     {METATILE_Frlg_SSAnne_Door,                 DOOR_SOUND_NORMAL,  1,                  sDoorAnimTiles_FrlgSSAnne, sDoorAnimPalettes_FrlgSSAnne},
+    {METATILE_Frlg_CeruleanCity_Door, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgCeruleanCityDoor, sDoorAnimPalettes_FrlgCeruleanCityDoor},
     {},
 };
 
