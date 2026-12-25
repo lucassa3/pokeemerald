@@ -1,0 +1,135 @@
+@ LavenderTown_VolunteerPokemonHouse, ported from FireRed (porting/)
+LavenderTown_VolunteerPokemonHouse_MapScripts::
+	.byte 0
+
+LavenderTown_VolunteerPokemonHouse_EventScript_LittleGirl::
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_LittleGirl, MSGBOX_NPC
+	end
+
+LavenderTown_VolunteerPokemonHouse_EventScript_LittleBoy::
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_MonsNiceToHug, MSGBOX_NPC
+	end
+
+LavenderTown_VolunteerPokemonHouse_EventScript_Nidorino::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_NIDORINO, CRY_MODE_NORMAL
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_Nidorino, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+LavenderTown_VolunteerPokemonHouse_EventScript_Psyduck::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PSYDUCK, CRY_MODE_NORMAL
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_Psyduck, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+LavenderTown_VolunteerPokemonHouse_EventScript_PokemonFanMagazine::
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_GrandPrizeDrawingClipped, MSGBOX_SIGN
+	end
+
+LavenderTown_VolunteerPokemonHouse_EventScript_Bookshelf::
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_PokemonMagazinesLineShelf, MSGBOX_SIGN
+	end
+
+LavenderTown_VolunteerPokemonHouse_Text_MonsNiceToHug:
+	.string "It's so warm!\n"
+	.string "POKéMON are so nice to hug.$"
+
+LavenderTown_VolunteerPokemonHouse_Text_Nidorino:
+	.string "NIDORINO: Gaoo!$"
+
+LavenderTown_VolunteerPokemonHouse_Text_Psyduck:
+	.string "PSYDUCK: Gwappa!$"
+
+LavenderTown_VolunteerPokemonHouse_Text_GrandPrizeDrawingClipped:
+	.string "POKéMON FAN MAGAZINE\n"
+	.string "Monthly Grand Prize Drawing!\p"
+	.string "The application form is…\p"
+	.string "Gone! It's been clipped out.\n"
+	.string "Someone must have applied already.$"
+
+LavenderTown_VolunteerPokemonHouse_Text_PokemonMagazinesLineShelf:
+	.string "POKéMON magazines line the shelf.\p"
+	.string "Behind them there's a picture frame.\n"
+	.string "It's been turned to face the wall.$"
+
+LavenderTown_VolunteerPokemonHouse_Text_MrFuji:
+	.string "MR. FUJI: Everyone in this house was\n"
+	.string "left by someone.\p"
+	.string "People expect it to be a sad place.\p"
+	.string "Come back at feeding time.$"
+
+LavenderTown_VolunteerPokemonHouse_Text_MrFujiAskRed:
+	.string "…You have a question. Most people your\n"
+	.string "age come to ask about him.\p"
+	.string "Is it about RED?$"
+
+LavenderTown_VolunteerPokemonHouse_Text_MrFujiRed:
+	.string "MR. FUJI: He came to the TOWER before\n"
+	.string "he went away.\p"
+	.string "He stood by CUBONE's mother until the\n"
+	.string "candles burned low.\p"
+	.string "Then he pointed at my old map. I told him\n"
+	.string "where I would go, if my legs were\l"
+	.string "younger.\p"
+	.string "…No, I won't tell you where. That's his\n"
+	.string "to say.$"
+
+LavenderTown_VolunteerPokemonHouse_Text_MrFujiNotRed:
+	.string "MR. FUJI: No? Then you came to see the\n"
+	.string "POKéMON.\p"
+	.string "That's the better reason.$"
+
+LavenderTown_VolunteerPokemonHouse_EventScript_MrFuji::
+	lock
+	faceplayer
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFuji, MSGBOX_DEFAULT
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFujiAskRed, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LavenderTown_VolunteerPokemonHouse_EventScript_MrFujiNotRed
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFujiRed, MSGBOX_DEFAULT
+	release
+	end
+
+LavenderTown_VolunteerPokemonHouse_EventScript_MrFujiNotRed::
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFujiNotRed, MSGBOX_DEFAULT
+	release
+	end
+
+LavenderTown_VolunteerPokemonHouse_Text_LittleGirl:
+	.string "This is really MR. FUJI's house. He's\n"
+	.string "really kind!\p"
+	.string "He says that when I grow up, it can be\n"
+	.string "mine.\p"
+	.string "But he has to stay in it.$"
+
+LavenderTown_VolunteerPokemonHouse_Text_Youngster:
+	.string "MR. FUJI climbs the TOWER every morning\n"
+	.string "to see CUBONE's mother.\p"
+	.string "His knees don't like it. I told him to\n"
+	.string "skip a day.\p"
+	.string "He said he skipped enough days when he\n"
+	.string "was young.$"
+
+LavenderTown_VolunteerPokemonHouse_EventScript_Youngster::
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_Youngster, MSGBOX_NPC
+	end
+
+LavenderTown_VolunteerPokemonHouse_Text_Cubone:
+	.string "CUBONE: Kyarugoo!$"
+
+LavenderTown_VolunteerPokemonHouse_EventScript_Cubone::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_CUBONE, CRY_MODE_NORMAL
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_Cubone, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end

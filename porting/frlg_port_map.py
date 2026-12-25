@@ -113,6 +113,8 @@ def main(frlg, *maps):
         for key in ('region_map_section', 'requires_flash', 'weather', 'map_type', 'allow_cycling', 'allow_escaping',
                     'allow_running', 'show_map_name', 'battle_scene'):
             new[key] = m[key]
+        if new['battle_scene'].startswith('MAP_BATTLE_SCENE_INDOOR'):  # Emerald picks its indoor background by map type
+            new['battle_scene'] = 'MAP_BATTLE_SCENE_NORMAL'
         new['connections'] = None
         new['object_events'] = []
         for o in m['object_events']:

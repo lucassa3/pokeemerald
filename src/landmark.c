@@ -61,6 +61,8 @@ static const u8 LandmarkName_NuggetBridge[] = _("NUGGET BRIDGE");
 static const u8 LandmarkName_ViridianForest[] = _("VIRIDIAN FOREST");
 static const u8 LandmarkName_DiglettsCave[] = _("DIGLETT'S CAVE");
 static const u8 LandmarkName_MtMoon[] = _("MT. MOON");
+static const u8 LandmarkName_RockTunnel[] = _("ROCK TUNNEL");
+static const u8 LandmarkName_PowerPlant[] = _("POWER PLANT");
 static const u8 LandmarkName_PokemonCenter[] = _("POKéMON CENTER");
 static const u8 LandmarkName_SeaCottage[] = _("SEA COTTAGE");
 static const u8 LandmarkName_UndergroundPath[] = _("UNDERGROUND PATH");
@@ -110,6 +112,8 @@ static const struct Landmark Landmark_NuggetBridge = {LandmarkName_NuggetBridge,
 static const struct Landmark Landmark_ViridianForest = {LandmarkName_ViridianForest, -1};
 static const struct Landmark Landmark_DiglettsCave = {LandmarkName_DiglettsCave, -1};
 static const struct Landmark Landmark_MtMoon = {LandmarkName_MtMoon, -1};
+static const struct Landmark Landmark_RockTunnel = {LandmarkName_RockTunnel, -1};
+static const struct Landmark Landmark_PowerPlant = {LandmarkName_PowerPlant, -1};
 static const struct Landmark Landmark_KantoPokemonCenter = {LandmarkName_PokemonCenter, -1};
 static const struct Landmark Landmark_SeaCottage = {LandmarkName_SeaCottage, -1};
 static const struct Landmark Landmark_UndergroundPath = {LandmarkName_UndergroundPath, -1};
@@ -358,6 +362,25 @@ static const struct Landmark *const Landmarks_Route4PokemonCenter_0[]  =
     NULL,
 };
 
+static const struct Landmark *const Landmarks_Route10PokemonCenter_0[]  =
+{
+    &Landmark_KantoPokemonCenter,
+    &Landmark_RockTunnel,
+    NULL,
+};
+
+static const struct Landmark *const Landmarks_Route10_0[]  =
+{
+    &Landmark_PowerPlant,
+    NULL,
+};
+
+static const struct Landmark *const Landmarks_Route10_1[]  =
+{
+    &Landmark_RockTunnel,
+    NULL,
+};
+
 static const struct Landmark *const Landmarks_Route2_0[]  =
 {
     &Landmark_DiglettsCave,
@@ -460,6 +483,9 @@ static const struct LandmarkList sLandmarkLists[] =
     {MAPSEC_ROUTE_134, 2, Landmarks_Route134_2},
     {MAPSEC_MT_CHIMNEY, 2, Landmarks_MtChimney_2},
     {MAPSEC_ROUTE_4_POKECENTER, 0, Landmarks_Route4PokemonCenter_0},
+    {MAPSEC_ROUTE_10_POKECENTER, 0, Landmarks_Route10PokemonCenter_0},
+    {MAPSEC_ROUTE_10, 0, Landmarks_Route10_0},
+    {MAPSEC_ROUTE_10, 1, Landmarks_Route10_1},
     {MAPSEC_ROUTE_2, 0, Landmarks_Route2_0},
     {MAPSEC_ROUTE_2, 1, Landmarks_Route2_1},
     {MAPSEC_ROUTE_5, 0, Landmarks_Route5_0},

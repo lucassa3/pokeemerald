@@ -398,6 +398,18 @@ static const union AnimCmd *const sAnims_Engineer[] ={
     sAnim_GeneralFrame0,
 };
 
+static const union AnimCmd *const sAnims_Rocker[] ={
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_Biker[] ={
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_Channeler[] ={
+    sAnim_GeneralFrame0,
+};
+
 static const union AnimCmd *const sAnims_RocketGruntM[] ={
     sAnim_GeneralFrame0,
 };
@@ -520,6 +532,9 @@ const union AnimCmd *const *const gTrainerFrontAnimsPtrTable[] =
     [TRAINER_PIC_CHAMPION_BLUE] = sAnims_ChampionBlue,
     [TRAINER_PIC_LEADER_LT_SURGE] = sAnims_LeaderLtSurge,
     [TRAINER_PIC_ENGINEER] = sAnims_Engineer,
+    [TRAINER_PIC_ROCKER] = sAnims_Rocker,
+    [TRAINER_PIC_BIKER] = sAnims_Biker,
+    [TRAINER_PIC_CHANNELER] = sAnims_Channeler,
     [TRAINER_PIC_ROCKET_GRUNT_M] = sAnims_RocketGruntM,
     [TRAINER_PIC_SUPER_NERD] = sAnims_SuperNerd,
     [TRAINER_PIC_LEADER_BROCK] = sAnims_LeaderBrock,

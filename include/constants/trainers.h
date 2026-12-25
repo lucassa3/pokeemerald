@@ -123,6 +123,9 @@
 #define TRAINER_PIC_LEADER_BROCK           102
 #define TRAINER_PIC_SUPER_NERD             103
 #define TRAINER_PIC_ROCKET_GRUNT_M         104
+#define TRAINER_PIC_CHANNELER              105
+#define TRAINER_PIC_BIKER                  106
+#define TRAINER_PIC_ROCKER                 107
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
@@ -369,6 +372,9 @@
 #define TRAINER_CLASS_GAMER          0x43
 #define TRAINER_CLASS_SUPER_NERD     0x44
 #define TRAINER_CLASS_TEAM_ROCKET    0x45
+#define TRAINER_CLASS_CHANNELER      0x46
+#define TRAINER_CLASS_BIKER          0x47
+#define TRAINER_CLASS_ROCKER         0x48
 
 #define TRAINER_ENCOUNTER_MUSIC_MALE         0 // standard male encounter music
 #define TRAINER_ENCOUNTER_MUSIC_FEMALE       1 // standard female encounter music

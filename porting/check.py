@@ -148,10 +148,13 @@ class Map:
         a = self.attributes[t >= 512]
         return Map.behaviors[a[t % 512] & 0xFF] if t % 512 < len(a) else ''
 
+    def closed(self):
+        return {(c['x'], c['y']) for c in self.j['coord_events'] if CLOSED.search(c.get('script', ''))}
+
     def reach(self, seeds):
         """Tiles one can get to from these, on foot or surfing; elevation is ignored."""
         still = {(o['x'], o['y']) for o in self.j['object_events'] if o['flag'] == '0' and re.search('FACE|LOOK', o['movement_type'])}
-        closed = {(c['x'], c['y']) for c in self.j['coord_events'] if CLOSED.search(c.get('script', ''))}
+        closed = self.closed()
         free = lambda x, y: 0 <= x < self.w and 0 <= y < self.h and (not self.blocks[y * self.w + x] >> 10 & 3 or (x, y) in self.warps) and (x, y) not in still
         ledges = {(0, 1): 'MB_JUMP_SOUTH', (0, -1): 'MB_JUMP_NORTH', (1, 0): 'MB_JUMP_EAST', (-1, 0): 'MB_JUMP_WEST'}
         todo = [p for p in seeds if p in self.warps or free(*p)]
@@ -182,7 +185,7 @@ def world(maps):
         seen[m.name] |= new
         for w in m.j['warp_events']:
             n = ids.get(w['dest_map'])
-            if (w['x'], w['y']) in new and n and w['dest_warp_id'].isdigit() and int(w['dest_warp_id']) < len(n.j['warp_events']):
+            if (w['x'], w['y']) in new and (w['x'], w['y']) not in m.closed() and n and w['dest_warp_id'].isdigit() and int(w['dest_warp_id']) < len(n.j['warp_events']):
                 to = n.j['warp_events'][int(w['dest_warp_id'])]
                 todo.append((n, [(to['x'], to['y'])]))
         for c in m.j['connections'] or []:

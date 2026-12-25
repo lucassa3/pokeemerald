@@ -27,6 +27,11 @@
       "map": "MAP_ROUTE4",
       "offset": 10,
       "direction": "left"
+    },
+    {
+      "map": "MAP_ROUTE9",
+      "offset": 10,
+      "direction": "right"
     }
   ],
   "object_events": [
@@ -163,7 +168,7 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "CeruleanCity_EventScript_EastGuard",
+      "script": "CeruleanCity_EventScript_Route9Guard",
       "flag": "0"
     },
     {
@@ -280,18 +285,18 @@
       "x": 40,
       "y": 18,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_ROUTE_9_STATE",
       "var_value": "0",
-      "script": "CeruleanCity_EventScript_EastRoadClosed"
+      "script": "CeruleanCity_EventScript_Route9Trigger"
     },
     {
       "type": "trigger",
       "x": 40,
       "y": 19,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_ROUTE_9_STATE",
       "var_value": "0",
-      "script": "CeruleanCity_EventScript_EastRoadClosed"
+      "script": "CeruleanCity_EventScript_Route9Trigger"
     },
     {
       "type": "trigger",

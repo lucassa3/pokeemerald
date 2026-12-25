@@ -110,6 +110,7 @@ CeruleanCity_Gym_Text_GymStatuePlayerWon:
 CeruleanCity_Gym_EventScript_Misty::
 	trainerbattle_single TRAINER_LEADER_MISTY, CeruleanCity_Gym_Text_MistyIntro, CeruleanCity_Gym_Text_MistyDefeat, CeruleanCity_Gym_EventScript_MistyDefeated, NO_MUSIC
 	goto_if_unset FLAG_RECEIVED_TM03_FROM_MISTY, CeruleanCity_Gym_EventScript_GiveTM03
+	goto_if_unset FLAG_KANTO_BADGE01_GET, CeruleanCity_Gym_EventScript_MistyToPewter
 	msgbox CeruleanCity_Gym_Text_MistyPostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -163,3 +164,19 @@ CeruleanCity_Gym_Text_MistyPostBattle:
 	.string "past ROUTE 25.\p"
 	.string "It's a good place to think.\p"
 	.string "…What? I'm allowed to think!$"
+
+CeruleanCity_Gym_Text_MistyToPewter:
+	.string "Off to see BROCK? Then don't take\n"
+	.string "ROUTE 4! The ledges only let you jump\l"
+	.string "this way.\p"
+	.string "Go back to VERMILION. DIGLETT's CAVE\n"
+	.string "is on ROUTE 11, and it comes out by\l"
+	.string "PEWTER.\p"
+	.string "You'll need CUT for the last bit.\p"
+	.string "…He'll tell you he never laughs. Don't\n"
+	.string "believe him.$"
+
+CeruleanCity_Gym_EventScript_MistyToPewter::
+	msgbox CeruleanCity_Gym_Text_MistyToPewter, MSGBOX_DEFAULT
+	release
+	end

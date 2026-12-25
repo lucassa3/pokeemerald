@@ -68,6 +68,17 @@ WWWWWWWWWW""",
 .H  #   ..
 .   #   ..
 .... .....""",
+    'lavender': """
+.... .....
+.... .SSS.
+. P# .SSS.
+.  #  #  .
+   ####  .
+   H#    .
+.   #### .
+.   #  M .
+. H #H   .
+.... .....""",
     'indigo_plateau': """
 ..........
 ..........
@@ -165,8 +176,7 @@ def layout(frlg):
     assert len(rows) == HEIGHT
     out = '// Written by porting/region_map.py\n\nstatic const mapsec_u8_t sRegionMap_MapSectionLayout_Kanto[MAP_HEIGHT][MAP_WIDTH] =\n{\n'
     for r in rows:
-        # The Pokémon Center of Route 10 gets a square of its own once it is ported, like Route 4's (sFlyDestinations_Kanto)
-        s = [n.strip().replace('ROUTE_10_POKECENTER', 'ROUTE_10') for n in r.split(',') if n.strip()]
+        s = [n.strip() for n in r.split(',') if n.strip()]
         out += '    {' + ', '.join(s + ['MAPSEC_NONE'] * (WIDTH - len(s))) + '},\n'
     return out + '};\n'
 

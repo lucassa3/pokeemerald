@@ -38,6 +38,20 @@ Changed from FireRed on purpose: no guides who drag the player along, no ticket 
 Rocket instead of four. Prof. Oak's aides give Leftovers (80 species caught) and a Lucky Egg (120). Move tutors teach as often as one likes.
 The fossils and the amber can't be revived before Cinnabar is ported.
 
+## Built: Lavender Town and the way there
+
+Cerulean's guard opens Route 9 once the player has the Boulder, Cascade and Thunder Badges (`VAR_ROUTE_9_STATE`). That is the
+step from Act 1 to Act 2. Misty points to Pewter until Brock is beaten.
+
+1. Routes 9, 10 and 8, Rock Tunnel (dark, as in FireRed) and the top of Route 12. The Route 10 aide gives an Everstone (60 species).
+2. The Power Plant: Zapdos (level 60) comes back until it is caught (`FLAG_CAUGHT_ZAPDOS`). An engineer hints at Johto's train.
+3. Lavender: Mr. Fuji on Red, with a picture frame turned to the wall (for Act 3). Cubone lives with him.
+4. Pokémon Tower: Channelers who got over last year, the healing zone (`VAR_PURIFIED_ZONE_STATE`), and on 7F the grave of
+   Cubone's mother, where Giovanni's flowers belong after Act 4. No rival, Rockets or ghost.
+
+Closed until later: the Underground Path to Celadon and Saffron's gate (both Act 2), and Route 12's boardwalk (Act 3). Route 12
+itself is ported and connected, but its Fishing House isn't.
+
 ## Built: the region map and Fly
 
 All the map screens (PokéNav, wall, Fly, Pokédex area page) get a region from `sRegionMapInfos` in `src/region_map.c`:
@@ -48,10 +62,9 @@ Kanto's map from FireRed's, and the PokéNav's close-ups of towns.
 ## Not there yet
 
 
-Routes 9 and 12, Viridian City, Cerulean Cave and Saffron City (someone turns the player back, on land and on water, before the
+Celadon City, Route 12's boardwalk, Viridian City, Cerulean Cave and Saffron City (someone turns the player back, on land and on water, before the
 map's edge shows), the S.S. Anne's cabins, kitchen and decks, the Day Care, and Kanto
-badges on the Trainer Card. Route 10's Pokémon Center should become a
-Fly spot like Route 4's (`onRoute` in `sFlyDestinations_Kanto`).
+badges on the Trainer Card.
 
 ## Adding an area
 

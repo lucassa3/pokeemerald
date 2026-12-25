@@ -1,6 +1,6 @@
 # The Year After
 
-Approved story for the Kanto chapter. Built so far: the prologue and Act 1 (see KANTO_PORT.md).
+Approved story for the Kanto chapter. Built so far: the prologue, Act 1 and Lavender Town (see KANTO_PORT.md).
 
 ## The idea in one paragraph
 
@@ -10,6 +10,10 @@ his place at the table. The Gym in Viridian is locked again. A few Rockets still
 never told them it was over. You come to Kanto as a guest, and because you are only passing through, people tell you
 things and ask you to carry things. You don't save Kanto. Red did that. You help it stop holding its breath.
 
+**The plot that runs through it:** Giovanni once paid for something to be made, and it walked out on him. He took a whole
+company for the one ball that could bring it back. A year later his last Admin steals that ball for him, as a present to
+bring him home. It ends in Cerulean Cave, with Mewtwo awake, and Giovanni finally able to take it.
+
 **Why one year:** when the S.S. Anne leaves in FireRed, a man in Vermilion says she'll be back "about this time next
 year." She is. You're aboard.
 
@@ -17,8 +21,9 @@ year." She is. You're aboard.
 
 1. **Red's story stays Red's.** Nobody calls you the new Red, and nothing he did is undone or repeated.
 2. **Red never speaks.** Not once.
-3. **No bigger threat than Groudon and Kyogre.** You already saved the world. This is smaller, and closer.
-4. **Giovanni isn't forgiven.** He takes one honest step. That's all he has earned.
+3. **No bigger threat than Groudon and Kyogre.** You already saved the world. Mewtwo puts one city in danger, not the world.
+   Magma and Aqua wanted to change everything. Giovanni only wants back the one partner who left him.
+4. **Giovanni isn't forgiven.** He takes one honest step: he puts the ball down. That's all he has earned.
 5. **Gen 3 voices.** Short lines, plain words, a joke before anything sad. No speeches.
 6. **Leave Gold and Silver possible.** Three years on, Blue runs Viridian Gym and Rockets still wait for Giovanni.
    Nothing here contradicts that.
@@ -34,7 +39,7 @@ first house in FireRed is the last house you visit. Then Route 1, Viridian, Rout
 | 1. The Harbor | Vermilion, Cerulean, Pewter | Surge 62, Misty 63, Brock 64 | A region that misses someone |
 | 2. The Tower | Lavender, Celadon, Saffron | Erika 65, Sabrina 67 | Those who were left behind |
 | 3. The South | Fuchsia, Cinnabar, Pallet | Koga 68, Blaine 70 | Parents, friends, a letter |
-| 4. The Door | Viridian, Route 22, Indigo Plateau | Giovanni 72, League 72–84 | Losing, and staying in the room |
+| 4. The Door | Viridian, Cerulean Cave, Route 22, Indigo Plateau | Giovanni 72, Mewtwo 75, League 72–84 | Losing, and staying in the room |
 | Epilogue | Mt. Pyre, Pallet, Littleroot | Red 88 | The letter arrives |
 
 Inside an act, you choose the order. What keeps you out of Viridian until the end is FireRed's own first roadblock: the
@@ -230,6 +235,23 @@ where guards stood last year. In Giovanni's office a chair is pulled out and the
 the Admin from Five Island, the one who swore he would find Giovanni. You beat him. He isn't angry, only embarrassed,
 like someone caught setting a table for a guest who isn't coming.
 
+On the desk, under the coffee, are plans for a suit of armor.
+
+```
+It's a drawing of a suit of armor.
+
+The arms are too long. There's a
+space for a tail.
+
+Someone has written in the corner:
+"So it can't hurt itself. G."
+
+"Itself" is crossed out.
+It says "anyone" now.
+```
+
+He leaves in a hurry, and he drops a page: the floor plan of Silph Co., with the president's room circled.
+
 **Erika** nods off mid-sentence, as ever. The white flowers in her Gym go to Lavender every week.
 
 ```
@@ -259,7 +281,8 @@ forget how he goes.
 ```
 
 Then **Silph Co.** The Rockets are back in the building, and it's all wrong: they hold the doors for the staff. The
-president let them in because they asked politely. There are six of them for eleven floors. As you climb, the Admin's
+president let them in because they asked politely. There are six of them for eleven floors. It looks like a sad joke, and
+that is what it's for: while everyone smiles at the doors, the Admin is upstairs, at the safe. As you climb, the Admin's
 voice comes over the speakers.
 
 ```
@@ -284,7 +307,34 @@ ADMIN: …A kid.
 It's always a kid.
 ```
 
-He loses. Nobody is arrested, and nobody cheers. They ride the elevator down together.
+He loses. Then he smiles for the first time, and opens his hand. It holds a **Master Ball**.
+
+```
+ADMIN: You won. That's fine.
+I only had to keep you busy.
+
+He wanted one thing. He took this
+whole building for it.
+
+He never told us what it was for.
+He never told us anything.
+
+But he'll come home for this.
+```
+
+He's gone before anyone reaches the elevator. The others ride down together, and still hold the doors. The president is
+more puzzled than angry.
+
+```
+PRESIDENT: We only ever made the
+one. A boy has it.
+
+This was the second. We made it to
+prove that we still could.
+
+What POKéMON would you even need
+two for?
+```
 
 **Sabrina** saw all of it coming, and says the thing that opens Act 3.
 
@@ -354,8 +404,31 @@ BLAINE: Your tea is terrible!
 MR. FUJI: It always was.
 ```
 
-*The diaries in the Mansion stay exactly as they are. We never explain Mewtwo. We only show two people who still think
-about it.*
+The diaries in the Mansion stay exactly as they are. But outside the Pokémon House, once the tea is poured, they answer the
+question the diaries leave open: who paid.
+
+```
+BLAINE: It takes money to do
+something that foolish.
+
+MR. FUJI: A man came. Polite.
+A very good coat.
+
+He didn't ask if it would be
+strong.
+
+He asked if it would stay.
+```
+
+And if you ask where it is now:
+
+```
+MR. FUJI: In a cave, near
+CERULEAN. It isn't hiding.
+
+It is waiting for everybody to
+stop wanting something.
+```
 
 **Pallet Town.** You come in from the sea at the bottom of the map. The music starts. There are two houses and a lab.
 
@@ -491,7 +564,80 @@ Then we'll wait. One year.
 Three years. We're good at it.
 ```
 
-They go. Some of them, for the first time, look like they might actually go home. Giovanni stops beside you.
+The grunts go. Some of them, for the first time, look like they might actually go home. The Admin doesn't. He holds out the
+Master Ball.
+
+```
+ADMIN: Then what about this?
+I got it for you. All by myself.
+
+GIOVANNI: …Put that away.
+
+ADMIN: You wanted it more than you
+ever wanted us!
+
+Fine. I'll fetch it for you.
+You'll see. You'll come home.
+```
+
+He runs. It's the only time in the chapter that Giovanni looks frightened.
+
+```
+GIOVANNI: I paid for it to be
+made. Then it opened its eyes.
+
+It asked me what it was for.
+I told it. "For me."
+
+It was the wrong answer.
+
+It left. I've had a year to think
+of a better one.
+
+He'll wake it. CERULEAN.
+You're faster than I am. Go!
+```
+
+The grave comes later, after the cave (see below).
+
+**Cerulean Cave.** Cerulean is dark. The lights are out, the fountain stands still, and Pokémon sit in the streets and won't
+look at their trainers. Misty has everybody indoors and is standing on the bridge by herself.
+
+```
+MISTY: Don't send out anything you
+love. It won't listen.
+
+Something in that cave is having a
+nightmare. We're all in it.
+```
+
+The swimmer who kept people out of the cave is gone, and for once nobody stops you. At the bottom, the Admin sits against the
+wall. The Master Ball has rolled out of his reach. **Mewtwo** hangs in the air with its back to everyone. Then there are
+footsteps. Giovanni has come after all. He picks up the ball.
+
+```
+GIOVANNI: There you are.
+
+…
+
+I had something to say.
+I practiced it for a year.
+
+…
+
+You were never for anything.
+
+I should have told you that first.
+```
+
+He looks at the Master Ball for a long time. Then he puts it down on the rock, helps the Admin to his feet, and they walk out.
+Mewtwo turns around. In Cerulean, the lights come on.
+
+It looks at **you**, and it isn't angry any more. It has never once been asked for a battle just for the fun of it. You can
+battle it, catch it, or leave. If you leave or it faints, it waits for you there. The Master Ball is still lying on the rock.
+You can take it. What you do with it is up to you.
+
+Outside, Giovanni stops beside you.
 
 ```
 GIOVANNI: There is a grave in
@@ -649,7 +795,8 @@ Oak's dream of a complete guide.
 
 **From our game:** Blue as Champion, Red on Mt. Pyre, and the Kanto League.
 
-**Invented for this story:** Norman's three days in Viridian; Red's postcard and his mother's letter; the second Silph
+**Invented for this story:** Giovanni paying for Mewtwo, what he said to it, and the cave (the first film tells it its own way;
+the FireRed games never say who paid, or what he wanted the Master Ball for); Norman's three days in Viridian; Red's postcard and his mother's letter; the second Silph
 takeover; Blaine and Fuji's reunion; Giovanni's return and his visit to the grave.
 
 ## What changes in the game you already have
@@ -666,5 +813,7 @@ scene, because Red is still on the mountain.
 
 ## Left for later
 
-The Sevii Islands (Lorelei's home, Celio, Moltres), Mewtwo in Cerulean Cave, the roaming beasts, and Celebi and Jirachi.
+Zapdos (Power Plant) and Articuno (Seafoam Islands) are there to be found on the way, with no part in the plot.
+
+The Sevii Islands (Lorelei's home, Celio, Moltres), the roaming beasts, and Celebi and Jirachi.
 Each deserves its own small story, and none is needed to finish this one.
