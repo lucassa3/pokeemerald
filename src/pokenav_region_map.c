@@ -20,7 +20,7 @@
 #define GFXTAG_CITY_ZOOM 6
 #define PALTAG_CITY_ZOOM 11
 
-#define NUM_CITY_MAPS 22
+#define NUM_CITY_MAPS 25
 
 struct Pokenav_RegionMapMenu
 {
@@ -73,6 +73,7 @@ static u32 LoopedTask_UpdateInfoAfterCursorMove(s32);
 static u32 LoopedTask_RegionMapZoomOut(s32);
 static u32 LoopedTask_RegionMapZoomIn(s32);
 static u32 LoopedTask_ExitRegionMap(s32);
+static u32 LoopedTask_SwitchRegion(s32);
 
 extern const u16 gRegionMapCityZoomTiles_Pal[];
 extern const u32 gRegionMapCityZoomText_Gfx[];
@@ -119,7 +120,8 @@ static const LoopedTask sRegionMapLoopTaskFuncs[] =
     [POKENAV_MAP_FUNC_CURSOR_MOVED] = LoopedTask_UpdateInfoAfterCursorMove,
     [POKENAV_MAP_FUNC_ZOOM_OUT]     = LoopedTask_RegionMapZoomOut,
     [POKENAV_MAP_FUNC_ZOOM_IN]      = LoopedTask_RegionMapZoomIn,
-    [POKENAV_MAP_FUNC_EXIT]         = LoopedTask_ExitRegionMap
+    [POKENAV_MAP_FUNC_EXIT]         = LoopedTask_ExitRegionMap,
+    [POKENAV_MAP_FUNC_SWITCH_REGION] = LoopedTask_SwitchRegion
 };
 
 static const struct CompressedSpriteSheet sCityZoomTextSpriteSheet[1] =
@@ -215,6 +217,8 @@ static u32 HandleRegionMapInput(struct Pokenav_RegionMapMenu *state)
     case MAP_INPUT_B_BUTTON:
         state->callback = GetExitRegionMapMenuId;
         return POKENAV_MAP_FUNC_EXIT;
+    case MAP_INPUT_SWITCH_REGION:
+        return POKENAV_MAP_FUNC_SWITCH_REGION;
     }
 
     return POKENAV_MAP_FUNC_NONE;
@@ -240,6 +244,13 @@ bool32 GetZoomDisabled(void)
 {
     struct Pokenav_RegionMapMenu *state = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP_STATE);
     return state->zoomDisabled;
+}
+
+u32 GetRegionMapHelpBar(bool32 zoomed)
+{
+    if (CanSwitchRegionMap() && !IsEventIslandMapSecId(gMapHeader.regionMapSectionId))
+        return zoomed ? HELPBAR_MAP_ZOOMED_IN_SWITCH : HELPBAR_MAP_ZOOMED_OUT_SWITCH;
+    return zoomed ? HELPBAR_MAP_ZOOMED_IN : HELPBAR_MAP_ZOOMED_OUT;
 }
 
 bool32 OpenPokenavRegionMap(void)
@@ -408,7 +419,7 @@ static u32 LoopedTask_RegionMapZoomOut(s32 taskState)
         if (UpdateRegionMapZoom() || IsChangeBgYForZoomActive())
             return LT_PAUSE;
 
-        PrintHelpBarText(HELPBAR_MAP_ZOOMED_OUT);
+        PrintHelpBarText(GetRegionMapHelpBar(FALSE));
         return LT_INC_AND_PAUSE;
     case 2:
         if (WaitForHelpBar())
@@ -441,13 +452,42 @@ static u32 LoopedTask_RegionMapZoomIn(s32 taskState)
         if (UpdateRegionMapZoom() || IsChangeBgYForZoomActive())
             return LT_PAUSE;
 
-        PrintHelpBarText(HELPBAR_MAP_ZOOMED_IN);
+        PrintHelpBarText(GetRegionMapHelpBar(TRUE));
         return LT_INC_AND_PAUSE;
     case 3:
         if (WaitForHelpBar())
             return LT_PAUSE;
 
         UpdateRegionMapRightHeaderTiles(POKENAV_GFX_MAP_MENU_ZOOMED_IN);
+        break;
+    }
+
+    return LT_FINISH;
+}
+
+static u32 LoopedTask_SwitchRegion(s32 taskState)
+{
+    struct Pokenav_RegionMapGfx *state = GetSubstructPtr(POKENAV_SUBSTRUCT_REGION_MAP_ZOOM);
+    switch (taskState)
+    {
+    case 0:
+        PlaySE(SE_SELECT);
+        StartRegionMapSwitch(0);
+        return LT_INC_AND_PAUSE;
+    case 1:
+        switch (UpdateRegionMapSwitch())
+        {
+        case REGION_SWITCH_LOADED:
+            UpdateMapSecInfoWindow(state);
+            LoadLeftHeaderGfxForIndex(IsRegionMapZoomed() ? POKENAV_GFX_MAP_MENU_ZOOMED_IN : POKENAV_GFX_MAP_MENU_ZOOMED_OUT);
+            return LT_PAUSE;
+        case REGION_SWITCH_BUSY:
+            return LT_PAUSE;
+        }
+        return LT_INC_AND_CONTINUE;
+    case 2:
+        if (IsDma3ManagerBusyWithBgCopy_(state))
+            return LT_PAUSE;
         break;
     }
 

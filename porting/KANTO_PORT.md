@@ -23,10 +23,19 @@ gives a Soothe Bell instead of the Bike Voucher, and the S.S. Anne stays.
 Changed from FireRed on purpose: no rival or Rocket battles, no burglar, the bridge's five Trainers went home, the
 Day Care has no room, and House 4's man trades Berries for news of Hoenn.
 
+## Built: the region map and Fly
+
+All the map screens (PokéNav, wall, Fly, Pokédex area page) get a region from `sRegionMapInfos` in `src/region_map.c`:
+picture, squares, Fly destinations. They open on the player's region, and SELECT goes to the other one once the player has
+been to a town there (`IsRegionMapUnlocked`). Fly crosses regions, but only to towns already visited. `region_map.py` draws
+Kanto's map from FireRed's, and the PokéNav's close-ups of towns.
+
 ## Not there yet
 
+
 Routes 4, 9 and 11, Cerulean Cave and Saffron City (someone turns the player back, on land and on water, before the
-map's edge shows), the S.S. Anne's cabins, kitchen and decks, the Day Care, Kanto badges on the Trainer Card, and Fly within Kanto.
+map's edge shows), the S.S. Anne's cabins, kitchen and decks, the Day Care, and Kanto
+badges on the Trainer Card. FireRed also lets one fly to the Pokémon Centers of Routes 4 and 10: decide when they are ported.
 
 ## Adding an area
 
@@ -37,7 +46,9 @@ map's edge shows), the S.S. Anne's cabins, kitchen and decks, the Day Care, Kant
    people, signs, trades and closed roads. Do this before step 1 registers trainers of battles you don't want: run
    `port_area.tidy` and `port_area.scripts` first, then the story, then `port_area.main`.
 3. Close roads to maps that aren't ported with triggers on `VAR_CLOSED_ROADS`, in scripts with `Closed` in their name.
-   When the map behind is ported, remove the triggers. Add a heal location for a new Pokémon Center.
+   When the map behind is ported, remove the triggers.
+   For a new town, add a heal location and put it in `sFlyDestinations_Kanto`, and draw its close-up in `CITIES` of
+   `region_map.py`. `check.py` says what is missing. Places worth naming on a route go in `src/landmark.c`.
 4. `make` runs `check.py` first (`make check-port` alone takes under a second): saves stay compatible with vanilla,
    warps lead somewhere, no unfinished edge shows, text fits its box. `left_out.json` is written by `port_area.py`.
 5. `frlg_maps.py verify <pokefirered> <FRLG_LAYOUT> <LAYOUT>` must report 0 differing blocks and pixels.

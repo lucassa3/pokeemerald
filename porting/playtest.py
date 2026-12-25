@@ -439,7 +439,19 @@ def render(io, pal, vram, oam):
     for prio in range(3, -1, -1):
         for bg in range(3, -1, -1):
             cnt = H(8 + 2 * bg)
-            if not disp >> (8 + bg) & 1 or cnt & 3 != prio or (disp & 7) != 0:
+            if not disp >> (8 + bg) & 1 or cnt & 3 != prio or disp & 7 > 1 or (disp & 7 == 1 and bg == 3):
+                continue
+            if disp & 7 == 1 and bg == 2:  # The region map
+                pa, pb, pc, pd = struct.unpack_from('<4h', io, 0x20)
+                x0, y0 = ((v & 0xFFFFFFF ^ 0x8000000) - 0x8000000 for v in struct.unpack_from('<2I', io, 0x28))
+                chars, screen, size = (cnt >> 2 & 3) * 0x4000, (cnt >> 8 & 31) * 0x800, 16 << (cnt >> 14)
+                for y in range(160):
+                    for x in range(240):
+                        rx, ry = x0 + pa * x + pb * y >> 8, y0 + pc * x + pd * y >> 8
+                        if not show[y][x] >> 2 & 1 or not cnt >> 13 & 1 and not (0 <= rx < size * 8 and 0 <= ry < size * 8):
+                            continue
+                        rx, ry = rx % (size * 8), ry % (size * 8)
+                        W[y][x] = vram[chars + vram[screen + (ry >> 3) * size + (rx >> 3)] * 64 + (ry & 7) * 8 + (rx & 7)] or W[y][x]
                 continue
             sx, sy, chars, screen = H(0x10 + 4 * bg) & 0x1FF, H(0x12 + 4 * bg) & 0x1FF, (cnt >> 2 & 3) * 0x4000, (cnt >> 8 & 31) * 0x800
             wide, tall, big = cnt >> 14 & 1, cnt >> 15, cnt >> 7 & 1

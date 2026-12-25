@@ -110,4 +110,19 @@ static const struct CityMapEntry sPokenavCityMaps[NUM_CITY_MAPS] =
         .index = 1,
         .tilemap = gPokenavCityMap_EverGrande_1,
     },
+    {
+        .mapSecId = MAPSEC_CERULEAN_CITY,
+        .index = 0,
+        .tilemap = gPokenavCityMap_Cerulean_0,
+    },
+    {
+        .mapSecId = MAPSEC_VERMILION_CITY,
+        .index = 0,
+        .tilemap = gPokenavCityMap_Vermilion_0,
+    },
+    {
+        .mapSecId = MAPSEC_INDIGO_PLATEAU,
+        .index = 0,
+        .tilemap = gPokenavCityMap_IndigoPlateau_0,
+    },
 };

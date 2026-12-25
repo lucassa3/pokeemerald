@@ -1,5 +1,6 @@
 #include "global.h"
 #include "pokenav.h"
+#include "region_map.h"
 #include "constants/songs.h"
 #include "sound.h"
 #include "constants/rgb.h"
@@ -89,6 +90,8 @@ static const u8 *const sHelpBarTexts[HELPBAR_COUNT] =
     [HELPBAR_NONE]                 = gText_Pokenav_ClearButtonList,
     [HELPBAR_MAP_ZOOMED_OUT]       = gText_PokenavMap_ZoomedOutButtons,
     [HELPBAR_MAP_ZOOMED_IN]        = gText_PokenavMap_ZoomedInButtons,
+    [HELPBAR_MAP_ZOOMED_OUT_SWITCH] = gText_PokenavMap_ZoomedOutSwitchButtons,
+    [HELPBAR_MAP_ZOOMED_IN_SWITCH] = gText_PokenavMap_ZoomedInSwitchButtons,
     [HELPBAR_CONDITION_MON_LIST]   = gText_PokenavCondition_MonListButtons,
     [HELPBAR_CONDITION_MON_STATUS] = gText_PokenavCondition_MonStatusButtons,
     [HELPBAR_CONDITION_MARKINGS]   = gText_PokenavCondition_MarkingButtons,
@@ -675,6 +678,7 @@ void UpdateRegionMapRightHeaderTiles(u32 menuGfxId)
 static void LoadLeftHeaderGfxForMenu(u32 menuGfxId)
 {
     struct Pokenav_MainMenu *menu;
+    const u32 *gfx;
     u32 size, tag;
 
     if (menuGfxId >= POKENAV_GFX_SUBMENUS_START)
@@ -682,9 +686,12 @@ static void LoadLeftHeaderGfxForMenu(u32 menuGfxId)
 
     menu = GetSubstructPtr(POKENAV_SUBSTRUCT_MAIN_MENU);
     tag = sMenuLeftHeaderSpriteSheets[menuGfxId].tag;
-    size = GetDecompressedDataSize(sMenuLeftHeaderSpriteSheets[menuGfxId].data);
+    gfx = sMenuLeftHeaderSpriteSheets[menuGfxId].data;
+    if (gfx == gPokenavLeftHeaderHoennMap_Gfx && GetRegionOnMap() == REGION_KANTO)
+        gfx = gPokenavLeftHeaderKantoMap_Gfx;
+    size = GetDecompressedDataSize(gfx);
     LoadPalette(&gPokenavLeftHeader_Pal[tag * 16], OBJ_PLTT_ID(IndexOfSpritePaletteTag(1)), PLTT_SIZE_4BPP);
-    LZ77UnCompWram(sMenuLeftHeaderSpriteSheets[menuGfxId].data, gDecompressionBuffer);
+    LZ77UnCompWram(gfx, gDecompressionBuffer);
     RequestDma3Copy(gDecompressionBuffer, (void *)OBJ_VRAM0 + (GetSpriteTileStartByTag(2) * 32), size, 1);
     menu->leftHeaderSprites[1]->oam.tileNum = GetSpriteTileStartByTag(2) + sMenuLeftHeaderSpriteSheets[menuGfxId].size;
 

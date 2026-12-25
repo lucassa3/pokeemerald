@@ -13,7 +13,9 @@
 #include "roamer.h"
 #include "sound.h"
 #include "string_util.h"
+#include "text_window.h"
 #include "trig.h"
+#include "window.h"
 #include "pokedex_area_region_map.h"
 #include "wild_encounter.h"
 #include "constants/region_map_sections.h"
@@ -32,6 +34,7 @@
 #define MAP_GROUP_TOWNS_AND_ROUTES MAP_GROUP(MAP_PETALBURG_CITY)
 #define MAP_GROUP_DUNGEONS MAP_GROUP(MAP_METEOR_FALLS_1F_1R)
 #define MAP_GROUP_SPECIAL_AREA MAP_GROUP(MAP_SAFARI_ZONE_NORTHWEST)
+#define MAP_GROUP_KANTO MAP_GROUP(MAP_VERMILION_CITY) // Both kinds, told apart by their map type
 
 #define AREA_SCREEN_WIDTH 32
 #define AREA_SCREEN_HEIGHT 20
@@ -89,6 +92,8 @@ struct
     /*0xF70*/ u8 charBuffer[64];
     /*0xFB0*/ struct Sprite *areaUnknownSprites[3];
     /*0xFBC*/ u8 areaUnknownGraphicsBuffer[0x600];
+    u8 region;
+    u8 titleWindowId;
 } static EWRAM_DATA *sPokedexAreaScreen = NULL;
 
 static void FindMapsWithMon(u16);
@@ -106,6 +111,9 @@ static void CreateAreaUnknownSprites(void);
 static void Task_HandlePokedexAreaScreenInput(u8);
 static void ResetPokedexAreaMapBg(void);
 static void DestroyAreaScreenSprites(void);
+static void ChooseFirstRegion(void);
+static void DrawRegionTitle(void);
+static void RemoveRegionTitle(void);
 
 static const u32 sAreaGlow_Pal[] = INCGFX_U32("graphics/pokedex/area_glow.png", ".gbapal");
 static const u32 sAreaGlow_Gfx[] = INCGFX_U32("graphics/pokedex/area_glow.png", ".4bpp.lz");
@@ -145,6 +153,21 @@ static const struct PokedexAreaMapTemplate sPokedexAreaMapTemplate =
     .mode = 0,
     .unk = 2,
 };
+
+// Only once there are two regions to choose from
+static const struct WindowTemplate sRegionTitleWindowTemplate =
+{
+    .bg = 1,
+    .tilemapLeft = 22,
+    .tilemapTop = 3,
+    .width = 7,
+    .height = 2,
+    .paletteNum = 15,
+    .baseBlock = 0x140
+};
+
+#define REGION_TITLE_FRAME_TILE 0x150
+#define REGION_TITLE_FRAME_PALETTE 13
 
 static const u8 sAreaMarkerTiles[];
 static const struct SpriteSheet sAreaMarkerSpriteSheet =
@@ -298,6 +321,12 @@ static void FindMapsWithMon(u16 species)
                 case MAP_GROUP_SPECIAL_AREA:
                     SetSpecialMapHasMon(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum);
                     break;
+                case MAP_GROUP_KANTO:
+                    if (IsMapTypeOutdoors(GetMapTypeByGroupAndId(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum)))
+                        SetAreaHasMon(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum);
+                    else
+                        SetSpecialMapHasMon(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum);
+                    break;
                 }
             }
         }
@@ -306,7 +335,7 @@ static void FindMapsWithMon(u16 species)
     {
         // This is the roamer's species, show where the roamer is currently
         sPokedexAreaScreen->numSpecialAreas = 0;
-        if (roamer->active)
+        if (roamer->active && sPokedexAreaScreen->region == REGION_HOENN)
         {
             GetRoamerLocation(&sPokedexAreaScreen->overworldAreasWithMons[0].mapGroup, &sPokedexAreaScreen->overworldAreasWithMons[0].mapNum);
             sPokedexAreaScreen->overworldAreasWithMons[0].regionMapSectionId = Overworld_GetMapHeaderByGroupAndId(sPokedexAreaScreen->overworldAreasWithMons[0].mapGroup, sPokedexAreaScreen->overworldAreasWithMons[0].mapNum)->regionMapSectionId;
@@ -321,6 +350,9 @@ static void FindMapsWithMon(u16 species)
 
 static void SetAreaHasMon(u16 mapGroup, u16 mapNum)
 {
+    if (GetMapSecRegion(GetRegionMapSectionId(mapGroup, mapNum)) != sPokedexAreaScreen->region)
+        return;
+
     if (sPokedexAreaScreen->numOverworldAreas < MAX_AREA_HIGHLIGHTS)
     {
         sPokedexAreaScreen->overworldAreasWithMons[sPokedexAreaScreen->numOverworldAreas].mapGroup = mapGroup;
@@ -333,6 +365,9 @@ static void SetAreaHasMon(u16 mapGroup, u16 mapNum)
 static void SetSpecialMapHasMon(u16 mapGroup, u16 mapNum)
 {
     int i;
+
+    if (GetMapSecRegion(GetRegionMapSectionId(mapGroup, mapNum)) != sPokedexAreaScreen->region)
+        return;
 
     if (sPokedexAreaScreen->numSpecialAreas < MAX_AREA_MARKERS)
     {
@@ -580,6 +615,9 @@ static void DoAreaGlow(void)
 
 #define tState data[0]
 
+// In data[1], next to the values that leave this screen (1 and 2)
+#define AREA_SCREEN_SWITCH_REGION 3
+
 void ShowPokedexAreaScreen(u16 species, u8 *screenSwitchState)
 {
     u8 taskId;
@@ -588,8 +626,48 @@ void ShowPokedexAreaScreen(u16 species, u8 *screenSwitchState)
     sPokedexAreaScreen->species = species;
     sPokedexAreaScreen->screenSwitchState = screenSwitchState;
     screenSwitchState[0] = 0;
+    ChooseFirstRegion();
     taskId = CreateTask(Task_ShowPokedexAreaScreen, 0);
     gTasks[taskId].tState = 0;
+}
+
+// The player's region, unless the Pokémon is only found in another one that they know
+static void ChooseFirstRegion(void)
+{
+    u8 playerRegion = GetPlayerRegion();
+
+    sPokedexAreaScreen->region = playerRegion;
+    do
+    {
+        FindMapsWithMon(sPokedexAreaScreen->species);
+        if (sPokedexAreaScreen->numOverworldAreas || sPokedexAreaScreen->numSpecialAreas)
+            return;
+        sPokedexAreaScreen->region = GetNextRegion(sPokedexAreaScreen->region);
+    } while (sPokedexAreaScreen->region != playerRegion);
+}
+
+static void DrawRegionTitle(void)
+{
+    sPokedexAreaScreen->titleWindowId = WINDOW_NONE;
+    if (!CanSwitchRegionMap())
+        return;
+
+    sPokedexAreaScreen->titleWindowId = AddWindow(&sRegionTitleWindowTemplate);
+    LoadUserWindowBorderGfx(sPokedexAreaScreen->titleWindowId, REGION_TITLE_FRAME_TILE, BG_PLTT_ID(REGION_TITLE_FRAME_PALETTE));
+    CpuFill16(RGB_BLACK, &gPlttBufferFaded[BG_PLTT_ID(REGION_TITLE_FRAME_PALETTE)], PLTT_SIZE_4BPP); // The screen is still dark
+    DrawStdFrameWithCustomTileAndPalette(sPokedexAreaScreen->titleWindowId, FALSE, REGION_TITLE_FRAME_TILE, REGION_TITLE_FRAME_PALETTE);
+    PrintRegionMapTitle(sPokedexAreaScreen->titleWindowId, sPokedexAreaScreen->region);
+    CopyWindowToVram(sPokedexAreaScreen->titleWindowId, COPYWIN_FULL);
+}
+
+static void RemoveRegionTitle(void)
+{
+    if (sPokedexAreaScreen->titleWindowId != WINDOW_NONE)
+    {
+        ClearStdWindowAndFrameToTransparent(sPokedexAreaScreen->titleWindowId, FALSE);
+        CopyBgTilemapBufferToVram(1);
+        RemoveWindow(sPokedexAreaScreen->titleWindowId);
+    }
 }
 
 static void Task_ShowPokedexAreaScreen(u8 taskId)
@@ -605,7 +683,8 @@ static void Task_ShowPokedexAreaScreen(u8 taskId)
         break;
     case 1:
         SetBgAttribute(3, BG_ATTR_CHARBASEINDEX, 3);
-        LoadPokedexAreaMapGfx(&sPokedexAreaMapTemplate);
+        LoadPokedexAreaMapGfx(&sPokedexAreaMapTemplate, sPokedexAreaScreen->region);
+        InitRegionMapForPokedexAreaScreen(&sPokedexAreaScreen->regionMap, sPokedexAreaScreen->region);
         StringFill(sPokedexAreaScreen->charBuffer, CHAR_SPACE, 16);
         break;
     case 2:
@@ -621,7 +700,6 @@ static void Task_ShowPokedexAreaScreen(u8 taskId)
             return;
         break;
     case 5:
-        ShowRegionMapForPokedexAreaScreen(&sPokedexAreaScreen->regionMap);
         CreateRegionMapPlayerIcon(1, 1);
         PokedexAreaScreen_UpdateRegionMapVariablesAndVideoRegs(0, -8);
         break;
@@ -633,6 +711,7 @@ static void Task_ShowPokedexAreaScreen(u8 taskId)
         break;
     case 8:
         CreateAreaUnknownSprites();
+        DrawRegionTitle();
         break;
     case 9:
         BeginNormalPaletteFade(PALETTES_ALL & ~(0x14), 0, 16, 0, RGB_BLACK);
@@ -676,6 +755,11 @@ static void Task_HandlePokedexAreaScreenInput(u8 taskId)
             gTasks[taskId].data[1] = 2;
             PlaySE(SE_DEX_PAGE);
         }
+        else if (JOY_NEW(SELECT_BUTTON) && CanSwitchRegionMap())
+        {
+            gTasks[taskId].data[1] = AREA_SCREEN_SWITCH_REGION;
+            PlaySE(SE_DEX_PAGE);
+        }
         else
             return;
         break;
@@ -686,6 +770,16 @@ static void Task_HandlePokedexAreaScreenInput(u8 taskId)
         if (gPaletteFade.active)
             return;
         DestroyAreaScreenSprites();
+        RemoveRegionTitle();
+        if (gTasks[taskId].data[1] == AREA_SCREEN_SWITCH_REGION)
+        {
+            // Start over with the other map
+            FreePokedexAreaMapBgNum();
+            sPokedexAreaScreen->region = GetNextRegion(sPokedexAreaScreen->region);
+            gTasks[taskId].func = Task_ShowPokedexAreaScreen;
+            gTasks[taskId].tState = 0;
+            return;
+        }
         sPokedexAreaScreen->screenSwitchState[0] = gTasks[taskId].data[1];
         ResetPokedexAreaMapBg();
         DestroyTask(taskId);

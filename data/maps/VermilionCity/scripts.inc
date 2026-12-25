@@ -1,8 +1,13 @@
 @ Vermilion City, ported from FireRed (porting/) one year later. The S.S. Anne docks here from Slateport, and Prof. Oak
 @ meets the player on the pier (VAR_VERMILION_CITY_STATE). Routes 6 and 11 aren't ported yet, so guards close them.
 VermilionCity_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, VermilionCity_OnTransition
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, VermilionCity_OnFrame
 	.byte 0
+
+VermilionCity_OnTransition:
+	setflag FLAG_VISITED_VERMILION_CITY
+	end
 
 VermilionCity_OnFrame:
 	map_script_2 VAR_VERMILION_CITY_STATE, 1, VermilionCity_EventScript_OakWelcome

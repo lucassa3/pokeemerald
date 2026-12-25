@@ -14,6 +14,20 @@ enum
     MAP_INPUT_MOVE_END,
     MAP_INPUT_A_BUTTON,
     MAP_INPUT_B_BUTTON,
+    MAP_INPUT_SWITCH_REGION, // Only if CanSwitchRegionMap
+};
+
+enum {
+    REGION_HOENN,
+    REGION_KANTO,
+    REGION_COUNT
+};
+
+// What UpdateRegionMapSwitch is up to
+enum {
+    REGION_SWITCH_BUSY,
+    REGION_SWITCH_LOADED, // Once, while the map can't be seen: time to change names and icons
+    REGION_SWITCH_DONE
 };
 
 enum {
@@ -75,7 +89,11 @@ struct RegionMap {
     /*0x081*/ u8 charBaseIdx;
     /*0x082*/ u8 mapBaseIdx;
     /*0x083*/ bool8 bgManaged;
-    /*0x084*/ u8 filler_084[0x100];
+    /*0x084*/ u8 region; // The one on screen
+    /*0x085*/ u8 playerRegion;
+    /*0x086*/ u8 switchState;
+    /*0x088*/ u32 switchPalettes;
+    /*0x08c*/ u8 filler_08c[0xF8];
     /*0x184*/ u8 cursorSmallImage[0x100];
     /*0x284*/ u8 cursorLargeImage[0x600];
 }; // size = 0x884
@@ -107,7 +125,17 @@ u8 *GetMapName(u8 *dest, mapsec_u16_t regionMapId, u16 padLength);
 u8 *GetMapNameGeneric(u8 *dest, mapsec_u16_t mapSecId);
 u8 *GetMapNameHandleAquaHideout(u8 *dest, mapsec_u16_t mapSecId);
 mapsec_u16_t CorrectSpecialMapSecId(mapsec_u16_t mapSecId);
-void ShowRegionMapForPokedexAreaScreen(struct RegionMap *regionMap);
+void InitRegionMapForPokedexAreaScreen(struct RegionMap *regionMap, u8 region);
+u8 GetMapSecRegion(mapsec_u16_t mapSecId);
+u8 GetPlayerRegion(void);
+u8 GetRegionOnMap(void);
+bool8 IsRegionMapUnlocked(u8 region);
+bool8 CanSwitchRegionMap(void);
+u8 GetNextRegion(u8 region);
+const u8 *GetRegionName(u8 region);
+void PrintRegionMapTitle(u8 windowId, u8 region);
+void StartRegionMapSwitch(u32 palettes);
+u8 UpdateRegionMapSwitch(void);
 void PokedexAreaScreen_UpdateRegionMapVariablesAndVideoRegs(s16 x, s16 y);
 void CB2_OpenFlyMap(void);
 bool8 IsRegionMapZoomed(void);
