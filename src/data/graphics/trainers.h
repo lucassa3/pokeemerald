@@ -289,6 +289,12 @@ const u32 gTrainerPalette_EliteFourLance[] = INCGFX_U32("graphics/trainers/front
 const u32 gTrainerFrontPic_ChampionBlue[] = INCGFX_U32("graphics/trainers/front_pics/champion_blue.png", ".4bpp.lz");
 const u32 gTrainerPalette_ChampionBlue[] = INCGFX_U32("graphics/trainers/front_pics/champion_blue.png", ".gbapal.lz");
 
+// Kanto, from pokefirered
+const u32 gTrainerFrontPic_LeaderLtSurge[] = INCGFX_U32("graphics/trainers/front_pics/leader_lt_surge.png", ".4bpp.lz");
+const u32 gTrainerPalette_LeaderLtSurge[] = INCGFX_U32("graphics/trainers/front_pics/leader_lt_surge.png", ".gbapal.lz");
+const u32 gTrainerFrontPic_Engineer[] = INCGFX_U32("graphics/trainers/front_pics/engineer.png", ".4bpp.lz");
+const u32 gTrainerPalette_Engineer[] = INCGFX_U32("graphics/trainers/front_pics/engineer.png", ".gbapal.lz");
+
 const u8 gTrainerBackPic_Brendan[] = INCGFX_U8("graphics/trainers/back_pics/brendan.png", ".4bpp");
 const u8 gTrainerBackPic_May[] = INCGFX_U8("graphics/trainers/back_pics/may.png", ".4bpp");
 const u8 gTrainerBackPic_Red[] = INCGFX_U8("graphics/trainers/back_pics/red.png", ".4bpp");

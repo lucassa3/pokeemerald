@@ -820,7 +820,7 @@ static u8 GetTrainerBattleTransition(void)
         return B_TRANSITION_CHAMPION;
 
     // League mugshots. The Kanto Exhibition uses FRLG's ordinary trainer transitions instead (FRLG has no mugshots)
-    if (!IsKantoExhibitionTrainer(gTrainerBattleOpponent_A))
+    if (!IsKantoTrainer(gTrainerBattleOpponent_A))
     {
         // Chosen by trainer pic rather than trainer ID, so the Master Rank Elite Four get their own mugshots too
         if (gTrainers[gTrainerBattleOpponent_A].trainerClass == TRAINER_CLASS_ELITE_FOUR)
@@ -994,22 +994,26 @@ static u8 TrainerBattleLoadArg8(const u8 *ptr)
     return T1_READ_8(ptr);
 }
 
-STATIC_ASSERT(TRAINERS_COUNT <= MAX_TRAINERS_COUNT + TRAINER_FLAGS_EXTRA_COUNT, TooManyTrainersForTrainerFlags);
+STATIC_ASSERT(KANTO_TRAINERS_START <= MAX_TRAINERS_COUNT + TRAINER_FLAGS_EXTRA_COUNT, TooManyTrainersForTrainerFlags);
+STATIC_ASSERT(TRAINERS_COUNT <= KANTO_TRAINERS_START + KANTO_TRAINER_FLAGS_COUNT, TooManyKantoTrainersForTrainerFlags);
 
-// The flag recording whether a trainer has been defeated. Trainers beyond the original block of trainer flags use
-// a block of flags vanilla never used (TRAINER_FLAGS_EXTRA_START), so existing saves keep all their flags
-// The Kanto Elite Four and Champions Blue and Red of the Kanto Exhibition (data/scripts/kanto_exhibition.inc).
+// Kanto's trainers: its Elite Four and Champions Blue and Red, and everyone from KANTO_TRAINERS_START on.
 // They use FRLG's battle music and transitions
-bool32 IsKantoExhibitionTrainer(u16 trainerId)
+bool32 IsKantoTrainer(u16 trainerId)
 {
-    return trainerId >= TRAINER_LORELEI_EXHIBITION && trainerId <= TRAINER_RED_EXHIBITION;
+    return (trainerId >= TRAINER_LORELEI_EXHIBITION && trainerId <= TRAINER_RED_EXHIBITION)
+        || (trainerId >= KANTO_TRAINERS_START && trainerId < TRAINERS_COUNT);
 }
 
+// The flag recording whether a trainer has been defeated. Trainers beyond the original block of trainer flags use
+// flags vanilla never used (TRAINER_FLAGS_EXTRA_START and KANTO_TRAINER_FLAGS_START), so existing saves keep all theirs
 static u16 GetTrainerFlagId(u16 trainerId)
 {
     if (trainerId < MAX_TRAINERS_COUNT)
         return TRAINER_FLAGS_START + trainerId;
-    return TRAINER_FLAGS_EXTRA_START + (trainerId - MAX_TRAINERS_COUNT);
+    if (trainerId < KANTO_TRAINERS_START)
+        return TRAINER_FLAGS_EXTRA_START + (trainerId - MAX_TRAINERS_COUNT);
+    return KANTO_TRAINER_FLAGS_START + (trainerId - KANTO_TRAINERS_START);
 }
 
 static u16 GetTrainerAFlag(void)
@@ -1526,6 +1530,22 @@ void PlayTrainerEncounterMusic(void)
             break;
         default:
             music = MUS_ENCOUNTER_SUSPICIOUS;
+        }
+
+        // Kanto's trainers have FRLG's two themes
+        if (IsKantoTrainer(trainerId))
+        {
+            switch (GetTrainerEncounterMusicId(trainerId))
+            {
+            case TRAINER_ENCOUNTER_MUSIC_FEMALE:
+            case TRAINER_ENCOUNTER_MUSIC_GIRL:
+            case TRAINER_ENCOUNTER_MUSIC_TWINS:
+                music = MUS_RG_ENCOUNTER_GIRL;
+                break;
+            default:
+                music = MUS_RG_ENCOUNTER_BOY;
+                break;
+            }
         }
         PlayNewMapMusic(music);
     }

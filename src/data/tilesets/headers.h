@@ -880,3 +880,69 @@ const struct Tileset gTileset_FrlgPokemonLeague =
     .metatileAttributes = gMetatileAttributes_FrlgPokemonLeague,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_FrlgVermilionCity =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgVermilionCity,
+    .palettes = gTilesetPalettes_FrlgVermilionCity,
+    .metatiles = gMetatiles_FrlgVermilionCity,
+    .metatileAttributes = gMetatileAttributes_FrlgVermilionCity,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgVermilionGym =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgVermilionGym,
+    .palettes = gTilesetPalettes_FrlgVermilionGym,
+    .metatiles = gMetatiles_FrlgVermilionGym,
+    .metatileAttributes = gMetatileAttributes_FrlgVermilionGym,
+    .callback = InitTilesetAnim_FrlgVermilionGym,
+};
+
+const struct Tileset gTileset_FrlgGenericBuilding1 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgGenericBuilding1,
+    .palettes = gTilesetPalettes_FrlgGenericBuilding1,
+    .metatiles = gMetatiles_FrlgGenericBuilding1,
+    .metatileAttributes = gMetatileAttributes_FrlgGenericBuilding1,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgMart =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgMart,
+    .palettes = gTilesetPalettes_FrlgMart,
+    .metatiles = gMetatiles_FrlgMart,
+    .metatileAttributes = gMetatileAttributes_FrlgMart,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgFanClubDaycare =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgFanClubDaycare,
+    .palettes = gTilesetPalettes_FrlgFanClubDaycare,
+    .metatiles = gMetatiles_FrlgFanClubDaycare,
+    .metatileAttributes = gMetatileAttributes_FrlgFanClubDaycare,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgSSAnne =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgSSAnne,
+    .palettes = gTilesetPalettes_FrlgSSAnne,
+    .metatiles = gMetatiles_FrlgSSAnne,
+    .metatileAttributes = gMetatileAttributes_FrlgSSAnne,
+    .callback = NULL,
+};

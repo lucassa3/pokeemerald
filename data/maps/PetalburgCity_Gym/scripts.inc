@@ -101,6 +101,9 @@ PetalburgCity_Gym_Movement_WallyExitGym:
 PetalburgCity_Gym_EventScript_Norman::
 	lock
 	faceplayer
+	goto_if_unset FLAG_SYS_GAME_CLEAR, PetalburgCity_Gym_EventScript_NormanTalk
+	goto_if_unset FLAG_RECEIVED_ANNE_TICKET, PetalburgCity_Gym_EventScript_NormanKantoInvitation
+PetalburgCity_Gym_EventScript_NormanTalk::
 	switch VAR_PETALBURG_GYM_STATE
 	case 2, PetalburgCity_Gym_EventScript_NormanNoBadges
 	case 3, PetalburgCity_Gym_EventScript_NormanOneBadge
@@ -116,6 +119,13 @@ PetalburgCity_Gym_EventScript_Norman::
 	case DIR_NORTH, PetalburgCity_Gym_EventScript_BeginWallyTutorialNorth
 	case DIR_WEST, PetalburgCity_Gym_EventScript_BeginWallyTutorialWest
 	case DIR_EAST, PetalburgCity_Gym_EventScript_BeginWallyTutorialEast
+	end
+
+@ Prof. Oak's invitation to Kanto, once the player is Champion. The S.S. Anne waits in Slateport's harbor from here on
+PetalburgCity_Gym_EventScript_NormanKantoInvitation::
+	msgbox PetalburgCity_Gym_Text_NormanKantoInvitation, MSGBOX_DEFAULT
+	setflag FLAG_RECEIVED_ANNE_TICKET
+	release
 	end
 
 PetalburgCity_Gym_EventScript_BeginWallyTutorialSouth::
@@ -1569,3 +1579,19 @@ PetalburgCity_Gym_Text_NormanRematchNeedTwoMons:
 	.string "Sorry, but you'll have to come back\n"
 	.string "with at least two POKéMON.$"
 
+PetalburgCity_Gym_Text_NormanKantoInvitation:
+	.string "DAD: {PLAYER}. Good timing.\n"
+	.string "PROF. BIRCH left this for you.\p"
+	.string "It's from a colleague of his in\n"
+	.string "KANTO. A PROF. OAK.\p"
+	.string "He's arranged a cabin for you on\n"
+	.string "the S.S. ANNE, out of SLATEPORT.\p"
+	.string "…KANTO.\n"
+	.string "I went there once, years ago.\p"
+	.string "I wanted to challenge the GYM in\n"
+	.string "VIRIDIAN CITY.\p"
+	.string "The door was locked.\n"
+	.string "I waited three days.\p"
+	.string "I still think about that door.\p"
+	.string "Go on, {PLAYER}.\n"
+	.string "One of us ought to see it open.$"

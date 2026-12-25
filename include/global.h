@@ -982,6 +982,16 @@ struct ExternalEventFlags
 
 } __attribute__((packed));/*size = 0x15*/
 
+// Progress in Kanto. It lives in space vanilla never used, so saves from before Kanto stay valid and read as all 0.
+// See GetFlagPointer, GetVarPointer (src/event_data.c) and GetTrainerFlagId (src/battle_setup.c)
+struct KantoSave
+{
+    /*0x00*/ u8 flags[KANTO_FLAGS_COUNT / 8];
+    /*0x80*/ u8 trainerFlags[KANTO_TRAINER_FLAGS_COUNT / 8];
+    /*0xC0*/ u16 vars[KANTO_VARS_COUNT];
+    // size: 0x140
+};
+
 struct SaveBlock1
 {
     /*0x00*/ struct Coords16 pos;
@@ -1065,7 +1075,8 @@ struct SaveBlock1
     /*0x31DC*/ struct Roamer roamer;
     /*0x31F8*/ struct EnigmaBerry enigmaBerry;
     /*0x322C*/ struct MysteryGiftSave mysteryGift;
-    /*0x3598*/ u8 unused_3598[0x180];
+    /*0x3598*/ struct KantoSave kanto; // Was unused space, always 0 in saves from before Kanto
+    /*0x36D8*/ u8 unused_36D8[0x40];
     /*0x3718*/ u32 trainerHillTimes[NUM_TRAINER_HILL_MODES];
     /*0x3728*/ struct RamScript ramScript;
     /*0x3B14*/ struct RecordMixingGift recordMixingGift;

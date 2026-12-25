@@ -67,6 +67,14 @@ APPROXIMATE_BEHAVIORS = {
     'MB_PORTHOLE': 'MB_NORMAL',
     'MB_FOOD': 'MB_NORMAL',
     'MB_PAINTING': 'MB_NORMAL',
+    'MB_BLINKING_LIGHTS': 'MB_NORMAL',
+    'MB_ADVERTISING_POSTER': 'MB_NORMAL',
+    'MB_FOOD_SMELLS_TASTY': 'MB_NORMAL',
+    'MB_POKEMART_SHELF': 'MB_NORMAL',
+    'MB_NEATLY_LINED_UP_TOOLS': 'MB_NORMAL',
+    'MB_IMPRESSIVE_MACHINE': 'MB_NORMAL',
+    'MB_VIDEO_GAME': 'MB_NORMAL',
+    'MB_BURGLARY': 'MB_NORMAL',
     'MB_CABLE_CLUB_WIRELESS_MONITOR': 'MB_NORMAL',
     'MB_BATTLE_RECORDS': 'MB_CABLE_BOX_RESULTS_1',  # link battle records screen, as in Emerald's Pokémon Centers  # "What could this machine be?" flavor text; needs a sign event if used
     # Gameplay differences, not visual ones:

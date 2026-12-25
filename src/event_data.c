@@ -33,6 +33,7 @@ void InitEventData(void)
 {
     memset(gSaveBlock1Ptr->flags, 0, sizeof(gSaveBlock1Ptr->flags));
     memset(gSaveBlock1Ptr->vars, 0, sizeof(gSaveBlock1Ptr->vars));
+    memset(&gSaveBlock1Ptr->kanto, 0, sizeof(gSaveBlock1Ptr->kanto));
     memset(sSpecialFlags, 0, sizeof(sSpecialFlags));
 }
 
@@ -165,6 +166,8 @@ u16 *GetVarPointer(u16 id)
 {
     if (id < VARS_START)
         return NULL;
+    else if (id >= KANTO_VARS_START && id <= KANTO_VARS_END)
+        return &gSaveBlock1Ptr->kanto.vars[id - KANTO_VARS_START];
     else if (id < SPECIAL_VARS_START)
         return &gSaveBlock1Ptr->vars[id - VARS_START];
     else
@@ -197,6 +200,10 @@ u8 *GetFlagPointer(u16 id)
 {
     if (id == 0)
         return NULL;
+    else if (id >= KANTO_FLAGS_START && id <= KANTO_FLAGS_END)
+        return &gSaveBlock1Ptr->kanto.flags[(id - KANTO_FLAGS_START) / 8];
+    else if (id >= KANTO_TRAINER_FLAGS_START && id <= KANTO_TRAINER_FLAGS_END)
+        return &gSaveBlock1Ptr->kanto.trainerFlags[(id - KANTO_TRAINER_FLAGS_START) / 8];
     else if (id < SPECIAL_FLAGS_START)
         return &gSaveBlock1Ptr->flags[id / 8];
     else

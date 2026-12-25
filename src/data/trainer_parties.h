@@ -13021,3 +13021,76 @@ static const struct TrainerMonItemCustomMoves sParty_RedExhibition[] = {
     .moves = {MOVE_HYDRO_PUMP, MOVE_ICE_BEAM, MOVE_EARTHQUAKE, MOVE_FOCUS_PUNCH}
     }
 };
+
+// Kanto. Lt. Surge's ace is level 62; the levels of later Leaders are in porting/KANTO_STORY.md
+static const struct TrainerMonItemCustomMoves sParty_LeaderLtSurge[] = {
+    {
+    .iv = 255,
+    .lvl = 58,
+    .species = SPECIES_ELECTRODE,
+    .heldItem = ITEM_LUM_BERRY,
+    .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_WAVE, MOVE_LIGHT_SCREEN, MOVE_EXPLOSION}
+    },
+    {
+    .iv = 255,
+    .lvl = 59,
+    .species = SPECIES_MAGNETON,
+    .heldItem = ITEM_MAGNET,
+    .moves = {MOVE_THUNDERBOLT, MOVE_TRI_ATTACK, MOVE_THUNDER_WAVE, MOVE_METAL_SOUND}
+    },
+    {
+    .iv = 255,
+    .lvl = 59,
+    .species = SPECIES_PIKACHU,
+    .heldItem = ITEM_LIGHT_BALL,
+    .moves = {MOVE_THUNDERBOLT, MOVE_QUICK_ATTACK, MOVE_IRON_TAIL, MOVE_DOUBLE_TEAM}
+    },
+    {
+    .iv = 255,
+    .lvl = 60,
+    .species = SPECIES_ELECTABUZZ,
+    .heldItem = ITEM_LEFTOVERS,
+    .moves = {MOVE_THUNDER_PUNCH, MOVE_ICE_PUNCH, MOVE_CROSS_CHOP, MOVE_LIGHT_SCREEN}
+    },
+    {
+    .iv = 255,
+    .lvl = 62,
+    .species = SPECIES_RAICHU,
+    .heldItem = ITEM_SITRUS_BERRY,
+    .moves = {MOVE_THUNDERBOLT, MOVE_BRICK_BREAK, MOVE_THUNDER_WAVE, MOVE_BODY_SLAM}
+    }
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_SailorDwayne[] = {
+    {
+    .iv = 100,
+    .lvl = 55,
+    .species = SPECIES_PIKACHU,
+    },
+    {
+    .iv = 100,
+    .lvl = 56,
+    .species = SPECIES_RAICHU,
+    }
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_EngineerBaily[] = {
+    {
+    .iv = 100,
+    .lvl = 55,
+    .species = SPECIES_ELECTRODE,
+    },
+    {
+    .iv = 100,
+    .lvl = 56,
+    .species = SPECIES_MAGNETON,
+    }
+};
+
+static const struct TrainerMonNoItemDefaultMoves sParty_GentlemanTucker[] = {
+    {
+    .iv = 100,
+    .lvl = 57,
+    .species = SPECIES_RAICHU,
+    }
+};

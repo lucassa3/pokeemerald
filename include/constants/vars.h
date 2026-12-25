@@ -277,6 +277,22 @@
 #define VARS_END                                         0x40FF
 #define VARS_COUNT                                       (VARS_END - VARS_START + 1)
 
+// Kanto. Saved apart from the vars above, in SaveBlock1's kanto field
+#define KANTO_VARS_START                                 0x4100
+#define KANTO_VARS_COUNT                                 64
+#define KANTO_VARS_END                                   (KANTO_VARS_START + KANTO_VARS_COUNT - 1) // 0x413F
+
+#define VAR_SS_ANNE_STATE                                (KANTO_VARS_START + 0x0) // SS_ANNE_*
+#define VAR_VERMILION_CITY_STATE                         (KANTO_VARS_START + 0x1) // 0: not arrived, 1: Oak's welcome is due, 2: welcomed
+#define VAR_OAKS_KANTO_STARTER                           (KANTO_VARS_START + 0x2) // Species of the starter Oak gave the player
+#define VAR_ROUTE_6_STATE                                (KANTO_VARS_START + 0x3) // 0: closed, a guard turns the player back
+#define VAR_ROUTE_11_STATE                               (KANTO_VARS_START + 0x4) // 0: closed, a guard turns the player back
+
+// Values for VAR_SS_ANNE_STATE
+#define SS_ANNE_NOT_BOARDED  0
+#define SS_ANNE_AT_SEA       1 // On board for the first time; the Captain is seasick
+#define SS_ANNE_IN_VERMILION 2 // Docked. From here on she carries the player between Slateport and Vermilion
+
 #define SPECIAL_VARS_START            0x8000
 // special vars
 // They are commonly used as parameters to commands, or return values from commands.

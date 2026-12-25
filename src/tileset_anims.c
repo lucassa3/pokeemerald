@@ -1273,3 +1273,25 @@ void InitTilesetAnim_FrlgGeneral(void)
     sPrimaryTilesetAnimCounterMax = 640;
     sPrimaryTilesetAnimCallback = TilesetAnim_FrlgGeneral;
 }
+
+// FireRed's Vermilion Gym tileset (gTileset_FrlgVermilionGym): the electric beams in front of Lt. Surge
+const u16 gTilesetAnims_FrlgVermilionGym_MotorizedDoor_Frame0[] = INCGFX_U16("data/tilesets/secondary/frlg_vermilion_gym/anim/motorizeddoor/0.png", ".4bpp");
+const u16 gTilesetAnims_FrlgVermilionGym_MotorizedDoor_Frame1[] = INCGFX_U16("data/tilesets/secondary/frlg_vermilion_gym/anim/motorizeddoor/1.png", ".4bpp");
+
+const u16 *const gTilesetAnims_FrlgVermilionGym_MotorizedDoor[] = {
+    gTilesetAnims_FrlgVermilionGym_MotorizedDoor_Frame0,
+    gTilesetAnims_FrlgVermilionGym_MotorizedDoor_Frame1
+};
+
+static void TilesetAnim_FrlgVermilionGym(u16 timer)
+{
+    if (timer % 2 == 0)
+        AppendTilesetAnimToBuffer(gTilesetAnims_FrlgVermilionGym_MotorizedDoor[(timer / 2) % ARRAY_COUNT(gTilesetAnims_FrlgVermilionGym_MotorizedDoor)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(880)), 7 * TILE_SIZE_4BPP);
+}
+
+void InitTilesetAnim_FrlgVermilionGym(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 240;
+    sSecondaryTilesetAnimCallback = TilesetAnim_FrlgVermilionGym;
+}

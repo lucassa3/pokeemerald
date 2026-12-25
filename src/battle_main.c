@@ -528,6 +528,7 @@ const struct TrainerMoney gTrainerMoneyTable[] =
     {TRAINER_CLASS_HIKER, 10},
     {TRAINER_CLASS_YOUNG_COUPLE, 8},
     {TRAINER_CLASS_WINSTRATE, 10},
+    {TRAINER_CLASS_ENGINEER, 12},
     {0xFF, 5}, // Any trainer class not listed above uses this
 };
 
@@ -4989,7 +4990,7 @@ static void HandleEndTurn_BattleWon(void)
         {
         case TRAINER_CLASS_ELITE_FOUR:
         case TRAINER_CLASS_CHAMPION:
-            if (IsKantoExhibitionTrainer(gTrainerBattleOpponent_A))
+            if (IsKantoTrainer(gTrainerBattleOpponent_A))
                 PlayBGM(MUS_RG_VICTORY_GYM_LEADER); // As in FRLG's League
             else
                 PlayBGM(MUS_VICTORY_LEAGUE);

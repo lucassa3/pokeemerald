@@ -867,6 +867,12 @@ static bool8 TryDoorWarp(struct MapPosition *position, u16 metatileBehavior, u8 
     return FALSE;
 }
 
+// Whether there's a warp at these coordinates (which include MAP_OFFSET)
+bool32 IsWarpEventAt(s16 x, s16 y, u8 elevation)
+{
+    return GetWarpEventAtPosition(&gMapHeader, x - MAP_OFFSET, y - MAP_OFFSET, elevation) != WARP_ID_NONE;
+}
+
 static s8 GetWarpEventAtPosition(struct MapHeader *mapHeader, u16 x, u16 y, u8 elevation)
 {
     s32 i;
