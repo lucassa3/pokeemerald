@@ -151,15 +151,6 @@ VermilionCity_EventScript_StayInVermilion::
 	release
 	end
 
-VermilionCity_EventScript_NorthRoadClosed::
-	lockall
-	msgbox VermilionCity_Text_Route6Closed, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_PLAYER, VermilionCity_Movement_StepDown
-	waitmovement 0
-	releaseall
-	end
-
 VermilionCity_EventScript_EastRoadClosed::
 	lockall
 	msgbox VermilionCity_Text_Route11Closed, MSGBOX_DEFAULT
@@ -179,16 +170,12 @@ VermilionCity_EventScript_EastWaterClosed::
 	releaseall
 	end
 
-VermilionCity_Movement_StepDown:
-	walk_down
-	step_end
-
 VermilionCity_Movement_StepLeft:
 	walk_left
 	step_end
 
 VermilionCity_EventScript_NorthGuard::
-	msgbox VermilionCity_Text_Route6Closed, MSGBOX_NPC
+	msgbox VermilionCity_Text_NorthGuard, MSGBOX_NPC
 	end
 
 VermilionCity_EventScript_EastGuard::
@@ -322,13 +309,6 @@ VermilionCity_Text_WelcomeAboard:
 VermilionCity_Text_EnjoyYourStay:
 	.string "Enjoy your stay in KANTO!$"
 
-VermilionCity_Text_Route6Closed:
-	.string "Hold it, kid! ROUTE 6 is closed.\p"
-	.string "They're repaving it, all the way\n"
-	.string "up to SAFFRON CITY.\p"
-	.string "It was supposed to be finished\n"
-	.string "last year…$"
-
 VermilionCity_Text_Route11Closed:
 	.string "Sorry! ROUTE 11 is closed.\p"
 	.string "DIGLETT have dug up the road.\n"
@@ -398,3 +378,12 @@ VermilionCity_Text_GymSign:
 
 VermilionCity_Text_VermilionHarbor:
 	.string "VERMILION HARBOR$"
+
+VermilionCity_Text_NorthGuard:
+	.string "ROUTE 6 is open again, kid!\p"
+	.string "They finished repaving it. It only took\n"
+	.string "a year.\p"
+	.string "SAFFRON CITY's gate is still shut,\n"
+	.string "though.\p"
+	.string "Take the UNDERGROUND PATH if you're\n"
+	.string "headed for CERULEAN.$"

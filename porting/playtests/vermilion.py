@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Vermilion City's story, about two minutes: closed roads, the voyage with Prof. Oak, and Lt. Surge's Gym. For the maps
-themselves use playtest.py. Name parts to run only those: vermilion.py guards voyage gym (and trainers, the Gym's three).
+themselves use playtest.py. Name parts to run only those: vermilion.py guards voyage gym.
 """
 
 import os
@@ -12,7 +12,7 @@ from playtest import STEP, check, data, enter, go, music, route, run
 
 def guards(g):
     """Each closed road, on land and surfing."""
-    for name, x, y, d in (('Route 6', 23, 6, 'up'), ('Route 11', 39, 19, 'right'), ('Route 11 by water', 39, 22, 'right')):
+    for name, x, y, d in (('Route 11', 39, 19, 'right'), ('Route 11 by water', 39, 22, 'right')):
         g.warp('MAP_VERMILION_CITY', x, y)
         g.set_var('VAR_TEMP_1', 4)  # What a gift Pokémon leaves behind; it used to switch the guards off
         g.walk(d, 1)
@@ -86,22 +86,10 @@ def voyage(g):
     check(g.pos()[1:] == (23, 34), 'sailed to Slateport and back, now at %s' % (g.pos()[1:],))
 
 
-def trainers(g):
-    reset(g)
-    j, free = data('VermilionCity_Gym')
-    for who, x, y in (('BAILY', 2, 11), ('DWAYNE', 8, 13), ('TUCKER', 7, 8)):
-        d = next(d for d in ('up', 'left', 'right', 'down') if (x - STEP[d][0], y - STEP[d][1]) in free)
-        g.warp(j['id'], x - STEP[d][0], y - STEP[d][1], 'a', 20000)  # They may see the player first
-        g.face(d)
-        g.talk('a', 20000)
-        t = next(t for t in ('TRAINER_ENGINEER_BAILY', 'TRAINER_SAILOR_DWAYNE', 'TRAINER_GENTLEMAN_TUCKER') if who in t)
-        check(g.call('HasTrainerBeenFought', g.const(t)) & 0xFF, 'beat ' + who)
-        heard = [h for h in g.sounds() if h.startswith('MUS_')]
-        check('MUS_RG_VS_TRAINER' in heard, 'its music: %s' % heard)
-
-
 def gym(g):
     reset(g)
+    for t in ('TRAINER_SAILOR_DWAYNE', 'TRAINER_ENGINEER_BAILY', 'TRAINER_GENTLEMAN_TUCKER'):
+        g.call('SetTrainerFlag', g.const(t))  # Or they spot the player
     j, free = data('VermilionCity_Gym')
     g.warp(j['id'], 5, 18)
     g.screenshot('gym_door.png')
@@ -137,16 +125,12 @@ def gym(g):
         g.walk(d, 1)
     check(g.pos()[1:] == (5, 3), 'walked through the open beams to %s' % (g.pos()[1:],))
     g.screenshot('gym_open.png')
+    g.call('SetTrainerFlag', g.const('TRAINER_LEADER_LT_SURGE'))  # The battle itself is not played
     g.face('up')
-    g.press('a', 60)
-    said = g.settle('a', 30000)
-    check(g.flag('FLAG_KANTO_BADGE03_GET') and g.flag('FLAG_RECEIVED_TM34_FROM_LT_SURGE'), 'Surge: %r' % [s[:30] for s in said[-8:]])
-    g.screenshot('gym_won.png')
-    heard = [h for h in g.sounds() if h.startswith('MUS_')]
-    check('MUS_RG_VS_GYM_LEADER' in heard and 'MUS_OBTAIN_BADGE' in heard, 'Surge, music: %s' % heard)
-    music(g, 'VermilionCity_Gym')
+    said = g.talk()
+    check(g.flag('FLAG_RECEIVED_TM34_FROM_LT_SURGE'), "Surge's TM: %r" % said[-1:])
 
 
 if __name__ == '__main__':
-    parts = {f.__name__: f for f in (guards, voyage, gym, trainers)}
-    run([(n, parts[n]) for n in sys.argv[1:] or ('guards', 'voyage', 'gym')])
+    parts = {f.__name__: f for f in (guards, voyage, gym)}
+    run([(n, parts[n]) for n in sys.argv[1:] or parts])

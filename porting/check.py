@@ -147,17 +147,12 @@ class Map:
         a = self.attributes[t >= 512]
         return Map.behaviors[a[t % 512] & 0xFF] if t % 512 < len(a) else ''
 
-    def reach(self):
-        """Tiles the player can get to from the warps and connections, on foot or surfing; elevation is ignored."""
+    def reach(self, seeds):
+        """Tiles one can get to from these, on foot or surfing; elevation is ignored."""
         still = {(o['x'], o['y']) for o in self.j['object_events'] if o['flag'] == '0' and re.search('FACE|LOOK', o['movement_type'])}
         closed = {(c['x'], c['y']) for c in self.j['coord_events'] if CLOSED.search(c.get('script', ''))}
         free = lambda x, y: 0 <= x < self.w and 0 <= y < self.h and not self.blocks[y * self.w + x] >> 10 & 3 and (x, y) not in still
-        todo = list(self.warps)
-        for c in self.j['connections'] or []:
-            row = {'up': 0, 'down': self.h - 1}.get(c['direction'])
-            col = {'left': 0, 'right': self.w - 1}.get(c['direction'])
-            todo += [(x, row) for x in range(self.w) if row is not None and free(x, row)]
-            todo += [(col, y) for y in range(self.h) if col is not None and free(col, y)]
+        todo = [p for p in seeds if p in self.warps or free(*p)]
         seen = set(todo)
         while todo:
             x, y = todo.pop()
@@ -171,22 +166,44 @@ class Map:
         return seen
 
 
+def world(maps):
+    """{map: tiles the player can get to}, walking from map to map from all the warps."""
+    ids = {m.j['id']: m for m in maps}
+    seen, todo = {m.name: set() for m in maps}, [(m, m.warps) for m in maps]
+    while todo:
+        m, seeds = todo.pop()
+        new = m.reach(set(seeds) | seen[m.name]) - seen[m.name]
+        if not new:
+            continue
+        seen[m.name] |= new
+        for c in m.j['connections'] or []:
+            n = ids.get(c['map'])
+            if n is None:
+                continue
+            o = c['offset']
+            cross = {'up': [(x - o, n.h - 1) for x, y in new if y == 0], 'down': [(x - o, 0) for x, y in new if y == m.h - 1],
+                     'left': [(n.w - 1, y - o) for x, y in new if x == 0], 'right': [(0, y - o) for x, y in new if x == m.w - 1]}[c['direction']]
+            if cross:
+                todo.append((n, cross))
+    return seen
+
+
 def check_maps():
     kanto = json.loads(read(ROOT, 'data/maps/map_groups.json'))['gMapGroup_Kanto']
     ids = {json.loads(read(p))['id']: p for p in glob.glob(os.path.join(ROOT, 'data/maps/*/map.json'))}
-    for name in kanto:
-        m = Map(name)
-        seen = m.reach()
-        # The map's edge must be out of sight, joined to another map, or the same tile as the border beyond it
+    maps = [Map(name) for name in kanto]
+    reachable, left_out = world(maps), json.loads(read(HERE, 'left_out.json'))
+    for m in maps:
+        name, seen = m.name, reachable[m.name]
+        # Where FireRed goes on to a map that isn't ported yet, the edge must be out of sight or blend into the border
         if m.j['map_type'] in ('MAP_TYPE_TOWN', 'MAP_TYPE_CITY', 'MAP_TYPE_ROUTE', 'MAP_TYPE_OCEAN_ROUTE'):
-            joined = {c['direction'] for c in m.j['connections'] or []}
             shown = {}
             for x, y in seen:
                 for side, out, edge in (('left', x < VIEW_X, [(0, y + d) for d in range(-VIEW_Y, VIEW_Y + 1)]),
                                         ('right', x + VIEW_X >= m.w, [(m.w - 1, y + d) for d in range(-VIEW_Y, VIEW_Y + 1)]),
                                         ('up', y < VIEW_Y, [(x + d, 0) for d in range(-VIEW_X, VIEW_X + 1)]),
                                         ('down', y + VIEW_Y >= m.h, [(x + d, m.h - 1) for d in range(-VIEW_X, VIEW_X + 1)])):
-                    if out and side not in joined and any(0 <= a < m.w and 0 <= b < m.h and m.metatile(a, b) not in m.border for a, b in edge):
+                    if out and side in left_out.get(name, []) and any(0 <= a < m.w and 0 <= b < m.h and m.metatile(a, b) not in m.border for a, b in edge):
                         shown.setdefault(side, []).append((x, y))
             for side, at in shown.items():
                 bad(name, 'the %s edge of the map can be seen from %d tiles, such as %s' % (side, len(at), sorted(at)[0]))

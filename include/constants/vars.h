@@ -285,8 +285,8 @@
 #define VAR_SS_ANNE_STATE                                (KANTO_VARS_START + 0x0) // SS_ANNE_*
 #define VAR_VERMILION_CITY_STATE                         (KANTO_VARS_START + 0x1) // 0: not arrived, 1: Oak's welcome is due, 2: welcomed
 #define VAR_OAKS_KANTO_STARTER                           (KANTO_VARS_START + 0x2) // Species of the starter Oak gave the player
-#define VAR_ROUTE_6_STATE                                (KANTO_VARS_START + 0x3) // 0: closed, a guard turns the player back
-#define VAR_ROUTE_11_STATE                               (KANTO_VARS_START + 0x4) // 0: closed, a guard turns the player back
+#define VAR_CLOSED_ROADS                                 (KANTO_VARS_START + 0x3) // Always 0. For the triggers of roads to maps that are not ported yet
+#define VAR_ROUTE_24_STATE                               (KANTO_VARS_START + 0x4) // 1: the recruiter on Nugget Bridge gave the player a Nugget
 
 // Values for VAR_SS_ANNE_STATE
 #define SS_ANNE_NOT_BOARDED  0

@@ -100,6 +100,7 @@ const struct MonCoords gTrainerFrontPicCoords[] =
     [TRAINER_PIC_CHAMPION_BLUE] = {.size = 8, .y_offset = 1},
     [TRAINER_PIC_LEADER_LT_SURGE] = {.size = 8, .y_offset = 1},
     [TRAINER_PIC_ENGINEER] = {.size = 8, .y_offset = 1},
+    [TRAINER_PIC_LEADER_MISTY] = {.size = 8, .y_offset = 1},
 };
 
 #define TRAINER_SPRITE(trainerPic, sprite, size) [TRAINER_PIC_##trainerPic] = {sprite, size, TRAINER_PIC_##trainerPic}
@@ -206,6 +207,7 @@ const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
     TRAINER_SPRITE(CHAMPION_BLUE, gTrainerFrontPic_ChampionBlue, TRAINER_PIC_SIZE),
     TRAINER_SPRITE(LEADER_LT_SURGE, gTrainerFrontPic_LeaderLtSurge, TRAINER_PIC_SIZE),
     TRAINER_SPRITE(ENGINEER, gTrainerFrontPic_Engineer, TRAINER_PIC_SIZE),
+    TRAINER_SPRITE(LEADER_MISTY, gTrainerFrontPic_LeaderMisty, TRAINER_PIC_SIZE),
 };
 
 #define TRAINER_PAL(trainerPic, pal) [TRAINER_PIC_##trainerPic] = {pal, TRAINER_PIC_##trainerPic}
@@ -312,4 +314,5 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(CHAMPION_BLUE, gTrainerPalette_ChampionBlue),
     TRAINER_PAL(LEADER_LT_SURGE, gTrainerPalette_LeaderLtSurge),
     TRAINER_PAL(ENGINEER, gTrainerPalette_Engineer),
+    TRAINER_PAL(LEADER_MISTY, gTrainerPalette_LeaderMisty),
 };

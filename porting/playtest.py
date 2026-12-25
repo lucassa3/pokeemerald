@@ -253,19 +253,6 @@ class Game:
     def in_battle(self):
         return self.u32(self.sym['gMain'] + 4) & ~1 == self.sym['BattleMainCB2']
 
-    def quick_battle(self):
-        """Leaves the enemy 1 HP, and points at our strongest move, so A wins. The battle's start and end run as usual."""
-        for i in range(6):
-            a = self.sym['gEnemyParty'] + i * 100 + 0x56
-            if self.u16(a) > 1:
-                self.write(a, b'\x01\0')
-        mons = self.sym['gBattleMons']
-        if self.u16(mons + 0x58 + 0x28) > 1:
-            self.write(mons + 0x58 + 0x28, b'\x01\0')
-        moves, pp = struct.unpack('<4H', self.read(mons + 0x0C, 8)), self.read(mons + 0x24, 4)
-        power = [self.u8(self.sym['gBattleMoves'] + 12 * m + 1) if left else 0 for m, left in zip(moves, pp)]
-        self.write(self.sym['gMoveSelectionCursor'], bytes([power.index(max(power))]))
-
     def text(self):
         s, out, i = self.read(self.sym['gStringVar4'], 0x300), '', 0
         while i < len(s) and s[i] != 0xFF:
@@ -333,7 +320,7 @@ class Game:
             if self.busy():
                 calm = 0
                 if self.in_battle():
-                    self.quick_battle()
+                    raise Stuck('a battle started. Battles are the game\'s own and not tested: set the trainer\'s flag first')
                 if self.u8(self.sym['sFieldMessageBoxMode']):
                     t = self.text()
                     if t and (not seen or seen[-1] != t):
@@ -343,7 +330,7 @@ class Game:
                 if calm > 1:
                     self.texts += seen
                     return seen
-            self.step(self._key(mash) if not calm else '', 2, 34 if self.in_battle() else 10)
+            self.step(self._key(mash) if not calm else '', 2, 10)
         self.screenshot('stuck.png')
         raise Stuck('still busy at %s, text %r (see %s/stuck.png)' % (self.pos(), self.text()[:80], self.out))
 

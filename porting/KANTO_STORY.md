@@ -1,6 +1,6 @@
 # The Year After
 
-Approved story for the Kanto chapter. Built so far: the prologue and Vermilion City (see KANTO_PORT.md).
+Approved story for the Kanto chapter. Built so far: the prologue, Vermilion City and Cerulean City (see KANTO_PORT.md).
 
 ## The idea in one paragraph
 

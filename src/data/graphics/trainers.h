@@ -294,6 +294,8 @@ const u32 gTrainerFrontPic_LeaderLtSurge[] = INCGFX_U32("graphics/trainers/front
 const u32 gTrainerPalette_LeaderLtSurge[] = INCGFX_U32("graphics/trainers/front_pics/leader_lt_surge.png", ".gbapal.lz");
 const u32 gTrainerFrontPic_Engineer[] = INCGFX_U32("graphics/trainers/front_pics/engineer.png", ".4bpp.lz");
 const u32 gTrainerPalette_Engineer[] = INCGFX_U32("graphics/trainers/front_pics/engineer.png", ".gbapal.lz");
+const u32 gTrainerFrontPic_LeaderMisty[] = INCGFX_U32("graphics/trainers/front_pics/leader_misty.png", ".4bpp.lz");
+const u32 gTrainerPalette_LeaderMisty[] = INCGFX_U32("graphics/trainers/front_pics/leader_misty.png", ".gbapal.lz");
 
 const u8 gTrainerBackPic_Brendan[] = INCGFX_U8("graphics/trainers/back_pics/brendan.png", ".4bpp");
 const u8 gTrainerBackPic_May[] = INCGFX_U8("graphics/trainers/back_pics/may.png", ".4bpp");
