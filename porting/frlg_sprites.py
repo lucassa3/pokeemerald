@@ -2,7 +2,7 @@
 """Ports FireRed/LeafGreen's NPC, item and Pokémon overworld sprites into pokeemerald, for Kanto's maps only.
 
 Object event graphics IDs are one byte, and Emerald has used up nearly all of them. FRLG's sprites therefore reuse
-the IDs of Hoenn sprites that never appear in Kanto (ID_POOL): on maps in gMapGroup_Kanto, GetObjectEventGraphicsInfo
+the IDs of Hoenn sprites that never appear in Kanto (ID_POOL): on maps in Kanto, GetObjectEventGraphicsInfo
 looks them up in gKantoObjectEventGraphicsInfoPointers (src/event_object_movement.c). Kanto's maps also load FRLG's
 four NPC palettes in place of Emerald's, so all of these keep their FRLG colors.
 
@@ -177,7 +177,7 @@ static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoSteven
     if begin in text:
         text = text[:text.index(begin)] + text[text.index(end) + len(end) + 1:]
     block = (begin + ' (written by porting/frlg_sprites.py)\n'
-             '// Only on maps in gMapGroup_Kanto: FireRed\'s sprites, on the IDs of Hoenn sprites not used there\n'
+             '// Only on maps in Kanto: FireRed\'s sprites, on the IDs of Hoenn sprites not used there\n'
              + '\n'.join(constants) + '\n' + end + '\n')
     anchor = '// These are dynamic object gfx ids.'
     text = text.replace(anchor, block + anchor)

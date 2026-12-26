@@ -43,8 +43,10 @@ METATILE_BYTES = 16
 # FRLG behaviors whose names don't exist in Emerald -> the Emerald behavior that does the same job
 APPROXIMATE_BEHAVIORS = {
     'MB_SAND_CAVE': 'MB_NORMAL',
+    'MB_CYCLING_ROAD_WATER': 'MB_OCEAN_WATER',
     'MB_STRENGTH_BUTTON': 'MB_NORMAL',
     'MB_FALL_WARP': 'MB_MT_PYRE_HOLE',
+    'MB_REGULAR_WARP': 'MB_AQUA_HIDEOUT_WARP',  # Teleport pads
     'MB_BLUEPRINTS': 'MB_NORMAL',
     'MB_WARP_DOOR': 'MB_ANIMATED_DOOR',
     'MB_CAVE_DOOR': 'MB_NON_ANIMATED_DOOR',
@@ -63,6 +65,8 @@ APPROXIMATE_BEHAVIORS = {
     'MB_POWER_PLANT_MACHINE': 'MB_NORMAL',
     # FRLG flavor text when facing furniture ("It's a nicely made dresser."); Emerald has no such behaviors
     'MB_WINDOW': 'MB_NORMAL',
+    'MB_TELEPHONE': 'MB_NORMAL',
+    'MB_TRAINER_TOWER_MONITOR': 'MB_NORMAL',
     'MB_DRESSER': 'MB_NORMAL',
     'MB_KITCHEN': 'MB_NORMAL',
     'MB_CABINET': 'MB_NORMAL',
@@ -138,7 +142,8 @@ def write_png(tiles, png, palette):
         subprocess.run([GBAGFX, raw, png, '-width', '16', '-palette', palette], check=True)
 
 
-def main(frlg_dir, frlg_primary, frlg_secondary, em_primary, em_secondary):
+def main(frlg_dir, frlg_primary, frlg_secondary, em_primary, em_secondary, tiles_from=None):
+    """tiles_from: the secondary tileset whose tiles and palettes this one uses, if it has none of its own."""
     fr_p = os.path.join(frlg_dir, 'data', 'tilesets', 'primary', frlg_primary)
     fr_s = os.path.join(frlg_dir, 'data', 'tilesets', 'secondary', frlg_secondary)
     em_p = os.path.join(EMERALD_DIR, 'data', 'tilesets', 'primary', em_primary)
@@ -148,19 +153,20 @@ def main(frlg_dir, frlg_primary, frlg_secondary, em_primary, em_secondary):
 
     # Tiles
     p_tiles = read_4bpp(os.path.join(fr_p, 'tiles.png'))
-    s_tiles = read_4bpp(os.path.join(fr_s, 'tiles.png'))
+    fr_t = os.path.join(frlg_dir, 'data', 'tilesets', 'secondary', tiles_from or frlg_secondary)
+    s_tiles = read_4bpp(os.path.join(fr_t, 'tiles.png'))
     assert len(p_tiles) == FRLG_TILES_IN_PRIMARY * TILE_BYTES, 'FRLG primary should have exactly 640 tiles'
     new_p_tiles = p_tiles[:EM_TILES_IN_PRIMARY * TILE_BYTES]
     new_s_tiles = p_tiles[EM_TILES_IN_PRIMARY * TILE_BYTES:] + s_tiles
     assert len(new_s_tiles) <= (1024 - EM_TILES_IN_PRIMARY) * TILE_BYTES, 'Too many tiles for the Emerald secondary'
     write_png(new_p_tiles, os.path.join(em_p, 'tiles.png'), os.path.join(fr_p, 'palettes', '00.pal'))
-    write_png(new_s_tiles, os.path.join(em_s, 'tiles.png'), os.path.join(fr_s, 'palettes', '07.pal'))
+    write_png(new_s_tiles, os.path.join(em_s, 'tiles.png'), os.path.join(fr_t, 'palettes', '07.pal'))
 
     # Palettes: global slots 0-5 come from the primary, 6-12 from the secondary in both engines'
     # Emerald layout, so FRLG's primary palette 6 moves into the secondary's slot 6
     for i in range(16):
         shutil.copy(os.path.join(fr_p, 'palettes', '%02d.pal' % i), os.path.join(em_p, 'palettes', '%02d.pal' % i))
-        src = fr_p if EM_PALS_IN_PRIMARY <= i < FRLG_PALS_IN_PRIMARY else fr_s
+        src = fr_p if EM_PALS_IN_PRIMARY <= i < FRLG_PALS_IN_PRIMARY else fr_t
         shutil.copy(os.path.join(src, 'palettes', '%02d.pal' % i), os.path.join(em_s, 'palettes', '%02d.pal' % i))
 
     # Metatiles

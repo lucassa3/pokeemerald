@@ -169,6 +169,7 @@ u8 GetCollisionFlagsAtCoords(struct ObjectEvent *objectEvent, s16 x, s16 y, u8 d
 u8 GetFaceDirectionMovementAction(u8);
 u8 GetWalkNormalMovementAction(u8);
 u8 GetWalkFastMovementAction(u8);
+u8 GetSpinMovementAction(u8);
 u8 GetRideWaterCurrentMovementAction(u8);
 u8 GetWalkFasterMovementAction(u8);
 u8 GetPlayerRunMovementAction(u8);

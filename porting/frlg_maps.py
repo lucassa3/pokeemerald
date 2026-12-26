@@ -67,10 +67,12 @@ class Tileset:
         self.name = name
         d = project.tileset_dirs[name]
         self.dir = d
-        self.tiles = self._load_tiles(os.path.join(d, 'tiles.png'))
+        # Silph Co. has no tiles of its own: it uses the Condominiums'
+        art = d if os.path.exists(os.path.join(d, 'tiles.png')) else d.replace('silph_co', 'condominiums')
+        self.tiles = self._load_tiles(os.path.join(art, 'tiles.png'))
         self.palettes = []
         for i in range(16):
-            path = os.path.join(d, 'palettes', '%02d.pal' % i)
+            path = os.path.join(art, 'palettes', '%02d.pal' % i)
             self.palettes.append(self._load_pal(path) if os.path.exists(path) else [(0, 0, 0)] * 16)
         raw = open(os.path.join(d, 'metatiles.bin'), 'rb').read()
         self.metatiles = struct.unpack('<%dH' % (len(raw) // 2), raw)

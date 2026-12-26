@@ -123,6 +123,10 @@
 #define MULTI_FALLARBOR_TENT_RULES         112
 #define MULTI_TAG_MATCH_TYPE               113
 #define MULTI_KANTO_STARTER                114
+#define MULTI_KANTO_PRIZE_MONS             115
+#define MULTI_KANTO_PRIZE_TMS              116
+#define MULTI_KANTO_PRIZE_ITEMS            117
+#define MULTI_KANTO_HIDEOUT_FLOORS         118
 
 // Lilycove SS Tidal Multichoice Selections
 #define SSTIDAL_SELECTION_SLATEPORT        0

@@ -45,6 +45,7 @@
 #include "item.h"
 #include "tilesets.h"
 #include "text.h"
+#include "tilesets.h"
 #include "tv.h"
 #include "wallclock.h"
 #include "window.h"
@@ -1777,6 +1778,25 @@ static const u16 sElevatorWindowTiles_Ascending[ELEVATOR_WINDOW_HEIGHT][ELEVATOR
     },
 };
 
+static const u16 sElevatorWindowTiles_KantoAscending[ELEVATOR_WINDOW_HEIGHT][ELEVATOR_LIGHT_STAGES] =
+{
+    {
+        METATILE_FrlgSilphCo_ElevatorWindow_Top0,
+        METATILE_FrlgSilphCo_ElevatorWindow_Top1,
+        METATILE_FrlgSilphCo_ElevatorWindow_Top2
+    },
+    {
+        METATILE_FrlgSilphCo_ElevatorWindow_Mid0,
+        METATILE_FrlgSilphCo_ElevatorWindow_Mid1,
+        METATILE_FrlgSilphCo_ElevatorWindow_Mid2
+    },
+    {
+        METATILE_FrlgSilphCo_ElevatorWindow_Bottom0,
+        METATILE_FrlgSilphCo_ElevatorWindow_Bottom1,
+        METATILE_FrlgSilphCo_ElevatorWindow_Bottom2
+    },
+};
+
 static const u16 sElevatorWindowTiles_Descending[ELEVATOR_WINDOW_HEIGHT][ELEVATOR_LIGHT_STAGES] =
 {
     {
@@ -1796,28 +1816,61 @@ static const u16 sElevatorWindowTiles_Descending[ELEVATOR_WINDOW_HEIGHT][ELEVATO
     },
 };
 
+static const u16 sElevatorWindowTiles_KantoDescending[ELEVATOR_WINDOW_HEIGHT][ELEVATOR_LIGHT_STAGES] =
+{
+    {
+        METATILE_FrlgSilphCo_ElevatorWindow_Top0,
+        METATILE_FrlgSilphCo_ElevatorWindow_Top2,
+        METATILE_FrlgSilphCo_ElevatorWindow_Top1
+    },
+    {
+        METATILE_FrlgSilphCo_ElevatorWindow_Mid0,
+        METATILE_FrlgSilphCo_ElevatorWindow_Mid2,
+        METATILE_FrlgSilphCo_ElevatorWindow_Mid1
+    },
+    {
+        METATILE_FrlgSilphCo_ElevatorWindow_Bottom0,
+        METATILE_FrlgSilphCo_ElevatorWindow_Bottom2,
+        METATILE_FrlgSilphCo_ElevatorWindow_Bottom1
+    },
+};
+
 void SetDeptStoreFloor(void)
 {
     u8 deptStoreFloor;
-    switch (gSaveBlock1Ptr->dynamicWarp.mapNum)
+    switch ((gSaveBlock1Ptr->dynamicWarp.mapGroup << 8) | gSaveBlock1Ptr->dynamicWarp.mapNum)
     {
-    case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F):
+    case MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F:
+    case MAP_CELADON_CITY_DEPARTMENT_STORE_1F:
         deptStoreFloor = DEPT_STORE_FLOORNUM_1F;
         break;
-    case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F):
+    case MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F:
+    case MAP_CELADON_CITY_DEPARTMENT_STORE_2F:
         deptStoreFloor = DEPT_STORE_FLOORNUM_2F;
         break;
-    case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F):
+    case MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F:
+    case MAP_CELADON_CITY_DEPARTMENT_STORE_3F:
         deptStoreFloor = DEPT_STORE_FLOORNUM_3F;
         break;
-    case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F):
+    case MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F:
+    case MAP_CELADON_CITY_DEPARTMENT_STORE_4F:
         deptStoreFloor = DEPT_STORE_FLOORNUM_4F;
         break;
-    case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_5F):
+    case MAP_LILYCOVE_CITY_DEPARTMENT_STORE_5F:
+    case MAP_CELADON_CITY_DEPARTMENT_STORE_5F:
         deptStoreFloor = DEPT_STORE_FLOORNUM_5F;
         break;
-    case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_ROOFTOP):
+    case MAP_LILYCOVE_CITY_DEPARTMENT_STORE_ROOFTOP:
         deptStoreFloor = DEPT_STORE_FLOORNUM_ROOFTOP;
+        break;
+    case MAP_ROCKET_HIDEOUT_B1F:
+        deptStoreFloor = DEPT_STORE_FLOORNUM_B1F;
+        break;
+    case MAP_ROCKET_HIDEOUT_B2F:
+        deptStoreFloor = DEPT_STORE_FLOORNUM_B2F;
+        break;
+    case MAP_ROCKET_HIDEOUT_B4F:
+        deptStoreFloor = DEPT_STORE_FLOORNUM_B4F;
         break;
     default:
         deptStoreFloor = DEPT_STORE_FLOORNUM_1F;
@@ -1856,6 +1909,24 @@ u16 GetDeptStoreDefaultFloorChoice(void)
             sLilycoveDeptStore_DefaultFloorChoice = 4;
             break;
         }
+    }
+
+    // Kanto's elevators, in the order of MULTI_FLOORS and MULTI_KANTO_HIDEOUT_FLOORS
+    switch ((gSaveBlock1Ptr->dynamicWarp.mapGroup << 8) | gSaveBlock1Ptr->dynamicWarp.mapNum)
+    {
+    case MAP_CELADON_CITY_DEPARTMENT_STORE_5F:
+    case MAP_ROCKET_HIDEOUT_B1F:
+        return 0;
+    case MAP_CELADON_CITY_DEPARTMENT_STORE_4F:
+    case MAP_ROCKET_HIDEOUT_B2F:
+        return 1;
+    case MAP_CELADON_CITY_DEPARTMENT_STORE_3F:
+    case MAP_ROCKET_HIDEOUT_B4F:
+        return 2;
+    case MAP_CELADON_CITY_DEPARTMENT_STORE_2F:
+        return 3;
+    case MAP_CELADON_CITY_DEPARTMENT_STORE_1F:
+        return 4;
     }
 
     return sLilycoveDeptStore_DefaultFloorChoice;
@@ -1982,6 +2053,7 @@ static void Task_MoveElevatorWindowLights(u8 taskId)
 {
     u8 x, y;
     s16 *data = gTasks[taskId].data;
+    bool8 kanto = gMapHeader.mapLayout->secondaryTileset == &gTileset_FrlgSilphCo;
 
     if (tTimer == 6)
     {
@@ -1993,7 +2065,7 @@ static void Task_MoveElevatorWindowLights(u8 taskId)
             for (y = 0; y < ELEVATOR_WINDOW_HEIGHT; y++)
             {
                 for (x = 0; x < ELEVATOR_WINDOW_WIDTH; x++)
-                    MapGridSetMetatileIdAt(x + MAP_OFFSET + 1, y + MAP_OFFSET, sElevatorWindowTiles_Ascending[y][tMoveCounter % ELEVATOR_LIGHT_STAGES] | MAPGRID_IMPASSABLE);
+                    MapGridSetMetatileIdAt(x + MAP_OFFSET + 1, y + MAP_OFFSET, (kanto ? sElevatorWindowTiles_KantoAscending : sElevatorWindowTiles_Ascending)[y][tMoveCounter % ELEVATOR_LIGHT_STAGES] | MAPGRID_IMPASSABLE);
             }
         }
         else
@@ -2002,7 +2074,7 @@ static void Task_MoveElevatorWindowLights(u8 taskId)
             for (y = 0; y < ELEVATOR_WINDOW_HEIGHT; y++)
             {
                 for (x = 0; x < ELEVATOR_WINDOW_WIDTH; x++)
-                    MapGridSetMetatileIdAt(x + MAP_OFFSET + 1, y + MAP_OFFSET, sElevatorWindowTiles_Descending[y][tMoveCounter % ELEVATOR_LIGHT_STAGES] | MAPGRID_IMPASSABLE);
+                    MapGridSetMetatileIdAt(x + MAP_OFFSET + 1, y + MAP_OFFSET, (kanto ? sElevatorWindowTiles_KantoDescending : sElevatorWindowTiles_Descending)[y][tMoveCounter % ELEVATOR_LIGHT_STAGES] | MAPGRID_IMPASSABLE);
             }
         }
         DrawWholeMapView();

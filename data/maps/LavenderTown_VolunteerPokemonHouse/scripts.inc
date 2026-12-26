@@ -1,5 +1,6 @@
 @ LavenderTown_VolunteerPokemonHouse, ported from FireRed (porting/)
 LavenderTown_VolunteerPokemonHouse_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, LavenderTown_VolunteerPokemonHouse_OnTransition
 	.byte 0
 
 LavenderTown_VolunteerPokemonHouse_EventScript_LittleGirl::
@@ -90,6 +91,7 @@ LavenderTown_VolunteerPokemonHouse_Text_MrFujiNotRed:
 LavenderTown_VolunteerPokemonHouse_EventScript_MrFuji::
 	lock
 	faceplayer
+	call_if_set FLAG_VISITED_CELADON_CITY, LavenderTown_VolunteerPokemonHouse_EventScript_CheckFlute
 	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFuji, MSGBOX_DEFAULT
 	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFujiAskRed, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, LavenderTown_VolunteerPokemonHouse_EventScript_MrFujiNotRed
@@ -133,3 +135,40 @@ LavenderTown_VolunteerPokemonHouse_EventScript_Cubone::
 	waitmoncry
 	release
 	end
+
+LavenderTown_VolunteerPokemonHouse_OnTransition::
+	call_if_ge VAR_WHITE_FLOWERS_STATE, 2, LavenderTown_VolunteerPokemonHouse_EventScript_HideCubone
+	end
+
+LavenderTown_VolunteerPokemonHouse_EventScript_HideCubone::
+	setflag FLAG_TEMP_11
+	return
+
+LavenderTown_VolunteerPokemonHouse_Text_MrFujiFlute:
+	.string "MR. FUJI: You've been to CELADON. Then\n"
+	.string "you've seen who's asleep on ROUTE 16.\p"
+	.string "It went home to the mountains last\n"
+	.string "year. I suppose that it missed the\l"
+	.string "noise.\p"
+	.string "RED brought this back to me before he\n"
+	.string "left. He'd polished it.\p"
+	.string "A thing like that shouldn't lie in a\n"
+	.string "drawer. Would you wake somebody up for\l"
+	.string "me?$"
+
+LavenderTown_VolunteerPokemonHouse_Text_MrFujiFluteAfter:
+	.string "MR. FUJI: Play it gently. Nobody likes to\n"
+	.string "be woken by a stranger.$"
+
+LavenderTown_VolunteerPokemonHouse_EventScript_MrFujiFlute::
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFujiFlute, MSGBOX_DEFAULT
+	giveitem ITEM_POKE_FLUTE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_POKE_FLUTE
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFujiFluteAfter, MSGBOX_DEFAULT
+	release
+	end
+
+LavenderTown_VolunteerPokemonHouse_EventScript_CheckFlute::
+	goto_if_unset FLAG_RECEIVED_POKE_FLUTE, LavenderTown_VolunteerPokemonHouse_EventScript_MrFujiFlute
+	return

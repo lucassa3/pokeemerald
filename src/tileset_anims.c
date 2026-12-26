@@ -1295,3 +1295,82 @@ void InitTilesetAnim_FrlgVermilionGym(void)
     sSecondaryTilesetAnimCounterMax = 240;
     sSecondaryTilesetAnimCallback = TilesetAnim_FrlgVermilionGym;
 }
+
+// FireRed's Celadon City: the fountain
+const u16 gTilesetAnims_FrlgCeladonCity_Fountain_Frame0[] = INCGFX_U16("data/tilesets/secondary/frlg_celadon_city/anim/fountain/0.png", ".4bpp");
+const u16 gTilesetAnims_FrlgCeladonCity_Fountain_Frame1[] = INCGFX_U16("data/tilesets/secondary/frlg_celadon_city/anim/fountain/1.png", ".4bpp");
+const u16 gTilesetAnims_FrlgCeladonCity_Fountain_Frame2[] = INCGFX_U16("data/tilesets/secondary/frlg_celadon_city/anim/fountain/2.png", ".4bpp");
+const u16 gTilesetAnims_FrlgCeladonCity_Fountain_Frame3[] = INCGFX_U16("data/tilesets/secondary/frlg_celadon_city/anim/fountain/3.png", ".4bpp");
+const u16 gTilesetAnims_FrlgCeladonCity_Fountain_Frame4[] = INCGFX_U16("data/tilesets/secondary/frlg_celadon_city/anim/fountain/4.png", ".4bpp");
+
+const u16 *const gTilesetAnims_FrlgCeladonCity_Fountain[] = {
+    gTilesetAnims_FrlgCeladonCity_Fountain_Frame0,
+    gTilesetAnims_FrlgCeladonCity_Fountain_Frame1,
+    gTilesetAnims_FrlgCeladonCity_Fountain_Frame2,
+    gTilesetAnims_FrlgCeladonCity_Fountain_Frame3,
+    gTilesetAnims_FrlgCeladonCity_Fountain_Frame4
+};
+
+static void TilesetAnim_FrlgCeladonCity(u16 timer)
+{
+    if (timer % 12 == 0)
+        AppendTilesetAnimToBuffer(gTilesetAnims_FrlgCeladonCity_Fountain[(timer / 12) % ARRAY_COUNT(gTilesetAnims_FrlgCeladonCity_Fountain)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(744)), 8 * TILE_SIZE_4BPP);
+}
+
+void InitTilesetAnim_FrlgCeladonCity(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 120;
+    sSecondaryTilesetAnimCallback = TilesetAnim_FrlgCeladonCity;
+}
+
+// FireRed's Silph Co. (also the Rocket Hideout and elevators): the fountain
+const u16 gTilesetAnims_FrlgSilphCo_Fountain_Frame0[] = INCGFX_U16("data/tilesets/secondary/frlg_silph_co/anim/fountain/0.png", ".4bpp");
+const u16 gTilesetAnims_FrlgSilphCo_Fountain_Frame1[] = INCGFX_U16("data/tilesets/secondary/frlg_silph_co/anim/fountain/1.png", ".4bpp");
+const u16 gTilesetAnims_FrlgSilphCo_Fountain_Frame2[] = INCGFX_U16("data/tilesets/secondary/frlg_silph_co/anim/fountain/2.png", ".4bpp");
+const u16 gTilesetAnims_FrlgSilphCo_Fountain_Frame3[] = INCGFX_U16("data/tilesets/secondary/frlg_silph_co/anim/fountain/3.png", ".4bpp");
+
+const u16 *const gTilesetAnims_FrlgSilphCo_Fountain[] = {
+    gTilesetAnims_FrlgSilphCo_Fountain_Frame0,
+    gTilesetAnims_FrlgSilphCo_Fountain_Frame1,
+    gTilesetAnims_FrlgSilphCo_Fountain_Frame2,
+    gTilesetAnims_FrlgSilphCo_Fountain_Frame3
+};
+
+static void TilesetAnim_FrlgSilphCo(u16 timer)
+{
+    if (timer % 10 == 0)
+        AppendTilesetAnimToBuffer(gTilesetAnims_FrlgSilphCo_Fountain[(timer / 10) % ARRAY_COUNT(gTilesetAnims_FrlgSilphCo_Fountain)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(976)), 8 * TILE_SIZE_4BPP);
+}
+
+void InitTilesetAnim_FrlgSilphCo(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 160;
+    sSecondaryTilesetAnimCallback = TilesetAnim_FrlgSilphCo;
+}
+
+// FireRed's Celadon Gym: the flowers
+const u16 gTilesetAnims_FrlgCeladonGym_Flowers_Frame0[] = INCGFX_U16("data/tilesets/secondary/frlg_celadon_gym/anim/flowers/0.png", ".4bpp");
+const u16 gTilesetAnims_FrlgCeladonGym_Flowers_Frame1[] = INCGFX_U16("data/tilesets/secondary/frlg_celadon_gym/anim/flowers/1.png", ".4bpp");
+const u16 gTilesetAnims_FrlgCeladonGym_Flowers_Frame2[] = INCGFX_U16("data/tilesets/secondary/frlg_celadon_gym/anim/flowers/2.png", ".4bpp");
+
+const u16 *const gTilesetAnims_FrlgCeladonGym_Flowers[] = {
+    gTilesetAnims_FrlgCeladonGym_Flowers_Frame0,
+    gTilesetAnims_FrlgCeladonGym_Flowers_Frame1,
+    gTilesetAnims_FrlgCeladonGym_Flowers_Frame2,
+    gTilesetAnims_FrlgCeladonGym_Flowers_Frame1
+};
+
+static void TilesetAnim_FrlgCeladonGym(u16 timer)
+{
+    if (timer % 16 == 0)
+        AppendTilesetAnimToBuffer(gTilesetAnims_FrlgCeladonGym_Flowers[(timer / 16) % ARRAY_COUNT(gTilesetAnims_FrlgCeladonGym_Flowers)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(739)), 4 * TILE_SIZE_4BPP);
+}
+
+void InitTilesetAnim_FrlgCeladonGym(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 256;
+    sSecondaryTilesetAnimCallback = TilesetAnim_FrlgCeladonGym;
+}

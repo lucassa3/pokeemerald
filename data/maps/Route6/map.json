@@ -17,6 +17,11 @@
       "map": "MAP_VERMILION_CITY",
       "offset": -12,
       "direction": "down"
+    },
+    {
+      "map": "MAP_SAFFRON_CITY_CONNECTION",
+      "offset": 0,
+      "direction": "up"
     }
   ],
   "object_events": [

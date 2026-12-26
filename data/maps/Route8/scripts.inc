@@ -247,16 +247,61 @@ Route8_EventScript_Jaren::
 	msgbox Route8_Text_JarenPostBattle, MSGBOX_AUTOCLOSE
 	end
 
-Route8_Text_TunnelCleaner:
-	.string "The UNDERGROUND PATH to CELADON CITY\n"
-	.string "is closed for cleaning.\p"
-	.string "Somebody dropped a whole crate of\n"
-	.string "COINS from the GAME CORNER down there.\p"
-	.string "At night, too. Who moves house at\n"
-	.string "night?\p"
-	.string "We've been picking them up since\n"
-	.string "Monday.$"
-
 Route8_EventScript_TunnelCleaner::
-	msgbox Route8_Text_TunnelCleaner, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_COINS_FROM_CLEANER, Route8_EventScript_TunnelCleanerAfter
+	msgbox Route8_Text_TunnelCleanerCoins, MSGBOX_DEFAULT
+	checkitem ITEM_COIN_CASE
+	goto_if_eq VAR_RESULT, FALSE, Route8_EventScript_NoCoinCase
+	checkcoins VAR_TEMP_1
+	goto_if_ge VAR_TEMP_1, (MAX_COINS + 1 - 200), Route8_EventScript_CoinCaseFull
+	addcoins 200
+	playse SE_SHOP
+	msgbox Route8_Text_TunnelCleanerGot, MSGBOX_DEFAULT
+	setflag FLAG_RECEIVED_COINS_FROM_CLEANER
+	release
+	end
+
+Route8_Text_TunnelCleanerCoins:
+	.string "The UNDERGROUND PATH to CELADON CITY\n"
+	.string "is open again!\p"
+	.string "We picked up a whole crate of COINS\n"
+	.string "from the GAME CORNER. We put up a\l"
+	.string "notice. “Found: COINS.”\p"
+	.string "Nobody has claimed them. Nobody wants\n"
+	.string "to say where they were carrying them,\l"
+	.string "at night.\p"
+	.string "They can't stay here. Could you…?$"
+
+Route8_Text_TunnelCleanerGot:
+	.string "{PLAYER} received 200 COINS from the\n"
+	.string "cleaner.$"
+
+Route8_Text_TunnelCleanerAfter:
+	.string "There's one COIN left down there. It's\n"
+	.string "in the drain.\p"
+	.string "I say good morning to it.$"
+
+Route8_Text_NoCoinCase:
+	.string "Oh. You've got no COIN CASE to put\n"
+	.string "them in.$"
+
+Route8_Text_CoinCaseFull:
+	.string "Your COIN CASE is full! You don't need\n"
+	.string "my COINS.$"
+
+Route8_EventScript_TunnelCleanerAfter::
+	msgbox Route8_Text_TunnelCleanerAfter, MSGBOX_DEFAULT
+	release
+	end
+
+Route8_EventScript_NoCoinCase::
+	msgbox Route8_Text_NoCoinCase, MSGBOX_DEFAULT
+	release
+	end
+
+Route8_EventScript_CoinCaseFull::
+	msgbox Route8_Text_CoinCaseFull, MSGBOX_DEFAULT
+	release
 	end

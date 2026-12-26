@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Ports a whole area of FireRed into gMapGroup_Kanto in one go. What frlg_tilesets.py and frlg_port_map.py do for one
+"""Ports a whole area of FireRed into Kanto's map groups in one go. What frlg_tilesets.py and frlg_port_map.py do for one
 tileset or map, plus everything that used to be wired by hand:
 
     tilesets (and their registration), door animations, connections between ported maps, map scripts and dialogue
@@ -52,17 +52,22 @@ def tilesets(frlg, layouts):
         if 'gTileset_Frlg%s =' % name in read(ROOT, 'src/data/tilesets/headers.h'):
             continue
         out = 'frlg_' + dirs[name]
-        frlg_tilesets.main(frlg, dirs[primary], dirs[name], 'frlg_' + dirs[primary], out)
+        shared = re.search(r'gTileset_%s =\n\{[^}]*\.tiles = gTilesetTiles_(\w+)' % name, headers).group(1)  # Silph Co. uses the Condominiums' tiles
+        frlg_tilesets.main(frlg, dirs[primary], dirs[name], 'frlg_' + dirs[primary], out, dirs[shared])
         tiles = len(frlg_tilesets.read_4bpp(os.path.join(ROOT, 'data/tilesets/secondary', out, 'tiles.png'))) // 32
         if re.search(r'gTileset_%s =\n\{[^}]*callback = (?!NULL)' % name, headers):
             todo.append('gTileset_%s is animated: port its callback to src/tileset_anims.c' % name)
         base = 'data/tilesets/secondary/' + out
-        edit('src/data/tilesets/graphics.h', lambda t: t.rstrip('\n') + '\n\nconst u32 gTilesetTiles_Frlg%s[] = INCGFX_U32("%s/tiles.png", ".4bpp.lz", "-num_tiles %d -Wnum_tiles");\n\n'
-             'const u16 gTilesetPalettes_Frlg%s[][16] =\n{\n%s};\n' % (name, base, tiles, name, ''.join('\tINCGFX_U16("%s/palettes/%02d.pal", ".gbapal"),\n' % (base, i) for i in range(16))))
+        if shared == name:
+            edit('src/data/tilesets/graphics.h', lambda t: t.rstrip('\n') + '\n\nconst u32 gTilesetTiles_Frlg%s[] = INCGFX_U32("%s/tiles.png", ".4bpp.lz", "-num_tiles %d -Wnum_tiles");\n\n'
+                 'const u16 gTilesetPalettes_Frlg%s[][16] =\n{\n%s};\n' % (name, base, tiles, name, ''.join('\tINCGFX_U16("%s/palettes/%02d.pal", ".gbapal"),\n' % (base, i) for i in range(16))))
+        else:
+            os.remove(os.path.join(ROOT, base, 'tiles.png'))
+            shutil.rmtree(os.path.join(ROOT, base, 'palettes'))
         edit('src/data/tilesets/metatiles.h', lambda t: t.rstrip('\n') + ''.join(
             '\n%sconst u16 g%s_Frlg%s[] = INCBIN_U16("%s/%s.bin");' % (nl, a, name, base, b) for nl, a, b in (('\n', 'Metatiles', 'metatiles'), ('', 'MetatileAttributes', 'metatile_attributes'))) + '\n')
         edit('src/data/tilesets/headers.h', lambda t: t.rstrip('\n') + '\n\nconst struct Tileset gTileset_Frlg%s =\n{\n    .isCompressed = TRUE,\n    .isSecondary = TRUE,\n' % name
-             + ''.join('    .%s = g%s_Frlg%s,\n' % (a, b, name) for a, b in (('tiles', 'TilesetTiles'), ('palettes', 'TilesetPalettes'), ('metatiles', 'Metatiles'), ('metatileAttributes', 'MetatileAttributes')))
+             + ''.join('    .%s = g%s_Frlg%s,\n' % (a, b, shared if b.startswith('Tileset') else name) for a, b in (('tiles', 'TilesetTiles'), ('palettes', 'TilesetPalettes'), ('metatiles', 'Metatiles'), ('metatileAttributes', 'MetatileAttributes')))
              + '    .callback = NULL,\n};\n')
         doors(frlg, name)
 
@@ -103,7 +108,7 @@ def doors(frlg, tileset):
 def connections(frlg):
     """Joins ported maps the way FireRed does, and notes the sides where something is still missing."""
     left_out = {}
-    group = json.loads(read(ROOT, 'data/maps/map_groups.json'))['gMapGroup_Kanto']
+    group = frlg_port_map.kanto_maps(json.loads(read(ROOT, 'data/maps/map_groups.json')))
     ids = {json.loads(read(ROOT, 'data/maps', m, 'map.json'))['id'] for m in group}
     for m in group:
         src = os.path.join(frlg, 'data/maps', m, 'map.json')

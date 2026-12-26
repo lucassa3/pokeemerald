@@ -294,3 +294,30 @@ const u16 gMetatileAttributes_FrlgPowerPlant[] = INCBIN_U16("data/tilesets/secon
 
 const u16 gMetatiles_FrlgPokemonTower[] = INCBIN_U16("data/tilesets/secondary/frlg_pokemon_tower/metatiles.bin");
 const u16 gMetatileAttributes_FrlgPokemonTower[] = INCBIN_U16("data/tilesets/secondary/frlg_pokemon_tower/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgCeladonCity[] = INCBIN_U16("data/tilesets/secondary/frlg_celadon_city/metatiles.bin");
+const u16 gMetatileAttributes_FrlgCeladonCity[] = INCBIN_U16("data/tilesets/secondary/frlg_celadon_city/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgCondominiums[] = INCBIN_U16("data/tilesets/secondary/frlg_condominiums/metatiles.bin");
+const u16 gMetatileAttributes_FrlgCondominiums[] = INCBIN_U16("data/tilesets/secondary/frlg_condominiums/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgSchool[] = INCBIN_U16("data/tilesets/secondary/frlg_school/metatiles.bin");
+const u16 gMetatileAttributes_FrlgSchool[] = INCBIN_U16("data/tilesets/secondary/frlg_school/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgDepartmentStore[] = INCBIN_U16("data/tilesets/secondary/frlg_department_store/metatiles.bin");
+const u16 gMetatileAttributes_FrlgDepartmentStore[] = INCBIN_U16("data/tilesets/secondary/frlg_department_store/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgSilphCo[] = INCBIN_U16("data/tilesets/secondary/frlg_silph_co/metatiles.bin");
+const u16 gMetatileAttributes_FrlgSilphCo[] = INCBIN_U16("data/tilesets/secondary/frlg_silph_co/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgGameCorner[] = INCBIN_U16("data/tilesets/secondary/frlg_game_corner/metatiles.bin");
+const u16 gMetatileAttributes_FrlgGameCorner[] = INCBIN_U16("data/tilesets/secondary/frlg_game_corner/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgCeladonGym[] = INCBIN_U16("data/tilesets/secondary/frlg_celadon_gym/metatiles.bin");
+const u16 gMetatileAttributes_FrlgCeladonGym[] = INCBIN_U16("data/tilesets/secondary/frlg_celadon_gym/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgRestaurantHotel[] = INCBIN_U16("data/tilesets/secondary/frlg_restaurant_hotel/metatiles.bin");
+const u16 gMetatileAttributes_FrlgRestaurantHotel[] = INCBIN_U16("data/tilesets/secondary/frlg_restaurant_hotel/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgSaffronCity[] = INCBIN_U16("data/tilesets/secondary/frlg_saffron_city/metatiles.bin");
+const u16 gMetatileAttributes_FrlgSaffronCity[] = INCBIN_U16("data/tilesets/secondary/frlg_saffron_city/metatile_attributes.bin");

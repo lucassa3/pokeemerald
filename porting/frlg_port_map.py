@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Adds FireRed/LeafGreen maps to pokeemerald's gMapGroup_Kanto: layout, map.json and an empty scripts.inc.
+"""Adds FireRed/LeafGreen maps to the last of pokeemerald's Kanto groups: layout, map.json and an empty scripts.inc.
 
 Usage:  frlg_port_map.py <pokefirered_dir> <FrlgMapName>[=<EmeraldMapName>]...
 
@@ -84,6 +84,23 @@ def behavior_at(layout, x, y, dirs, names):
     return metatile, names[struct.unpack_from('<H', attrs, 2 * (metatile % 512))[0] & 0xFF]
 
 
+def kanto_maps(groups):
+    return [m for g in groups['group_order'] if g.startswith('gMapGroup_Kanto') for m in groups[g]]
+
+
+def add_to_kanto(groups, name):
+    """Saves keep a map's number in its group in a signed byte, so a full group is followed by another. Never move a map that
+    was merged: its number is in people's saves."""
+    if name in kanto_maps(groups):
+        return
+    last = groups['group_order'][-1]
+    if len(groups[last]) >= 120:
+        last = 'gMapGroup_Kanto%d' % (int(last[len('gMapGroup_Kanto'):] or 1) + 1)
+        groups['group_order'].append(last)
+        groups[last] = []
+    groups[last].append(name)
+
+
 def main(frlg, *maps):
     songs = open(path('include/constants/songs.h')).read()
     layouts, groups = load(path('data/layouts/layouts.json')), load(path('data/maps/map_groups.json'))
@@ -94,8 +111,7 @@ def main(frlg, *maps):
     ids = {}
     for src, dst in names.items():
         ids[load(os.path.join(frlg, 'data/maps', src, 'map.json'))['id']] = dst
-        if dst not in groups['gMapGroup_Kanto']:
-            groups['gMapGroup_Kanto'].append(dst)
+        add_to_kanto(groups, dst)
     known = {load(path('data/maps', m, 'map.json'))['id'] for g in groups['group_order'] for m in groups[g]
              if os.path.exists(path('data/maps', m, 'map.json'))}
 
@@ -131,7 +147,7 @@ def main(frlg, *maps):
             print('  %s warp %d (%d, %d) %s -> %s %s%s' % (
                 (dst, i, w['x'], w['y'], '0x%03X %s' % behavior_at(layout, w['x'], w['y'], dirs, behaviors), dest,
                  w['dest_warp_id'], '' if dest in known or dest in ids else '  NOT PORTED')))
-            if dest in known or dest in ids:
+            if dest in known or dest in ids or dest == 'MAP_DYNAMIC':  # MAP_DYNAMIC: elevators
                 new_index[m['id'], str(i)] = str(len(new['warp_events']))
                 new['warp_events'].append(w)
         new['coord_events'] = m['coord_events']
