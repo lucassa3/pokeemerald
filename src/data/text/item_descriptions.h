@@ -1549,3 +1549,8 @@ static const u8 sOldSeaMapDesc[] = _(
     "A faded sea chart\n"
     "that shows the way\n"
     "to a certain island.");
+
+static const u8 sLetterToRedDesc[] = _(
+    "A letter to RED\n"
+    "from his mother.\n"
+    "It is sealed.");

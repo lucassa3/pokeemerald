@@ -36,6 +36,7 @@ LavenderTown_VolunteerPokemonHouse_EventScript_PokemonFanMagazine::
 	end
 
 LavenderTown_VolunteerPokemonHouse_EventScript_Bookshelf::
+	goto_if_ge VAR_LAB_PHOTO_STATE, 2, LavenderTown_VolunteerPokemonHouse_EventScript_BookshelfPhotos
 	msgbox LavenderTown_VolunteerPokemonHouse_Text_PokemonMagazinesLineShelf, MSGBOX_SIGN
 	end
 
@@ -91,6 +92,7 @@ LavenderTown_VolunteerPokemonHouse_Text_MrFujiNotRed:
 LavenderTown_VolunteerPokemonHouse_EventScript_MrFuji::
 	lock
 	faceplayer
+	goto_if_eq VAR_LAB_PHOTO_STATE, 1, LavenderTown_VolunteerPokemonHouse_EventScript_MrFujiPhoto
 	call_if_set FLAG_VISITED_CELADON_CITY, LavenderTown_VolunteerPokemonHouse_EventScript_CheckFlute
 	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFuji, MSGBOX_DEFAULT
 	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFujiAskRed, MSGBOX_YESNO
@@ -137,6 +139,7 @@ LavenderTown_VolunteerPokemonHouse_EventScript_Cubone::
 	end
 
 LavenderTown_VolunteerPokemonHouse_OnTransition::
+	call_if_ge VAR_LAB_PHOTO_STATE, 4, LavenderTown_VolunteerPokemonHouse_EventScript_HideMrFuji
 	call_if_ge VAR_WHITE_FLOWERS_STATE, 2, LavenderTown_VolunteerPokemonHouse_EventScript_HideCubone
 	end
 
@@ -172,3 +175,43 @@ LavenderTown_VolunteerPokemonHouse_EventScript_MrFujiFlute::
 LavenderTown_VolunteerPokemonHouse_EventScript_CheckFlute::
 	goto_if_unset FLAG_RECEIVED_POKE_FLUTE, LavenderTown_VolunteerPokemonHouse_EventScript_MrFujiFlute
 	return
+
+LavenderTown_VolunteerPokemonHouse_EventScript_HideMrFuji::
+	setflag FLAG_TEMP_12 @ He is outside, with Blaine
+	return
+
+LavenderTown_VolunteerPokemonHouse_Text_MrFujiPhoto:
+	.string "{PLAYER} held out the old photo.\p"
+	.string "MR. FUJI: …\p"
+	.string "He still has it, then.\p"
+	.string "We'd got the door on the wrong way\n"
+	.string "around that morning. We laughed until it\l"
+	.string "was dark.\p"
+	.string "…\p"
+	.string "Did he say anything? No. He'd shout\n"
+	.string "about the weather and the boats.$"
+
+LavenderTown_VolunteerPokemonHouse_Text_MrFujiPhotoAfter:
+	.string "MR. FUJI turned the picture frame\n"
+	.string "around, and put the photo next to it.\l"
+	.string "They're the same.\p"
+	.string "MR. FUJI: Would you excuse me? I'd\n"
+	.string "better buy some tea.$"
+
+LavenderTown_VolunteerPokemonHouse_EventScript_MrFujiPhoto::
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFujiPhoto, MSGBOX_DEFAULT
+	playse SE_PIN
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFujiPhotoAfter, MSGBOX_DEFAULT
+	setvar VAR_LAB_PHOTO_STATE, 2
+	release
+	end
+
+LavenderTown_VolunteerPokemonHouse_Text_BookshelfPhotos:
+	.string "POKéMON magazines line the shelf.\p"
+	.string "In front of them are two picture\n"
+	.string "frames, side by side. They hold the same\l"
+	.string "photo.$"
+
+LavenderTown_VolunteerPokemonHouse_EventScript_BookshelfPhotos::
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_BookshelfPhotos, MSGBOX_SIGN
+	end

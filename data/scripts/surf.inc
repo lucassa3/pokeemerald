@@ -12,3 +12,14 @@ EventScript_ReleaseUseSurf::
 	releaseall
 EventScript_EndUseSurf::
 	end
+
+@ Fast water in Kanto's Seafoam Islands
+EventScript_CurrentTooFast::
+	lockall
+	msgbox Text_CurrentTooFast, MSGBOX_DEFAULT
+	releaseall
+	end
+
+Text_CurrentTooFast:
+	.string "The current is much too fast!\n"
+	.string "SURF can't be used here…$"

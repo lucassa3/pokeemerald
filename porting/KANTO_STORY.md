@@ -1,6 +1,6 @@
 # The Year After
 
-Approved story for the Kanto chapter. Built so far: the prologue, Acts 1 and 2, and Act 3's Fuchsia City (see KANTO_PORT.md).
+Approved story for the Kanto chapter. Built so far: the prologue and Acts 1 to 3 (see KANTO_PORT.md).
 
 ## The idea in one paragraph
 
@@ -867,7 +867,26 @@ FireRed's own side quests stay, one year older. New ones send you back to a town
 | The boy who wants to be a baby Kangaskhan | | Substitute, as often as you like |
 | The Move Deleter | He has a brother in Lilycove. One of them said he'd write | Forgets a move |
 
-**Kept for their own towns:** the Cinnabar trades and reviving fossils, Articuno, Mewtwo. **Still missing in towns already
+**Cinnabar and the sea routes**
+
+| Who | What happens | Reward |
+|---|---|---|
+| The fossil doctor | "It's the first thing they ask about. The sea" | Omanyte, Kabuto and Aerodactyl, Lv. 50 |
+| Three people in the lab | One is cold, one has vines in the machines, one has a very punctual Electrode | Seel for a Ponyta, Tangela for a Venonat, Electrode for a Raichu |
+| The gentleman in the Center | Three questions that Blaine threw away | Charcoal |
+| The finger wagger | | Metronome, as often as you like |
+| The Mansion | Burglars who never found the way out, and one who sweeps | TM14, TM22 and vitamins |
+| The Seafoam Islands | Four boulders, two currents and a song | Articuno, Lv. 60 |
+
+**Pallet Town and Route 1**
+
+| Who | What happens | Reward |
+|---|---|---|
+| Daisy | Four cups, and she puts two back | The second Kanto starter; grooming, once a visit |
+| Red's mother | A chair, a meal, a letter | The party healed, whenever you like |
+| The Mart clerk, Route 1 | One of last year's samples went on to be Champion | Max Potion |
+
+**Kept for its own place:** Mewtwo. **Still missing in towns already
 built:** the S.S. Anne's cabins.
 
 ---

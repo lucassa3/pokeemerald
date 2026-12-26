@@ -89,12 +89,32 @@ needs a bike (`VAR_CYCLING_ROAD_GATES_STATE`). Routes 12 to 15 and 16 to 18 both
 2. The Warden lost his teeth again (Safari Zone West). He tells of a man in a good coat and a boy with red hair.
 3. The Safari Zone uses Hoenn's rules: Pokéblocks, no bait or rocks. `VAR_SAFARI_ZONE_STATE` is 3 inside and 4 on the way out,
    which `data/scripts/safari_zone.inc` uses to go back to the right entrance. It lasts 600 steps; Hoenn's lasts 500.
-4. Route 19 is open as far as the current in the west (`Closed` triggers). `Route20_Connection` is the sea one can see behind it:
-   when the Seafoam Islands are ported, rename it to `Route20` in its place in the group.
 
 How it works: `MovePlayerOnCyclingRoadSlope` in `src/bike.c` is FireRed's slope for both bikes, on `MB_CYCLING_ROAD_PULL_DOWN`
 tiles. `VAR_CYCLING_ROAD_STATE` is 1 while riding; Fly, Teleport and fainting clear it. FireRed's `SafariZone_*` maps are called
 `KantoSafariZone_*` here, because Hoenn has maps of that name. To port from them again, rename them in a copy of pokefirered first.
+
+## Built: Cinnabar Island, the Seafoam Islands and Routes 20 and 21
+
+1. The Gym is locked (`VAR_CINNABAR_ISLAND_STATE`) until the Secret Key is found in the Mansion's basement (`FLAG_FOUND_SECRET_KEY`).
+   The Mansion's diaries are FireRed's, word for word. Its switches share `data/scripts/pokemon_mansion.inc`.
+2. The Gym's six quizzes open doors; a wrong answer means a battle. The last one opens whatever one answers.
+3. Blaine (ace level 71) gives `FLAG_KANTO_BADGE07_GET`, TM38 and the lab's photo. `VAR_LAB_PHOTO_STATE`: 1 in the bag, 2 with Mr. Fuji
+   in Lavender Town, 3 once the player has left his house, 4 on the next visit: Blaine and Mr. Fuji sit outside, and Blaine's
+   Gym is empty. They tell who paid for Mewtwo (`FLAG_HEARD_WHO_PAID`).
+4. The lab revives fossils at level 50 (`VAR_FOSSIL_STATE`, `VAR_FOSSIL_SPECIES`), one at a time: it is ready when the player comes back in.
+5. Seafoam's boulders fall through holes to the floor below. A boulder's `trainer_type` is the flag that hides the next one
+   (`GetBoulderRevealFlag`, `HandleBoulderFallThroughHole`). Two at the bottom of B3F and of B4F stop the currents
+   (`MB_FAST_WATER`). Route 20 puts them back until then. Articuno (level 60) returns until it is caught, as Zapdos does.
+
+## Built: Pallet Town and Route 1
+
+1. Red's mother heals the party and gives the letter for Red: `ITEM_LETTER_TO_RED`, `FLAG_RECEIVED_LETTER_TO_RED`.
+   Section 7 needs both: the letter reaches him on Mt. Pyre.
+2. Daisy gives one of the two starters Prof. Oak didn't (`VAR_DAISYS_KANTO_STARTER`) and grooms one Pokémon a visit.
+3. Prof. Oak is in the lab and counts the National Pokédex. The scene for a complete one is still to come.
+4. Route 1 is closed at its northern end (`Route1_EventScript_ViridianClosed`), as Route 2 is at its southern end: Viridian's old man
+   hasn't had his coffee. Remove both when Viridian City is ported.
 
 ## Built: the region map and Fly
 
@@ -105,8 +125,7 @@ Kanto's map from FireRed's, and the PokéNav's close-ups of towns.
 
 ## Not there yet
 
-Route 20 and the Seafoam Islands, Cinnabar Island, Pallet Town, Viridian City and Cerulean Cave (someone or something turns the
-player back, on land and on water, before the map's edge shows), the S.S. Anne's cabins, kitchen and decks, and Kanto
+Viridian City, Route 22 and Cerulean Cave (someone or something turns the player back before the map's edge shows), the S.S. Anne's cabins, kitchen and decks, and Kanto
 badges on the Trainer Card.
 
 ## Adding an area
@@ -137,6 +156,7 @@ badges on the Trainer Card.
   `SaveBlock1.kanto`, which was unused space, so older saves keep working.
 - `SaffronCity_Connection` is FireRed's own scenery: what one sees of Saffron from behind its gates. Nobody can walk there.
   `check.py` expects that of every map called `*_Connection`.
+- `ld_script.ld` no longer pins the Pokémon pictures to `0x8b00000` and `0x8c00000`: Kanto's data had grown into them.
 - `LOCALID_*` names are shared by all maps. Leave out FireRed's when Hoenn has the same one, or Hoenn's script moves somebody else.
 - Triggers (`coord_events`) need a var of their own, never `VAR_TEMP_1`: gift Pokémon scripts overwrite it
   (`VAR_TEMP_TRANSFERRED_SPECIES`), which switches the triggers off until the map is loaded again.

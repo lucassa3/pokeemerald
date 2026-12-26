@@ -135,6 +135,8 @@
 #define TRAINER_PIC_CRUSH_KIN              114
 #define TRAINER_PIC_TAMER                  115
 #define TRAINER_PIC_LEADER_KOGA            116
+#define TRAINER_PIC_BURGLAR                117
+#define TRAINER_PIC_LEADER_BLAINE          118
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
@@ -389,6 +391,7 @@
 #define TRAINER_CLASS_TAMER          0x4b
 #define TRAINER_CLASS_CUE_BALL       0x4c
 #define TRAINER_CLASS_CRUSH_KIN      0x4d
+#define TRAINER_CLASS_BURGLAR        0x4e
 
 #define TRAINER_ENCOUNTER_MUSIC_MALE         0 // standard male encounter music
 #define TRAINER_ENCOUNTER_MUSIC_FEMALE       1 // standard female encounter music

@@ -141,6 +141,16 @@ static const struct CityMapEntry sPokenavCityMaps[NUM_CITY_MAPS] =
         .tilemap = gPokenavCityMap_Lavender_0,
     },
     {
+        .mapSecId = MAPSEC_PALLET_TOWN,
+        .index = 0,
+        .tilemap = gPokenavCityMap_Pallet_0,
+    },
+    {
+        .mapSecId = MAPSEC_CINNABAR_ISLAND,
+        .index = 0,
+        .tilemap = gPokenavCityMap_Cinnabar_0,
+    },
+    {
         .mapSecId = MAPSEC_VERMILION_CITY,
         .index = 0,
         .tilemap = gPokenavCityMap_Vermilion_0,

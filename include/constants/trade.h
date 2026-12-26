@@ -15,6 +15,9 @@
 #define INGAME_TRADE_MR_MIME 7
 #define INGAME_TRADE_NIDORINA 8
 #define INGAME_TRADE_LICKITUNG 9
+#define INGAME_TRADE_SEEL 10
+#define INGAME_TRADE_TANGELA 11
+#define INGAME_TRADE_ELECTRODE 12
 
 // Return values for CanTradeSelectedMon and CanSpinTradeMon
 #define CAN_TRADE_MON              0

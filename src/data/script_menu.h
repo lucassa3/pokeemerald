@@ -827,6 +827,24 @@ static const struct MenuAction MultichoiceList_KantoHideoutFloors[] =
     {gText_Exit},
 };
 
+static const struct MenuAction MultichoiceList_KantoStarterNotBulbasaur[] =
+{
+    {gText_Charmander},
+    {gText_Squirtle},
+};
+
+static const struct MenuAction MultichoiceList_KantoStarterNotCharmander[] =
+{
+    {gText_Bulbasaur},
+    {gText_Squirtle},
+};
+
+static const struct MenuAction MultichoiceList_KantoStarterNotSquirtle[] =
+{
+    {gText_Bulbasaur},
+    {gText_Charmander},
+};
+
 static const struct MenuAction MultichoiceList_KantoStarter[] =
 {
     {gText_Bulbasaur},
@@ -966,6 +984,9 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_KANTO_PRIZE_TMS]            = MULTICHOICE(MultichoiceList_KantoPrizeTMs),
     [MULTI_KANTO_PRIZE_ITEMS]          = MULTICHOICE(MultichoiceList_KantoPrizeItems),
     [MULTI_KANTO_HIDEOUT_FLOORS]       = MULTICHOICE(MultichoiceList_KantoHideoutFloors),
+    [MULTI_KANTO_STARTER_NOT_BULBASAUR] = MULTICHOICE(MultichoiceList_KantoStarterNotBulbasaur),
+    [MULTI_KANTO_STARTER_NOT_CHARMANDER] = MULTICHOICE(MultichoiceList_KantoStarterNotCharmander),
+    [MULTI_KANTO_STARTER_NOT_SQUIRTLE] = MULTICHOICE(MultichoiceList_KantoStarterNotSquirtle),
 };
 
 const u8 *const gStdStrings[] =

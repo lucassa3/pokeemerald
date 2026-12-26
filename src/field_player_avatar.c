@@ -833,8 +833,9 @@ static bool8 TryPushBoulder(s16 x, s16 y, u8 direction)
             x = gObjectEvents[objectEventId].currentCoords.x;
             y = gObjectEvents[objectEventId].currentCoords.y;
             MoveCoords(direction, &x, &y);
-            if (GetCollisionAtCoords(&gObjectEvents[objectEventId], x, y, direction) == COLLISION_NONE
-             && MetatileBehavior_IsNonAnimDoor(MapGridGetMetatileBehaviorAt(x, y)) == FALSE)
+            if (MetatileBehavior_IsMtPyreHole(MapGridGetMetatileBehaviorAt(x, y))
+             || (GetCollisionAtCoords(&gObjectEvents[objectEventId], x, y, direction) == COLLISION_NONE
+              && MetatileBehavior_IsNonAnimDoor(MapGridGetMetatileBehaviorAt(x, y)) == FALSE))
             {
                 StartStrengthAnim(objectEventId, direction);
                 return TRUE;
@@ -1598,6 +1599,20 @@ static bool8 PushBoulder_Move(struct Task *task, struct ObjectEvent *player, str
     return FALSE;
 }
 
+// In Kanto's Seafoam Islands, a boulder pushed into a hole turns up on the floor below
+static void HandleBoulderFallThroughHole(struct ObjectEvent *boulder)
+{
+    if (MetatileBehavior_IsMtPyreHole(MapGridGetMetatileBehaviorAt(boulder->currentCoords.x, boulder->currentCoords.y)))
+    {
+        u16 flag = GetBoulderRevealFlag(boulder);
+
+        PlaySE(SE_FALL);
+        RemoveObjectEventByLocalIdAndMap(boulder->localId, boulder->mapNum, boulder->mapGroup);
+        if (flag != 0)
+            FlagClear(flag);
+    }
+}
+
 static bool8 PushBoulder_End(struct Task *task, struct ObjectEvent *player, struct ObjectEvent *boulder)
 {
     if (ObjectEventCheckHeldMovementStatus(player)
@@ -1605,6 +1620,7 @@ static bool8 PushBoulder_End(struct Task *task, struct ObjectEvent *player, stru
     {
         ObjectEventClearHeldMovementIfFinished(player);
         ObjectEventClearHeldMovementIfFinished(boulder);
+        HandleBoulderFallThroughHole(boulder);
         gPlayerAvatar.preventStep = FALSE;
         UnlockPlayerFieldControls();
         DestroyTask(FindTaskIdByFunc(Task_PushBoulder));
@@ -1734,6 +1750,12 @@ static void CreateStopSurfingTask(u8 direction)
     taskId = CreateTask(Task_StopSurfingInit, 0xFF);
     gTasks[taskId].data[0] = direction;
     Task_StopSurfingInit(taskId);
+}
+
+// Where the current of the Seafoam Islands' lowest floor ends
+void SeafoamIslandsB4F_CurrentDumpsPlayerOnLand(void)
+{
+    CreateStopSurfingTask(DIR_NORTH);
 }
 
 static void Task_StopSurfingInit(u8 taskId)

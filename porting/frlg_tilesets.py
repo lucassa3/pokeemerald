@@ -87,7 +87,6 @@ APPROXIMATE_BEHAVIORS = {
     'MB_BATTLE_RECORDS': 'MB_CABLE_BOX_RESULTS_1',  # link battle records screen, as in Emerald's Pokémon Centers  # "What could this machine be?" flavor text; needs a sign event if used
     # Gameplay differences, not visual ones:
     'MB_ROCK_STAIRS': 'MB_NORMAL',        # FRLG slows the player on stairs; Emerald has no slow stairs
-    'MB_FAST_WATER': 'MB_OCEAN_WATER',    # FRLG won't let you start surfing on it ("current is too fast")
 }
 
 

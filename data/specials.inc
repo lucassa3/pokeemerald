@@ -548,3 +548,5 @@ gSpecials::
 	def_special ForcePlayerOntoBike
 	def_special GetMagikarpSizeRecordInfo
 	def_special CompareMagikarpSize
+	def_special SeafoamIslandsB4F_CurrentDumpsPlayerOnLand
+	def_special DaisyMassageServices

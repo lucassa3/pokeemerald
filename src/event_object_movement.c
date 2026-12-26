@@ -2511,6 +2511,12 @@ static u8 UNUSED GetObjectTrainerTypeByLocalIdAndMap(u8 localId, u8 mapNum, u8 m
     return gObjectEvents[objectEventId].trainerType;
 }
 
+// A boulder's trainer type is the flag that hides the one on the floor below
+u16 GetBoulderRevealFlag(struct ObjectEvent *boulder)
+{
+    return GetObjectEventTemplateByLocalIdAndMap(boulder->localId, boulder->mapNum, boulder->mapGroup)->trainerType;
+}
+
 static u8 UNUSED GetObjectTrainerTypeByObjectEventId(u8 objectEventId)
 {
     return gObjectEvents[objectEventId].trainerType;
