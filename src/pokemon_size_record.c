@@ -186,3 +186,14 @@ void CompareLotadSize(void)
 
     gSpecialVar_Result = CompareMonSize(SPECIES_LOTAD, sizeRecord);
 }
+
+// Kanto's record starts at 0, the smallest there is, so that older saves need no setting up
+void GetMagikarpSizeRecordInfo(void)
+{
+    GetMonSizeRecordInfo(SPECIES_MAGIKARP, GetVarPointer(VAR_MAGIKARP_SIZE_RECORD));
+}
+
+void CompareMagikarpSize(void)
+{
+    gSpecialVar_Result = CompareMonSize(SPECIES_MAGIKARP, GetVarPointer(VAR_MAGIKARP_SIZE_RECORD));
+}

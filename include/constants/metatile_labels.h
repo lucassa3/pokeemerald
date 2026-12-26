@@ -856,5 +856,11 @@
 #define METATILE_FrlgSilphCo_HideoutBarrier_TopRight_Wall    0x2C7
 #define METATILE_FrlgSilphCo_HideoutFloor                    0x281
 #define METATILE_FrlgSilphCo_HideoutFloor_ShadeFull          0x282
+#define METATILE_FrlgSilphCo_Floor                           0x334
+#define METATILE_FrlgSilphCo_Floor_ShadeFull                 0x335
+#define METATILE_FrlgSilphCo_HorizontalBarrier_TopLeft       0x3B0
+#define METATILE_FrlgSilphCo_HorizontalBarrier_TopRight      0x3B1
+#define METATILE_FrlgSilphCo_HorizontalBarrier_BottomLeft    0x3B8
+#define METATILE_FrlgSilphCo_HorizontalBarrier_BottomRight   0x3B9
 
 #endif // GUARD_METATILE_LABELS_H

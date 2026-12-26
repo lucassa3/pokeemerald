@@ -4,6 +4,7 @@ LilycoveCity_MoveDeletersHouse_MapScripts::
 LilycoveCity_MoveDeletersHouse_EventScript_MoveDeleter::
 	lockall
 	applywaitmovement LOCALID_MOVE_DELETER, Common_Movement_FacePlayer
+LilycoveCity_MoveDeletersHouse_EventScript_AskToForget::  @ Fuchsia's Move Deleter comes in here
 	msgbox LilycoveCity_MoveDeletersHouse_Text_ICanMakeMonForgetMove, MSGBOX_YESNO
 	switch VAR_RESULT
 	case YES, LilycoveCity_MoveDeletersHouse_EventScript_ChooseMonAndMoveToForget

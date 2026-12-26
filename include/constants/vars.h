@@ -181,7 +181,7 @@
 #define VAR_UNUSED_0x40A1                                0x40A1 // Unused var
 #define VAR_SEAFLOOR_CAVERN_STATE                        0x40A2
 #define VAR_CABLE_CAR_STATION_STATE                      0x40A3
-#define VAR_SAFARI_ZONE_STATE                            0x40A4  // 0: In or out of SZ, 1: Player exiting SZ, 2: Player entering SZ
+#define VAR_SAFARI_ZONE_STATE                            0x40A4  // 0: In or out of SZ, 1: Player exiting SZ, 2: Player entering SZ, 3: In Kanto's SZ, 4: Player exiting Kanto's SZ
 #define VAR_TRICK_HOUSE_BEING_WATCHED_STATE              0x40A5
 #define VAR_TRICK_HOUSE_FOUND_TRICK_MASTER               0x40A6
 #define VAR_TRICK_HOUSE_ENTRANCE_STATE                   0x40A7
@@ -291,6 +291,14 @@
 #define VAR_ROUTE_9_STATE                                (KANTO_VARS_START + 0x6) // 1: Cerulean's guard lets the player through to Act 2
 #define VAR_PURIFIED_ZONE_STATE                          (KANTO_VARS_START + 0x7) // 1: standing in Pokemon Tower's healing zone
 #define VAR_WHITE_FLOWERS_STATE                          (KANTO_VARS_START + 0x8) // Erika's flowers for the Tower. 1: carrying them, 2: Cubone stays, 3: thanked
+#define VAR_SILPH_CO_STATE                               (KANTO_VARS_START + 0x9) // 1: the Admin is gone
+#define VAR_SILPH_SPEAKER_STATE                          (KANTO_VARS_START + 0xA) // How many of the Admin's announcements the player has heard
+#define VAR_SAFFRON_GATES_STATE                          (KANTO_VARS_START + 0xB) // 1: the guards let everybody through
+#define VAR_SOUTH_ROADS_STATE                            (KANTO_VARS_START + 0xC) // 1: the guards let the player onto Route 12's boardwalk
+#define VAR_CYCLING_ROAD_GATES_STATE                     (KANTO_VARS_START + 0xD) // 1: the guards let the player onto Kanto's Cycling Road
+#define VAR_CYCLING_ROAD_STATE                           (KANTO_VARS_START + 0xE) // 1: riding on Kanto's Cycling Road
+#define VAR_FUCHSIA_GYM_STATE                            (KANTO_VARS_START + 0xF) // 1: Koga's daughter gave up her disguise
+#define VAR_MAGIKARP_SIZE_RECORD                         (KANTO_VARS_START + 0x10)
 
 // Values for VAR_SS_ANNE_STATE
 #define SS_ANNE_NOT_BOARDED  0

@@ -398,6 +398,38 @@ static const union AnimCmd *const sAnims_Engineer[] ={
     sAnim_GeneralFrame0,
 };
 
+static const union AnimCmd *const sAnims_LeaderKoga[] ={
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_Tamer[] ={
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_CrushKin[] ={
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_CueBall[] ={
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_LeaderSabrina[] ={
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_Juggler[] ={
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_RocketGruntF[] ={
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_Scientist[] ={
+    sAnim_GeneralFrame0,
+};
+
 static const union AnimCmd *const sAnims_LeaderErika[] ={
     sAnim_GeneralFrame0,
 };
@@ -536,6 +568,14 @@ const union AnimCmd *const *const gTrainerFrontAnimsPtrTable[] =
     [TRAINER_PIC_CHAMPION_BLUE] = sAnims_ChampionBlue,
     [TRAINER_PIC_LEADER_LT_SURGE] = sAnims_LeaderLtSurge,
     [TRAINER_PIC_ENGINEER] = sAnims_Engineer,
+    [TRAINER_PIC_LEADER_KOGA] = sAnims_LeaderKoga,
+    [TRAINER_PIC_TAMER] = sAnims_Tamer,
+    [TRAINER_PIC_CRUSH_KIN] = sAnims_CrushKin,
+    [TRAINER_PIC_CUE_BALL] = sAnims_CueBall,
+    [TRAINER_PIC_LEADER_SABRINA] = sAnims_LeaderSabrina,
+    [TRAINER_PIC_JUGGLER] = sAnims_Juggler,
+    [TRAINER_PIC_ROCKET_GRUNT_F] = sAnims_RocketGruntF,
+    [TRAINER_PIC_SCIENTIST] = sAnims_Scientist,
     [TRAINER_PIC_LEADER_ERIKA] = sAnims_LeaderErika,
     [TRAINER_PIC_ROCKER] = sAnims_Rocker,
     [TRAINER_PIC_BIKER] = sAnims_Biker,

@@ -84,45 +84,45 @@
       "x": 10,
       "y": 4,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_SOUTH_ROADS_STATE",
       "var_value": "0",
-      "script": "Route11_EastEntrance_1F_EventScript_Route12Closed"
+      "script": "Route11_EastEntrance_1F_EventScript_GuardStopsPlayer"
     },
     {
       "type": "trigger",
       "x": 10,
       "y": 5,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_SOUTH_ROADS_STATE",
       "var_value": "0",
-      "script": "Route11_EastEntrance_1F_EventScript_Route12Closed"
+      "script": "Route11_EastEntrance_1F_EventScript_GuardStopsPlayer"
     },
     {
       "type": "trigger",
       "x": 10,
       "y": 6,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_SOUTH_ROADS_STATE",
       "var_value": "0",
-      "script": "Route11_EastEntrance_1F_EventScript_Route12Closed"
+      "script": "Route11_EastEntrance_1F_EventScript_GuardStopsPlayer"
     },
     {
       "type": "trigger",
       "x": 10,
       "y": 7,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_SOUTH_ROADS_STATE",
       "var_value": "0",
-      "script": "Route11_EastEntrance_1F_EventScript_Route12Closed"
+      "script": "Route11_EastEntrance_1F_EventScript_GuardStopsPlayer"
     },
     {
       "type": "trigger",
       "x": 10,
       "y": 8,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_SOUTH_ROADS_STATE",
       "var_value": "0",
-      "script": "Route11_EastEntrance_1F_EventScript_Route12Closed"
+      "script": "Route11_EastEntrance_1F_EventScript_GuardStopsPlayer"
     }
   ],
   "bg_events": []

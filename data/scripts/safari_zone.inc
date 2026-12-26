@@ -1,10 +1,25 @@
 SafariZone_EventScript_OutOfBallsMidBattle::
+	goto_if_eq VAR_SAFARI_ZONE_STATE, 3, KantoSafariZone_EventScript_OutOfBallsMidBattle
 	setvar VAR_SAFARI_ZONE_STATE, 1
 	special ExitSafariMode
 	setwarp MAP_ROUTE121_SAFARI_ZONE_ENTRANCE, 2, 5
 	end
 
+KantoSafariZone_EventScript_OutOfBallsMidBattle::
+	setvar VAR_SAFARI_ZONE_STATE, 4
+	special ExitSafariMode
+	setwarp MAP_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE, 4, 2
+	end
+
+KantoSafariZone_EventScript_Exit::
+	setvar VAR_SAFARI_ZONE_STATE, 4
+	special ExitSafariMode
+	warp MAP_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE, 4, 2
+	waitstate
+	end
+
 SafariZone_EventScript_Exit::
+	goto_if_eq VAR_SAFARI_ZONE_STATE, 3, KantoSafariZone_EventScript_Exit
 	setvar VAR_SAFARI_ZONE_STATE, 1
 	special ExitSafariMode
 	warp MAP_ROUTE121_SAFARI_ZONE_ENTRANCE, 2, 5

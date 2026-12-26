@@ -1872,6 +1872,36 @@ void SetDeptStoreFloor(void)
     case MAP_ROCKET_HIDEOUT_B4F:
         deptStoreFloor = DEPT_STORE_FLOORNUM_B4F;
         break;
+    case MAP_SILPH_CO_2F:
+        deptStoreFloor = DEPT_STORE_FLOORNUM_2F;
+        break;
+    case MAP_SILPH_CO_3F:
+        deptStoreFloor = DEPT_STORE_FLOORNUM_3F;
+        break;
+    case MAP_SILPH_CO_4F:
+        deptStoreFloor = DEPT_STORE_FLOORNUM_4F;
+        break;
+    case MAP_SILPH_CO_5F:
+        deptStoreFloor = DEPT_STORE_FLOORNUM_5F;
+        break;
+    case MAP_SILPH_CO_6F:
+        deptStoreFloor = DEPT_STORE_FLOORNUM_6F;
+        break;
+    case MAP_SILPH_CO_7F:
+        deptStoreFloor = DEPT_STORE_FLOORNUM_7F;
+        break;
+    case MAP_SILPH_CO_8F:
+        deptStoreFloor = DEPT_STORE_FLOORNUM_8F;
+        break;
+    case MAP_SILPH_CO_9F:
+        deptStoreFloor = DEPT_STORE_FLOORNUM_9F;
+        break;
+    case MAP_SILPH_CO_10F:
+        deptStoreFloor = DEPT_STORE_FLOORNUM_10F;
+        break;
+    case MAP_SILPH_CO_11F:
+        deptStoreFloor = DEPT_STORE_FLOORNUM_11F;
+        break;
     default:
         deptStoreFloor = DEPT_STORE_FLOORNUM_1F;
         break;
@@ -2494,6 +2524,22 @@ void ShowScrollableMultichoice(void)
         task->tKeepOpenAfterSelect = FALSE;
         task->tTaskId = taskId;
         break;
+    case SCROLL_MULTI_KANTO_SILPH_FLOORS:
+    {
+        // The list opens on the floor the player is on
+        u8 floor = DEPT_STORE_FLOORNUM_11F - VarGet(VAR_DEPT_STORE_FLOOR);
+        task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
+        task->tNumItems = 12;
+        task->tLeft = 1;
+        task->tTop = 1;
+        task->tWidth = 5;
+        task->tHeight = 12;
+        task->tKeepOpenAfterSelect = FALSE;
+        task->tTaskId = taskId;
+        task->tScrollOffset = min(floor, task->tNumItems - task->tMaxItemsOnScreen);
+        task->tSelectedRow = floor - task->tScrollOffset;
+        break;
+    }
     case SCROLL_MULTI_BATTLE_TENT_RULES:
         task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
         task->tNumItems = 7;
@@ -2664,6 +2710,21 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         gText_Underpowered,
         gText_WhenInDanger,
         gText_Exit
+    },
+    [SCROLL_MULTI_KANTO_SILPH_FLOORS] =
+    {
+        gText_11F,
+        gText_10F,
+        gText_9F,
+        gText_8F,
+        gText_7F,
+        gText_6F,
+        gText_5F,
+        gText_4F,
+        gText_3F,
+        gText_2F,
+        gText_1F,
+        gText_Exit
     }
 };
 
@@ -2675,7 +2736,7 @@ static void Task_ShowScrollableMultichoice(u8 taskId)
     struct Task *task = &gTasks[taskId];
 
     LockPlayerFieldControls();
-    sScrollableMultichoice_ScrollOffset = 0;
+    sScrollableMultichoice_ScrollOffset = task->tScrollOffset;
     sScrollableMultichoice_ItemSpriteId = MAX_SPRITES;
     FillFrontierExchangeCornerWindowAndItemIcon(task->tScrollMultiId, 0);
     ShowBattleFrontierTutorWindow(task->tScrollMultiId, 0);

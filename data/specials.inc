@@ -545,3 +545,6 @@ gSpecials::
 	def_special DoPokemonLeagueLightingEffect
 	def_special SetRepelStepsFromItem
 	def_special SetVermilionTrashCans
+	def_special ForcePlayerOntoBike
+	def_special GetMagikarpSizeRecordInfo
+	def_special CompareMagikarpSize

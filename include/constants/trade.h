@@ -14,6 +14,7 @@
 #define INGAME_TRADE_NIDORAN 6
 #define INGAME_TRADE_MR_MIME 7
 #define INGAME_TRADE_NIDORINA 8
+#define INGAME_TRADE_LICKITUNG 9
 
 // Return values for CanTradeSelectedMon and CanSpinTradeMon
 #define CAN_TRADE_MON              0

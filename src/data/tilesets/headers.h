@@ -1243,3 +1243,58 @@ const struct Tileset gTileset_FrlgSaffronCity =
     .metatileAttributes = gMetatileAttributes_FrlgSaffronCity,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_FrlgSaffronGym =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgSaffronGym,
+    .palettes = gTilesetPalettes_FrlgSaffronGym,
+    .metatiles = gMetatiles_FrlgSaffronGym,
+    .metatileAttributes = gMetatileAttributes_FrlgSaffronGym,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgFuchsiaCity =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgFuchsiaCity,
+    .palettes = gTilesetPalettes_FrlgFuchsiaCity,
+    .metatiles = gMetatiles_FrlgFuchsiaCity,
+    .metatileAttributes = gMetatileAttributes_FrlgFuchsiaCity,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgFuchsiaGym =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgFuchsiaGym,
+    .palettes = gTilesetPalettes_FrlgFuchsiaGym,
+    .metatiles = gMetatiles_FrlgFuchsiaGym,
+    .metatileAttributes = gMetatileAttributes_FrlgFuchsiaGym,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgSafariZoneBuilding =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgSafariZoneBuilding,
+    .palettes = gTilesetPalettes_FrlgSafariZoneBuilding,
+    .metatiles = gMetatiles_FrlgSafariZoneBuilding,
+    .metatileAttributes = gMetatileAttributes_FrlgSafariZoneBuilding,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgCinnabarIsland =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgCinnabarIsland,
+    .palettes = gTilesetPalettes_FrlgCinnabarIsland,
+    .metatiles = gMetatiles_FrlgCinnabarIsland,
+    .metatileAttributes = gMetatileAttributes_FrlgCinnabarIsland,
+    .callback = NULL,
+};

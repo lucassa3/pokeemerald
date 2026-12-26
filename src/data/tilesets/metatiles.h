@@ -321,3 +321,18 @@ const u16 gMetatileAttributes_FrlgRestaurantHotel[] = INCBIN_U16("data/tilesets/
 
 const u16 gMetatiles_FrlgSaffronCity[] = INCBIN_U16("data/tilesets/secondary/frlg_saffron_city/metatiles.bin");
 const u16 gMetatileAttributes_FrlgSaffronCity[] = INCBIN_U16("data/tilesets/secondary/frlg_saffron_city/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgSaffronGym[] = INCBIN_U16("data/tilesets/secondary/frlg_saffron_gym/metatiles.bin");
+const u16 gMetatileAttributes_FrlgSaffronGym[] = INCBIN_U16("data/tilesets/secondary/frlg_saffron_gym/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgFuchsiaCity[] = INCBIN_U16("data/tilesets/secondary/frlg_fuchsia_city/metatiles.bin");
+const u16 gMetatileAttributes_FrlgFuchsiaCity[] = INCBIN_U16("data/tilesets/secondary/frlg_fuchsia_city/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgFuchsiaGym[] = INCBIN_U16("data/tilesets/secondary/frlg_fuchsia_gym/metatiles.bin");
+const u16 gMetatileAttributes_FrlgFuchsiaGym[] = INCBIN_U16("data/tilesets/secondary/frlg_fuchsia_gym/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgSafariZoneBuilding[] = INCBIN_U16("data/tilesets/secondary/frlg_safari_zone_building/metatiles.bin");
+const u16 gMetatileAttributes_FrlgSafariZoneBuilding[] = INCBIN_U16("data/tilesets/secondary/frlg_safari_zone_building/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgCinnabarIsland[] = INCBIN_U16("data/tilesets/secondary/frlg_cinnabar_island/metatiles.bin");
+const u16 gMetatileAttributes_FrlgCinnabarIsland[] = INCBIN_U16("data/tilesets/secondary/frlg_cinnabar_island/metatile_attributes.bin");

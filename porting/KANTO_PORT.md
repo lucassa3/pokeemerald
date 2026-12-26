@@ -21,7 +21,7 @@ gives a Soothe Bell instead of the Bike Voucher, and the S.S. Anne stays.
 4. Bill, in the Sea Cottage, tells what Red's two gems did (`FLAG_MET_BILL_IN_SEA_COTTAGE`).
 
 Changed from FireRed on purpose: no rival or Rocket battles, no burglar, the bridge's five Trainers went home, the
-Day Care has no room, and House 4's man trades Berries for news of Hoenn.
+Day Care man has no room (the lady does, since Saffron), and House 4's man trades Berries for news of Hoenn.
 
 ## Built: Pewter City and the way around western Kanto
 
@@ -49,8 +49,7 @@ step from Act 1 to Act 2. Misty points to Pewter until Brock is beaten.
 4. Pokémon Tower: Channelers who got over last year, the healing zone (`VAR_PURIFIED_ZONE_STATE`), and on 7F the grave of
    Cubone's mother, where Giovanni's flowers belong after Act 4. No rival, Rockets or ghost.
 
-Closed until later: Saffron's gate (Act 2) and Route 12's boardwalk (Act 3). Route 12
-itself is ported and connected, but its Fishing House isn't.
+Saffron's gates open after the Rocket Hideout, and Route 12's boardwalk after Sabrina.
 
 ## Built: Celadon City and the way there
 
@@ -58,16 +57,44 @@ The Underground Path from Route 8 is open once the player gets to Lavender. Rout
 
 1. Rocket Hideout, behind the Game Corner's poster: twelve grunts, the Lift Key, and on B4F the last Admin, who polishes
    Giovanni's desk. He leaves Silph Co.'s floor plan behind (`FLAG_CLEARED_ROCKET_HIDEOUT`), which leads to Saffron.
-2. Erika (ace level 65) gives `FLAG_KANTO_BADGE04_GET` and TM19, and asks for white flowers to be taken to Cubone's mother in
+2. Erika (ace level 67) gives `FLAG_KANTO_BADGE04_GET` and TM19, and asks for white flowers to be taken to Cubone's mother in
    Pokémon Tower (`VAR_WHITE_FLOWERS_STATE`: 1 carrying, 2 Cubone stays there, 3 thanked).
 3. Snorlax on Route 16 (level 50) comes back until it is caught (`FLAG_CAUGHT_ROUTE16_SNORLAX`). Mr. Fuji lends the flute.
 4. The side quests and what they give are in the table in KANTO_STORY.md.
 
-Closed until later: Saffron's gates, and the Cycling Road with its bikers (Act 3).
-
 How it works: spin tiles are `MB_SPIN_*` and `MB_STOP_SPINNING`. Both elevators use the Department Store's code in
 `src/field_specials.c`. Emerald has no hidden coins, so the coins on the Game Corner's floor are signs. A multiple-choice list
 of more than about 220 tiles, frame aside, writes over the coin counter's.
+
+## Built: Saffron City and Silph Co.
+
+The four gates open once the Rocket Hideout is cleared (`VAR_SAFFRON_GATES_STATE`), with FireRed's warps.
+
+1. Silph Co. has eleven floors. The Admin talks over the speakers (`VAR_SILPH_SPEAKER_STATE`). A Rocket on 5F gives the Card Key, and the
+   elevator is held until the one on 9F lets go. In the boardroom are the President and the Admin (ace level 68).
+   `FLAG_CLEARED_SILPH_CO` ends it: he leaves with the Master Ball, which is needed in Act 4.
+2. Sabrina (ace level 69) lets people in after that. She gives `FLAG_KANTO_BADGE06_GET` and TM04, and opens the ways south.
+3. Celadon's tea lady sends a flask to the four guards. The Dojo gives a Hitmonlee or Hitmonchan (level 50), Silph Co. a Lapras (level 50).
+4. A lady at Route 5's Day Care shares Hoenn's Day Care. Cerulean's Bike Shop swaps the Mach and Acro Bikes.
+
+The elevator's list of floors is `SCROLL_MULTI_KANTO_SILPH_FLOORS` in `src/field_specials.c`.
+
+## Built: Fuchsia City, the Safari Zone and the south
+
+Sabrina's badge opens Route 12's boardwalk from both gates (`VAR_SOUTH_ROADS_STATE`) and the Cycling Road, for which one
+needs a bike (`VAR_CYCLING_ROAD_GATES_STATE`). Routes 12 to 15 and 16 to 18 both lead to Fuchsia.
+
+1. Koga's daughter Janine meets the player in the Gym, disguised as him (`VAR_FUCHSIA_GYM_STATE`), and is at the zoo afterwards.
+   Koga (ace level 70) gives `FLAG_KANTO_BADGE05_GET` and TM06, and asks about the player's father.
+2. The Warden lost his teeth again (Safari Zone West). He tells of a man in a good coat and a boy with red hair.
+3. The Safari Zone uses Hoenn's rules: Pokéblocks, no bait or rocks. `VAR_SAFARI_ZONE_STATE` is 3 inside and 4 on the way out,
+   which `data/scripts/safari_zone.inc` uses to go back to the right entrance. It lasts 600 steps; Hoenn's lasts 500.
+4. Route 19 is open as far as the current in the west (`Closed` triggers). `Route20_Connection` is the sea one can see behind it:
+   when the Seafoam Islands are ported, rename it to `Route20` in its place in the group.
+
+How it works: `MovePlayerOnCyclingRoadSlope` in `src/bike.c` is FireRed's slope for both bikes, on `MB_CYCLING_ROAD_PULL_DOWN`
+tiles. `VAR_CYCLING_ROAD_STATE` is 1 while riding; Fly, Teleport and fainting clear it. FireRed's `SafariZone_*` maps are called
+`KantoSafariZone_*` here, because Hoenn has maps of that name. To port from them again, rename them in a copy of pokefirered first.
 
 ## Built: the region map and Fly
 
@@ -78,8 +105,8 @@ Kanto's map from FireRed's, and the PokéNav's close-ups of towns.
 
 ## Not there yet
 
-Route 12's boardwalk, Route 17 and the Cycling Road, Viridian City, Cerulean Cave and Saffron City (someone turns the player back, on land and on water, before the
-map's edge shows), the S.S. Anne's cabins, kitchen and decks, the Day Care, and Kanto
+Route 20 and the Seafoam Islands, Cinnabar Island, Pallet Town, Viridian City and Cerulean Cave (someone or something turns the
+player back, on land and on water, before the map's edge shows), the S.S. Anne's cabins, kitchen and decks, and Kanto
 badges on the Trainer Card.
 
 ## Adding an area
@@ -91,7 +118,8 @@ badges on the Trainer Card.
    people, signs, trades and closed roads. Do this before step 1 registers trainers of battles you don't want: run
    `port_area.tidy` and `port_area.scripts` first, then the story, then `port_area.main`.
 3. Close roads to maps that aren't ported with triggers on `VAR_CLOSED_ROADS`, in scripts with `Closed` in their name.
-   When the map behind is ported, remove the triggers.
+   When the map behind is ported, remove the triggers. `check.py` takes `Closed` for a wall that never opens: a gate that can open
+   needs another name (`GuardStopsPlayer`) and a saved var of its own.
    For a new town, add a heal location and put it in `sFlyDestinations_Kanto`, and draw its close-up in `CITIES` of
    `region_map.py`. `check.py` says what is missing. Places worth naming on a route go in `src/landmark.c`.
 4. `make` runs `check.py` first (`make check-port` alone takes under a second): saves stay compatible with vanilla,
@@ -108,5 +136,7 @@ badges on the Trainer Card.
 - Flags, vars and trainers start at `KANTO_FLAGS_START`, `KANTO_VARS_START` and `KANTO_TRAINERS_START`. They are saved in
   `SaveBlock1.kanto`, which was unused space, so older saves keep working.
 - `SaffronCity_Connection` is FireRed's own scenery: what one sees of Saffron from behind its gates. Nobody can walk there.
+  `check.py` expects that of every map called `*_Connection`.
+- `LOCALID_*` names are shared by all maps. Leave out FireRed's when Hoenn has the same one, or Hoenn's script moves somebody else.
 - Triggers (`coord_events`) need a var of their own, never `VAR_TEMP_1`: gift Pokémon scripts overwrite it
   (`VAR_TEMP_TRANSFERRED_SPECIES`), which switches the triggers off until the map is loaded again.

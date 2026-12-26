@@ -19,7 +19,8 @@ import sys
 EMERALD_DIR = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 KEEP_GFX = {'OBJ_EVENT_GFX_ITEM_BALL': 'OBJ_EVENT_GFX_ITEM_BALL', 'OBJ_EVENT_GFX_CUT_TREE': 'OBJ_EVENT_GFX_CUTTABLE_TREE',
             'OBJ_EVENT_GFX_ROCK_SMASH_ROCK': 'OBJ_EVENT_GFX_BREAKABLE_ROCK',
-            'OBJ_EVENT_GFX_PUSHABLE_BOULDER': 'OBJ_EVENT_GFX_PUSHABLE_BOULDER'}
+            'OBJ_EVENT_GFX_PUSHABLE_BOULDER': 'OBJ_EVENT_GFX_PUSHABLE_BOULDER',
+            'OBJ_EVENT_GFX_VAR_0': 'OBJ_EVENT_GFX_VAR_0'}
 
 
 def path(*parts):
@@ -124,6 +125,8 @@ def main(frlg, *maps):
         m = load(os.path.join(frlg, 'data/maps', src, 'map.json'))
         layout = port_layout(frlg, m['layout'], layouts)
         music = m['music'].replace('MUS_', 'MUS_RG_', 1)
+        if not re.search(r'#define %s\s' % music, songs):  # The Safari Zone plays the evolution theme, which both games have
+            music = m['music']
         assert re.search(r'#define %s\s' % music, songs), music
         new = {'id': m['id'], 'name': dst, 'layout': layout['id'], 'music': music}
         for key in ('region_map_section', 'requires_flash', 'weather', 'map_type', 'allow_cycling', 'allow_escaping',
@@ -138,6 +141,7 @@ def main(frlg, *maps):
                 continue
             o = {k: v for k, v in o.items() if k != 'type'}
             gfx = o['graphics_id']
+            o['movement_type'] = o['movement_type'].replace('WANDER_AROUND_SLOWER', 'WANDER_AROUND')  # FireRed's own
             o['graphics_id'] = KEEP_GFX.get(gfx, gfx.replace('OBJ_EVENT_GFX_', 'OBJ_EVENT_GFX_FRLG_'))
             new['object_events'].append(o)
         new['warp_events'] = []

@@ -1,6 +1,6 @@
 # The Year After
 
-Approved story for the Kanto chapter. Built so far: the prologue, Act 1, Lavender Town and Celadon City (see KANTO_PORT.md).
+Approved story for the Kanto chapter. Built so far: the prologue, Acts 1 and 2, and Act 3's Fuchsia City (see KANTO_PORT.md).
 
 ## The idea in one paragraph
 
@@ -37,9 +37,9 @@ first house in FireRed is the last house you visit. Then Route 1, Viridian, Rout
 |---|---|---|---|
 | Prologue | Petalburg, Slateport, S.S. Anne | none | Dad's locked door |
 | 1. The Harbor | Vermilion, Cerulean, Pewter | Surge 62, Misty 63, Brock 64 | A region that misses someone |
-| 2. The Tower | Lavender, Celadon, Saffron | Erika 65, Sabrina 67 | Those who were left behind |
-| 3. The South | Fuchsia, Cinnabar, Pallet | Koga 68, Blaine 70 | Parents, friends, a letter |
-| 4. The Door | Viridian, Cerulean Cave, Route 22, Indigo Plateau | Giovanni 72, Mewtwo 75, League 72–84 | Losing, and staying in the room |
+| 2. The Tower | Lavender, Celadon, Saffron | Erika 67, Sabrina 69 | Those who were left behind |
+| 3. The South | Fuchsia, Cinnabar, Pallet | Koga 70, Blaine 71 | Parents, friends, a letter |
+| 4. The Door | Viridian, Cerulean Cave, Route 22, Indigo Plateau | Giovanni 73, Mewtwo 75, League 72–84 | Losing, and staying in the room |
 | Epilogue | Mt. Pyre, Pallet, Littleroot | Red 88 | The letter arrives |
 
 Inside an act, you choose the order. What keeps you out of Viridian until the end is FireRed's own first roadblock: the
@@ -375,7 +375,23 @@ To lose, and be glad of it.
 I have not mastered it!
 ```
 
-(If you fought your own father in Petalburg, you know he has.)
+(If you fought your own father in Petalburg, you know he has. Koga asks you about it afterwards.)
+
+His daughter, **Janine**, meets you first, at the Gym's door, disguised as him. "It's the voice, isn't it?"
+
+**The Warden**, once he has his teeth, remembers a man who came on Sundays with a red-haired boy. This is Fuchsia's piece of Giovanni's story.
+
+```
+WARDEN: He asked me what a wild
+POKéMON does, if you leave its
+gate open. I told him. It goes.
+
+And if it was happy here? he said.
+
+Then it comes back, I said. But you
+can't stand in the gate while it's
+deciding.
+```
 
 **Cinnabar Island.** The Gym still runs on quizzes. The last machine asks one that wasn't there before.
 
@@ -822,9 +838,37 @@ FireRed's own side quests stay, one year older. New ones send you back to a town
 | The house on Route 16 | She taught Red to fly. You already can | Sharp Beak |
 | Two tutors | | Counter, Softboiled |
 
-**Kept for their own towns:** Lapras (Silph Co.), the Fighting Dojo, Mr. Psychic, the Warden's teeth and the Safari Zone,
-the Good Rod, Exp. Share, Lickitung, the Cinnabar trades and reviving fossils, Articuno, Mewtwo. **Still missing in towns
-already built:** the Bike Shop, the Day Care on Route 5 and the S.S. Anne's cabins.
+**Saffron City**
+
+| Who | What happens | Reward |
+|---|---|---|
+| Celadon's tea lady | One flask, four guards who never sit down | Focus Band, "like a long shift" |
+| The Copycat | She still does Red. Bring her a Poké Doll | Mimic, as often as you like |
+| The Karate Master | Red bowed and took neither. Take one with you | Hitmonlee or Hitmonchan, Lv. 50 |
+| Silph Co.'s lab worker | Lapras has only ever seen a picture of the sea, and it stopped singing | Lapras, Lv. 50 |
+| The President | You brought his building back | 2 PP Max |
+| The Fan Club | It was Red's club. There's a chair free | 5 Luxury Balls |
+| The boy with a pen pal on Route 110 | You said hello to Pidgey | PP Up |
+| Mr. Psychic | "Don't say a word!" | TM29 |
+| The Day Care lady, Route 5 | Her sister runs Hoenn's. They share a ranch | Day Care in both regions |
+| Cerulean's Bike Shop | He and Rydel trade parts by post | Mach for Acro, and back |
+
+**Fuchsia City and the south**
+
+| Who | What happens | Reward |
+|---|---|---|
+| The Warden | He sneezed. His teeth are in the tall grass. Again | Leftovers: he couldn't chew for a week |
+| Sara and Erik | Each waits for the other in a different place, for the second year | 2 Rare Candies, the presents they'd both bought |
+| The Secret House | You're the second person ever to find it | Choice Band |
+| The Fishing Guru's brothers | Fuchsia, and halfway down Route 12 | Good Rod and Super Rod, or 10 Net Balls and 10 Dive Balls |
+| The younger brother | Show him a big Magikarp. He writes it down in ink | 5 Net Balls for each record |
+| Prof. Oak's last aide, Route 15 | 120 species | Exp. Share |
+| Haden, Route 18 | He loves his Lickitung. He just can't keep anything dry | Lickitung for a Golduck |
+| The boy who wants to be a baby Kangaskhan | | Substitute, as often as you like |
+| The Move Deleter | He has a brother in Lilycove. One of them said he'd write | Forgets a move |
+
+**Kept for their own towns:** the Cinnabar trades and reviving fossils, Articuno, Mewtwo. **Still missing in towns already
+built:** the S.S. Anne's cabins.
 
 ---
 
