@@ -336,3 +336,18 @@ const u16 gMetatileAttributes_FrlgSafariZoneBuilding[] = INCBIN_U16("data/tilese
 
 const u16 gMetatiles_FrlgCinnabarIsland[] = INCBIN_U16("data/tilesets/secondary/frlg_cinnabar_island/metatiles.bin");
 const u16 gMetatileAttributes_FrlgCinnabarIsland[] = INCBIN_U16("data/tilesets/secondary/frlg_cinnabar_island/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgCinnabarGym[] = INCBIN_U16("data/tilesets/secondary/frlg_cinnabar_gym/metatiles.bin");
+const u16 gMetatileAttributes_FrlgCinnabarGym[] = INCBIN_U16("data/tilesets/secondary/frlg_cinnabar_gym/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgLab[] = INCBIN_U16("data/tilesets/secondary/frlg_lab/metatiles.bin");
+const u16 gMetatileAttributes_FrlgLab[] = INCBIN_U16("data/tilesets/secondary/frlg_lab/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgPokemonMansion[] = INCBIN_U16("data/tilesets/secondary/frlg_pokemon_mansion/metatiles.bin");
+const u16 gMetatileAttributes_FrlgPokemonMansion[] = INCBIN_U16("data/tilesets/secondary/frlg_pokemon_mansion/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgPalletTown[] = INCBIN_U16("data/tilesets/secondary/frlg_pallet_town/metatiles.bin");
+const u16 gMetatileAttributes_FrlgPalletTown[] = INCBIN_U16("data/tilesets/secondary/frlg_pallet_town/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgSeafoamIslands[] = INCBIN_U16("data/tilesets/secondary/frlg_seafoam_islands/metatiles.bin");
+const u16 gMetatileAttributes_FrlgSeafoamIslands[] = INCBIN_U16("data/tilesets/secondary/frlg_seafoam_islands/metatile_attributes.bin");

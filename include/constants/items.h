@@ -409,6 +409,9 @@ enum {
     ITEM_MAGMA_EMBLEM,
     ITEM_OLD_SEA_MAP,
 
+    // Kanto
+    ITEM_LETTER_TO_RED,
+
     ITEMS_COUNT
 };
 

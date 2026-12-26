@@ -75,6 +75,7 @@ const u8 gTrainerClassNames[][13] = {
     [TRAINER_CLASS_TAMER] = _("TAMER"),
     [TRAINER_CLASS_CUE_BALL] = _("CUE BALL"),
     [TRAINER_CLASS_CRUSH_KIN] = _("CRUSH KIN"),
+    [TRAINER_CLASS_BURGLAR] = _("BURGLAR"),
     [TRAINER_CLASS_BIKER] = _("BIKER"),
     [TRAINER_CLASS_ROCKER] = _("ROCKER"),
 };

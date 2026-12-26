@@ -112,6 +112,28 @@ WWWWWWWWWW""",
 .#G HP HH.
 .######H .
 ..... ....""",
+    'cinnabar': """
+WWWWWWWWWW
+W.SSS  G.W
+W.SSS  # W
+W  ##### W
+W HH  #  W
+W HH P#M W
+W  ##### W
+W        W
+W........W
+WWWWWWWWWW""",
+    'pallet': """
+.....#....
+.    #   .
+. H  # H .
+. H  # H .
+. ###### .
+.  # SSS .
+.  # SSS .
+.  ##### .
+.        .
+.WWWWWWWW.""",
     'indigo_plateau': """
 ..........
 ..........

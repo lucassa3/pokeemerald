@@ -1114,6 +1114,40 @@
 #define TRAINER_TAMER_PHIL                  1106
 #define TRAINER_TAMER_EDGAR                 1107
 #define TRAINER_LEADER_KOGA                 1108
+#define TRAINER_SCIENTIST_TED               1109
+#define TRAINER_YOUNGSTER_JOHNSON           1110
+#define TRAINER_BURGLAR_ARNIE               1111
+#define TRAINER_BURGLAR_SIMON               1112
+#define TRAINER_SCIENTIST_BRAYDON           1113
+#define TRAINER_BURGLAR_LEWIS               1114
+#define TRAINER_SCIENTIST_IVAN              1115
+#define TRAINER_SWIMMER_MALE_BARRY          1116
+#define TRAINER_SWIMMER_FEMALE_SHIRLEY      1117
+#define TRAINER_SWIMMER_FEMALE_TIFFANY      1118
+#define TRAINER_PICNICKER_IRENE             1119
+#define TRAINER_SWIMMER_MALE_DEAN           1120
+#define TRAINER_SWIMMER_MALE_DARRIN         1121
+#define TRAINER_BIRD_KEEPER_ROGER           1122
+#define TRAINER_SWIMMER_FEMALE_NORA         1123
+#define TRAINER_PICNICKER_MISSY             1124
+#define TRAINER_SWIMMER_FEMALE_MELISSA      1125
+#define TRAINER_FISHERMAN_RONALD            1126
+#define TRAINER_FISHERMAN_WADE              1127
+#define TRAINER_SWIMMER_MALE_SPENCER        1128
+#define TRAINER_SIS_AND_BRO_LIL_IAN         1129
+#define TRAINER_SWIMMER_MALE_JACK           1130
+#define TRAINER_SWIMMER_MALE_JEROME         1131
+#define TRAINER_SWIMMER_MALE_ROLAND         1132
+#define TRAINER_FISHERMAN_CLAUDE            1133
+#define TRAINER_FISHERMAN_NOLAN             1134
+#define TRAINER_LEADER_BLAINE               1135
+#define TRAINER_SUPER_NERD_ERIK             1136
+#define TRAINER_SUPER_NERD_AVERY            1137
+#define TRAINER_SUPER_NERD_DEREK            1138
+#define TRAINER_SUPER_NERD_ZAC              1139
+#define TRAINER_BURGLAR_QUINN               1140
+#define TRAINER_BURGLAR_RAMON               1141
+#define TRAINER_BURGLAR_DUSTY               1142
 
 // NOTE: Each Trainer uses a flag to record whether they've been defeated. Trainers below MAX_TRAINERS_COUNT use the
 //       block at TRAINER_FLAGS_START, the Kanto League uses TRAINER_FLAGS_EXTRA_START and trainers from
@@ -1121,7 +1155,7 @@
 //       KANTO_TRAINER_FLAGS_COUNT Kanto trainers fit without changing MAX_TRAINERS_COUNT, which would move every
 //       flag after the trainer flags and break existing saves
 
-#define TRAINERS_COUNT                      1109
+#define TRAINERS_COUNT                      1143
 #define MAX_TRAINERS_COUNT                  864
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

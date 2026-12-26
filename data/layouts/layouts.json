@@ -5800,6 +5800,256 @@
       "secondary_tileset": "gTileset_FrlgCinnabarIsland",
       "border_filepath": "data/layouts/Route20/border.bin",
       "blockdata_filepath": "data/layouts/Route20/map.bin"
+    },
+    {
+      "id": "LAYOUT_CINNABAR_ISLAND",
+      "name": "CinnabarIsland_Layout",
+      "width": 24,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgCinnabarIsland",
+      "border_filepath": "data/layouts/CinnabarIsland/border.bin",
+      "blockdata_filepath": "data/layouts/CinnabarIsland/map.bin"
+    },
+    {
+      "id": "LAYOUT_CINNABAR_ISLAND_GYM",
+      "name": "CinnabarIsland_Gym_Layout",
+      "width": 30,
+      "height": 25,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgCinnabarGym",
+      "border_filepath": "data/layouts/CinnabarIsland_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/CinnabarIsland_Gym/map.bin"
+    },
+    {
+      "id": "LAYOUT_CINNABAR_ISLAND_POKEMON_LAB_ENTRANCE",
+      "name": "CinnabarIsland_PokemonLab_Entrance_Layout",
+      "width": 28,
+      "height": 11,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgLab",
+      "border_filepath": "data/layouts/CinnabarIsland_PokemonLab_Entrance/border.bin",
+      "blockdata_filepath": "data/layouts/CinnabarIsland_PokemonLab_Entrance/map.bin"
+    },
+    {
+      "id": "LAYOUT_CINNABAR_ISLAND_POKEMON_LAB_EXPERIMENT_ROOM",
+      "name": "CinnabarIsland_PokemonLab_ExperimentRoom_Layout",
+      "width": 15,
+      "height": 11,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgLab",
+      "border_filepath": "data/layouts/CinnabarIsland_PokemonLab_ExperimentRoom/border.bin",
+      "blockdata_filepath": "data/layouts/CinnabarIsland_PokemonLab_ExperimentRoom/map.bin"
+    },
+    {
+      "id": "LAYOUT_CINNABAR_ISLAND_POKEMON_LAB_LOUNGE",
+      "name": "CinnabarIsland_PokemonLab_Lounge_Layout",
+      "width": 15,
+      "height": 11,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgLab",
+      "border_filepath": "data/layouts/CinnabarIsland_PokemonLab_Lounge/border.bin",
+      "blockdata_filepath": "data/layouts/CinnabarIsland_PokemonLab_Lounge/map.bin"
+    },
+    {
+      "id": "LAYOUT_CINNABAR_ISLAND_POKEMON_LAB_RESEARCH_ROOM",
+      "name": "CinnabarIsland_PokemonLab_ResearchRoom_Layout",
+      "width": 15,
+      "height": 11,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgLab",
+      "border_filepath": "data/layouts/CinnabarIsland_PokemonLab_ResearchRoom/border.bin",
+      "blockdata_filepath": "data/layouts/CinnabarIsland_PokemonLab_ResearchRoom/map.bin"
+    },
+    {
+      "id": "LAYOUT_POKEMON_MANSION_1F",
+      "name": "PokemonMansion_1F_Layout",
+      "width": 38,
+      "height": 35,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgPokemonMansion",
+      "border_filepath": "data/layouts/PokemonMansion_1F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonMansion_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_POKEMON_MANSION_2F",
+      "name": "PokemonMansion_2F_Layout",
+      "width": 38,
+      "height": 38,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgPokemonMansion",
+      "border_filepath": "data/layouts/PokemonMansion_2F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonMansion_2F/map.bin"
+    },
+    {
+      "id": "LAYOUT_POKEMON_MANSION_3F",
+      "name": "PokemonMansion_3F_Layout",
+      "width": 38,
+      "height": 35,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgPokemonMansion",
+      "border_filepath": "data/layouts/PokemonMansion_3F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonMansion_3F/map.bin"
+    },
+    {
+      "id": "LAYOUT_POKEMON_MANSION_B1F",
+      "name": "PokemonMansion_B1F_Layout",
+      "width": 38,
+      "height": 35,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgPokemonMansion",
+      "border_filepath": "data/layouts/PokemonMansion_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/PokemonMansion_B1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE21_NORTH",
+      "name": "Route21_North_Layout",
+      "width": 24,
+      "height": 50,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgPalletTown",
+      "border_filepath": "data/layouts/Route21_North/border.bin",
+      "blockdata_filepath": "data/layouts/Route21_North/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE21_SOUTH",
+      "name": "Route21_South_Layout",
+      "width": 24,
+      "height": 50,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgCinnabarIsland",
+      "border_filepath": "data/layouts/Route21_South/border.bin",
+      "blockdata_filepath": "data/layouts/Route21_South/map.bin"
+    },
+    {
+      "id": "LAYOUT_SEAFOAM_ISLANDS_1F",
+      "name": "SeafoamIslands_1F_Layout",
+      "width": 38,
+      "height": 24,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgSeafoamIslands",
+      "border_filepath": "data/layouts/SeafoamIslands_1F/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_SEAFOAM_ISLANDS_B1F",
+      "name": "SeafoamIslands_B1F_Layout",
+      "width": 38,
+      "height": 23,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgSeafoamIslands",
+      "border_filepath": "data/layouts/SeafoamIslands_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_B1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_SEAFOAM_ISLANDS_B2F",
+      "name": "SeafoamIslands_B2F_Layout",
+      "width": 38,
+      "height": 24,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgSeafoamIslands",
+      "border_filepath": "data/layouts/SeafoamIslands_B2F/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_B2F/map.bin"
+    },
+    {
+      "id": "LAYOUT_SEAFOAM_ISLANDS_B3F",
+      "name": "SeafoamIslands_B3F_Layout",
+      "width": 38,
+      "height": 24,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgSeafoamIslands",
+      "border_filepath": "data/layouts/SeafoamIslands_B3F/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_B3F/map.bin"
+    },
+    {
+      "id": "LAYOUT_SEAFOAM_ISLANDS_B4F",
+      "name": "SeafoamIslands_B4F_Layout",
+      "width": 38,
+      "height": 24,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgSeafoamIslands",
+      "border_filepath": "data/layouts/SeafoamIslands_B4F/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_B4F/map.bin"
+    },
+    {
+      "id": "LAYOUT_PALLET_TOWN",
+      "name": "PalletTown_Layout",
+      "width": 24,
+      "height": 20,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgPalletTown",
+      "border_filepath": "data/layouts/PalletTown/border.bin",
+      "blockdata_filepath": "data/layouts/PalletTown/map.bin"
+    },
+    {
+      "id": "LAYOUT_PALLET_TOWN_PLAYERS_HOUSE_1F",
+      "name": "PalletTown_PlayersHouse_1F_Layout",
+      "width": 13,
+      "height": 10,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgGenericBuilding1",
+      "border_filepath": "data/layouts/PalletTown_PlayersHouse_1F/border.bin",
+      "blockdata_filepath": "data/layouts/PalletTown_PlayersHouse_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_PALLET_TOWN_PLAYERS_HOUSE_2F",
+      "name": "PalletTown_PlayersHouse_2F_Layout",
+      "width": 12,
+      "height": 9,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgGenericBuilding1",
+      "border_filepath": "data/layouts/PalletTown_PlayersHouse_2F/border.bin",
+      "blockdata_filepath": "data/layouts/PalletTown_PlayersHouse_2F/map.bin"
+    },
+    {
+      "id": "LAYOUT_PALLET_TOWN_PROFESSOR_OAKS_LAB",
+      "name": "PalletTown_ProfessorOaksLab_Layout",
+      "width": 13,
+      "height": 14,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgLab",
+      "border_filepath": "data/layouts/PalletTown_ProfessorOaksLab/border.bin",
+      "blockdata_filepath": "data/layouts/PalletTown_ProfessorOaksLab/map.bin"
+    },
+    {
+      "id": "LAYOUT_PALLET_TOWN_RIVALS_HOUSE",
+      "name": "PalletTown_RivalsHouse_Layout",
+      "width": 13,
+      "height": 10,
+      "primary_tileset": "gTileset_FrlgBuilding",
+      "secondary_tileset": "gTileset_FrlgGenericBuilding2",
+      "border_filepath": "data/layouts/PalletTown_RivalsHouse/border.bin",
+      "blockdata_filepath": "data/layouts/PalletTown_RivalsHouse/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE1",
+      "name": "Route1_Layout",
+      "width": 24,
+      "height": 40,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgPalletTown",
+      "border_filepath": "data/layouts/Route1/border.bin",
+      "blockdata_filepath": "data/layouts/Route1/map.bin"
+    },
+    {
+      "id": "LAYOUT_SEAFOAM_ISLANDS_B3F_CURRENT_STOPPED",
+      "name": "SeafoamIslands_B3F_CurrentStopped_Layout",
+      "width": 38,
+      "height": 24,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgSeafoamIslands",
+      "border_filepath": "data/layouts/SeafoamIslands_B3F_CurrentStopped/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_B3F_CurrentStopped/map.bin"
+    },
+    {
+      "id": "LAYOUT_SEAFOAM_ISLANDS_B4F_CURRENT_STOPPED",
+      "name": "SeafoamIslands_B4F_CurrentStopped_Layout",
+      "width": 38,
+      "height": 24,
+      "primary_tileset": "gTileset_FrlgGeneral",
+      "secondary_tileset": "gTileset_FrlgSeafoamIslands",
+      "border_filepath": "data/layouts/SeafoamIslands_B4F_CurrentStopped/border.bin",
+      "blockdata_filepath": "data/layouts/SeafoamIslands_B4F_CurrentStopped/map.bin"
     }
   ]
 }

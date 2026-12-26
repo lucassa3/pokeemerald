@@ -191,6 +191,18 @@
       "map": "MAP_FUCHSIA_CITY",
       "x": 25,
       "y": 32
+    },
+    {
+      "id": "HEAL_LOCATION_CINNABAR_ISLAND",
+      "map": "MAP_CINNABAR_ISLAND",
+      "x": 14,
+      "y": 12
+    },
+    {
+      "id": "HEAL_LOCATION_PALLET_TOWN",
+      "map": "MAP_PALLET_TOWN",
+      "x": 6,
+      "y": 8
     }
   ]
 }

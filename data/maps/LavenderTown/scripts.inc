@@ -4,6 +4,9 @@ LavenderTown_MapScripts::
 	.byte 0
 
 LavenderTown_OnTransition::
+	call_if_eq VAR_LAB_PHOTO_STATE, 3, LavenderTown_EventScript_BlaineArrives  @ Not the moment one leaves Mr. Fuji's house
+	call_if_eq VAR_LAB_PHOTO_STATE, 2, LavenderTown_EventScript_BlaineOnHisWay
+	call_if_lt VAR_LAB_PHOTO_STATE, 4, LavenderTown_EventScript_HideOldFriends
 	setflag FLAG_VISITED_LAVENDER_TOWN
 	end
 
@@ -91,3 +94,68 @@ LavenderTown_Text_VolunteerPokemonHouse:
 LavenderTown_Text_PokemonTowerSign:
 	.string "POKéMON TOWER\n"
 	.string "Becalm the Spirits of POKéMON$"
+
+LavenderTown_EventScript_BlaineArrives::
+	setvar VAR_LAB_PHOTO_STATE, 4
+	return
+
+LavenderTown_EventScript_BlaineOnHisWay::
+	setvar VAR_LAB_PHOTO_STATE, 3
+	return
+
+LavenderTown_EventScript_HideOldFriends::
+	setflag FLAG_TEMP_11
+	return
+
+LavenderTown_Text_OldFriends:
+	.string "BLAINE: Your tea is terrible!\p"
+	.string "MR. FUJI: It always was.\p"
+	.string "…\p"
+	.string "BLAINE: Go on. The child's been down\n"
+	.string "there. Tell the rest of it.\p"
+	.string "It takes money to do something that\n"
+	.string "foolish.\p"
+	.string "MR. FUJI: A man came. Polite. A very good\n"
+	.string "coat.\p"
+	.string "He didn't ask if it would be strong.\p"
+	.string "He asked if it would stay.$"
+
+LavenderTown_Text_FujiCave:
+	.string "MR. FUJI: You want to know where it is\n"
+	.string "now.\p"
+	.string "In a cave, near CERULEAN. It isn't\n"
+	.string "hiding.\p"
+	.string "It is waiting for everybody to stop\n"
+	.string "wanting something.$"
+
+LavenderTown_Text_BlaineAfter:
+	.string "BLAINE: I shouted for a year so that I\n"
+	.string "wouldn't have to hear it was quiet!\p"
+	.string "…This really is terrible tea. Is there\n"
+	.string "any more?$"
+
+LavenderTown_EventScript_MeetOldFriends::
+	msgbox LavenderTown_Text_OldFriends, MSGBOX_DEFAULT
+	setflag FLAG_HEARD_WHO_PAID
+	release
+	end
+
+LavenderTown_EventScript_MrFuji::
+	lock
+	goto_if_unset FLAG_HEARD_WHO_PAID, LavenderTown_EventScript_MeetOldFriends
+	faceplayer
+	goto_if_unset FLAG_RECEIVED_POKE_FLUTE, LavenderTown_VolunteerPokemonHouse_EventScript_MrFujiFlute
+	msgbox LavenderTown_Text_FujiCave, MSGBOX_DEFAULT
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFujiAskRed, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LavenderTown_VolunteerPokemonHouse_EventScript_MrFujiNotRed
+	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFujiRed, MSGBOX_DEFAULT
+	release
+	end
+
+LavenderTown_EventScript_Blaine::
+	lock
+	goto_if_unset FLAG_HEARD_WHO_PAID, LavenderTown_EventScript_MeetOldFriends
+	faceplayer
+	msgbox LavenderTown_Text_BlaineAfter, MSGBOX_DEFAULT
+	release
+	end

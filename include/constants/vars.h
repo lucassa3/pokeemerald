@@ -299,6 +299,12 @@
 #define VAR_CYCLING_ROAD_STATE                           (KANTO_VARS_START + 0xE) // 1: riding on Kanto's Cycling Road
 #define VAR_FUCHSIA_GYM_STATE                            (KANTO_VARS_START + 0xF) // 1: Koga's daughter gave up her disguise
 #define VAR_MAGIKARP_SIZE_RECORD                         (KANTO_VARS_START + 0x10)
+#define VAR_CINNABAR_ISLAND_STATE                        (KANTO_VARS_START + 0x11) // 1: the Gym is unlocked
+#define VAR_LAB_PHOTO_STATE                              (KANTO_VARS_START + 0x12) // 1: Blaine's photo is in the Bag, 2: Mr. Fuji has it, 3: ..., 4: the two sit outside the Pokemon House
+#define VAR_FOSSIL_STATE                                 (KANTO_VARS_START + 0x13) // 1: the lab is working on it, 2: it's alive
+#define VAR_FOSSIL_SPECIES                               (KANTO_VARS_START + 0x14)
+#define VAR_SEAFOAM_B4F_STATE                            (KANTO_VARS_START + 0x15) // 1: carried down from B3F by the current
+#define VAR_DAISYS_KANTO_STARTER                         (KANTO_VARS_START + 0x16) // Species of the starter Daisy gave the player
 
 // Values for VAR_SS_ANNE_STATE
 #define SS_ANNE_NOT_BOARDED  0

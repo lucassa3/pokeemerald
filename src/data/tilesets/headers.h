@@ -1298,3 +1298,58 @@ const struct Tileset gTileset_FrlgCinnabarIsland =
     .metatileAttributes = gMetatileAttributes_FrlgCinnabarIsland,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_FrlgCinnabarGym =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgCinnabarGym,
+    .palettes = gTilesetPalettes_FrlgCinnabarGym,
+    .metatiles = gMetatiles_FrlgCinnabarGym,
+    .metatileAttributes = gMetatileAttributes_FrlgCinnabarGym,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgLab =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgLab,
+    .palettes = gTilesetPalettes_FrlgLab,
+    .metatiles = gMetatiles_FrlgLab,
+    .metatileAttributes = gMetatileAttributes_FrlgLab,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgPokemonMansion =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgPokemonMansion,
+    .palettes = gTilesetPalettes_FrlgPokemonMansion,
+    .metatiles = gMetatiles_FrlgPokemonMansion,
+    .metatileAttributes = gMetatileAttributes_FrlgPokemonMansion,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgPalletTown =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgPalletTown,
+    .palettes = gTilesetPalettes_FrlgPalletTown,
+    .metatiles = gMetatiles_FrlgPalletTown,
+    .metatileAttributes = gMetatileAttributes_FrlgPalletTown,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgSeafoamIslands =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgSeafoamIslands,
+    .palettes = gTilesetPalettes_FrlgSeafoamIslands,
+    .metatiles = gMetatiles_FrlgSeafoamIslands,
+    .metatileAttributes = gMetatileAttributes_FrlgSeafoamIslands,
+    .callback = NULL,
+};

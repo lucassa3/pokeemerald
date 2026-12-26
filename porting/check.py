@@ -138,6 +138,11 @@ class Map:
         self.attributes = [self.bin(Map.tilesets[l[k]]) for k in ('primary_tileset', 'secondary_tileset')]
         self.warps = {(w['x'], w['y']) for w in self.j['warp_events']}
         self.people = {(o['x'], o['y']) for o in self.j['object_events']}
+        # Doors that a script opens. The Mansion's floors share one file, with the floor at the end of each label
+        scripts = read(ROOT, 'data/maps', name, 'scripts.inc')
+        if name.startswith('PokemonMansion_'):
+            scripts += ''.join(re.findall(r'^\w+_%s::\n(?:\t.*\n)+' % name.split('_')[1], read(ROOT, 'data/scripts/pokemon_mansion.inc'), re.M))
+        self.opened = {(int(x), int(y)) for x, y in re.findall(r'setmetatile\s+(\d+),\s*(\d+),\s*\w+,\s*(?:0|FALSE)\b', scripts)}
 
     @staticmethod
     def bin(path):
@@ -158,7 +163,7 @@ class Map:
         """Tiles one can get to from these, on foot or surfing; elevation is ignored."""
         still = {(o['x'], o['y']) for o in self.j['object_events'] if o['flag'] == '0' and re.search('FACE|LOOK', o['movement_type'])}
         closed = self.closed()
-        free = lambda x, y: 0 <= x < self.w and 0 <= y < self.h and (not self.blocks[y * self.w + x] >> 10 & 3 or (x, y) in self.warps) and (x, y) not in still
+        free = lambda x, y: 0 <= x < self.w and 0 <= y < self.h and (not self.blocks[y * self.w + x] >> 10 & 3 or (x, y) in self.warps or (x, y) in self.opened) and (x, y) not in still
         ledges = {(0, 1): 'MB_JUMP_SOUTH', (0, -1): 'MB_JUMP_NORTH', (1, 0): 'MB_JUMP_EAST', (-1, 0): 'MB_JUMP_WEST'}
         todo = [p for p in seeds if p in self.warps or free(*p)]
         seen = set(todo)

@@ -217,23 +217,3 @@ Route19_Text_RouteSign:
 Route19_EventScript_RouteSign::
 	msgbox Route19_Text_RouteSign, MSGBOX_SIGN
 	end
-
-Route19_Text_CurrentClosed:
-	.string "The current pushes back, hard and cold.\n"
-	.string "There's ice in it.\p"
-	.string "Somewhere ahead, past the mist,\n"
-	.string "something is singing.\p"
-	.string "It isn't the day for it yet.$"
-
-Route19_Movement_StepRight:
-	walk_right
-	step_end
-
-Route19_EventScript_CurrentClosed::
-	lockall
-	msgbox Route19_Text_CurrentClosed, MSGBOX_DEFAULT
-	closemessage
-	applymovement LOCALID_PLAYER, Route19_Movement_StepRight
-	waitmovement 0
-	releaseall
-	end
