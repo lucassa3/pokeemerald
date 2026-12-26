@@ -303,6 +303,12 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
 #define METATILE_Frlg_ViridianCity_Door            0x299
 #define METATILE_Frlg_PewterCity_Door              0x2CE
 #define METATILE_Frlg_LavenderTown_Door            0x2A2
+#define METATILE_Frlg_CeladonCity_DeptStoreDoor    0x294
+#define METATILE_Frlg_DepartmentStore_ElevatorDoor 0x28D
+#define METATILE_Frlg_SilphCo_HideoutElevatorDoor  0x2AB
+#define METATILE_Frlg_SilphCo_ElevatorDoor         0x2E2
+#define METATILE_Frlg_SaffronCity_Door             0x284
+#define METATILE_Frlg_SaffronCity_SilphCoDoor      0x2BC
 
 static const u8 sDoorAnimTiles_FrlgSlidingDouble[] = INCGFX_U8("graphics/door_anims/frlg_sliding_double.png", ".4bpp");
 static const u16 sDoorNullPaletteFrlg1[16] = {};
@@ -330,6 +336,24 @@ static const u16 sDoorNullPaletteFrlg10[16] = {};
 
 static const u8 sDoorAnimTiles_FrlgLavenderTownDoor[] = INCGFX_U8("graphics/door_anims/frlg_lavender.png", ".4bpp");
 static const u16 sDoorNullPaletteFrlg11[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgCeladonCityDeptStoreDoor[] = INCGFX_U8("graphics/door_anims/frlg_dept_store.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg12[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgDeptStoreElevator[] = INCGFX_U8("graphics/door_anims/frlg_dept_store_elevator.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg13[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgHideoutElevator[] = INCGFX_U8("graphics/door_anims/frlg_hideout_elevator.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg14[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgSilphCoElevator[] = INCGFX_U8("graphics/door_anims/frlg_silph_co_elevator.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg15[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgSaffronCityDoor[] = INCGFX_U8("graphics/door_anims/frlg_saffron.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg16[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgSaffronCitySilphCoDoor[] = INCGFX_U8("graphics/door_anims/frlg_silph_co.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg17[16] = {};
 
 static const struct DoorAnimFrame sFrlgSmallDoorOpenAnimFrames[] =
 {
@@ -363,6 +387,15 @@ static const u8 sDoorAnimPalettes_FrlgPewterCityDoor[] = {8, 8, 8, 8, 8, 8, 8, 8
 
 static const u8 sDoorAnimPalettes_FrlgLavenderTownDoor[] = {9, 9, 9, 9, 9, 9, 9, 9};
 
+static const u8 sDoorAnimPalettes_FrlgCeladonCityDeptStoreDoor[] = {3, 3, 3, 3, 3, 3, 3, 3};
+static const u8 sDoorAnimPalettes_FrlgDeptStoreElevator[] = {8, 8, 8, 8, 8, 8, 8, 8};
+static const u8 sDoorAnimPalettes_FrlgHideoutElevator[] = {12, 12, 2, 2, 2, 2, 2, 2};
+static const u8 sDoorAnimPalettes_FrlgSilphCoElevator[] = {8, 8, 2, 2, 2, 2, 2, 2};
+
+static const u8 sDoorAnimPalettes_FrlgSaffronCityDoor[] = {8, 8, 8, 8, 8, 8, 8, 8};
+
+static const u8 sDoorAnimPalettes_FrlgSaffronCitySilphCoDoor[] = {3, 3, 3, 3, 3, 3, 3, 3};
+
 static const struct DoorGraphics sFrlgDoorAnimGraphicsTable[] =
 {
     {METATILE_Frlg_General_SlidingDoubleDoor,   DOOR_SOUND_SLIDING, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgSlidingDouble, sDoorAnimPalettes_FrlgSlidingDouble},
@@ -376,6 +409,12 @@ static const struct DoorGraphics sFrlgDoorAnimGraphicsTable[] =
     {METATILE_Frlg_ViridianCity_Door, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgViridianCityDoor, sDoorAnimPalettes_FrlgViridianCityDoor},
     {METATILE_Frlg_PewterCity_Door, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgPewterCityDoor, sDoorAnimPalettes_FrlgPewterCityDoor},
     {METATILE_Frlg_LavenderTown_Door, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgLavenderTownDoor, sDoorAnimPalettes_FrlgLavenderTownDoor},
+    {METATILE_Frlg_CeladonCity_DeptStoreDoor, DOOR_SOUND_SLIDING, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgCeladonCityDeptStoreDoor, sDoorAnimPalettes_FrlgCeladonCityDeptStoreDoor},
+    {METATILE_Frlg_DepartmentStore_ElevatorDoor, DOOR_SOUND_SLIDING, 1, sDoorAnimTiles_FrlgDeptStoreElevator, sDoorAnimPalettes_FrlgDeptStoreElevator},
+    {METATILE_Frlg_SilphCo_HideoutElevatorDoor, DOOR_SOUND_SLIDING, 1, sDoorAnimTiles_FrlgHideoutElevator, sDoorAnimPalettes_FrlgHideoutElevator},
+    {METATILE_Frlg_SilphCo_ElevatorDoor, DOOR_SOUND_SLIDING, 1, sDoorAnimTiles_FrlgSilphCoElevator, sDoorAnimPalettes_FrlgSilphCoElevator},
+    {METATILE_Frlg_SaffronCity_Door, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgSaffronCityDoor, sDoorAnimPalettes_FrlgSaffronCityDoor},
+    {METATILE_Frlg_SaffronCity_SilphCoDoor, DOOR_SOUND_SLIDING, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgSaffronCitySilphCoDoor, sDoorAnimPalettes_FrlgSaffronCitySilphCoDoor},
     {},
 };
 

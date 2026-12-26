@@ -1144,3 +1144,102 @@ const struct Tileset gTileset_FrlgPokemonTower =
     .metatileAttributes = gMetatileAttributes_FrlgPokemonTower,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_FrlgCeladonCity =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgCeladonCity,
+    .palettes = gTilesetPalettes_FrlgCeladonCity,
+    .metatiles = gMetatiles_FrlgCeladonCity,
+    .metatileAttributes = gMetatileAttributes_FrlgCeladonCity,
+    .callback = InitTilesetAnim_FrlgCeladonCity,
+};
+
+const struct Tileset gTileset_FrlgCondominiums =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgCondominiums,
+    .palettes = gTilesetPalettes_FrlgCondominiums,
+    .metatiles = gMetatiles_FrlgCondominiums,
+    .metatileAttributes = gMetatileAttributes_FrlgCondominiums,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgSchool =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgSchool,
+    .palettes = gTilesetPalettes_FrlgSchool,
+    .metatiles = gMetatiles_FrlgSchool,
+    .metatileAttributes = gMetatileAttributes_FrlgSchool,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgDepartmentStore =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgDepartmentStore,
+    .palettes = gTilesetPalettes_FrlgDepartmentStore,
+    .metatiles = gMetatiles_FrlgDepartmentStore,
+    .metatileAttributes = gMetatileAttributes_FrlgDepartmentStore,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgSilphCo =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgCondominiums,
+    .palettes = gTilesetPalettes_FrlgCondominiums,
+    .metatiles = gMetatiles_FrlgSilphCo,
+    .metatileAttributes = gMetatileAttributes_FrlgSilphCo,
+    .callback = InitTilesetAnim_FrlgSilphCo,
+};
+
+const struct Tileset gTileset_FrlgGameCorner =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgGameCorner,
+    .palettes = gTilesetPalettes_FrlgGameCorner,
+    .metatiles = gMetatiles_FrlgGameCorner,
+    .metatileAttributes = gMetatileAttributes_FrlgGameCorner,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgCeladonGym =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgCeladonGym,
+    .palettes = gTilesetPalettes_FrlgCeladonGym,
+    .metatiles = gMetatiles_FrlgCeladonGym,
+    .metatileAttributes = gMetatileAttributes_FrlgCeladonGym,
+    .callback = InitTilesetAnim_FrlgCeladonGym,
+};
+
+const struct Tileset gTileset_FrlgRestaurantHotel =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgRestaurantHotel,
+    .palettes = gTilesetPalettes_FrlgRestaurantHotel,
+    .metatiles = gMetatiles_FrlgRestaurantHotel,
+    .metatileAttributes = gMetatileAttributes_FrlgRestaurantHotel,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgSaffronCity =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgSaffronCity,
+    .palettes = gTilesetPalettes_FrlgSaffronCity,
+    .metatiles = gMetatiles_FrlgSaffronCity,
+    .metatileAttributes = gMetatileAttributes_FrlgSaffronCity,
+    .callback = NULL,
+};

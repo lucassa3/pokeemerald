@@ -173,6 +173,12 @@
       "map": "MAP_ROUTE10",
       "x": 13,
       "y": 21
+    },
+    {
+      "id": "HEAL_LOCATION_CELADON_CITY",
+      "map": "MAP_CELADON_CITY",
+      "x": 48,
+      "y": 12
     }
   ]
 }

@@ -34,7 +34,8 @@
     "gMapGroup_IndoorRoute123",
     "gMapGroup_IndoorRoute119",
     "gMapGroup_IndoorRoute124",
-    "gMapGroup_Kanto"
+    "gMapGroup_Kanto",
+    "gMapGroup_Kanto2"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -788,5 +789,43 @@
     "Route12",
     "Route12_NorthEntrance_1F",
     "Route12_NorthEntrance_2F"
+  ],
+  "gMapGroup_Kanto2": [
+    "CeladonCity",
+    "CeladonCity_Condominiums_1F",
+    "CeladonCity_Condominiums_2F",
+    "CeladonCity_Condominiums_3F",
+    "CeladonCity_Condominiums_Roof",
+    "CeladonCity_Condominiums_RoofRoom",
+    "CeladonCity_DepartmentStore_1F",
+    "CeladonCity_DepartmentStore_2F",
+    "CeladonCity_DepartmentStore_3F",
+    "CeladonCity_DepartmentStore_4F",
+    "CeladonCity_DepartmentStore_5F",
+    "CeladonCity_DepartmentStore_Elevator",
+    "CeladonCity_DepartmentStore_Roof",
+    "CeladonCity_GameCorner",
+    "CeladonCity_GameCorner_PrizeRoom",
+    "CeladonCity_Gym",
+    "CeladonCity_Hotel",
+    "CeladonCity_House1",
+    "CeladonCity_PokemonCenter_1F",
+    "CeladonCity_PokemonCenter_2F",
+    "CeladonCity_Restaurant",
+    "RocketHideout_B1F",
+    "RocketHideout_B2F",
+    "RocketHideout_B3F",
+    "RocketHideout_B4F",
+    "RocketHideout_Elevator",
+    "Route7",
+    "Route7_EastEntrance",
+    "UndergroundPath_EastEntrance",
+    "UndergroundPath_EastWestTunnel",
+    "UndergroundPath_WestEntrance",
+    "Route16",
+    "Route16_House",
+    "Route16_NorthEntrance_1F",
+    "Route16_NorthEntrance_2F",
+    "SaffronCity_Connection"
   ]
 }

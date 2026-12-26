@@ -3,7 +3,13 @@ LavenderTown_Mart_MapScripts::
 	.byte 0
 
 LavenderTown_Mart_EventScript_BaldingMan::
-	msgbox LavenderTown_Mart_Text_SearchingForStatRaiseItems, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_RECEIVED_PP_MAX_IN_LAVENDER, LavenderTown_Mart_EventScript_XAttackAfter
+	checkitem ITEM_X_ATTACK
+	goto_if_eq VAR_RESULT, TRUE, LavenderTown_Mart_EventScript_XAttackAsk
+	msgbox LavenderTown_Mart_Text_SearchingForStatRaiseItems, MSGBOX_DEFAULT
+	release
 	end
 
 LavenderTown_Mart_EventScript_Rocker::
@@ -55,3 +61,46 @@ LavenderTown_Mart_Text_SearchingForStatRaiseItems:
 	.string "STORE in CELADON CITY.\p"
 	.string "It's been a year of “try CELADON\n"
 	.string "CITY”.$"
+
+LavenderTown_Mart_Text_XAttackAsk:
+	.string "…Wait. Is that an X ATTACK? In your\n"
+	.string "BAG?\p"
+	.string "You got it in CELADON? So it's a real\n"
+	.string "place.\p"
+	.string "Could I… May I have it?$"
+
+LavenderTown_Mart_Text_XAttackNo:
+	.string "No, no. It's yours. You're the one who\n"
+	.string "went.$"
+
+LavenderTown_Mart_Text_XAttackThanks:
+	.string "It's lighter than I thought!\p"
+	.string "I was saving this for the day I found\n"
+	.string "one. I won't need it now.$"
+
+LavenderTown_Mart_Text_XAttackAfter:
+	.string "I haven't opened it. I just like to know\n"
+	.string "that it's there.\p"
+	.string "…The clerk says that CELADON has X\n"
+	.string "DEFEND, too.$"
+
+LavenderTown_Mart_EventScript_XAttackAsk::
+	msgbox LavenderTown_Mart_Text_XAttackAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LavenderTown_Mart_EventScript_XAttackNo
+	msgbox LavenderTown_Mart_Text_XAttackThanks, MSGBOX_DEFAULT
+	giveitem ITEM_PP_MAX
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	removeitem ITEM_X_ATTACK
+	setflag FLAG_RECEIVED_PP_MAX_IN_LAVENDER
+	release
+	end
+
+LavenderTown_Mart_EventScript_XAttackNo::
+	msgbox LavenderTown_Mart_Text_XAttackNo, MSGBOX_DEFAULT
+	release
+	end
+
+LavenderTown_Mart_EventScript_XAttackAfter::
+	msgbox LavenderTown_Mart_Text_XAttackAfter, MSGBOX_DEFAULT
+	release
+	end

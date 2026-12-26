@@ -2,19 +2,13 @@
   "Route23": [
     "down"
   ],
-  "Route5": [
-    "down"
-  ],
-  "Route6": [
-    "up"
-  ],
   "Route2": [
     "down"
   ],
-  "Route8": [
-    "left"
-  ],
   "Route12": [
+    "down"
+  ],
+  "Route16": [
     "down"
   ]
 }

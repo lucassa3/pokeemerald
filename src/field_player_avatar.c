@@ -31,7 +31,7 @@
 #include "constants/songs.h"
 #include "constants/trainer_types.h"
 
-#define NUM_FORCED_MOVEMENTS 18
+#define NUM_FORCED_MOVEMENTS 22
 #define NUM_ACRO_BIKE_COLLISIONS 5
 
 static EWRAM_DATA u8 sSpinStartFacingDir = 0;
@@ -64,6 +64,11 @@ static bool8 ForcedMovement_SlideEast(void);
 static bool8 ForcedMovement_MatJump(void);
 static bool8 ForcedMovement_MatSpin(void);
 static bool8 ForcedMovement_MuddySlope(void);
+static bool8 ForcedMovement_SpinRight(void);
+static bool8 ForcedMovement_SpinLeft(void);
+static bool8 ForcedMovement_SpinUp(void);
+static bool8 ForcedMovement_SpinDown(void);
+static bool8 TryUpdatePlayerSpinDirection(void);
 
 static void MovePlayerNotOnBike(u8, u16);
 static u8 CheckMovementInputNotOnBike(u8);
@@ -162,6 +167,10 @@ static bool8 (*const sForcedMovementTestFuncs[NUM_FORCED_MOVEMENTS])(u8) =
     MetatileBehavior_IsSecretBaseJumpMat,
     MetatileBehavior_IsSecretBaseSpinMat,
     MetatileBehavior_IsMuddySlope,
+    MetatileBehavior_IsSpinRight,
+    MetatileBehavior_IsSpinLeft,
+    MetatileBehavior_IsSpinUp,
+    MetatileBehavior_IsSpinDown,
 };
 
 // + 1 for ForcedMovement_None, which is excluded above
@@ -186,6 +195,10 @@ static bool8 (*const sForcedMovementFuncs[NUM_FORCED_MOVEMENTS + 1])(void) =
     ForcedMovement_MatJump,
     ForcedMovement_MatSpin,
     ForcedMovement_MuddySlope,
+    ForcedMovement_SpinRight,
+    ForcedMovement_SpinLeft,
+    ForcedMovement_SpinUp,
+    ForcedMovement_SpinDown,
 };
 
 static void (*const sPlayerNotOnBikeFuncs[])(u8, u16) =
@@ -335,7 +348,7 @@ void PlayerStep(u8 direction, u16 newKeys, u16 heldKeys)
     struct ObjectEvent *playerObjEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
 
     HideShowWarpArrow(playerObjEvent);
-    if (gPlayerAvatar.preventStep == FALSE)
+    if (gPlayerAvatar.preventStep == FALSE && !TryUpdatePlayerSpinDirection())
     {
         Bike_TryAcroBikeHistoryUpdate(newKeys, heldKeys);
         if (TryInterruptObjectEventSpecialAnim(playerObjEvent, direction) == 0)
@@ -421,7 +434,10 @@ static u8 GetForcedMovementByMetatileBehavior(void)
         for (i = 0; i < NUM_FORCED_MOVEMENTS; i++)
         {
             if (sForcedMovementTestFuncs[i](metatileBehavior))
+            {
+                gPlayerAvatar.lastSpinTile = metatileBehavior;
                 return i + 1;
+            }
         }
     }
     return 0;
@@ -562,6 +578,62 @@ static bool8 ForcedMovement_MatJump(void)
 static bool8 ForcedMovement_MatSpin(void)
 {
     DoPlayerMatSpin();
+    return TRUE;
+}
+
+static void PlayerGoSpin(u8 direction)
+{
+    PlayerSetAnimId(GetSpinMovementAction(direction), COPY_MOVE_WALK);
+}
+
+static bool8 ForcedMovement_Spin(u8 direction)
+{
+    PlaySE(SE_M_RAZOR_WIND2);
+    return DoForcedMovement(direction, PlayerGoSpin);
+}
+
+static bool8 ForcedMovement_SpinRight(void)
+{
+    return ForcedMovement_Spin(DIR_EAST);
+}
+
+static bool8 ForcedMovement_SpinLeft(void)
+{
+    return ForcedMovement_Spin(DIR_WEST);
+}
+
+static bool8 ForcedMovement_SpinUp(void)
+{
+    return ForcedMovement_Spin(DIR_NORTH);
+}
+
+static bool8 ForcedMovement_SpinDown(void)
+{
+    return ForcedMovement_Spin(DIR_SOUTH);
+}
+
+// A spin tile sends the player off, and they keep going until another one turns them, a stop tile, or a wall
+static bool8 TryUpdatePlayerSpinDirection(void)
+{
+    struct ObjectEvent *playerObjEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
+    u8 i;
+
+    if (!(gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_FORCED_MOVE) || !MetatileBehavior_IsSpinTile(gPlayerAvatar.lastSpinTile))
+        return FALSE;
+
+    if (playerObjEvent->heldMovementFinished)
+    {
+        if (MetatileBehavior_IsStopSpinning(playerObjEvent->currentMetatileBehavior))
+            return FALSE;
+        if (MetatileBehavior_IsSpinTile(playerObjEvent->currentMetatileBehavior))
+            gPlayerAvatar.lastSpinTile = playerObjEvent->currentMetatileBehavior;
+        ObjectEventClearHeldMovement(playerObjEvent);
+        for (i = 0; i < NUM_FORCED_MOVEMENTS; i++)
+        {
+            if (sForcedMovementTestFuncs[i](gPlayerAvatar.lastSpinTile))
+                sForcedMovementFuncs[i + 1]();
+        }
+    }
     return TRUE;
 }
 

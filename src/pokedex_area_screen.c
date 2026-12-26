@@ -34,7 +34,7 @@
 #define MAP_GROUP_TOWNS_AND_ROUTES MAP_GROUP(MAP_PETALBURG_CITY)
 #define MAP_GROUP_DUNGEONS MAP_GROUP(MAP_METEOR_FALLS_1F_1R)
 #define MAP_GROUP_SPECIAL_AREA MAP_GROUP(MAP_SAFARI_ZONE_NORTHWEST)
-#define MAP_GROUP_KANTO MAP_GROUP(MAP_VERMILION_CITY) // Both kinds, told apart by their map type
+#define FIRST_MAP_GROUP_KANTO MAP_GROUP(MAP_VERMILION_CITY) // From here on both kinds, told apart by their map type
 
 #define AREA_SCREEN_WIDTH 32
 #define AREA_SCREEN_HEIGHT 20
@@ -321,7 +321,9 @@ static void FindMapsWithMon(u16 species)
                 case MAP_GROUP_SPECIAL_AREA:
                     SetSpecialMapHasMon(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum);
                     break;
-                case MAP_GROUP_KANTO:
+                default:
+                    if (gWildMonHeaders[i].mapGroup < FIRST_MAP_GROUP_KANTO)
+                        break;
                     if (IsMapTypeOutdoors(GetMapTypeByGroupAndId(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum)))
                         SetAreaHasMon(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum);
                     else

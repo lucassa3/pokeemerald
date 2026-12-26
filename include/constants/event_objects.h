@@ -257,7 +257,7 @@
 
 
 // BEGIN FRLG SPRITES (written by porting/frlg_sprites.py)
-// Only on maps in gMapGroup_Kanto: FireRed's sprites, on the IDs of Hoenn sprites not used there
+// Only on maps in Kanto's groups: FireRed's sprites, on the IDs of Hoenn sprites not used there
 #define OBJ_EVENT_GFX_FRLG_LITTLE_BOY                4
 #define OBJ_EVENT_GFX_FRLG_LITTLE_GIRL               5
 #define OBJ_EVENT_GFX_FRLG_YOUNGSTER                 6

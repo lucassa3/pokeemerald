@@ -829,4 +829,32 @@
 #define METATILE_FrlgVermilionGym_Beam_Node_TopRight_On              0x2AC
 #define METATILE_FrlgVermilionGym_Floor                              0x281
 
+// gTileset_FrlgGameCorner (FireRed's metatile IDs)
+#define METATILE_FrlgGameCorner_Floor_ShadeFull              0x292
+#define METATILE_FrlgGameCorner_Floor_StairsTop              0x29D
+#define METATILE_FrlgGameCorner_PurpleWall_Floor             0x2CF
+#define METATILE_FrlgGameCorner_PurpleWall_StairsTop         0x2A6
+#define METATILE_FrlgGameCorner_PurpleWall_stairsBottom      0x2A7
+#define METATILE_FrlgGameCorner_StairsBottom                 0x29F
+#define METATILE_FrlgGameCorner_StairsTop                    0x29E
+
+// gTileset_FrlgSilphCo (FireRed's metatile IDs)
+#define METATILE_FrlgSilphCo_ElevatorWindow_Bottom0          0x2F8
+#define METATILE_FrlgSilphCo_ElevatorWindow_Bottom1          0x2F9
+#define METATILE_FrlgSilphCo_ElevatorWindow_Bottom2          0x2FA
+#define METATILE_FrlgSilphCo_ElevatorWindow_Mid0             0x2F0
+#define METATILE_FrlgSilphCo_ElevatorWindow_Mid1             0x2F1
+#define METATILE_FrlgSilphCo_ElevatorWindow_Mid2             0x2F2
+#define METATILE_FrlgSilphCo_ElevatorWindow_Top0             0x2E8
+#define METATILE_FrlgSilphCo_ElevatorWindow_Top1             0x2E9
+#define METATILE_FrlgSilphCo_ElevatorWindow_Top2             0x2EA
+#define METATILE_FrlgSilphCo_HideoutBarrier_BottomLeft       0x2D6
+#define METATILE_FrlgSilphCo_HideoutBarrier_BottomRight      0x2D7
+#define METATILE_FrlgSilphCo_HideoutBarrier_TopLeft_Floor    0x2CE
+#define METATILE_FrlgSilphCo_HideoutBarrier_TopLeft_Wall     0x2C6
+#define METATILE_FrlgSilphCo_HideoutBarrier_TopRight_Floor   0x2CF
+#define METATILE_FrlgSilphCo_HideoutBarrier_TopRight_Wall    0x2C7
+#define METATILE_FrlgSilphCo_HideoutFloor                    0x281
+#define METATILE_FrlgSilphCo_HideoutFloor_ShadeFull          0x282
+
 #endif // GUARD_METATILE_LABELS_H

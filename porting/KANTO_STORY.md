@@ -1,6 +1,6 @@
 # The Year After
 
-Approved story for the Kanto chapter. Built so far: the prologue, Act 1 and Lavender Town (see KANTO_PORT.md).
+Approved story for the Kanto chapter. Built so far: the prologue, Act 1, Lavender Town and Celadon City (see KANTO_PORT.md).
 
 ## The idea in one paragraph
 
@@ -252,6 +252,11 @@ It says "anyone" now.
 
 He leaves in a hurry, and he drops a page: the floor plan of Silph Co., with the president's room circled.
 
+The guards downstairs are the comedy, and then they aren't. One asks for a password he has forgotten. One is guarding the
+place where the thing used to be. One counts the days on the wall. When it's over they go upstairs to an old man's kitchen:
+the retired Rocket chief, who has been writing each of them a letter of recommendation for a year. Next time you come by,
+one of them is asking people at the Department Store if they'd like a bag.
+
 **Erika** nods off mid-sentence, as ever. The white flowers in her Gym go to Lavender every week.
 
 ```
@@ -263,6 +268,9 @@ kept the tea warm.
 
 I do hope they come.
 ```
+
+Beat her, and she asks you to carry this week's flowers up the Tower yourself. While you're putting them down, Cubone comes
+in. It has always waited until nobody was there. This time it stays.
 
 **Saffron City.** Copycat opens with the greatest impression of her career.
 
@@ -783,6 +791,40 @@ MOM: Oh! You're home!
 
 Have you eaten?
 ```
+
+---
+
+## Side quests: a reason to open every door
+
+FireRed's own side quests stay, one year older. New ones send you back to a town you thought you had finished. Three rules:
+
+1. **Every town has three things:** something to find, somebody to help, and somebody who remembers last year.
+2. **A reward fits the person who gives it,** and a Champion can still use it. No Super Potions.
+3. **Helping changes something you can see.** Somebody moves, eats, or goes home.
+
+**Celadon and Route 16**
+
+| Who | What happens | Reward |
+|---|---|---|
+| Erika | Carry the white flowers to Cubone's mother in Lavender | BrightPowder (it's pollen) |
+| Snorlax, Route 16 | Mr. Fuji still has the flute; Red brought it back before he left | A Snorlax, Lv. 50 |
+| The retired Rocket chief | Clear the hideout; his boys come to dinner | Scope Lens, "the last thing I ever stole" |
+| The man in Lavender's Mart | He's been told to try Celadon for a year. Bring him an X Attack | PP Max |
+| Route 8's cleaners | They swept up a crate of coins nobody will claim | 200 coins |
+| The programmer at GAME FREAK | Everyone else moved to a motel in Hoenn (they did: Lilycove). Show him a Porygon | 3 Rare Candies |
+| Poliwrath's friend | "It turns out there was another way" | King's Rock |
+| The roof room | Red took one ball. There were two on the table | Eevee |
+| The tea lady | Sit down, have a cup | A healed team, every time |
+| The thirsty girl | A drink from the machine, three times | TM16, TM20, TM33 |
+| The man in the diner | He quit the slots for good this time | Coin Case, or 50 coins |
+| Game Corner | Slots and prizes | Dratini, Scyther, Porygon, Abra, Clefairy, five TMs |
+| Prof. Oak's aide | 100 species | Amulet Coin |
+| The house on Route 16 | She taught Red to fly. You already can | Sharp Beak |
+| Two tutors | | Counter, Softboiled |
+
+**Kept for their own towns:** Lapras (Silph Co.), the Fighting Dojo, Mr. Psychic, the Warden's teeth and the Safari Zone,
+the Good Rod, Exp. Share, Lickitung, the Cinnabar trades and reviving fossils, Articuno, Mewtwo. **Still missing in towns
+already built:** the Bike Shop, the Day Care on Route 5 and the S.S. Anne's cabins.
 
 ---
 

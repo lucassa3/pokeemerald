@@ -2,7 +2,7 @@
 """Checks run by make before it links the ROM. They stop the build on mistakes made before (see KANTO_PORT.md):
 
     save    a vanilla Emerald save must open: same layout, same numbers, and no two names for one new flag or var
-    maps    in gMapGroup_Kanto: map edges in sight, dead doors and stairs, broken warps, triggers on VAR_TEMP_*,
+    maps    in Kanto's groups: map edges in sight, dead doors and stairs, broken warps, triggers on VAR_TEMP_*,
             Emerald sprites that show wrong colors, towns that the region map or Fly doesn't know
     text    new dialogue that doesn't fit its box
 
@@ -18,6 +18,9 @@ import struct
 import subprocess
 import sys
 import tempfile
+
+sys.dont_write_bytecode = True
+from frlg_port_map import kanto_maps
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, '..'))
@@ -201,13 +204,17 @@ def world(maps):
 
 
 def check_maps():
-    kanto = json.loads(read(ROOT, 'data/maps/map_groups.json'))['gMapGroup_Kanto']
+    groups = json.loads(read(ROOT, 'data/maps/map_groups.json'))
+    for g in groups['group_order']:
+        if len(groups[g]) > 127:
+            bad(g, '%d maps, but saves keep their number in a signed byte: start another group' % len(groups[g]))
+    kanto = kanto_maps(groups)
     ids = {json.loads(read(p))['id']: p for p in glob.glob(os.path.join(ROOT, 'data/maps/*/map.json'))}
     maps = [Map(name) for name in kanto]
     reachable, left_out = world(maps), json.loads(read(HERE, 'left_out.json'))
-    check_towns(maps)
-    for name in sorted(n for n in reachable if not reachable[n]):
-        bad(name, 'there is no way to get there')
+    check_towns([m for m in maps if not m.name.endswith('_Connection')])
+    for name in sorted(n for n in reachable if bool(reachable[n]) == n.endswith('_Connection')):
+        bad(name, 'only scenery behind the gates of Saffron City, but one can get there' if reachable[name] else 'there is no way to get there')
     for m in maps:
         name, seen = m.name, reachable[m.name]
         # Where FireRed goes on to a map that isn't ported yet, the edge must be out of sight or blend into the border
@@ -275,7 +282,7 @@ def check_towns(maps):
 
 def check_text():
     """All text on Kanto's maps, and any other text changed since vanilla."""
-    kanto = {'data/maps/%s/scripts.inc' % m for m in json.loads(read(ROOT, 'data/maps/map_groups.json'))['gMapGroup_Kanto']}
+    kanto = {'data/maps/%s/scripts.inc' % m for m in kanto_maps(json.loads(read(ROOT, 'data/maps/map_groups.json')))}
     diff = subprocess.run(['git', '-C', ROOT, 'diff', '-U0', '--no-color', VANILLA_COMMIT, '--', 'data/*.inc'], capture_output=True, text=True).stdout
     added, f, widths = {}, None, glyph_widths()
     for l in diff.split('\n'):

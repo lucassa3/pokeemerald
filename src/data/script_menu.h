@@ -771,6 +771,62 @@ static const struct MenuAction MultichoiceList_TagMatchType[] =
     {gText_Exit},
 };
 
+static const u8 sText_KantoPrizeMons_Abra[] = _("ABRA{CLEAR_TO 72}180");
+static const u8 sText_KantoPrizeMons_Clefairy[] = _("CLEFAIRY{CLEAR_TO 72}500");
+static const u8 sText_KantoPrizeMons_Dratini[] = _("DRATINI{CLEAR_TO 72}2,800");
+static const u8 sText_KantoPrizeMons_Scyther[] = _("SCYTHER{CLEAR_TO 72}3,500");
+static const u8 sText_KantoPrizeMons_Porygon[] = _("PORYGON{CLEAR_TO 72}6,500");
+
+static const struct MenuAction MultichoiceList_KantoPrizeMons[] =
+{
+    {sText_KantoPrizeMons_Abra},
+    {sText_KantoPrizeMons_Clefairy},
+    {sText_KantoPrizeMons_Dratini},
+    {sText_KantoPrizeMons_Scyther},
+    {sText_KantoPrizeMons_Porygon},
+    {gText_Exit},
+};
+
+static const u8 sText_KantoPrizeTMs_TM13[] = _("TM13{CLEAR_TO 48}4,000");
+static const u8 sText_KantoPrizeTMs_TM23[] = _("TM23{CLEAR_TO 48}3,500");
+static const u8 sText_KantoPrizeTMs_TM24[] = _("TM24{CLEAR_TO 48}4,000");
+static const u8 sText_KantoPrizeTMs_TM30[] = _("TM30{CLEAR_TO 48}4,500");
+static const u8 sText_KantoPrizeTMs_TM35[] = _("TM35{CLEAR_TO 48}4,000");
+
+static const struct MenuAction MultichoiceList_KantoPrizeTMs[] =
+{
+    {sText_KantoPrizeTMs_TM13},
+    {sText_KantoPrizeTMs_TM23},
+    {sText_KantoPrizeTMs_TM24},
+    {sText_KantoPrizeTMs_TM30},
+    {sText_KantoPrizeTMs_TM35},
+    {gText_Exit},
+};
+
+static const u8 sText_KantoPrizeItems_SmokeBall[] = _("SMOKE BALL{CLEAR_TO 84}800");
+static const u8 sText_KantoPrizeItems_MiracleSeed[] = _("MIRACLE SEED{CLEAR_TO 84}1,000");
+static const u8 sText_KantoPrizeItems_Charcoal[] = _("CHARCOAL{CLEAR_TO 84}1,000");
+static const u8 sText_KantoPrizeItems_MysticWater[] = _("MYSTIC WATER{CLEAR_TO 84}1,000");
+static const u8 sText_KantoPrizeItems_LightBall[] = _("LIGHT BALL{CLEAR_TO 84}1,500");
+
+static const struct MenuAction MultichoiceList_KantoPrizeItems[] =
+{
+    {sText_KantoPrizeItems_SmokeBall},
+    {sText_KantoPrizeItems_MiracleSeed},
+    {sText_KantoPrizeItems_Charcoal},
+    {sText_KantoPrizeItems_MysticWater},
+    {sText_KantoPrizeItems_LightBall},
+    {gText_Exit},
+};
+
+static const struct MenuAction MultichoiceList_KantoHideoutFloors[] =
+{
+    {gText_B1F},
+    {gText_B2F},
+    {gText_B4F},
+    {gText_Exit},
+};
+
 static const struct MenuAction MultichoiceList_KantoStarter[] =
 {
     {gText_Bulbasaur},
@@ -906,6 +962,10 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_FALLARBOR_TENT_RULES]       = MULTICHOICE(MultichoiceList_FallarborTentRules),
     [MULTI_TAG_MATCH_TYPE]             = MULTICHOICE(MultichoiceList_TagMatchType),
     [MULTI_KANTO_STARTER]              = MULTICHOICE(MultichoiceList_KantoStarter),
+    [MULTI_KANTO_PRIZE_MONS]           = MULTICHOICE(MultichoiceList_KantoPrizeMons),
+    [MULTI_KANTO_PRIZE_TMS]            = MULTICHOICE(MultichoiceList_KantoPrizeTMs),
+    [MULTI_KANTO_PRIZE_ITEMS]          = MULTICHOICE(MultichoiceList_KantoPrizeItems),
+    [MULTI_KANTO_HIDEOUT_FLOORS]       = MULTICHOICE(MultichoiceList_KantoHideoutFloors),
 };
 
 const u8 *const gStdStrings[] =

@@ -126,6 +126,7 @@
 #define TRAINER_PIC_CHANNELER              105
 #define TRAINER_PIC_BIKER                  106
 #define TRAINER_PIC_ROCKER                 107
+#define TRAINER_PIC_LEADER_ERIKA           108
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0

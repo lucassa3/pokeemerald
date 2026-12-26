@@ -993,6 +993,28 @@
 #define TRAINER_ROCKER_LUCA                 985
 #define TRAINER_CAMPER_JUSTIN               986
 #define TRAINER_YOUNG_COUPLE_GIA_JES        987
+#define TRAINER_TEAM_ROCKET_GRUNT_7         988
+#define TRAINER_LASS_KAY                    989
+#define TRAINER_LASS_LISA                   990
+#define TRAINER_PICNICKER_TINA              991
+#define TRAINER_BEAUTY_BRIDGET              992
+#define TRAINER_BEAUTY_TAMIA                993
+#define TRAINER_BEAUTY_LORI                 994
+#define TRAINER_COOLTRAINER_MARY            995
+#define TRAINER_LEADER_ERIKA                996
+#define TRAINER_TEAM_ROCKET_GRUNT_9         997
+#define TRAINER_TEAM_ROCKET_GRUNT_8         998
+#define TRAINER_TEAM_ROCKET_GRUNT_10        999
+#define TRAINER_TEAM_ROCKET_GRUNT_11        1000
+#define TRAINER_TEAM_ROCKET_GRUNT_12        1001
+#define TRAINER_TEAM_ROCKET_GRUNT_13        1002
+#define TRAINER_TEAM_ROCKET_GRUNT_14        1003
+#define TRAINER_TEAM_ROCKET_GRUNT_15        1004
+#define TRAINER_TEAM_ROCKET_GRUNT_18        1005
+#define TRAINER_TEAM_ROCKET_GRUNT_16        1006
+#define TRAINER_TEAM_ROCKET_GRUNT_17        1007
+#define TRAINER_TEAM_ROCKET_ADMIN_2         1008
+#define TRAINER_YOUNG_COUPLE_LEA_JED        1009
 
 // NOTE: Each Trainer uses a flag to record whether they've been defeated. Trainers below MAX_TRAINERS_COUNT use the
 //       block at TRAINER_FLAGS_START, the Kanto League uses TRAINER_FLAGS_EXTRA_START and trainers from
@@ -1000,7 +1022,7 @@
 //       KANTO_TRAINER_FLAGS_COUNT Kanto trainers fit without changing MAX_TRAINERS_COUNT, which would move every
 //       flag after the trainer flags and break existing saves
 
-#define TRAINERS_COUNT                      988
+#define TRAINERS_COUNT                      1010
 #define MAX_TRAINERS_COUNT                  864
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

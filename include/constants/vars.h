@@ -290,6 +290,7 @@
 #define VAR_MT_MOON_FOSSILS_STATE                        (KANTO_VARS_START + 0x5) // 1: Miguel gave both fossils away
 #define VAR_ROUTE_9_STATE                                (KANTO_VARS_START + 0x6) // 1: Cerulean's guard lets the player through to Act 2
 #define VAR_PURIFIED_ZONE_STATE                          (KANTO_VARS_START + 0x7) // 1: standing in Pokemon Tower's healing zone
+#define VAR_WHITE_FLOWERS_STATE                          (KANTO_VARS_START + 0x8) // Erika's flowers for the Tower. 1: carrying them, 2: Cubone stays, 3: thanked
 
 // Values for VAR_SS_ANNE_STATE
 #define SS_ANNE_NOT_BOARDED  0

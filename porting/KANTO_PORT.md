@@ -49,8 +49,25 @@ step from Act 1 to Act 2. Misty points to Pewter until Brock is beaten.
 4. Pokémon Tower: Channelers who got over last year, the healing zone (`VAR_PURIFIED_ZONE_STATE`), and on 7F the grave of
    Cubone's mother, where Giovanni's flowers belong after Act 4. No rival, Rockets or ghost.
 
-Closed until later: the Underground Path to Celadon and Saffron's gate (both Act 2), and Route 12's boardwalk (Act 3). Route 12
+Closed until later: Saffron's gate (Act 2) and Route 12's boardwalk (Act 3). Route 12
 itself is ported and connected, but its Fishing House isn't.
+
+## Built: Celadon City and the way there
+
+The Underground Path from Route 8 is open once the player gets to Lavender. Routes 7 and 16 are ported with the city.
+
+1. Rocket Hideout, behind the Game Corner's poster: twelve grunts, the Lift Key, and on B4F the last Admin, who polishes
+   Giovanni's desk. He leaves Silph Co.'s floor plan behind (`FLAG_CLEARED_ROCKET_HIDEOUT`), which leads to Saffron.
+2. Erika (ace level 65) gives `FLAG_KANTO_BADGE04_GET` and TM19, and asks for white flowers to be taken to Cubone's mother in
+   Pokémon Tower (`VAR_WHITE_FLOWERS_STATE`: 1 carrying, 2 Cubone stays there, 3 thanked).
+3. Snorlax on Route 16 (level 50) comes back until it is caught (`FLAG_CAUGHT_ROUTE16_SNORLAX`). Mr. Fuji lends the flute.
+4. The side quests and what they give are in the table in KANTO_STORY.md.
+
+Closed until later: Saffron's gates, and the Cycling Road with its bikers (Act 3).
+
+How it works: spin tiles are `MB_SPIN_*` and `MB_STOP_SPINNING`. Both elevators use the Department Store's code in
+`src/field_specials.c`. Emerald has no hidden coins, so the coins on the Game Corner's floor are signs. A multiple-choice list
+of more than about 220 tiles, frame aside, writes over the coin counter's.
 
 ## Built: the region map and Fly
 
@@ -61,8 +78,7 @@ Kanto's map from FireRed's, and the PokéNav's close-ups of towns.
 
 ## Not there yet
 
-
-Celadon City, Route 12's boardwalk, Viridian City, Cerulean Cave and Saffron City (someone turns the player back, on land and on water, before the
+Route 12's boardwalk, Route 17 and the Cycling Road, Viridian City, Cerulean Cave and Saffron City (someone turns the player back, on land and on water, before the
 map's edge shows), the S.S. Anne's cabins, kitchen and decks, the Day Care, and Kanto
 badges on the Trainer Card.
 
@@ -86,9 +102,11 @@ badges on the Trainer Card.
 
 ## Rules for Kanto maps
 
-- They belong in `gMapGroup_Kanto`. There, NPCs use FireRed's sprites: `OBJ_EVENT_GFX_FRLG_*` (`frlg_sprites.py`). Other
+- They belong in `gMapGroup_Kanto` and the groups after it, always the last ones. Saves keep a map's number in its group in a
+  signed byte, so a group holds 127 at most: `frlg_port_map.py` starts another in time. Never move a merged map. There, NPCs use FireRed's sprites: `OBJ_EVENT_GFX_FRLG_*` (`frlg_sprites.py`). Other
   Emerald sprites show up wrong, except the League's characters, Prof. Oak, Scott, item balls, trees, rocks and boulders.
 - Flags, vars and trainers start at `KANTO_FLAGS_START`, `KANTO_VARS_START` and `KANTO_TRAINERS_START`. They are saved in
   `SaveBlock1.kanto`, which was unused space, so older saves keep working.
+- `SaffronCity_Connection` is FireRed's own scenery: what one sees of Saffron from behind its gates. Nobody can walk there.
 - Triggers (`coord_events`) need a var of their own, never `VAR_TEMP_1`: gift Pokémon scripts overwrite it
   (`VAR_TEMP_TRANSFERRED_SPECIES`), which switches the triggers off until the map is loaded again.
