@@ -798,6 +798,12 @@
 #define METATILE_FrlgPokemonLeague_Entry_BottomRight_Closed  0x2A7
 #define METATILE_FrlgPokemonLeague_Floor_ShadeFull_Lance     0x311
 
+// gTileset_FrlgCave (FireRed's metatile IDs)
+#define METATILE_FrlgCave_Floor_Ledge_Bottom  0x2E1
+#define METATILE_FrlgCave_Floor_Ledge_Top     0x2D1
+#define METATILE_FrlgCave_RockBarrier_Bottom  0x317
+#define METATILE_FrlgCave_RockBarrier_Top     0x307
+
 // gTileset_FrlgVermilionGym (FireRed's metatile IDs)
 #define METATILE_FrlgVermilionGym_Beam_MidBottom                     0x28D
 #define METATILE_FrlgVermilionGym_Beam_MidBottom_HalfOn              0x2C5

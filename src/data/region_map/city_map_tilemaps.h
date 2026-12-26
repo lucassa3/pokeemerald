@@ -26,6 +26,7 @@ const u32 gPokenavCityMap_Celadon_0[] = INCGFX_U32("graphics/pokenav/region_map/
 const u32 gPokenavCityMap_Fuchsia_0[] = INCGFX_U32("graphics/pokenav/region_map/city_maps/fuchsia_0.bin", ".lz");
 const u32 gPokenavCityMap_Saffron_0[] = INCGFX_U32("graphics/pokenav/region_map/city_maps/saffron_0.bin", ".lz");
 const u32 gPokenavCityMap_Lavender_0[] = INCGFX_U32("graphics/pokenav/region_map/city_maps/lavender_0.bin", ".lz");
+const u32 gPokenavCityMap_Viridian_0[] = INCGFX_U32("graphics/pokenav/region_map/city_maps/viridian_0.bin", ".lz");
 const u32 gPokenavCityMap_Pallet_0[] = INCGFX_U32("graphics/pokenav/region_map/city_maps/pallet_0.bin", ".lz");
 const u32 gPokenavCityMap_Cinnabar_0[] = INCGFX_U32("graphics/pokenav/region_map/city_maps/cinnabar_0.bin", ".lz");
 const u32 gPokenavCityMap_Vermilion_0[] = INCGFX_U32("graphics/pokenav/region_map/city_maps/vermilion_0.bin", ".lz");

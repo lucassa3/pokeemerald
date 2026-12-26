@@ -1353,3 +1353,25 @@ const struct Tileset gTileset_FrlgSeafoamIslands =
     .metatileAttributes = gMetatileAttributes_FrlgSeafoamIslands,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_FrlgViridianGym =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgViridianGym,
+    .palettes = gTilesetPalettes_FrlgViridianGym,
+    .metatiles = gMetatiles_FrlgViridianGym,
+    .metatileAttributes = gMetatileAttributes_FrlgViridianGym,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgCeruleanCave =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgCeruleanCave,
+    .palettes = gTilesetPalettes_FrlgCeruleanCave,
+    .metatiles = gMetatiles_FrlgCeruleanCave,
+    .metatileAttributes = gMetatileAttributes_FrlgCeruleanCave,
+    .callback = NULL,
+};

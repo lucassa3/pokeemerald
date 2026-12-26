@@ -145,6 +145,7 @@ static const u32 sPic_FrlgDeoxysD[] = INCGFX_U32("graphics/object_events/pics/ka
 static const u32 sPic_FrlgDeoxysA[] = INCGFX_U32("graphics/object_events/pics/kanto/deoxys_a.png", ".4bpp", "-mwidth 4 -mheight 4");
 static const u32 sPic_FrlgDeoxysN[] = INCGFX_U32("graphics/object_events/pics/kanto/deoxys_n.png", ".4bpp", "-mwidth 4 -mheight 4");
 static const u32 sPic_FrlgSSAnne[] = INCGFX_U32("graphics/object_events/pics/kanto/ss_anne.png", ".4bpp", "-mwidth 8 -mheight 4");
+static const u32 sPic_FrlgMewtwoBack[] = INCGFX_U32("graphics/object_events/pics/kanto/mewtwo_back.png", ".4bpp");
 
 static const struct SpriteFrameImage sPicTable_FrlgLittleBoy[] = {
     overworld_frame(sPic_FrlgLittleBoy, 2, 2, 0),
@@ -1537,12 +1538,12 @@ static const struct SpriteFrameImage sPicTable_FrlgArticuno[] = {
 
 static const struct SpriteFrameImage sPicTable_FrlgMewtwo[] = {
     overworld_frame(sPic_FrlgMewtwo, 2, 2, 0),
+    overworld_frame(sPic_FrlgMewtwoBack, 2, 2, 0),
     overworld_frame(sPic_FrlgMewtwo, 2, 2, 0),
     overworld_frame(sPic_FrlgMewtwo, 2, 2, 0),
     overworld_frame(sPic_FrlgMewtwo, 2, 2, 0),
-    overworld_frame(sPic_FrlgMewtwo, 2, 2, 0),
-    overworld_frame(sPic_FrlgMewtwo, 2, 2, 0),
-    overworld_frame(sPic_FrlgMewtwo, 2, 2, 0),
+    overworld_frame(sPic_FrlgMewtwoBack, 2, 2, 0),
+    overworld_frame(sPic_FrlgMewtwoBack, 2, 2, 0),
     overworld_frame(sPic_FrlgMewtwo, 2, 2, 0),
     overworld_frame(sPic_FrlgMewtwo, 2, 2, 0),
 };

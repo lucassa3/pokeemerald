@@ -398,6 +398,14 @@ static const union AnimCmd *const sAnims_Engineer[] ={
     sAnim_GeneralFrame0,
 };
 
+static const union AnimCmd *const sAnims_CoolCouple[] ={
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_LeaderGiovanni[] ={
+    sAnim_GeneralFrame0,
+};
+
 static const union AnimCmd *const sAnims_LeaderBlaine[] ={
     sAnim_GeneralFrame0,
 };
@@ -576,6 +584,8 @@ const union AnimCmd *const *const gTrainerFrontAnimsPtrTable[] =
     [TRAINER_PIC_CHAMPION_BLUE] = sAnims_ChampionBlue,
     [TRAINER_PIC_LEADER_LT_SURGE] = sAnims_LeaderLtSurge,
     [TRAINER_PIC_ENGINEER] = sAnims_Engineer,
+    [TRAINER_PIC_COOL_COUPLE] = sAnims_CoolCouple,
+    [TRAINER_PIC_LEADER_GIOVANNI] = sAnims_LeaderGiovanni,
     [TRAINER_PIC_LEADER_BLAINE] = sAnims_LeaderBlaine,
     [TRAINER_PIC_BURGLAR] = sAnims_Burglar,
     [TRAINER_PIC_LEADER_KOGA] = sAnims_LeaderKoga,

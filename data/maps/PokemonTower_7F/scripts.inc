@@ -13,6 +13,7 @@ PokemonTower_7F_Text_GraveKeeper:
 PokemonTower_7F_EventScript_GraveKeeper::
 	lock
 	faceplayer
+	goto_if_ge VAR_CERULEAN_CAVE_STATE, 4, PokemonTower_7F_EventScript_GraveKeeperFlowers
 	goto_if_ge VAR_WHITE_FLOWERS_STATE, 2, PokemonTower_7F_EventScript_GraveKeeperAfter
 	msgbox PokemonTower_7F_Text_GraveKeeper, MSGBOX_DEFAULT
 	release
@@ -136,5 +137,16 @@ PokemonTower_7F_EventScript_Cubone::
 	playmoncry SPECIES_CUBONE, CRY_MODE_NORMAL
 	msgbox PokemonTower_7F_Text_Cubone, MSGBOX_DEFAULT
 	waitmoncry
+	release
+	end
+
+PokemonTower_7F_Text_GraveKeeperFlowers:
+	.string "A man came at dawn with flowers for\n"
+	.string "CUBONE's mother.\p"
+	.string "CUBONE wouldn't go near him.\p"
+	.string "He said that was as it should be.$"
+
+PokemonTower_7F_EventScript_GraveKeeperFlowers::
+	msgbox PokemonTower_7F_Text_GraveKeeperFlowers, MSGBOX_DEFAULT
 	release
 	end

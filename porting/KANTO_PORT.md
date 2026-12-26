@@ -116,6 +116,26 @@ tiles. `VAR_CYCLING_ROAD_STATE` is 1 while riding; Fly, Teleport and fainting cl
 4. Route 1 is closed at its northern end (`Route1_EventScript_ViridianClosed`), as Route 2 is at its southern end: Viridian's old man
    hasn't had his coffee. Remove both when Viridian City is ported.
 
+## Built: Viridian City, Cerulean Cave and the League
+
+The old man on Route 2 and the woman on Route 1 let the player into Viridian with the first seven badges.
+
+1. Viridian (`VAR_VIRIDIAN_CITY_STATE`): the Gym is open. Giovanni (ace level 73) gives `FLAG_KANTO_BADGE08_GET` and TM26. The
+   Admin offers him the Master Ball, is turned down, and runs to Cerulean Cave with it.
+2. Cerulean (`VAR_CERULEAN_CAVE_STATE`): 1 and 2, dark streets with only Pokémon in them, and Misty on the bridge. 3, Mewtwo is
+   awake. 4, Giovanni has said goodbye outside the cave.
+3. Cerulean Cave, three floors. In front of Mewtwo, Giovanni puts the Master Ball down, and the player may take it
+   (`FLAG_HIDE_CERULEAN_CAVE_MASTER_BALL`). Mewtwo (level 75) asks for a battle and stays until it is caught. FireRed only drew
+   it from the front; `mewtwo_back.png` is ours.
+4. Afterwards: the Admin eats at the old chief's in Celadon, the grave in Pokémon Tower has a visitor, six Trainers wait on
+   Nugget Bridge (six Nuggets), and Dad goes to see Viridian's Gym (`FLAG_TOLD_DAD_ABOUT_THE_DOOR`, `FLAG_DAD_SAW_THE_DOOR`).
+5. Route 22 (Blue), its gate, Route 23's guards and Victory Road. Its boulder switches are triggers with the value
+   `BOULDER_SWITCH`: `TryPressBoulderSwitch` runs their script when a boulder is pushed there, not when the player walks by.
+6. The League and the epilogue: see KANTO_LEAGUE_PORT.md. Red's mother gets a phone call, Prof. Oak looks at the complete
+   Pokédex (`HasAllMons`), and Mom asks whether the player has eaten.
+
+Changed from FireRed on purpose: no catching lesson, no battles with Blue on Route 22, and no Trainers in the Gym.
+
 ## Built: the region map and Fly
 
 All the map screens (PokéNav, wall, Fly, Pokédex area page) get a region from `sRegionMapInfos` in `src/region_map.c`:
@@ -125,8 +145,8 @@ Kanto's map from FireRed's, and the PokéNav's close-ups of towns.
 
 ## Not there yet
 
-Viridian City, Route 22 and Cerulean Cave (someone or something turns the player back before the map's edge shows), the S.S. Anne's cabins, kitchen and decks, and Kanto
-badges on the Trainer Card.
+The S.S. Anne's cabins, kitchen and decks, Kanto badges on the Trainer Card, and what the story leaves for later: the Sevii
+Islands, Moltres, the roaming beasts, Celebi and Jirachi.
 
 ## Adding an area
 

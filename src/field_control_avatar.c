@@ -600,7 +600,7 @@ static bool8 TryStartStepCountScript(u16 metatileBehavior)
             ScriptContext_SetupScript(MasterRank_EventScript_WallyCall);
             return TRUE;
         }
-        if (ShouldDoScottKantoLeagueCall() == TRUE)
+        if (ShouldDoScottGoodLuckCall() == TRUE)
         {
             ScriptContext_SetupScript(KantoLeague_EventScript_ScottCall);
             return TRUE;
@@ -891,6 +891,19 @@ static s8 GetWarpEventAtPosition(struct MapHeader *mapHeader, u16 x, u16 y, u8 e
         }
     }
     return WARP_ID_NONE;
+}
+
+// Kanto's Victory Road: the triggers with the value BOULDER_SWITCH are for boulders, which run their script here
+void TryPressBoulderSwitch(s16 x, s16 y)
+{
+    s32 i;
+    const struct MapEvents *events = gMapHeader.events;
+
+    for (i = 0; i < events->coordEventCount; i++)
+    {
+        if (events->coordEvents[i].index == BOULDER_SWITCH && events->coordEvents[i].x + MAP_OFFSET == x && events->coordEvents[i].y + MAP_OFFSET == y)
+            ScriptContext_SetupScript(events->coordEvents[i].script);
+    }
 }
 
 static const u8 *TryRunCoordEventScript(const struct CoordEvent *coordEvent)

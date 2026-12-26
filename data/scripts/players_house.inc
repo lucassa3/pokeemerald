@@ -319,8 +319,18 @@ PlayersHouse_1F_EventScript_TryGiveAmuletCoin::
 	end
 
 PlayersHouse_1F_EventScript_MomHealsParty::
+	goto_if_set FLAG_DELIVERED_LETTER_TO_RED, PlayersHouse_1F_EventScript_HaveYouEaten
 	msgbox PlayersHouse_1F_Text_YouShouldRestABit, MSGBOX_DEFAULT
 	goto PlayersHouse_1F_EventScript_HealParty
+	end
+
+@ The last line of Kanto's story
+PlayersHouse_1F_EventScript_HaveYouEaten::
+	msgbox PlayersHouse_1F_Text_HaveYouEaten, MSGBOX_DEFAULT
+	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
+	incrementgamestat GAME_STAT_RESTED_AT_HOME
+	release
 	end
 
 PlayersHouse_1F_EventScript_SeeYouHoney::
@@ -622,3 +632,7 @@ PlayersHouse_1F_Movement_PlayerApproachTVForLatiFemale:
 EventScript_RunningShoesManual::
 	msgbox PlayersHouse_1F_Text_RunningShoesManual, MSGBOX_SIGN
 	end
+
+PlayersHouse_1F_Text_HaveYouEaten:
+	.string "MOM: Oh! You're home!\p"
+	.string "Have you eaten?$"

@@ -1623,6 +1623,7 @@ static bool8 PushBoulder_End(struct Task *task, struct ObjectEvent *player, stru
         HandleBoulderFallThroughHole(boulder);
         gPlayerAvatar.preventStep = FALSE;
         UnlockPlayerFieldControls();
+        TryPressBoulderSwitch(boulder->currentCoords.x, boulder->currentCoords.y);
         DestroyTask(FindTaskIdByFunc(Task_PushBoulder));
     }
     return FALSE;

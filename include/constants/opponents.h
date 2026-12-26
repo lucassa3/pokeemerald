@@ -1148,6 +1148,25 @@
 #define TRAINER_BURGLAR_QUINN               1140
 #define TRAINER_BURGLAR_RAMON               1141
 #define TRAINER_BURGLAR_DUSTY               1142
+#define TRAINER_NUGGET_BRIDGE_SIXTH         1143
+#define TRAINER_LEADER_GIOVANNI             1144
+#define TRAINER_CAMPER_ETHAN                1145
+#define TRAINER_LASS_RELI                   1146
+#define TRAINER_YOUNGSTER_TIMMY             1147
+#define TRAINER_LASS_ALI                    1148
+#define TRAINER_BUG_CATCHER_CALE            1149
+#define TRAINER_COOLTRAINER_NAOMI           1150
+#define TRAINER_COOLTRAINER_ROLANDO         1151
+#define TRAINER_POKEMANIAC_DAWSON           1152
+#define TRAINER_BLACK_BELT_DAISUKE          1153
+#define TRAINER_JUGGLER_NELSON              1154
+#define TRAINER_JUGGLER_GREGORY             1155
+#define TRAINER_TAMER_VINCENT               1156
+#define TRAINER_COOLTRAINER_GEORGE          1157
+#define TRAINER_COOLTRAINER_COLBY           1158
+#define TRAINER_COOLTRAINER_CAROLINE        1159
+#define TRAINER_COOLTRAINER_ALEXA           1160
+#define TRAINER_COOL_COUPLE_RAY_TYRA        1161
 
 // NOTE: Each Trainer uses a flag to record whether they've been defeated. Trainers below MAX_TRAINERS_COUNT use the
 //       block at TRAINER_FLAGS_START, the Kanto League uses TRAINER_FLAGS_EXTRA_START and trainers from
@@ -1155,7 +1174,7 @@
 //       KANTO_TRAINER_FLAGS_COUNT Kanto trainers fit without changing MAX_TRAINERS_COUNT, which would move every
 //       flag after the trainer flags and break existing saves
 
-#define TRAINERS_COUNT                      1143
+#define TRAINERS_COUNT                      1162
 #define MAX_TRAINERS_COUNT                  864
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

@@ -1,11 +1,52 @@
 @ CeruleanCity, ported from FireRed (porting/)
 CeruleanCity_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, CeruleanCity_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, CeruleanCity_OnFrame
 	.byte 0
 
 CeruleanCity_OnTransition:
 	setflag FLAG_VISITED_CERULEAN_CITY
+	setflag FLAG_TEMP_11
+	setflag FLAG_TEMP_12
+	call_if_ge VAR_CERULEAN_CAVE_STATE, 1, CeruleanCity_EventScript_CaveOpen
+	call_if_eq VAR_CERULEAN_CAVE_STATE, 1, CeruleanCity_EventScript_Dark
+	call_if_eq VAR_CERULEAN_CAVE_STATE, 2, CeruleanCity_EventScript_Dark
+	call_if_eq VAR_CERULEAN_CAVE_STATE, 3, CeruleanCity_EventScript_GiovanniWaits
 	end
+
+CeruleanCity_OnFrame:
+	map_script_2 VAR_TEMP_4, 1, CeruleanCity_EventScript_DarkMusic
+	map_script_2 VAR_TEMP_4, 2, CeruleanCity_EventScript_GiovanniStopsPlayer
+	.2byte 0
+
+@ While something in the cave is having a nightmare: nobody in the streets but Pokemon, and Misty on the bridge
+CeruleanCity_EventScript_Dark::
+	clearflag FLAG_TEMP_11
+	setflag FLAG_TEMP_10
+	setflag FLAG_TEMP_15
+	setweather WEATHER_SHADE
+	setvar VAR_TEMP_4, 1
+	return
+
+CeruleanCity_EventScript_DarkMusic::
+	setvar VAR_TEMP_4, 3
+	playbgm MUS_RG_POKE_TOWER, FALSE
+	end
+
+CeruleanCity_EventScript_CaveOpen::
+	setflag FLAG_TEMP_14
+	setobjectxyperm LOCALID_CERULEAN_CAVE_GUARD, 0, 13
+	return
+
+@ Giovanni speaks to the player by the cave's mouth
+CeruleanCity_EventScript_GiovanniWaits::
+	clearflag FLAG_TEMP_12
+	setflag FLAG_TEMP_15
+	getplayerxy VAR_TEMP_5, VAR_TEMP_6
+	goto_if_ne VAR_TEMP_5, 1, Common_EventScript_NopReturn
+	goto_if_ne VAR_TEMP_6, 12, Common_EventScript_NopReturn
+	setvar VAR_TEMP_4, 2
+	return
 
 CeruleanCity_EventScript_BlockExits::
 	setobjectxyperm LOCALID_CERULEAN_POLICEMAN, 30, 12
@@ -36,6 +77,7 @@ CeruleanCity_EventScript_Youngster::
 	end
 
 CeruleanCity_EventScript_CeruleanCaveGuard::
+	goto_if_ge VAR_CERULEAN_CAVE_STATE, 4, CeruleanCity_EventScript_CaveGuardLater
 	msgbox CeruleanCity_Text_ThisIsCeruleanCave, MSGBOX_NPC
 	end
 
@@ -234,7 +276,7 @@ CeruleanCity_Text_GymSign:
 	.string "The Tomboyish Mermaid!$"
 
 CeruleanCity_EventScript_CaveSwimmer::
-	msgbox CeruleanCity_Text_CaveWaterClosed, MSGBOX_NPC
+	msgbox CeruleanCity_Text_SwimmerStopsPlayer, MSGBOX_NPC
 	end
 
 CeruleanCity_Movement_StepRight:
@@ -245,15 +287,15 @@ CeruleanCity_Movement_StepLeft:
 	walk_left
 	step_end
 
-CeruleanCity_Text_CaveWaterClosed:
+CeruleanCity_Text_SwimmerStopsPlayer:
 	.string "Whoa, turn around!\n"
 	.string "CERULEAN CAVE is that way.\p"
 	.string "I only swim here to stop people.\p"
 	.string "…Well, and to show off to MISTY.$"
 
-CeruleanCity_EventScript_CaveWaterClosed::
+CeruleanCity_EventScript_SwimmerStopsPlayer::
 	lockall
-	msgbox CeruleanCity_Text_CaveWaterClosed, MSGBOX_DEFAULT
+	msgbox CeruleanCity_Text_SwimmerStopsPlayer, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_PLAYER, CeruleanCity_Movement_StepRight
 	waitmovement 0
@@ -320,4 +362,185 @@ CeruleanCity_EventScript_Route9TurnBack::
 	applymovement LOCALID_PLAYER, CeruleanCity_Movement_StepLeft
 	waitmovement 0
 	releaseall
+	end
+
+CeruleanCity_Text_Misty:
+	.string "MISTY: Don't send out anything you\n"
+	.string "love. It won't listen.\p"
+	.string "Something in that cave is having a\n"
+	.string "nightmare. We're all in it.$"
+
+CeruleanCity_Text_MistyGo:
+	.string "MISTY: Everybody's indoors. The boy\n"
+	.string "who swims by the cave went home. He\l"
+	.string "didn't even argue.\p"
+	.string "I'm staying out here. Somebody should\n"
+	.string "be standing where people can see them.\p"
+	.string "…You're going in. I can tell. You've got\n"
+	.string "the same face RED had.\p"
+	.string "He came back out. So you come back out,\n"
+	.string "too. That's an order!$"
+
+CeruleanCity_Text_MistyAgain:
+	.string "MISTY: The river's on the other side of\n"
+	.string "the bridge. Follow it around to the\l"
+	.string "west.\p"
+	.string "I'll be right here.$"
+
+CeruleanCity_EventScript_MistyOnBridge::
+	lockall
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	msgbox CeruleanCity_Text_Misty, MSGBOX_DEFAULT
+	msgbox CeruleanCity_Text_MistyGo, MSGBOX_DEFAULT
+	setvar VAR_CERULEAN_CAVE_STATE, 2
+	releaseall
+	end
+
+CeruleanCity_EventScript_Misty::
+	lock
+	faceplayer
+	msgbox CeruleanCity_Text_MistyAgain, MSGBOX_DEFAULT
+	release
+	end
+
+CeruleanCity_Text_Psyduck:
+	.string "PSYDUCK is holding its head in both\n"
+	.string "hands.\p"
+	.string "Somebody is calling it from a window. It\n"
+	.string "doesn't turn around.$"
+
+CeruleanCity_EventScript_Psyduck::
+	lock
+	waitse
+	playmoncry SPECIES_PSYDUCK, CRY_MODE_WEAK
+	msgbox CeruleanCity_Text_Psyduck, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+CeruleanCity_Text_Slowpoke:
+	.string "SLOWPOKE is looking toward the cave.\p"
+	.string "It might have been looking at it for\n"
+	.string "days.$"
+
+CeruleanCity_EventScript_Slowpoke::
+	lock
+	waitse
+	playmoncry SPECIES_SLOWPOKE, CRY_MODE_WEAK
+	msgbox CeruleanCity_Text_Slowpoke, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+CeruleanCity_Text_Nidorino:
+	.string "NIDORINO is standing in the road with\n"
+	.string "its horn lowered.\p"
+	.string "There's nothing in front of it.$"
+
+CeruleanCity_EventScript_Nidorino::
+	lock
+	waitse
+	playmoncry SPECIES_NIDORINO, CRY_MODE_WEAK
+	msgbox CeruleanCity_Text_Nidorino, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+CeruleanCity_Text_Clefairy:
+	.string "CLEFAIRY has sat down with its back to\n"
+	.string "the city, and its hands over its ears.$"
+
+CeruleanCity_EventScript_Clefairy::
+	lock
+	waitse
+	playmoncry SPECIES_CLEFAIRY, CRY_MODE_WEAK
+	msgbox CeruleanCity_Text_Clefairy, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+CeruleanCity_Text_Pikachu:
+	.string "Little sparks run along PIKACHU's\n"
+	.string "cheeks. On and off. On and off.\p"
+	.string "They keep time with something.$"
+
+CeruleanCity_EventScript_Pikachu::
+	lock
+	waitse
+	playmoncry SPECIES_PIKACHU, CRY_MODE_WEAK
+	msgbox CeruleanCity_Text_Pikachu, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+CeruleanCity_Text_GiovanniGrave:
+	.string "GIOVANNI: There is a grave in LAVENDER\n"
+	.string "I have never visited.\p"
+	.string "I told myself I had no right to. That\n"
+	.string "was convenient.$"
+
+CeruleanCity_Text_AdminWhere:
+	.string "ADMIN: BOSS… Where do I go?\p"
+	.string "GIOVANNI: CELADON. There's an old man\n"
+	.string "there who makes too many noodles.\p"
+	.string "He always did set out one bowl too many.$"
+
+CeruleanCity_Text_GiovanniDoor:
+	.string "GIOVANNI: …Tell your father.\p"
+	.string "The door is open.$"
+
+CeruleanCity_EventScript_GiovanniStopsPlayer::
+	lockall
+	setvar VAR_TEMP_4, 3
+	applymovement LOCALID_CERULEAN_GIOVANNI, CeruleanCity_Movement_GiovanniBeside
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	goto CeruleanCity_EventScript_GiovanniGoodbye
+	end
+
+CeruleanCity_Movement_GiovanniBeside:
+	walk_left
+	step_end
+
+CeruleanCity_EventScript_Giovanni::
+	lockall
+	faceplayer
+	goto CeruleanCity_EventScript_GiovanniGoodbye
+	end
+
+CeruleanCity_EventScript_GiovanniGoodbye::
+	delay 30
+	msgbox CeruleanCity_Text_GiovanniGrave, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_CERULEAN_GIOVANNI, Common_Movement_WalkInPlaceFasterDown
+	waitmovement 0
+	msgbox CeruleanCity_Text_AdminWhere, MSGBOX_DEFAULT
+	closemessage
+	delay 30
+	applymovement LOCALID_CERULEAN_GIOVANNI, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox CeruleanCity_Text_GiovanniDoor, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_CERULEAN_GIOVANNI
+	removeobject LOCALID_CERULEAN_ADMIN
+	setvar VAR_CERULEAN_CAVE_STATE, 4
+	delay 40
+	fadescreen FADE_FROM_BLACK
+	releaseall
+	end
+
+CeruleanCity_Text_CaveGuardLater:
+	.string "It's gone quiet in there. It's a good\n"
+	.string "kind of quiet.\p"
+	.string "I used to say that only one TRAINER\n"
+	.string "ever walked back out. I'll have to\l"
+	.string "change my speech.\p"
+	.string "…I asked him what he saw, you know. I\n"
+	.string "don't think I'll ask you.$"
+
+CeruleanCity_EventScript_CaveGuardLater::
+	msgbox CeruleanCity_Text_CaveGuardLater, MSGBOX_NPC
 	end

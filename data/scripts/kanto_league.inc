@@ -1,59 +1,13 @@
-@ Kanto's Pokémon League. After Master Rank is cleared, Scott calls: Kanto's Elite Four want the player to challenge
-@ their League. Scott waits by Lilycove's harbor and takes the player to Route 23, just outside Victory Road's exit
-@ (ported from FireRed with the Indigo Plateau, see porting/). He waits there, in front of the cave, for the way back.
-@ Once Blue has been beaten, Red waits at the summit of Mt. Pyre.
+@ Kanto's Pokemon League, at the end of Kanto's story: the Indigo Plateau's Elite Four, Blue, and Red at the summit of
+@ Mt. Pyre once Blue has been beaten.
 
-@ Started by ShouldDoScottKantoLeagueCall (src/field_specials.c)
+@ Started by ShouldDoScottGoodLuckCall (src/field_specials.c)
 KantoLeague_EventScript_ScottCall::
 	lockall
 	pokenavcall KantoLeague_Text_ScottCall
 	waitmessage
-	setflag FLAG_KANTO_LEAGUE_INVITED
+	setflag FLAG_SCOTT_WISHED_GOOD_LUCK
 	releaseall
-	end
-
-@ Lilycove City, by the harbor door
-KantoLeague_EventScript_SetupLilycoveScott::
-	setflag FLAG_HIDE_LILYCOVE_CITY_SCOTT
-	goto_if_unset FLAG_KANTO_LEAGUE_INVITED, Common_EventScript_NopReturn
-	clearflag FLAG_HIDE_LILYCOVE_CITY_SCOTT
-	return
-
-LilycoveCity_EventScript_ScottKantoLeague::
-	lock
-	faceplayer
-	msgbox KantoLeague_Text_ScottReadyToGo, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, KantoLeague_EventScript_ScottNotYet
-	msgbox KantoLeague_Text_ScottLetsGo, MSGBOX_DEFAULT
-	closemessage
-	playse SE_SHIP
-	warp MAP_ROUTE23, 18, 30
-	waitstate
-	release
-	end
-
-KantoLeague_EventScript_ScottNotYet::
-	msgbox KantoLeague_Text_ScottNotYet, MSGBOX_DEFAULT
-	release
-	end
-
-@ Route 23: Scott stands in front of Victory Road's exit (the cave isn't ported) and takes the player back
-Route23_EventScript_Scott::
-	lock
-	faceplayer
-	msgbox KantoLeague_Text_ScottGoBack, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, KantoLeague_EventScript_ScottStay
-	msgbox KantoLeague_Text_ScottBackToHoenn, MSGBOX_DEFAULT
-	closemessage
-	playse SE_SHIP
-	warp MAP_LILYCOVE_CITY, 12, 33
-	waitstate
-	release
-	end
-
-KantoLeague_EventScript_ScottStay::
-	msgbox KantoLeague_Text_ScottStay, MSGBOX_DEFAULT
-	release
 	end
 
 @ Indigo Plateau's Elite Four rooms (data/maps/PokemonLeague_*), as in FireRed: walking in closes the entry behind
@@ -114,10 +68,21 @@ KantoLeague_EventScript_BattleBlueVenusaur::
 	trainerbattle_no_intro TRAINER_BLUE_EXHIBITION_VENUSAUR, KantoLeague_Text_BlueDefeat
 	return
 
-
 @ First win against Blue: Professor Oak's Kanto starters, one per save. If the party and PC are both full the flag
 @ stays unset and Blue offers again next time.
 KantoLeague_EventScript_BlueGiveStarter::
+	goto_if_unset FLAG_RECEIVED_OAKS_KANTO_STARTER, KantoLeague_EventScript_BlueOffersStarters
+	goto_if_unset FLAG_RECEIVED_DAISYS_KANTO_STARTER, KantoLeague_EventScript_BlueOffersStarters
+	msgbox KantoLeague_Text_BlueLastStarter, MSGBOX_DEFAULT
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_BULBASAUR
+	call_if_eq VAR_OAKS_KANTO_STARTER, SPECIES_BULBASAUR, KantoLeague_EventScript_ChooseCharmander
+	call_if_eq VAR_DAISYS_KANTO_STARTER, SPECIES_BULBASAUR, KantoLeague_EventScript_ChooseCharmander
+	goto_if_eq VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_BULBASAUR, KantoLeague_EventScript_GiveStarter
+	call_if_eq VAR_OAKS_KANTO_STARTER, SPECIES_CHARMANDER, KantoLeague_EventScript_ChooseSquirtle
+	call_if_eq VAR_DAISYS_KANTO_STARTER, SPECIES_CHARMANDER, KantoLeague_EventScript_ChooseSquirtle
+	goto KantoLeague_EventScript_GiveStarter
+
+KantoLeague_EventScript_BlueOffersStarters::
 	msgbox KantoLeague_Text_BlueOfferStarter, MSGBOX_DEFAULT
 	message KantoLeague_Text_BlueWhichStarter
 	waitmessage
@@ -125,6 +90,7 @@ KantoLeague_EventScript_BlueGiveStarter::
 	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_BULBASAUR
 	call_if_eq VAR_RESULT, 1, KantoLeague_EventScript_ChooseCharmander
 	call_if_eq VAR_RESULT, 2, KantoLeague_EventScript_ChooseSquirtle
+KantoLeague_EventScript_GiveStarter::
 	givemon VAR_TEMP_TRANSFERRED_SPECIES, 5
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, KantoLeague_EventScript_StarterToParty
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, KantoLeague_EventScript_StarterToPC
@@ -183,8 +149,33 @@ KantoLeague_EventScript_ShowMtPyreRed::
 MtPyre_Summit_EventScript_Red::
 	lock
 	faceplayer
+	goto_if_set FLAG_DELIVERED_LETTER_TO_RED, KantoLeague_EventScript_RedKnowsPlayer
+	checkitem ITEM_LETTER_TO_RED
+	goto_if_eq VAR_RESULT, TRUE, KantoLeague_EventScript_RedLetter
+KantoLeague_EventScript_RedKnowsPlayer::
 	goto_if_defeated TRAINER_RED_EXHIBITION, KantoLeague_EventScript_RedRematch
 	msgbox KantoLeague_Text_RedFirstMeeting, MSGBOX_DEFAULT
+	goto KantoLeague_EventScript_RedAskBattle
+	end
+
+@ The letter from Red's mother, in Pallet Town
+KantoLeague_EventScript_RedLetter::
+	msgbox KantoLeague_Text_RedRematch, MSGBOX_DEFAULT
+	msgbox KantoLeague_Text_RedHeldOut, MSGBOX_DEFAULT
+	closemessage
+	delay 60
+	msgbox KantoLeague_Text_RedLooked, MSGBOX_DEFAULT
+	closemessage
+	delay 90
+	msgbox KantoLeague_Text_RedRead, MSGBOX_DEFAULT
+	closemessage
+	delay 120
+	msgbox KantoLeague_Text_RedReadAgain, MSGBOX_DEFAULT
+	closemessage
+	delay 90
+	removeitem ITEM_LETTER_TO_RED
+	setflag FLAG_DELIVERED_LETTER_TO_RED
+	msgbox KantoLeague_Text_RedTucked, MSGBOX_DEFAULT
 	goto KantoLeague_EventScript_RedAskBattle
 	end
 
@@ -203,52 +194,6 @@ KantoLeague_EventScript_RedDeclined::
 	msgbox KantoLeague_Text_RedDeclined, MSGBOX_DEFAULT
 	release
 	end
-
-KantoLeague_Text_ScottCall:
-	.string "… … … … … …\n"
-	.string "… … … … … Beep!\p"
-	.string "SCOTT: {PLAYER}! SCOTT here!\p"
-	.string "Word of your MASTER RANK win made\n"
-	.string "it all the way to KANTO!\p"
-	.string "And their ELITE FOUR were\n"
-	.string "impressed. Very impressed!\p"
-	.string "They want you to challenge the\n"
-	.string "POKéMON LEAGUE at INDIGO PLATEAU!\p"
-	.string "I'll be waiting by the harbor in\n"
-	.string "LILYCOVE CITY to take you there!\p"
-	.string "… … … … … …\n"
-	.string "… … … … … Click!$"
-
-KantoLeague_Text_ScottReadyToGo:
-	.string "SCOTT: There you are, {PLAYER}!\p"
-	.string "I've got us a boat to KANTO.\p"
-	.string "It'll drop us right by VICTORY\n"
-	.string "ROAD's exit, a short walk from\l"
-	.string "the INDIGO PLATEAU.\p"
-	.string "I'll wait for you there whenever\n"
-	.string "you want to come back.\p"
-	.string "Ready to head to KANTO?$"
-
-KantoLeague_Text_ScottLetsGo:
-	.string "SCOTT: That's the spirit!\n"
-	.string "Let's go!$"
-
-KantoLeague_Text_ScottNotYet:
-	.string "SCOTT: No rush. I'll be right here\n"
-	.string "whenever you're ready.$"
-
-KantoLeague_Text_ScottGoBack:
-	.string "SCOTT: The INDIGO PLATEAU is just\n"
-	.string "up ahead. KANTO's POKéMON LEAGUE!\p"
-	.string "Want to head back to HOENN?$"
-
-KantoLeague_Text_ScottBackToHoenn:
-	.string "SCOTT: All right!\n"
-	.string "Back to LILYCOVE we go!$"
-
-KantoLeague_Text_ScottStay:
-	.string "SCOTT: Go show KANTO what HOENN's\n"
-	.string "CHAMPION can do!$"
 
 KantoLeague_Text_LoreleiIntro:
 	.string "Welcome to the POKéMON LEAGUE.\n"
@@ -272,13 +217,13 @@ KantoLeague_Text_LoreleiPostBattle:
 
 KantoLeague_Text_BrunoIntro:
 	.string "I am BRUNO of the ELITE FOUR!\p"
-	.string "Through rigorous training, people\n"
-	.string "and POKéMON grow stronger\l"
-	.string "without limit.\p"
-	.string "SCOTT told us all about you.\n"
-	.string "Show me that strength!\p"
-	.string "{PLAYER}! We will grind you down\n"
-	.string "with our superior power!\p"
+	.string "Through rigorous training, people and\n"
+	.string "POKéMON grow stronger without limit.\p"
+	.string "You walked here, over that mountain. I\n"
+	.string "heard your footsteps. They were good\l"
+	.string "footsteps.\p"
+	.string "{PLAYER}! We will grind you down with our\n"
+	.string "superior power!\p"
 	.string "Hoo hah!$"
 
 KantoLeague_Text_BrunoDefeat:
@@ -303,10 +248,11 @@ KantoLeague_Text_AgathaDefeat:
 	.string "You're something special, child!$"
 
 KantoLeague_Text_AgathaPostBattle:
-	.string "You win! I see what SCOTT saw in\n"
+	.string "You win! I see what the old fool saw in\n"
 	.string "you now.\p"
-	.string "I have nothing else to say.\n"
-	.string "Run along now, child!$"
+	.string "Don't you tell him that I said so.\p"
+	.string "I have nothing else to say. Run along\n"
+	.string "now, child!$"
 
 KantoLeague_Text_LanceIntro:
 	.string "Ah! So you're {PLAYER}.\p"
@@ -324,26 +270,25 @@ KantoLeague_Text_LanceDefeat:
 	.string "but you are a POKéMON master!$"
 
 KantoLeague_Text_LancePostBattle:
-	.string "I still can't believe my dragons\n"
-	.string "lost to you, {PLAYER}!\p"
-	.string "The CHAMPION is waiting beyond\n"
-	.string "that door.\p"
-	.string "BLUE has been looking forward to\n"
-	.string "this since the day SCOTT called.$"
+	.string "I still can't believe my dragons lost to\n"
+	.string "you, {PLAYER}!\p"
+	.string "The CHAMPION is waiting beyond that\n"
+	.string "door.\p"
+	.string "BLUE has been in there since six\n"
+	.string "o'clock this morning. Do look surprised.$"
 
 KantoLeague_Text_BlueIntro:
-	.string "BLUE: Hey! {PLAYER}!\p"
-	.string "So you're the HOENN CHAMPION\n"
-	.string "everyone keeps talking about.\p"
-	.string "I'm BLUE, KANTO's CHAMPION.\n"
-	.string "I won this seat back, fair and\l"
-	.string "square.\p"
-	.string "I'm not losing it to some kid\n"
-	.string "from HOENN!\p"
-	.string "{PLAYER}! Do you know what that\n"
-	.string "means?\p"
-	.string "I'm the most powerful TRAINER\n"
-	.string "in the world!$"
+	.string "BLUE: What? {PLAYER}! What a surprise to\n"
+	.string "see you here!\p"
+	.string "…How was that? I practiced.\p"
+	.string "You came all the way through KANTO.\n"
+	.string "Every GYM. Even that one.\p"
+	.string "Well, this is the last room. I won this\n"
+	.string "seat back, fair and square, and I'm not\l"
+	.string "losing it to some kid from HOENN!\p"
+	.string "{PLAYER}! Do you know what that means?\p"
+	.string "I'm the most powerful TRAINER in the\n"
+	.string "world!$"
 
 KantoLeague_Text_BlueDefeat:
 	.string "NO! That can't be!\n"
@@ -387,13 +332,13 @@ KantoLeague_Text_OakPlayer:
 	.string "OAK: {PLAYER}!$"
 
 KantoLeague_Text_OakCongratulations:
-	.string "OAK: So you're the TRAINER from\n"
-	.string "HOENN everyone's talking about!\p"
-	.string "You beat KANTO's ELITE FOUR, and\n"
-	.string "my grandson BLUE as well!\p"
+	.string "OAK: You've done it! All the way from\n"
+	.string "the harbor in VERMILION to this room!\p"
+	.string "You beat KANTO's ELITE FOUR, and my\n"
+	.string "grandson BLUE as well!\p"
 	.string "Sincerely, congratulations!\p"
-	.string "You and your POKéMON have a bond\n"
-	.string "few TRAINERS ever reach.$"
+	.string "You and your POKéMON have a bond few\n"
+	.string "TRAINERS ever reach.$"
 
 KantoLeague_Text_OakDisappointedInBlue:
 	.string "OAK: BLUE…\n"
@@ -446,3 +391,45 @@ KantoLeague_Text_RedPostBattle:
 
 KantoLeague_Text_RedDeclined:
 	.string "RED: …$"
+
+KantoLeague_Text_ScottCall:
+	.string "… … … … … …\n"
+	.string "… … … … … Beep!\p"
+	.string "SCOTT: {PLAYER}! SCOTT here!\p"
+	.string "I hear you've got all eight of KANTO's\n"
+	.string "BADGES. I heard it from three different\l"
+	.string "people, and I was in the bath!\p"
+	.string "You know where that road goes, don't\n"
+	.string "you? VIRIDIAN CITY, then west, then up.\p"
+	.string "I won't come and watch. I'd only\n"
+	.string "shout.\p"
+	.string "Good luck, {PLAYER}! Not that I think\n"
+	.string "you need it.\p"
+	.string "… … … … … …\n"
+	.string "… … … … … Click!$"
+
+KantoLeague_Text_BlueLastStarter:
+	.string "BLUE: Oh, before I forget…\p"
+	.string "Gramps had three of these. He gave you\n"
+	.string "one. My sister gave you one.\p"
+	.string "This one's been sleeping on my chair. I\n"
+	.string "told it that it could stay until you got\l"
+	.string "here.\p"
+	.string "Take it. Don't make me regret it.$"
+
+KantoLeague_Text_RedHeldOut:
+	.string "{PLAYER} held out the LETTER.$"
+
+KantoLeague_Text_RedLooked:
+	.string "RED looked at the handwriting.\p"
+	.string "…$"
+
+KantoLeague_Text_RedRead:
+	.string "RED read the letter.$"
+
+KantoLeague_Text_RedReadAgain:
+	.string "RED read it again.\p"
+	.string "…$"
+
+KantoLeague_Text_RedTucked:
+	.string "RED tucked the letter inside his cap.$"

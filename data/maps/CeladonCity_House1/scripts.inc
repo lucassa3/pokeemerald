@@ -5,6 +5,7 @@ CeladonCity_House1_MapScripts::
 
 CeladonCity_House1_OnTransition::
 	call_if_unset FLAG_CLEARED_ROCKET_HIDEOUT, CeladonCity_House1_EventScript_HideBoys
+	call_if_lt VAR_CERULEAN_CAVE_STATE, 4, CeladonCity_House1_EventScript_HideAdmin
 	end
 
 CeladonCity_House1_EventScript_HideBoys::
@@ -59,6 +60,7 @@ CeladonCity_House1_EventScript_RocketChiefBefore::
 	end
 
 CeladonCity_House1_EventScript_RocketChiefAfter::
+	goto_if_ge VAR_CERULEAN_CAVE_STATE, 4, CeladonCity_House1_EventScript_RocketChiefFull
 	msgbox CeladonCity_House1_Text_RocketChiefAfter, MSGBOX_DEFAULT
 	release
 	end
@@ -80,4 +82,35 @@ CeladonCity_House1_Text_Rocket2:
 
 CeladonCity_House1_EventScript_Rocket2::
 	msgbox CeladonCity_House1_Text_Rocket2, MSGBOX_NPC
+	end
+
+CeladonCity_House1_EventScript_HideAdmin::
+	setflag FLAG_TEMP_12
+	return
+
+CeladonCity_House1_Text_RocketChiefFull:
+	.string "That's all of them. Twelve letters.\n"
+	.string "Twelve bowls. I had to borrow a chair.\p"
+	.string "He sat down without a word, and he ate\n"
+	.string "three helpings.\p"
+	.string "I've started on his letter.\n"
+	.string "“Determined,” I've put. “Very\l"
+	.string "determined.”$"
+
+CeladonCity_House1_EventScript_RocketChiefFull::
+	msgbox CeladonCity_House1_Text_RocketChiefFull, MSGBOX_DEFAULT
+	release
+	end
+
+CeladonCity_House1_Text_Admin:
+	.string "He's eating noodles. He doesn't look\n"
+	.string "up.\p"
+	.string "ADMIN: …They're good.\p"
+	.string "…There was already a bowl out, you know.\n"
+	.string "The whole time.$"
+
+CeladonCity_House1_EventScript_Admin::
+	lock
+	msgbox CeladonCity_House1_Text_Admin, MSGBOX_DEFAULT
+	release
 	end

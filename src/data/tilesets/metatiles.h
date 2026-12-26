@@ -351,3 +351,9 @@ const u16 gMetatileAttributes_FrlgPalletTown[] = INCBIN_U16("data/tilesets/secon
 
 const u16 gMetatiles_FrlgSeafoamIslands[] = INCBIN_U16("data/tilesets/secondary/frlg_seafoam_islands/metatiles.bin");
 const u16 gMetatileAttributes_FrlgSeafoamIslands[] = INCBIN_U16("data/tilesets/secondary/frlg_seafoam_islands/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgViridianGym[] = INCBIN_U16("data/tilesets/secondary/frlg_viridian_gym/metatiles.bin");
+const u16 gMetatileAttributes_FrlgViridianGym[] = INCBIN_U16("data/tilesets/secondary/frlg_viridian_gym/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgCeruleanCave[] = INCBIN_U16("data/tilesets/secondary/frlg_cerulean_cave/metatiles.bin");
+const u16 gMetatileAttributes_FrlgCeruleanCave[] = INCBIN_U16("data/tilesets/secondary/frlg_cerulean_cave/metatile_attributes.bin");

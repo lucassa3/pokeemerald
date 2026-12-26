@@ -550,3 +550,4 @@ gSpecials::
 	def_special CompareMagikarpSize
 	def_special SeafoamIslandsB4F_CurrentDumpsPlayerOnLand
 	def_special DaisyMassageServices
+	def_special HasAllMons
