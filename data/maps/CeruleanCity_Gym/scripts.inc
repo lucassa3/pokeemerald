@@ -1,6 +1,16 @@
 @ CeruleanCity_Gym, ported from FireRed (porting/)
 CeruleanCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, CeruleanCity_Gym_OnTransition
 	.byte 0
+
+CeruleanCity_Gym_OnTransition:
+	call_if_eq VAR_CERULEAN_CAVE_STATE, 1, CeruleanCity_Gym_EventScript_MistyIsOut
+	call_if_eq VAR_CERULEAN_CAVE_STATE, 2, CeruleanCity_Gym_EventScript_MistyIsOut
+	end
+
+CeruleanCity_Gym_EventScript_MistyIsOut::
+	setflag FLAG_TEMP_10
+	return
 
 CeruleanCity_Gym_EventScript_Diana::
 	trainerbattle_single TRAINER_PICNICKER_DIANA, CeruleanCity_Gym_Text_DianaIntro, CeruleanCity_Gym_Text_DianaDefeat
@@ -111,6 +121,7 @@ CeruleanCity_Gym_EventScript_Misty::
 	trainerbattle_single TRAINER_LEADER_MISTY, CeruleanCity_Gym_Text_MistyIntro, CeruleanCity_Gym_Text_MistyDefeat, CeruleanCity_Gym_EventScript_MistyDefeated, NO_MUSIC
 	goto_if_unset FLAG_RECEIVED_TM03_FROM_MISTY, CeruleanCity_Gym_EventScript_GiveTM03
 	goto_if_unset FLAG_KANTO_BADGE01_GET, CeruleanCity_Gym_EventScript_MistyToPewter
+	goto_if_ge VAR_CERULEAN_CAVE_STATE, 3, CeruleanCity_Gym_EventScript_MistyLights
 	msgbox CeruleanCity_Gym_Text_MistyPostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -178,5 +189,20 @@ CeruleanCity_Gym_Text_MistyToPewter:
 
 CeruleanCity_Gym_EventScript_MistyToPewter::
 	msgbox CeruleanCity_Gym_Text_MistyToPewter, MSGBOX_DEFAULT
+	release
+	end
+
+CeruleanCity_Gym_Text_MistyLights:
+	.string "MISTY: The lights came on, and every\n"
+	.string "POKéMON in the street turned around\l"
+	.string "and went home. Just like that!\p"
+	.string "My STARMIE wouldn't look at me all\n"
+	.string "evening. I think it was embarrassed.\p"
+	.string "I don't know what you said in there.\p"
+	.string "…You're not going to tell me, are you?\n"
+	.string "You two are exactly alike.$"
+
+CeruleanCity_Gym_EventScript_MistyLights::
+	msgbox CeruleanCity_Gym_Text_MistyLights, MSGBOX_DEFAULT
 	release
 	end

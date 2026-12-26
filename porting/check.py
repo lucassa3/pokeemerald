@@ -36,7 +36,7 @@ WARP_TILES = re.compile(r'_ARROW_WARP$|ANIMATED_DOOR$|LADDER$|ESCALATOR$')
 CLOSED = re.compile('Closed')  # Triggers with this in their script's name turn the player back
 # Sprites that keep their Emerald number on Kanto's maps; anything else there must be OBJ_EVENT_GFX_FRLG_*
 SPRITES = {'OBJ_EVENT_GFX_' + n for n in ('ITEM_BALL', 'CUTTABLE_TREE', 'BREAKABLE_ROCK', 'PUSHABLE_BOULDER', 'LORELEI', 'BRUNO', 'AGATHA',
-                                          'LANCE', 'BLUE', 'PROF_OAK', 'RED', 'LEAF', 'SCOTT', 'STEVEN')}
+                                          'LANCE', 'BLUE', 'PROF_OAK', 'RED', 'LEAF', 'SCOTT', 'STEVEN', 'NORMAN')}
 ARRIVALS = re.compile('VermilionCity$|SSAnne|IndigoPlateau_Exterior|PokemonLeague')  # Where ships and scripts bring the player
 problems = []
 

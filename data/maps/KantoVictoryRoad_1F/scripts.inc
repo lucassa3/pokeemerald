@@ -1,0 +1,74 @@
+@ KantoVictoryRoad_1F, ported from FireRed (porting/)
+KantoVictoryRoad_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, KantoVictoryRoad_1F_OnLoad
+	map_script MAP_SCRIPT_ON_TRANSITION, KantoVictoryRoad_1F_OnTransition
+	.byte 0
+
+KantoVictoryRoad_1F_OnLoad::
+	call_if_ne VAR_KANTO_VICTORY_ROAD_1F_SWITCH, 1, KantoVictoryRoad_1F_EventScript_SetRockBarrier
+	end
+
+KantoVictoryRoad_1F_EventScript_SetRockBarrier::
+	setmetatile 12, 14, METATILE_FrlgCave_RockBarrier_Top, 1
+	setmetatile 12, 15, METATILE_FrlgCave_RockBarrier_Bottom, 1
+	return
+
+KantoVictoryRoad_1F_OnTransition::
+	end
+
+KantoVictoryRoad_1F_EventScript_FloorSwitch::
+	lockall
+	goto_if_eq VAR_KANTO_VICTORY_ROAD_1F_SWITCH, 1, KantoVictoryRoad_1F_EventScript_FloorSwitchAlreadyPressed
+	setmetatile 12, 14, METATILE_FrlgCave_Floor_Ledge_Top, 0
+	setmetatile 12, 15, METATILE_FrlgCave_Floor_Ledge_Bottom, 0
+	playse SE_ICE_BREAK
+	special DrawWholeMapView
+	waitse
+	copyobjectxytoperm LOCALID_KANTO_VICTORY_ROAD_1F_BOULDER
+	setvar VAR_KANTO_VICTORY_ROAD_1F_SWITCH, 1
+	releaseall
+	end
+
+KantoVictoryRoad_1F_EventScript_FloorSwitchAlreadyPressed::
+	releaseall
+	end
+
+KantoVictoryRoad_1F_EventScript_Naomi::
+	trainerbattle_single TRAINER_COOLTRAINER_NAOMI, KantoVictoryRoad_1F_Text_NaomiIntro, KantoVictoryRoad_1F_Text_NaomiDefeat
+	msgbox KantoVictoryRoad_1F_Text_NaomiPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+KantoVictoryRoad_1F_EventScript_Rolando::
+	trainerbattle_single TRAINER_COOLTRAINER_ROLANDO, KantoVictoryRoad_1F_Text_RolandoIntro, KantoVictoryRoad_1F_Text_RolandoDefeat
+	msgbox KantoVictoryRoad_1F_Text_RolandoPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+KantoVictoryRoad_1F_Text_NaomiIntro:
+	.string "I wonder if you are good enough\n"
+	.string "for me?$"
+
+KantoVictoryRoad_1F_Text_NaomiDefeat:
+	.string "I lost out…$"
+
+KantoVictoryRoad_1F_Text_NaomiPostBattle:
+	.string "I never wanted to lose to anybody,\n"
+	.string "especially to a younger kid…$"
+
+KantoVictoryRoad_1F_Text_RolandoIntro:
+	.string "I can see you're good.\n"
+	.string "Let me see exactly how good!$"
+
+KantoVictoryRoad_1F_Text_RolandoDefeat:
+	.string "I had a chance…$"
+
+KantoVictoryRoad_1F_Text_RolandoPostBattle:
+	.string "Tch!\n"
+	.string "I concede, you are better than I!$"
+
+KantoVictoryRoad_1F_EventScript_ItemRareCandy::
+	finditem ITEM_RARE_CANDY
+	end
+
+KantoVictoryRoad_1F_EventScript_ItemTM02::
+	finditem ITEM_TM02
+	end

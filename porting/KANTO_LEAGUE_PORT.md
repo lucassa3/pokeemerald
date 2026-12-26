@@ -1,7 +1,8 @@
 # Kanto Pokémon League port — status and next steps
 
-Goal: after Master Rank, Scott takes the player from Lilycove to FireRed's Route 23 and Indigo Plateau, ported
-pixel-perfect with their interiors, to challenge Kanto's Elite Four (`TRAINER_*_EXHIBITION`) and Blue.
+Goal: FireRed's Route 23 and Indigo Plateau, ported pixel-perfect with their interiors, to challenge Kanto's Elite Four
+(`TRAINER_*_EXHIBITION`) and Blue. The player used to be invited by Scott after Master Rank; now the League is the end of
+Kanto's story and is reached on foot from Viridian City (see KANTO_PORT.md).
 Source: `~/projects/pokefirered`. Tools: `porting/frlg_tilesets.py`, `porting/frlg_maps.py` (from the
 `sevii-one-island` branch, which has the method's full write-up in `porting/SEVII_PORT.md`).
 
@@ -25,7 +26,7 @@ All FireRed blockdata; `frlg_maps.py verify` reports 0 differing blocks and pixe
 
 | Map | Notes |
 |---|---|
-| `Route23` (24x160) | No connection to Route 22. Scott stands in front of Victory Road's exit at (18, 29), blocking the cave; he drops the player off at (18, 30) and takes them back to Lilycove. The rest of the route (badge guards, Route 22 gate, Victory Road's entrance) is out of reach, as in FireRed; the gate turns the player back if reached. FireRed's 8 hidden items (flags `0x264-0x26B`) and wild encounters. |
+| `Route23` (24x160) | Reached through Route 22's gate, past seven badge guards, and through Victory Road. FireRed's 8 hidden items (flags `0x264-0x26B`) and wild encounters. |
 | `IndigoPlateau_Exterior` (24x20) | Pokémon Center door with FireRed's sliding door animation. Heal location `HEAL_LOCATION_INDIGO_PLATEAU` (11, 7). |
 | `IndigoPlateau_PokemonCenter_1F` | Nurse, mart (FireRed's stock), Gym Guy, the Elite Four door guard and FireRed's post-game gossipers. Escalator to 2F. |
 | `IndigoPlateau_PokemonCenter_2F` (layout `FrlgPokemonCenter_2F`) | Link room: its doors and attendants are where Emerald's are, so Emerald's Cable Club scripts run unchanged. |
@@ -48,11 +49,13 @@ All FireRed blockdata; `frlg_maps.py verify` reports 0 differing blocks and pixe
   without reflections.
 
 ### Story (`data/scripts/kanto_league.inc`)
-- Scott's call after Master Rank (`ShouldDoScottKantoLeagueCall`, `FLAG_KANTO_LEAGUE_INVITED`).
-- Scott by Lilycove's harbor door (13, 33) (`FLAG_HIDE_LILYCOVE_CITY_SCOTT`) → Route 23 (18, 29); Scott in Victory
-  Road's exit → Lilycove (12, 33).
+- Scott only calls to wish the player luck, in Kanto, once Cerulean's night is over (`ShouldDoScottGoodLuckCall`,
+  `FLAG_SCOTT_WISHED_GOOD_LUCK`). His old flags `0x23` and `0x28` stay reserved, since they are set on some saves.
+- Blue has already met the player on Route 22. The first win gives the last Kanto starter, the one that Prof. Oak and Daisy
+  didn't give; if the player skipped one of them, all three are on offer.
 - The run ends in Ever Grande's Hall of Fame (`FLAG_KANTO_HALL_OF_FAME`), with Oak in the champion's place.
-- Red waits on Mt. Pyre once Blue has been beaten.
+- Red waits on Mt. Pyre once Blue has been beaten. With the letter from Pallet Town he reads it first
+  (`FLAG_DELIVERED_LETTER_TO_RED`), which leads to the epilogue.
 
 ## Known differences from FireRed
 - Hall of Fame: Ever Grande's (decided), with Oak.

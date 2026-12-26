@@ -1,6 +1,6 @@
 # The Year After
 
-Approved story for the Kanto chapter. Built so far: the prologue and Acts 1 to 3 (see KANTO_PORT.md).
+Approved story for the Kanto chapter. All of it is built, from the prologue to the epilogue (see KANTO_PORT.md).
 
 ## The idea in one paragraph
 
@@ -886,8 +886,17 @@ FireRed's own side quests stay, one year older. New ones send you back to a town
 | Red's mother | A chair, a meal, a letter | The party healed, whenever you like |
 | The Mart clerk, Route 1 | One of last year's samples went on to be Champion | Max Potion |
 
-**Kept for its own place:** Mewtwo. **Still missing in towns already
-built:** the S.S. Anne's cabins.
+**Viridian, Cerulean and Victory Road**
+
+| Who | What happens | Reward |
+|---|---|---|
+| The old man | He has been telling people how to catch a WEEDLE for years. Show him yours | Timer Balls |
+| The man who dreams, Viridian | He slept through the whole year | Dream Eater, as often as you like |
+| The Six Trainers, Nugget Bridge | Last year's five came back, and the recruiter counts himself in | Six Nuggets |
+| Dad | He put on his good coat | He sees the inside of the Gym |
+| The man at the ladders, Victory Road | He lost to the same boy twice, and stayed in to practice | Double-Edge |
+
+**Still missing in towns already built:** the S.S. Anne's cabins.
 
 ---
 

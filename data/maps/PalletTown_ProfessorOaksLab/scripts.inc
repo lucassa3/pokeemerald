@@ -37,6 +37,9 @@ PalletTown_ProfessorOaksLab_Text_OakMany:
 PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	lock
 	faceplayer
+	goto_if_set FLAG_OAK_SAW_FULL_POKEDEX, PalletTown_ProfessorOaksLab_EventScript_OakAfterwards
+	specialvar VAR_RESULT, HasAllMons
+	goto_if_eq VAR_RESULT, TRUE, PalletTown_ProfessorOaksLab_EventScript_OakEveryPage
 	msgbox PalletTown_ProfessorOaksLab_Text_OakHello, MSGBOX_DEFAULT
 	setvar VAR_0x8004, 1
 	specialvar VAR_RESULT, ScriptGetPokedexInfo
@@ -148,4 +151,47 @@ PalletTown_ProfessorOaksLab_Text_RightSign:
 
 PalletTown_ProfessorOaksLab_EventScript_RightSign::
 	msgbox PalletTown_ProfessorOaksLab_Text_RightSign, MSGBOX_SIGN
+	end
+
+PalletTown_ProfessorOaksLab_Text_OakEveryPage:
+	.string "OAK: Let me find my glasses…\p"
+	.string "…\p"
+	.string "Every page.\p"
+	.string "The first one I ever drew was a PIDGEY.\n"
+	.string "I got the feet wrong.\p"
+	.string "{PLAYER}. When a dream comes true, do\n"
+	.string "you know what you do next?\p"
+	.string "You put the kettle on. And you tell\n"
+	.string "someone.$"
+
+PalletTown_ProfessorOaksLab_Text_OakPhone:
+	.string "OAK: BLUE? It's your grandfather.\p"
+	.string "No, nothing's wrong…$"
+
+PalletTown_ProfessorOaksLab_Text_OakAfterwards:
+	.string "OAK: BLUE asked me what I'm going to do\n"
+	.string "now.\p"
+	.string "I said, “PIDGEY. I'm going to do the\n"
+	.string "feet again.”$"
+
+PalletTown_ProfessorOaksLab_EventScript_OakEveryPage::
+	fadeoutbgm 1
+	msgbox PalletTown_ProfessorOaksLab_Text_OakEveryPage, MSGBOX_DEFAULT
+	closemessage
+	playbgm MUS_RG_SLOW_PALLET, FALSE
+	applymovement VAR_LAST_TALKED, Common_Movement_WalkInPlaceFasterRight
+	waitmovement 0
+	playse SE_POKENAV_CALL
+	waitse
+	delay 60
+	msgbox PalletTown_ProfessorOaksLab_Text_OakPhone, MSGBOX_DEFAULT
+	setflag FLAG_OAK_SAW_FULL_POKEDEX
+	closemessage
+	fadedefaultbgm
+	release
+	end
+
+PalletTown_ProfessorOaksLab_EventScript_OakAfterwards::
+	msgbox PalletTown_ProfessorOaksLab_Text_OakAfterwards, MSGBOX_DEFAULT
+	release
 	end

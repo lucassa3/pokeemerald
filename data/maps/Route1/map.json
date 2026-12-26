@@ -17,6 +17,11 @@
       "map": "MAP_PALLET_TOWN",
       "offset": 0,
       "direction": "down"
+    },
+    {
+      "map": "MAP_VIRIDIAN_CITY",
+      "offset": -12,
+      "direction": "up"
     }
   ],
   "object_events": [
@@ -54,54 +59,54 @@
       "x": 16,
       "y": 15,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_VIRIDIAN_CITY_STATE",
       "var_value": "0",
-      "script": "Route1_EventScript_ViridianClosed"
+      "script": "Route1_EventScript_WomanStopsPlayer"
     },
     {
       "type": "trigger",
       "x": 17,
       "y": 15,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_VIRIDIAN_CITY_STATE",
       "var_value": "0",
-      "script": "Route1_EventScript_ViridianClosed"
+      "script": "Route1_EventScript_WomanStopsPlayer"
     },
     {
       "type": "trigger",
       "x": 18,
       "y": 15,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_VIRIDIAN_CITY_STATE",
       "var_value": "0",
-      "script": "Route1_EventScript_ViridianClosed"
+      "script": "Route1_EventScript_WomanStopsPlayer"
     },
     {
       "type": "trigger",
       "x": 19,
       "y": 15,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_VIRIDIAN_CITY_STATE",
       "var_value": "0",
-      "script": "Route1_EventScript_ViridianClosed"
+      "script": "Route1_EventScript_WomanStopsPlayer"
     },
     {
       "type": "trigger",
       "x": 20,
       "y": 15,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_VIRIDIAN_CITY_STATE",
       "var_value": "0",
-      "script": "Route1_EventScript_ViridianClosed"
+      "script": "Route1_EventScript_WomanStopsPlayer"
     },
     {
       "type": "trigger",
       "x": 21,
       "y": 15,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_VIRIDIAN_CITY_STATE",
       "var_value": "0",
-      "script": "Route1_EventScript_ViridianClosed"
+      "script": "Route1_EventScript_WomanStopsPlayer"
     }
   ],
   "bg_events": [

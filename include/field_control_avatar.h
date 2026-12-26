@@ -34,5 +34,6 @@ const u8 *GetInteractedLinkPlayerScript(struct MapPosition *position, u8 metatil
 const u8 *GetCoordEventScriptAtMapPosition(struct MapPosition *position);
 void ClearPoisonStepCounter(void);
 bool32 IsWarpEventAt(s16 x, s16 y, u8 elevation);
+void TryPressBoulderSwitch(s16 x, s16 y);
 
 #endif // GUARD_FIELDCONTROLAVATAR_H

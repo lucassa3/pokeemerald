@@ -32,6 +32,7 @@ DIRS = {'down': 1, 'up': 2, 'left': 3, 'right': 4}
 PORT = 2345
 CAVE = 0x08F00000     # Free space in the ROM, for the hook
 CONTROL = 0x0203FFF0  # Free EWRAM: u16 frames left, u16 buttons (0 is pressed), u16 frames left when they are let go
+WON = 0x0203FFE0      # Free EWRAM: the outcome of the last battle skipped
 SOUNDS = 0x0203FE00   # Free EWRAM: u32 songs started, then the last 64 song headers
 
 
@@ -53,7 +54,8 @@ class Stuck(Exception):
 
 
 class Game:
-    def __init__(self, rom=None, sav=None, out=None):
+    def __init__(self, rom=None, sav=None, out=None, win=False):
+        """win: battles are over as soon as they start, won or caught, so scenes go on without playing them."""
         self.dir = tempfile.mkdtemp(prefix='playtest-')
         self.out = out or self.dir
         os.makedirs(self.out, exist_ok=True)
@@ -67,10 +69,10 @@ class Game:
         self.sym = {l.split()[2]: int(l.split()[0], 16) for l in nm.splitlines() if len(l.split()) == 3}
         self.consts, self.maps = {}, self._map_ids()
         self.frame, self.texts = 0, []
-        self._hook()
+        self._hook(win)
         self.proc = self.sock = None
 
-    def _hook(self):
+    def _hook(self, win):
         path = os.path.join(self.dir, 'game.gba')
         rom = bytearray(open(path, 'rb').read())
         a = self.sym['ReadKeys'] - 0x8000000
@@ -98,8 +100,27 @@ class Game:
         for name, n in re.findall(r'#define ((?:MUS|SE)_\w+)\s+(\d+)', songs):
             self.songs.setdefault(struct.unpack_from('<I', rom, self.sym['gSongTable'] - 0x8000000 + 8 * int(n))[0], name)
         self.heard, self._started = [], 0
+        if win:
+            self._skip_battles(rom)
         open(path, 'wb').write(rom)
         self.bp = CAVE + 16
+
+    def _skip_battles(self, rom):
+        """CreateBattleStartTask: sets the outcome and goes to what follows the battle."""
+        at, src = CAVE + 0x200, os.path.join(self.dir, 'win.s')
+        s = {n: self.sym[n] for n in ('gBattleTypeFlags', 'gBattleOutcome', 'gMain', 'CleanupOverworldWindowsAndTilemaps', 'SetMainCallback2')}
+        open(src, 'w').write('''.syntax unified\n.thumb
+            push {{lr}}\n ldr r0, ={gBattleTypeFlags}\n ldr r0, [r0]\n movs r1, #8  @ BATTLE_TYPE_TRAINER
+            movs r2, #7  @ B_OUTCOME_CAUGHT\n tst r0, r1\n beq 1f\n movs r2, #1  @ B_OUTCOME_WON
+            1: ldr r0, ={gBattleOutcome}\n strb r2, [r0]\n ldr r0, ={won}\n strb r2, [r0]\n ldr r3, ={CleanupOverworldWindowsAndTilemaps} + 1\n bl 2f
+            ldr r0, ={gMain}\n ldr r0, [r0, #8]  @ savedCallback\n ldr r3, ={SetMainCallback2} + 1\n bl 2f
+            pop {{r0}}\n bx r0\n 2: bx r3\n .align 2\n .pool\n'''.format(won=WON, **s))
+        subprocess.run(['arm-none-eabi-as', '-mcpu=arm7tdmi', '-o', src + '.o', src], check=True)
+        subprocess.run(['arm-none-eabi-objcopy', '-O', 'binary', src + '.o', src + '.bin'], check=True)
+        code, a = open(src + '.bin', 'rb').read(), self.sym['CreateBattleStartTask'] - 0x8000000
+        rom[at - 0x8000000:at - 0x8000000 + len(code)] = code
+        assert a % 4 == 0
+        rom[a:a + 8] = struct.pack('<HHI', 0x4B00, 0x4718, at | 1)
 
     # --- emulator ---
 
@@ -302,15 +323,15 @@ class Game:
         self.write(options, struct.pack('<H', self.u16(options) & ~7 | 2 | 0x600))
         self.step('', 30)
 
-    def warp(self, name, x, y, mash=None, limit=3000):
-        """Puts the player there. Give mash if a trainer or a scene may start at once."""
+    def warp(self, name, x, y, mash=None, limit=3000, scene=False):
+        """Puts the player there. Give mash if a trainer or a scene may start at once, or scene to come back while it runs."""
         group, num = self.maps[name]
         script = struct.pack('<BBBBHHBB', 0x3A, group, num, 0xFF, x, y, 0x27, 0x02)  # warpsilent, waitstate, end
         buf = self.sym['gDecompressionBuffer'] + 0x3F00
         self.write(buf, script)
         self.call('ScriptContext_SetupScript', buf)
         self.wait(lambda: self.pos()[0] == name and self.in_overworld(), 1200, what='warp to ' + name)
-        return self.settle(mash, limit)
+        return self.step('', 40) if scene else self.settle(mash, limit)
 
     def settle(self, mash=None, limit=3000):
         """Waits until the player can walk. mash is the button that gets through dialogue, or a
@@ -673,9 +694,9 @@ def tour(g, m):
     doors(g, m)
 
 
-def run(parts):
+def run(parts, win=False):
     """Runs [(name, function of Game)], then prints the result. Pictures go to $PLAYTEST_OUT."""
-    with Game(out=os.environ.get('PLAYTEST_OUT')) as g:
+    with Game(out=os.environ.get('PLAYTEST_OUT'), win=win) as g:
         g.load_save()
         for name, f in parts:
             try:

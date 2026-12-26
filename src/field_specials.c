@@ -474,10 +474,10 @@ bool32 ShouldDoWallyMasterRankCall(void)
     }
 }
 
-// Scott calls with Kanto's Pokémon League invitation the first time the player is outdoors after clearing Master Rank
-bool32 ShouldDoScottKantoLeagueCall(void)
+// Scott wishes the player good luck once the eight badges are won and Cerulean's night is over
+bool32 ShouldDoScottGoodLuckCall(void)
 {
-    if (VarGet(VAR_MASTER_RANK_STATE) != MASTER_RANK_CLEARED || FlagGet(FLAG_KANTO_LEAGUE_INVITED) || !FlagGet(FLAG_HAS_MATCH_CALL))
+    if (VarGet(VAR_CERULEAN_CAVE_STATE) < 4 || FlagGet(FLAG_SCOTT_WISHED_GOOD_LUCK) || !FlagGet(FLAG_HAS_MATCH_CALL) || !IsPlayerInKanto())
         return FALSE;
 
     switch (gMapHeader.mapType)

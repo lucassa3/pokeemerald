@@ -111,6 +111,12 @@ def main(frlg):
         flags = rules.get(src.split('graphics/object_events/pics/')[1], '').strip()
         out.append('static const u32 sPic_Frlg%s[] = INCGFX_U32("graphics/object_events/pics/kanto/%s.png", ".4bpp"%s);'
                    % (pic, base, ', "%s"' % flags if flags else ''))
+    # Not in FireRed, which only drew its front: it turns around in Cerulean Cave
+    out.append('static const u32 sPic_FrlgMewtwoBack[] = INCGFX_U32("graphics/object_events/pics/kanto/mewtwo_back.png", ".4bpp");')
+    up = pic_tables['Mewtwo'].split('\n')
+    for i in 1, 5, 6:
+        up[i] = up[i].replace('Pic_Mewtwo,', 'Pic_MewtwoBack,')
+    pic_tables['Mewtwo'] = '\n'.join(up)
     out.append('')
     for table in tables:
         out.append('static const struct SpriteFrameImage sPicTable_Frlg%s[] = {\n%s\n};\n'

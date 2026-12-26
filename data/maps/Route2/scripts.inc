@@ -1,6 +1,11 @@
 @ Route2, ported from FireRed (porting/)
 Route2_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Route2_OnTransition
 	.byte 0
+
+Route2_OnTransition::
+	call ViridianCity_EventScript_TryOpenRoads
+	end
 
 Route2_EventScript_RouteSign::
 	msgbox Route2_Text_RouteSign, MSGBOX_SIGN
@@ -17,7 +22,7 @@ Route2_Text_RouteSign:
 Route2_Text_DiglettsCave:
 	.string "DIGLETT'S CAVE$"
 
-Route2_Text_ViridianClosed:
+Route2_Text_OldManStopsPlayer:
 	.string "OLD MAN: I absolutely forbid you from\n"
 	.string "going through here!\p"
 	.string "…\p"
@@ -28,9 +33,9 @@ Route2_Movement_StepUp:
 	walk_up
 	step_end
 
-Route2_EventScript_ViridianClosed::
+Route2_EventScript_OldManStopsPlayer::
 	lockall
-	msgbox Route2_Text_ViridianClosed, MSGBOX_DEFAULT
+	msgbox Route2_Text_OldManStopsPlayer, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_PLAYER, Route2_Movement_StepUp
 	waitmovement 0
@@ -38,7 +43,7 @@ Route2_EventScript_ViridianClosed::
 	end
 
 Route2_EventScript_OldMan::
-	msgbox Route2_Text_ViridianClosed, MSGBOX_SIGN
+	msgbox Route2_Text_OldManStopsPlayer, MSGBOX_SIGN
 	end
 
 Route2_Text_OldMansGranddaughter:
@@ -54,14 +59,14 @@ Route2_EventScript_OldMansGranddaughter::
 	msgbox Route2_Text_OldMansGranddaughter, MSGBOX_NPC
 	end
 
-Route2_Text_ViridianLedgeClosed:
+Route2_Text_LedgeOldManStopsPlayer:
 	.string "OLD MAN: I can see you sneaking around\n"
 	.string "over there!\p"
 	.string "I absolutely forbid that, too!$"
 
-Route2_EventScript_ViridianLedgeClosed::
+Route2_EventScript_LedgeOldManStopsPlayer::
 	lockall
-	msgbox Route2_Text_ViridianLedgeClosed, MSGBOX_DEFAULT
+	msgbox Route2_Text_LedgeOldManStopsPlayer, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_PLAYER, Route2_Movement_StepUp
 	waitmovement 0

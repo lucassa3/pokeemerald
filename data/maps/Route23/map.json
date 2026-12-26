@@ -17,6 +17,11 @@
       "map": "MAP_INDIGO_PLATEAU_EXTERIOR",
       "offset": 0,
       "direction": "up"
+    },
+    {
+      "map": "MAP_ROUTE22",
+      "offset": 0,
+      "direction": "down"
     }
   ],
   "object_events": [
@@ -30,8 +35,9 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Route23_EventScript_Guard",
-      "flag": "0"
+      "script": "Route23_EventScript_CascadeGuard",
+      "flag": "0",
+      "local_id": "LOCALID_ROUTE23_CASCADE_GUARD"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_FRLG_POLICEMAN",
@@ -43,8 +49,9 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Route23_EventScript_Guard",
-      "flag": "0"
+      "script": "Route23_EventScript_ThunderGuard",
+      "flag": "0",
+      "local_id": "LOCALID_ROUTE23_THUNDER_GUARD"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_FRLG_POLICEMAN",
@@ -56,8 +63,9 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Route23_EventScript_Guard",
-      "flag": "0"
+      "script": "Route23_EventScript_RainbowGuard",
+      "flag": "0",
+      "local_id": "LOCALID_ROUTE23_RAINBOW_GUARD"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_FRLG_POLICEMAN",
@@ -69,8 +77,9 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Route23_EventScript_Guard",
-      "flag": "0"
+      "script": "Route23_EventScript_SoulGuard",
+      "flag": "0",
+      "local_id": "LOCALID_ROUTE23_SOUL_GUARD"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_FRLG_POLICEMAN",
@@ -82,8 +91,9 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Route23_EventScript_Guard",
-      "flag": "0"
+      "script": "Route23_EventScript_MarshGuard",
+      "flag": "0",
+      "local_id": "LOCALID_ROUTE23_MARSH_GUARD"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_FRLG_POLICEMAN",
@@ -95,8 +105,9 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Route23_EventScript_Guard",
-      "flag": "0"
+      "script": "Route23_EventScript_VolcanoGuard",
+      "flag": "0",
+      "local_id": "LOCALID_ROUTE23_VOLCANO_GUARD"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_FRLG_POLICEMAN",
@@ -108,52 +119,419 @@
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Route23_EventScript_Guard",
-      "flag": "0"
-    },
-    {
-      "local_id": "LOCALID_ROUTE23_SCOTT",
-      "graphics_id": "OBJ_EVENT_GFX_SCOTT",
-      "x": 18,
-      "y": 29,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Route23_EventScript_Scott",
-      "flag": "0"
+      "script": "Route23_EventScript_EarthGuard",
+      "flag": "0",
+      "local_id": "LOCALID_ROUTE23_EARTH_GUARD"
     }
   ],
-  "warp_events": [],
+  "warp_events": [
+    {
+      "x": 5,
+      "y": 28,
+      "elevation": 3,
+      "dest_map": "MAP_KANTO_VICTORY_ROAD_1F",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 18,
+      "y": 28,
+      "elevation": 3,
+      "dest_map": "MAP_KANTO_VICTORY_ROAD_2F",
+      "dest_warp_id": "6"
+    },
+    {
+      "x": 8,
+      "y": 153,
+      "elevation": 3,
+      "dest_map": "MAP_ROUTE22_NORTH_ENTRANCE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 9,
+      "y": 154,
+      "elevation": 3,
+      "dest_map": "MAP_ROUTE22_NORTH_ENTRANCE",
+      "dest_warp_id": "0"
+    }
+  ],
   "coord_events": [
     {
       "type": "trigger",
-      "x": 5,
-      "y": 28,
+      "x": 13,
+      "y": 149,
       "elevation": 0,
-      "var": "TRIGGER_RUN_IMMEDIATELY",
-      "var_value": "0",
-      "script": "Route23_EventScript_VictoryRoadClosed"
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "1",
+      "script": "Route23_EventScript_CascadeGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 12,
+      "y": 148,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "1",
+      "script": "Route23_EventScript_CascadeGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 148,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "1",
+      "script": "Route23_EventScript_CascadeGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 14,
+      "y": 149,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "1",
+      "script": "Route23_EventScript_CascadeGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 148,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "1",
+      "script": "Route23_EventScript_CascadeGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 140,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "2",
+      "script": "Route23_EventScript_ThunderGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 4,
+      "y": 139,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "2",
+      "script": "Route23_EventScript_ThunderGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 139,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "2",
+      "script": "Route23_EventScript_ThunderGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 6,
+      "y": 140,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "2",
+      "script": "Route23_EventScript_ThunderGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 12,
+      "y": 123,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "3",
+      "script": "Route23_EventScript_RainbowGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 122,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "3",
+      "script": "Route23_EventScript_RainbowGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 122,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "3",
+      "script": "Route23_EventScript_RainbowGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 123,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "3",
+      "script": "Route23_EventScript_RainbowGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 111,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "4",
+      "script": "Route23_EventScript_SoulGuardTrigger"
     },
     {
       "type": "trigger",
       "x": 8,
-      "y": 153,
+      "y": 109,
       "elevation": 0,
-      "var": "TRIGGER_RUN_IMMEDIATELY",
-      "var_value": "0",
-      "script": "Route23_EventScript_Route22GateClosed"
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "4",
+      "script": "Route23_EventScript_SoulGuardTrigger"
     },
     {
       "type": "trigger",
       "x": 9,
-      "y": 154,
+      "y": 109,
       "elevation": 0,
-      "var": "TRIGGER_RUN_IMMEDIATELY",
-      "var_value": "0",
-      "script": "Route23_EventScript_Route22GateClosed"
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "4",
+      "script": "Route23_EventScript_SoulGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 109,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "4",
+      "script": "Route23_EventScript_SoulGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 109,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "4",
+      "script": "Route23_EventScript_SoulGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 12,
+      "y": 109,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "4",
+      "script": "Route23_EventScript_SoulGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 12,
+      "y": 111,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "4",
+      "script": "Route23_EventScript_SoulGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 14,
+      "y": 112,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "4",
+      "script": "Route23_EventScript_SoulGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 112,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "4",
+      "script": "Route23_EventScript_SoulGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 15,
+      "y": 112,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "4",
+      "script": "Route23_EventScript_SoulGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 94,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "5",
+      "script": "Route23_EventScript_MarshGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 94,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "5",
+      "script": "Route23_EventScript_MarshGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 92,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "5",
+      "script": "Route23_EventScript_MarshGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 94,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "5",
+      "script": "Route23_EventScript_MarshGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 4,
+      "y": 92,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "5",
+      "script": "Route23_EventScript_MarshGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 92,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "5",
+      "script": "Route23_EventScript_MarshGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 2,
+      "y": 92,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "5",
+      "script": "Route23_EventScript_MarshGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 12,
+      "y": 61,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "6",
+      "script": "Route23_EventScript_VolcanoGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 60,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "6",
+      "script": "Route23_EventScript_VolcanoGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 13,
+      "y": 61,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "6",
+      "script": "Route23_EventScript_VolcanoGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 60,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "6",
+      "script": "Route23_EventScript_VolcanoGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 1,
+      "y": 35,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "7",
+      "script": "Route23_EventScript_EarthGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 1,
+      "y": 34,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "7",
+      "script": "Route23_EventScript_EarthGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 1,
+      "y": 32,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "7",
+      "script": "Route23_EventScript_EarthGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 1,
+      "y": 33,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "7",
+      "script": "Route23_EventScript_EarthGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 1,
+      "y": 31,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "7",
+      "script": "Route23_EventScript_EarthGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 1,
+      "y": 36,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "7",
+      "script": "Route23_EventScript_EarthGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 35,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "7",
+      "script": "Route23_EventScript_EarthGuardTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 4,
+      "y": 35,
+      "elevation": 0,
+      "var": "VAR_ROUTE_23_STATE",
+      "var_value": "7",
+      "script": "Route23_EventScript_EarthGuardTrigger"
     }
   ],
   "bg_events": [

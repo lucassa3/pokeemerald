@@ -48,6 +48,7 @@ PalletTown_PlayersHouse_1F_Text_MomLetterAgain:
 PalletTown_PlayersHouse_1F_EventScript_Mom::
 	lock
 	faceplayer
+	goto_if_set FLAG_DELIVERED_LETTER_TO_RED, PalletTown_PlayersHouse_1F_EventScript_MomPhone
 	goto_if_set FLAG_RECEIVED_LETTER_TO_RED, PalletTown_PlayersHouse_1F_EventScript_MomRest
 	msgbox PalletTown_PlayersHouse_1F_Text_MomHello, MSGBOX_DEFAULT
 	closemessage
@@ -95,4 +96,19 @@ PalletTown_PlayersHouse_1F_EventScript_TV::
 PalletTown_PlayersHouse_1F_EventScript_TVMovie::
 	msgbox PalletTown_PlayersHouse_1F_Text_TVMovie, MSGBOX_DEFAULT
 	releaseall
+	end
+
+PalletTown_PlayersHouse_1F_Text_MomPhone:
+	.string "MOM: {PLAYER}! The phone rang last\n"
+	.string "night!\p"
+	.string "I said hello. Nobody answered. I could\n"
+	.string "hear wind.\p"
+	.string "So I told him what I'd had for dinner.\p"
+	.string "He stayed on until I finished.$"
+
+PalletTown_PlayersHouse_1F_EventScript_MomPhone::
+	msgbox PalletTown_PlayersHouse_1F_Text_MomPhone, MSGBOX_DEFAULT
+	closemessage
+	call Common_EventScript_OutOfCenterPartyHeal
+	release
 	end

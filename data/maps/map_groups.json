@@ -35,7 +35,8 @@
     "gMapGroup_IndoorRoute119",
     "gMapGroup_IndoorRoute124",
     "gMapGroup_Kanto",
-    "gMapGroup_Kanto2"
+    "gMapGroup_Kanto2",
+    "gMapGroup_Kanto3"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -907,6 +908,23 @@
     "PalletTown_PlayersHouse_2F",
     "PalletTown_ProfessorOaksLab",
     "PalletTown_RivalsHouse",
-    "Route1"
+    "Route1",
+    "ViridianCity",
+    "ViridianCity_Gym",
+    "ViridianCity_House"
+  ],
+  "gMapGroup_Kanto3": [
+    "ViridianCity_Mart",
+    "ViridianCity_PokemonCenter_1F",
+    "ViridianCity_PokemonCenter_2F",
+    "ViridianCity_School",
+    "Route22",
+    "Route22_NorthEntrance",
+    "KantoVictoryRoad_1F",
+    "KantoVictoryRoad_2F",
+    "KantoVictoryRoad_3F",
+    "CeruleanCave_1F",
+    "CeruleanCave_2F",
+    "CeruleanCave_B1F"
   ]
 }

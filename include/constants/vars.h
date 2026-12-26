@@ -305,6 +305,14 @@
 #define VAR_FOSSIL_SPECIES                               (KANTO_VARS_START + 0x14)
 #define VAR_SEAFOAM_B4F_STATE                            (KANTO_VARS_START + 0x15) // 1: carried down from B3F by the current
 #define VAR_DAISYS_KANTO_STARTER                         (KANTO_VARS_START + 0x16) // Species of the starter Daisy gave the player
+#define VAR_VIRIDIAN_CITY_STATE                          (KANTO_VARS_START + 0x17) // 1: the old man has had his coffee and the roads are open, 2: Giovanni has left the Gym
+#define VAR_CERULEAN_CAVE_STATE                          (KANTO_VARS_START + 0x18) // 1: Cerulean is dark, 2: Misty let the player past, 3: Mewtwo is awake, 4: Giovanni said goodbye
+#define VAR_ROUTE_22_STATE                               (KANTO_VARS_START + 0x19) // 1: Blue is waiting for the player, 2: he went ahead
+#define VAR_ROUTE_23_STATE                               (KANTO_VARS_START + 0x1A) // How many of the badge guards have seen the player's badges
+#define VAR_KANTO_VICTORY_ROAD_1F_SWITCH                 (KANTO_VARS_START + 0x1B) // 1: a boulder is on the switch
+#define VAR_KANTO_VICTORY_ROAD_2F_SWITCH_1               (KANTO_VARS_START + 0x1C)
+#define VAR_KANTO_VICTORY_ROAD_2F_SWITCH_2               (KANTO_VARS_START + 0x1D)
+#define VAR_KANTO_VICTORY_ROAD_3F_SWITCH                 (KANTO_VARS_START + 0x1E)
 
 // Values for VAR_SS_ANNE_STATE
 #define SS_ANNE_NOT_BOARDED  0
@@ -344,6 +352,7 @@
 // global script context. This means it will run faster, but cannot do any
 // cutscenes nor call a wait command. Used for weather effects in vanilla.
 #define TRIGGER_RUN_IMMEDIATELY   0
+#define BOULDER_SWITCH            99 // As a trigger's value: only a boulder pushed there runs its script. Its variable never holds it
 
 // Temp var aliases
 #define VAR_TEMP_CHALLENGE_STATUS  VAR_TEMP_0

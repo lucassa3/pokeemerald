@@ -39,7 +39,15 @@ PetalburgCity_Gym_OnTransition:
 	call_if_eq VAR_PETALBURG_GYM_STATE, 1, PetalburgCity_Gym_EventScript_MoveWallyToEntrance
 	call_if_lt VAR_PETALBURG_GYM_STATE, 6, PetalburgCity_Gym_EventScript_MoveNormanToEntrance
 	call_if_set FLAG_SYS_GAME_CLEAR, PetalburgCity_Gym_EventScript_CheckNormanForRematch
+	call_if_set FLAG_TOLD_DAD_ABOUT_THE_DOOR, PetalburgCity_Gym_EventScript_CheckNormanInKanto
 	end
+
+@ After hearing about Viridian's Gym he goes to see it himself. He's back once the player has met him there
+PetalburgCity_Gym_EventScript_CheckNormanInKanto::
+	clearflag FLAG_HIDE_PETALBURG_GYM_NORMAN
+	goto_if_set FLAG_DAD_SAW_THE_DOOR, Common_EventScript_NopReturn
+	setflag FLAG_HIDE_PETALBURG_GYM_NORMAN
+	return
 
 PetalburgCity_Gym_EventScript_MoveWallyToEntrance::
 	setobjectxyperm LOCALID_PETALBURG_GYM_WALLY, 5, 108
@@ -103,6 +111,8 @@ PetalburgCity_Gym_EventScript_Norman::
 	faceplayer
 	goto_if_unset FLAG_SYS_GAME_CLEAR, PetalburgCity_Gym_EventScript_NormanTalk
 	goto_if_unset FLAG_RECEIVED_ANNE_TICKET, PetalburgCity_Gym_EventScript_NormanKantoInvitation
+	goto_if_set FLAG_TOLD_DAD_ABOUT_THE_DOOR, PetalburgCity_Gym_EventScript_NormanTalk
+	goto_if_ge VAR_CERULEAN_CAVE_STATE, 4, PetalburgCity_Gym_EventScript_NormanDoorIsOpen
 PetalburgCity_Gym_EventScript_NormanTalk::
 	switch VAR_PETALBURG_GYM_STATE
 	case 2, PetalburgCity_Gym_EventScript_NormanNoBadges
@@ -1595,3 +1605,22 @@ PetalburgCity_Gym_Text_NormanKantoInvitation:
 	.string "I still think about that door.\p"
 	.string "Go on, {PLAYER}.\n"
 	.string "One of us ought to see it open.$"
+
+PetalburgCity_Gym_Text_DoorIsOpen:
+	.string "{PLAYER} told DAD about the door.\p"
+	.string "DAD: It was open?\p"
+	.string "…What was he like?\p"
+	.string "No. Don't tell me.$"
+
+PetalburgCity_Gym_Text_GoodCoat:
+	.string "He picks up the telephone.\p"
+	.string "DAD: MOM! Where's my good coat?$"
+
+PetalburgCity_Gym_EventScript_NormanDoorIsOpen::
+	msgbox PetalburgCity_Gym_Text_DoorIsOpen, MSGBOX_DEFAULT
+	closemessage
+	delay 30
+	msgbox PetalburgCity_Gym_Text_GoodCoat, MSGBOX_DEFAULT
+	setflag FLAG_TOLD_DAD_ABOUT_THE_DOOR
+	release
+	end
