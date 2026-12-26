@@ -533,6 +533,11 @@ const struct TrainerMoney gTrainerMoneyTable[] =
     {TRAINER_CLASS_SUPER_NERD, 6},
     {TRAINER_CLASS_TEAM_ROCKET, 8},
     {TRAINER_CLASS_CHANNELER, 8},
+    {TRAINER_CLASS_JUGGLER, 10},
+    {TRAINER_CLASS_SCIENTIST, 12},
+    {TRAINER_CLASS_TAMER, 10},
+    {TRAINER_CLASS_CUE_BALL, 6},
+    {TRAINER_CLASS_CRUSH_KIN, 6},
     {TRAINER_CLASS_BIKER, 5},
     {TRAINER_CLASS_ROCKER, 6},
     {0xFF, 5}, // Any trainer class not listed above uses this

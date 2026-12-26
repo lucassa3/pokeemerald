@@ -4,9 +4,11 @@
 #include "field_player_avatar.h"
 #include "fieldmap.h"
 #include "field_specials.h"
+#include "item.h"
 #include "metatile_behavior.h"
 #include "overworld.h"
 #include "sound.h"
+#include "constants/items.h"
 #include "constants/map_types.h"
 #include "constants/songs.h"
 
@@ -44,6 +46,7 @@ static u8 AcroBike_GetJumpDirection(void);
 static void Bike_UpdateDirTimerHistory(u8);
 static void Bike_UpdateABStartSelectHistory(u8);
 static u8 Bike_DPadToDirection(u16);
+static void MovePlayerOnCyclingRoadSlope(u8, u16);
 static u8 GetBikeCollision(u8);
 static u8 GetBikeCollisionAt(struct ObjectEvent *, s16, s16, u8, u8);
 static bool8 IsRunningDisallowedByMetatile(u8);
@@ -126,10 +129,48 @@ static const struct BikeHistoryInputInfo sAcroBikeTricksList[] =
 // code
 void MovePlayerOnBike(u8 direction, u16 newKeys, u16 heldKeys)
 {
-    if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE)
+    if (MetatileBehavior_IsCyclingRoadPullDown(gObjectEvents[gPlayerAvatar.objectEventId].currentMetatileBehavior))
+        MovePlayerOnCyclingRoadSlope(direction, heldKeys);
+    else if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_MACH_BIKE)
         MovePlayerOnMachBike(direction, newKeys, heldKeys);
     else
         MovePlayerOnAcroBike(direction, newKeys, heldKeys);
+}
+
+// Kanto's Cycling Road, as in FireRed: both bikes roll down by themselves. Holding B brakes, and it's slow going in any other direction.
+static void MovePlayerOnCyclingRoadSlope(u8 direction, u16 heldKeys)
+{
+    gPlayerAvatar.acroBikeState = ACRO_STATE_NORMAL;
+    gPlayerAvatar.bikeFrameCounter = 0;
+    gPlayerAvatar.bikeSpeed = PLAYER_SPEED_STANDING;
+
+    if (heldKeys & B_BUTTON && direction == DIR_NONE)
+    {
+        gPlayerAvatar.runningState = NOT_MOVING;
+        PlayerFaceDirection(GetPlayerMovementDirection());
+        return;
+    }
+
+    gPlayerAvatar.runningState = MOVING;
+    if (!(heldKeys & B_BUTTON) && direction < DIR_NORTH)
+    {
+        u8 collision = GetBikeCollision(DIR_SOUTH);
+
+        if (collision == COLLISION_NONE)
+            PlayerWalkFaster(DIR_SOUTH);
+        else if (collision == COLLISION_LEDGE_JUMP)
+            PlayerJumpLedge(DIR_SOUTH);
+        else
+            PlayerFaceDirection(DIR_SOUTH);
+    }
+    else if (GetBikeCollision(direction) == COLLISION_NONE)
+    {
+        PlayerWalkNormal(direction);
+    }
+    else
+    {
+        PlayerFaceDirection(direction);
+    }
 }
 
 static void MovePlayerOnMachBike(u8 direction, u16 newKeys, u16 heldKeys)
@@ -987,6 +1028,15 @@ void GetOnOffBike(u8 transitionFlags)
         Overworld_SetSavedMusic(MUS_CYCLING);
         Overworld_ChangeMusicTo(MUS_CYCLING);
     }
+}
+
+// For Kanto's Cycling Road, whose gates one can't ride through
+void ForcePlayerOntoBike(void)
+{
+    if (gPlayerAvatar.flags & PLAYER_AVATAR_FLAG_ON_FOOT)
+        SetPlayerAvatarTransitionFlags(CheckBagHasItem(ITEM_ACRO_BIKE, 1) ? PLAYER_AVATAR_FLAG_ACRO_BIKE : PLAYER_AVATAR_FLAG_MACH_BIKE);
+    Overworld_SetSavedMusic(MUS_CYCLING);
+    Overworld_ChangeMusicTo(MUS_CYCLING);
 }
 
 void BikeClearState(int newDirHistory, int newAbStartHistory)

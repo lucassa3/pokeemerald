@@ -30,6 +30,20 @@
   ],
   "warp_events": [
     {
+      "x": 1,
+      "y": 4,
+      "elevation": 3,
+      "dest_map": "MAP_SAFFRON_CITY",
+      "dest_warp_id": "10"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "elevation": 3,
+      "dest_map": "MAP_SAFFRON_CITY",
+      "dest_warp_id": "10"
+    },
+    {
       "x": 11,
       "y": 5,
       "elevation": 3,
@@ -50,27 +64,27 @@
       "x": 6,
       "y": 4,
       "elevation": 3,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_SAFFRON_GATES_STATE",
       "var_value": "0",
-      "script": "Route8_WestEntrance_EventScript_SaffronClosed"
+      "script": "Route8_WestEntrance_EventScript_GuardStopsPlayer"
     },
     {
       "type": "trigger",
       "x": 6,
       "y": 5,
       "elevation": 3,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_SAFFRON_GATES_STATE",
       "var_value": "0",
-      "script": "Route8_WestEntrance_EventScript_SaffronClosed"
+      "script": "Route8_WestEntrance_EventScript_GuardStopsPlayer"
     },
     {
       "type": "trigger",
       "x": 6,
       "y": 6,
       "elevation": 3,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_SAFFRON_GATES_STATE",
       "var_value": "0",
-      "script": "Route8_WestEntrance_EventScript_SaffronClosed"
+      "script": "Route8_WestEntrance_EventScript_GuardStopsPlayer"
     }
   ],
   "bg_events": []

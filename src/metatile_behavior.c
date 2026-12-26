@@ -1257,6 +1257,15 @@ bool8 MetatileBehavior_IsMuddySlope(u8 metatileBehavior)
         return FALSE;
 }
 
+bool8 MetatileBehavior_IsCyclingRoadPullDown(u8 metatileBehavior)
+{
+    if (metatileBehavior == MB_CYCLING_ROAD_PULL_DOWN
+     || metatileBehavior == MB_CYCLING_ROAD_PULL_DOWN_GRASS)
+        return TRUE;
+    else
+        return FALSE;
+}
+
 bool8 MetatileBehavior_IsBumpySlope(u8 metatileBehavior)
 {
     if (metatileBehavior == MB_BUMPY_SLOPE)

@@ -69,6 +69,34 @@ CeladonCity_Condominiums_1F_EventScript_TeaWoman::
 	msgbox CeladonCity_Condominiums_1F_Text_TeaWoman, MSGBOX_DEFAULT
 	closemessage
 	call Common_EventScript_OutOfCenterPartyHeal
+	goto_if_unset FLAG_CLEARED_ROCKET_HIDEOUT, CeladonCity_Condominiums_1F_EventScript_TeaWomanAfter
+	goto_if_unset FLAG_RECEIVED_TEA, CeladonCity_Condominiums_1F_EventScript_TeaForGuards
+	goto CeladonCity_Condominiums_1F_EventScript_TeaWomanAfter
+	end
+
+CeladonCity_Condominiums_1F_Text_TeaForGuards:
+	.string "Oh, dearie. Are you going to SAFFRON\n"
+	.string "CITY? They say the road's open.\p"
+	.string "Then take this flask to the guards.\n"
+	.string "There are four of them, one at each\l"
+	.string "gate, and I don't think anybody ever\l"
+	.string "asks them to sit down.$"
+
+CeladonCity_Condominiums_1F_Text_TeaForGuardsAfter:
+	.string "One cup each, mind.\p"
+	.string "And a small one for yourself, if it's a\n"
+	.string "long walk.$"
+
+CeladonCity_Condominiums_1F_EventScript_TeaWomanAfter::
 	msgbox CeladonCity_Condominiums_1F_Text_TeaWomanAfter, MSGBOX_DEFAULT
+	release
+	end
+
+CeladonCity_Condominiums_1F_EventScript_TeaForGuards::
+	msgbox CeladonCity_Condominiums_1F_Text_TeaForGuards, MSGBOX_DEFAULT
+	giveitem ITEM_TEA
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_TEA
+	msgbox CeladonCity_Condominiums_1F_Text_TeaForGuardsAfter, MSGBOX_DEFAULT
 	release
 	end

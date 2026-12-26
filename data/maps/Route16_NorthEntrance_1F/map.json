@@ -84,45 +84,99 @@
       "x": 6,
       "y": 10,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_CYCLING_ROAD_GATES_STATE",
       "var_value": "0",
-      "script": "Route16_NorthEntrance_1F_EventScript_CyclingRoadClosed"
+      "script": "Route16_NorthEntrance_1F_EventScript_GuardStopsPlayer"
     },
     {
       "type": "trigger",
       "x": 6,
       "y": 11,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_CYCLING_ROAD_GATES_STATE",
       "var_value": "0",
-      "script": "Route16_NorthEntrance_1F_EventScript_CyclingRoadClosed"
+      "script": "Route16_NorthEntrance_1F_EventScript_GuardStopsPlayer"
     },
     {
       "type": "trigger",
       "x": 6,
       "y": 12,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_CYCLING_ROAD_GATES_STATE",
       "var_value": "0",
-      "script": "Route16_NorthEntrance_1F_EventScript_CyclingRoadClosed"
+      "script": "Route16_NorthEntrance_1F_EventScript_GuardStopsPlayer"
     },
     {
       "type": "trigger",
       "x": 6,
       "y": 13,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_CYCLING_ROAD_GATES_STATE",
       "var_value": "0",
-      "script": "Route16_NorthEntrance_1F_EventScript_CyclingRoadClosed"
+      "script": "Route16_NorthEntrance_1F_EventScript_GuardStopsPlayer"
     },
     {
       "type": "trigger",
       "x": 6,
       "y": 14,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_CYCLING_ROAD_GATES_STATE",
       "var_value": "0",
-      "script": "Route16_NorthEntrance_1F_EventScript_CyclingRoadClosed"
+      "script": "Route16_NorthEntrance_1F_EventScript_GuardStopsPlayer"
+    },
+    {
+      "type": "trigger",
+      "x": 2,
+      "y": 12,
+      "elevation": 0,
+      "var": "VAR_CYCLING_ROAD_STATE",
+      "var_value": "0",
+      "script": "Route16_NorthEntrance_1F_EventScript_StartCyclingRoad"
+    },
+    {
+      "type": "trigger",
+      "x": 1,
+      "y": 11,
+      "elevation": 0,
+      "var": "VAR_CYCLING_ROAD_STATE",
+      "var_value": "0",
+      "script": "Route16_NorthEntrance_1F_EventScript_StartCyclingRoad"
+    },
+    {
+      "type": "trigger",
+      "x": 1,
+      "y": 13,
+      "elevation": 0,
+      "var": "VAR_CYCLING_ROAD_STATE",
+      "var_value": "0",
+      "script": "Route16_NorthEntrance_1F_EventScript_StartCyclingRoad"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 12,
+      "elevation": 0,
+      "var": "VAR_CYCLING_ROAD_STATE",
+      "var_value": "1",
+      "script": "Route16_NorthEntrance_1F_EventScript_LeaveCyclingRoad"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 11,
+      "elevation": 0,
+      "var": "VAR_CYCLING_ROAD_STATE",
+      "var_value": "1",
+      "script": "Route16_NorthEntrance_1F_EventScript_LeaveCyclingRoad"
+    },
+    {
+      "type": "trigger",
+      "x": 11,
+      "y": 13,
+      "elevation": 0,
+      "var": "VAR_CYCLING_ROAD_STATE",
+      "var_value": "1",
+      "script": "Route16_NorthEntrance_1F_EventScript_LeaveCyclingRoad"
     }
   ],
   "bg_events": []

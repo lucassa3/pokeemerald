@@ -309,6 +309,9 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
 #define METATILE_Frlg_SilphCo_ElevatorDoor         0x2E2
 #define METATILE_Frlg_SaffronCity_Door             0x284
 #define METATILE_Frlg_SaffronCity_SilphCoDoor      0x2BC
+#define METATILE_Frlg_FuchsiaCity_Door             0x2BF
+#define METATILE_Frlg_FuchsiaCity_SafariZoneDoor   0x2D2
+#define METATILE_Frlg_CinnabarIsland_LabDoor       0x2AD
 
 static const u8 sDoorAnimTiles_FrlgSlidingDouble[] = INCGFX_U8("graphics/door_anims/frlg_sliding_double.png", ".4bpp");
 static const u16 sDoorNullPaletteFrlg1[16] = {};
@@ -355,6 +358,15 @@ static const u16 sDoorNullPaletteFrlg16[16] = {};
 static const u8 sDoorAnimTiles_FrlgSaffronCitySilphCoDoor[] = INCGFX_U8("graphics/door_anims/frlg_silph_co.png", ".4bpp");
 static const u16 sDoorNullPaletteFrlg17[16] = {};
 
+static const u8 sDoorAnimTiles_FrlgFuchsiaCityDoor[] = INCGFX_U8("graphics/door_anims/frlg_fuchsia.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg18[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgFuchsiaCitySafariZoneDoor[] = INCGFX_U8("graphics/door_anims/frlg_safari_zone.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg19[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgCinnabarIslandLabDoor[] = INCGFX_U8("graphics/door_anims/frlg_cinnabar_lab.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg20[16] = {};
+
 static const struct DoorAnimFrame sFrlgSmallDoorOpenAnimFrames[] =
 {
     {4, -1},
@@ -396,6 +408,12 @@ static const u8 sDoorAnimPalettes_FrlgSaffronCityDoor[] = {8, 8, 8, 8, 8, 8, 8, 
 
 static const u8 sDoorAnimPalettes_FrlgSaffronCitySilphCoDoor[] = {3, 3, 3, 3, 3, 3, 3, 3};
 
+static const u8 sDoorAnimPalettes_FrlgFuchsiaCityDoor[] = {8, 8, 8, 8, 8, 8, 8, 8};
+
+static const u8 sDoorAnimPalettes_FrlgFuchsiaCitySafariZoneDoor[] = {9, 9, 9, 9, 9, 9, 9, 9};
+
+static const u8 sDoorAnimPalettes_FrlgCinnabarIslandLabDoor[] = {3, 3, 3, 3, 3, 3, 3, 3};
+
 static const struct DoorGraphics sFrlgDoorAnimGraphicsTable[] =
 {
     {METATILE_Frlg_General_SlidingDoubleDoor,   DOOR_SOUND_SLIDING, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgSlidingDouble, sDoorAnimPalettes_FrlgSlidingDouble},
@@ -415,6 +433,9 @@ static const struct DoorGraphics sFrlgDoorAnimGraphicsTable[] =
     {METATILE_Frlg_SilphCo_ElevatorDoor, DOOR_SOUND_SLIDING, 1, sDoorAnimTiles_FrlgSilphCoElevator, sDoorAnimPalettes_FrlgSilphCoElevator},
     {METATILE_Frlg_SaffronCity_Door, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgSaffronCityDoor, sDoorAnimPalettes_FrlgSaffronCityDoor},
     {METATILE_Frlg_SaffronCity_SilphCoDoor, DOOR_SOUND_SLIDING, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgSaffronCitySilphCoDoor, sDoorAnimPalettes_FrlgSaffronCitySilphCoDoor},
+    {METATILE_Frlg_FuchsiaCity_Door, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgFuchsiaCityDoor, sDoorAnimPalettes_FrlgFuchsiaCityDoor},
+    {METATILE_Frlg_FuchsiaCity_SafariZoneDoor, DOOR_SOUND_SLIDING, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgFuchsiaCitySafariZoneDoor, sDoorAnimPalettes_FrlgFuchsiaCitySafariZoneDoor},
+    {METATILE_Frlg_CinnabarIsland_LabDoor, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgCinnabarIslandLabDoor, sDoorAnimPalettes_FrlgCinnabarIslandLabDoor},
     {},
 };
 

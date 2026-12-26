@@ -12,7 +12,18 @@ CeruleanCity_BikeShop_Text_Clerk:
 	.string "And that was for a voucher.$"
 
 CeruleanCity_BikeShop_EventScript_Clerk::
-	msgbox CeruleanCity_BikeShop_Text_Clerk, MSGBOX_NPC
+	lock
+	faceplayer
+	msgbox CeruleanCity_BikeShop_Text_Clerk, MSGBOX_DEFAULT
+	goto_if_unset FLAG_RECEIVED_BIKE, CeruleanCity_BikeShop_EventScript_ClerkBye
+	msgbox CeruleanCity_BikeShop_Text_Switch, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeruleanCity_BikeShop_EventScript_SwitchNo
+	checkitem ITEM_ACRO_BIKE
+	goto_if_eq VAR_RESULT, TRUE, CeruleanCity_BikeShop_EventScript_AcroForMach
+	checkitem ITEM_MACH_BIKE
+	goto_if_eq VAR_RESULT, TRUE, CeruleanCity_BikeShop_EventScript_MachForAcro
+	msgbox CeruleanCity_BikeShop_Text_SwitchPC, MSGBOX_DEFAULT
+	release
 	end
 
 CeruleanCity_BikeShop_Text_Woman:
@@ -39,4 +50,54 @@ CeruleanCity_BikeShop_Text_Bicycle:
 
 CeruleanCity_BikeShop_EventScript_Bicycle::
 	msgbox CeruleanCity_BikeShop_Text_Bicycle, MSGBOX_SIGN
+	end
+
+CeruleanCity_BikeShop_Text_Switch:
+	.string "RYDEL and I trade parts by post. If you\n"
+	.string "like, I can swap your bike for the other\l"
+	.string "kind.\p"
+	.string "MACH for ACRO, or ACRO for MACH?$"
+
+CeruleanCity_BikeShop_Text_SwitchNo:
+	.string "No? Then ring the bell on your way out. I\n"
+	.string "like the sound.$"
+
+CeruleanCity_BikeShop_Text_SwitchPC:
+	.string "I don't see a bike on you, though. Did\n"
+	.string "you leave it in your PC?\p"
+	.string "Bring it in. I'd love to have a look at\n"
+	.string "it.$"
+
+CeruleanCity_BikeShop_Text_SwitchDone:
+	.string "There! It rides like a dream.\p"
+	.string "CYCLING ROAD is just past CELADON\n"
+	.string "CITY. A good bike deserves a good slope.$"
+
+CeruleanCity_BikeShop_EventScript_ClerkBye::
+	release
+	end
+
+CeruleanCity_BikeShop_EventScript_SwitchNo::
+	msgbox CeruleanCity_BikeShop_Text_SwitchNo, MSGBOX_DEFAULT
+	release
+	end
+
+CeruleanCity_BikeShop_EventScript_AcroForMach::
+	incrementgamestat GAME_STAT_TRADED_BIKES
+	msgbox MauvilleCity_BikeShop_Text_ExchangedAcroForMach, MSGBOX_DEFAULT
+	removeitem ITEM_ACRO_BIKE
+	giveitem ITEM_MACH_BIKE
+	special SwapRegisteredBike
+	msgbox CeruleanCity_BikeShop_Text_SwitchDone, MSGBOX_DEFAULT
+	release
+	end
+
+CeruleanCity_BikeShop_EventScript_MachForAcro::
+	incrementgamestat GAME_STAT_TRADED_BIKES
+	msgbox MauvilleCity_BikeShop_Text_ExchangedMachForAcro, MSGBOX_DEFAULT
+	removeitem ITEM_MACH_BIKE
+	giveitem ITEM_ACRO_BIKE
+	special SwapRegisteredBike
+	msgbox CeruleanCity_BikeShop_Text_SwitchDone, MSGBOX_DEFAULT
+	release
 	end

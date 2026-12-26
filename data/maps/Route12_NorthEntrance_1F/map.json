@@ -71,18 +71,18 @@
       "x": 5,
       "y": 11,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_SOUTH_ROADS_STATE",
       "var_value": "0",
-      "script": "Route12_NorthEntrance_1F_EventScript_BoardwalkClosed"
+      "script": "Route12_NorthEntrance_1F_EventScript_GuardStopsPlayer"
     },
     {
       "type": "trigger",
       "x": 6,
       "y": 11,
       "elevation": 0,
-      "var": "VAR_CLOSED_ROADS",
+      "var": "VAR_SOUTH_ROADS_STATE",
       "var_value": "0",
-      "script": "Route12_NorthEntrance_1F_EventScript_BoardwalkClosed"
+      "script": "Route12_NorthEntrance_1F_EventScript_GuardStopsPlayer"
     }
   ],
   "bg_events": []

@@ -1,6 +1,7 @@
 #include "global.h"
 #include "battle.h"
 #include "event_data.h"
+#include "event_object_movement.h"
 #include "field_player_avatar.h"
 #include "overworld.h"
 #include "main.h"
@@ -58,7 +59,7 @@ void EnterSafariMode(void)
     SetSafariZoneFlag();
     ClearAllPokeblockFeeders();
     gNumSafariBalls = 30;
-    sSafariZoneStepCounter = 500;
+    sSafariZoneStepCounter = IsPlayerInKanto() ? 600 : 500;  // Kanto's is the size FireRed made it
     sSafariZoneCaughtMons = 0;
     sSafariZonePkblkUses = 0;
 }

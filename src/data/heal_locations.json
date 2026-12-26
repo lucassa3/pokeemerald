@@ -179,6 +179,18 @@
       "map": "MAP_CELADON_CITY",
       "x": 48,
       "y": 12
+    },
+    {
+      "id": "HEAL_LOCATION_SAFFRON_CITY",
+      "map": "MAP_SAFFRON_CITY",
+      "x": 24,
+      "y": 39
+    },
+    {
+      "id": "HEAL_LOCATION_FUCHSIA_CITY",
+      "map": "MAP_FUCHSIA_CITY",
+      "x": 25,
+      "y": 32
     }
   ]
 }
