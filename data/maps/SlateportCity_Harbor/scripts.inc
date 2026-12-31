@@ -585,8 +585,8 @@ SlateportCity_Harbor_EventScript_SSAnneSailAgain::
 SlateportCity_Harbor_Text_SSAnneFirstVoyage:
 	.string "The S.S. ANNE sails for VERMILION CITY,\n"
 	.string "in the KANTO region!\p"
-	.string "Oh! {PLAYER}, is it? PROF. OAK's guest!\n"
-	.string "They have a cabin ready for you.\p"
+	.string "Oh, you must be {PLAYER}, PROF. OAK's\n"
+	.string "guest! We've got a cabin ready for you.\p"
 	.string "Would you like to board?$"
 
 SlateportCity_Harbor_Text_SSAnneSailAgain:

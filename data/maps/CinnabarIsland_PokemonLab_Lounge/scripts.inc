@@ -3,23 +3,28 @@ CinnabarIsland_PokemonLab_Lounge_MapScripts::
 	.byte 0
 
 CinnabarIsland_PokemonLab_Lounge_Text_CliftonTradeAsk:
-	.string "I've an {STR_VAR_2} that I can't bring\n"
-	.string "to meetings. Would you trade it for a\l"
-	.string "{STR_VAR_1}?$"
+	.string "I can't bring my {STR_VAR_2} to\n"
+	.string "meetings any more, because it makes\l"
+	.string "everybody nervous! Would you trade it\l"
+	.string "for a {STR_VAR_1}?$"
 
 CinnabarIsland_PokemonLab_Lounge_Text_CliftonTradeNo:
-	.string "No? It's very punctual…$"
+	.string "No? That's too bad. It's never been\n"
+	.string "late for a single meeting!$"
 
 CinnabarIsland_PokemonLab_Lounge_Text_CliftonTradeWrong:
-	.string "That's no {STR_VAR_1}. I'd need the\n"
-	.string "kind that doesn't roll.$"
+	.string "That's not a {STR_VAR_1}! I need one\n"
+	.string "that doesn't roll off the table.$"
 
 CinnabarIsland_PokemonLab_Lounge_Text_CliftonTradeThanks:
-	.string "Marvelous! Mind the corners with it!$"
+	.string "Marvelous! Be careful when you take it\n"
+	.string "around corners, because it can't stop\l"
+	.string "very well!$"
 
 CinnabarIsland_PokemonLab_Lounge_Text_CliftonTradeAfter:
-	.string "How's ESPHERE? Still in one piece? Then\n"
-	.string "you're good with it.$"
+	.string "How is ESPHERE doing? If it hasn't\n"
+	.string "exploded on you yet, then I think that\l"
+	.string "it must like you!$"
 
 CinnabarIsland_PokemonLab_Lounge_EventScript_Clifton::
 	lock
@@ -64,25 +69,29 @@ CinnabarIsland_PokemonLab_Lounge_EventScript_CliftonAlreadyTraded::
 	end
 
 CinnabarIsland_PokemonLab_Lounge_Text_NormaTradeAsk:
-	.string "My {STR_VAR_2} gets its vines into the\n"
-	.string "machines. It needs a garden. Would you\l"
-	.string "trade me a {STR_VAR_1} for it?$"
+	.string "My {STR_VAR_2} keeps on getting its\n"
+	.string "vines stuck in the machines, so I think\l"
+	.string "that it needs a garden. Would you trade\l"
+	.string "me a {STR_VAR_1} for it?$"
 
 CinnabarIsland_PokemonLab_Lounge_Text_NormaTradeNo:
-	.string "That's too bad. It's got its shoes on\n"
-	.string "already.$"
+	.string "That's too bad. It was already looking\n"
+	.string "forward to going outside!$"
 
 CinnabarIsland_PokemonLab_Lounge_Text_NormaTradeWrong:
-	.string "This is no {STR_VAR_1}. I'd have liked\n"
-	.string "something with big eyes.$"
+	.string "This isn't a {STR_VAR_1}! I was hoping\n"
+	.string "for one of those, because they've got\l"
+	.string "such big eyes!$"
 
 CinnabarIsland_PokemonLab_Lounge_Text_NormaTradeThanks:
-	.string "Thanks! TANGENY likes the shade. It'll\n"
-	.string "tell you when it's thirsty.$"
+	.string "Thanks! TANGENY likes to be in the\n"
+	.string "shade, and it'll let you know when it's\l"
+	.string "thirsty.$"
 
 CinnabarIsland_PokemonLab_Lounge_Text_NormaTradeAfter:
-	.string "How is my old TANGENY? Has anyone\n"
-	.string "found out where its face ends?$"
+	.string "How is my old TANGENY doing? Have you\n"
+	.string "ever found out what's underneath all\l"
+	.string "of those vines?$"
 
 CinnabarIsland_PokemonLab_Lounge_EventScript_Norma::
 	lock

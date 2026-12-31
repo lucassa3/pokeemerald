@@ -15,7 +15,9 @@ Route6_Text_RickyDefeat:
 
 Route6_Text_RickyPostBattle:
 	.string "Whisper… Whisper…\p"
-	.string "We're almost out of secrets.$"
+	.string "We've been doing this all day, so we're\n"
+	.string "almost out of secrets to tell each\l"
+	.string "other!$"
 
 Route6_Text_NancyIntro:
 	.string "Excuse me!\n"

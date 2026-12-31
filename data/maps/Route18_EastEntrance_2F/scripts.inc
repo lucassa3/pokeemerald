@@ -3,35 +3,39 @@ Route18_EastEntrance_2F_MapScripts::
 	.byte 0
 
 Route18_EastEntrance_2F_Text_TradeAsk:
-	.string "I'm looking for a GOLDUCK. I've got a\n"
-	.string "LICKITUNG.\p"
-	.string "It's lovely. It's the nicest POKéMON\n"
-	.string "that I've ever met. It's just that I\l"
-	.string "can't keep anything dry.\p"
-	.string "Would you trade?$"
+	.string "I'm looking for a GOLDUCK, and I've\n"
+	.string "got a LICKITUNG to trade for it.\p"
+	.string "It's the nicest POKéMON that I've\n"
+	.string "ever met, but it licks everything it\l"
+	.string "sees, so I can never keep anything dry!\p"
+	.string "Would you like to trade with me?$"
 
 Route18_EastEntrance_2F_Text_TradeNo:
-	.string "No? …It's licking the window again.\n"
-	.string "That's all right. It was due.$"
+	.string "No? That's all right.\p"
+	.string "…Oh, no, it's licking the window again!\n"
+	.string "Well, I suppose that it did need\l"
+	.string "cleaning.$"
 
 Route18_EastEntrance_2F_Text_TradeWrong:
 	.string "That's not a {STR_VAR_1}.\p"
-	.string "If you get one, come back. We'll be up\n"
-	.string "here. The floor's slippery.$"
+	.string "If you get one, please come back and\n"
+	.string "see us. And watch your step on the way\l"
+	.string "out, because the floor's all slippery!$"
 
 Route18_EastEntrance_2F_Text_TradeThanks:
-	.string "Thank you! Oh, it's so smooth! And so\n"
-	.string "serious!\p"
-	.string "LICKITUNG, you be good. …Yes. Yes, I\n"
-	.string "know. Me too.\p"
-	.string "…That's my whole sleeve.$"
+	.string "Thank you! Oh, it's so smooth, and it\n"
+	.string "looks so serious!\p"
+	.string "LICKITUNG, you be good, okay? …Yes,\n"
+	.string "yes, I'm going to miss you, too!\p"
+	.string "…Oh, dear. It's licked my whole sleeve!$"
 
 Route18_EastEntrance_2F_Text_TradeAfter:
-	.string "How's my old LICKITUNG?\p"
-	.string "GOLDUCK's very dignified. It looks out\n"
-	.string "of the window all day.\p"
-	.string "I left one of the lick marks on the\n"
-	.string "glass.$"
+	.string "How's my old LICKITUNG doing? GOLDUCK\n"
+	.string "is very dignified, and it spends the\l"
+	.string "whole day looking out of the window.\p"
+	.string "I cleaned everything up in here, but I\n"
+	.string "left one of the lick marks on the glass,\l"
+	.string "just to remember it by!$"
 
 Route18_EastEntrance_2F_EventScript_Haden::
 	lock
@@ -78,8 +82,8 @@ Route18_EastEntrance_2F_EventScript_AlreadyTraded::
 Route18_EastEntrance_2F_Text_LeftBinoculars:
 	.string "Let's see what the binoculars have to\n"
 	.string "show…\p"
-	.string "PALLET TOWN is far away in the west.\n"
-	.string "There's one light on.$"
+	.string "PALLET TOWN is far away in the west. The\n"
+	.string "light is on in one of the houses.$"
 
 Route18_EastEntrance_2F_EventScript_LeftBinoculars::
 	msgbox Route18_EastEntrance_2F_Text_LeftBinoculars, MSGBOX_SIGN
@@ -88,9 +92,8 @@ Route18_EastEntrance_2F_EventScript_LeftBinoculars::
 Route18_EastEntrance_2F_Text_RightBinoculars:
 	.string "Let's see what the binoculars have to\n"
 	.string "show…\p"
-	.string "There are people swimming. One of them\n"
-	.string "is waving. At someone else, probably.\p"
-	.string "You wave anyway.$"
+	.string "There are some people swimming, and one\n"
+	.string "of them is waving this way!$"
 
 Route18_EastEntrance_2F_EventScript_RightBinoculars::
 	msgbox Route18_EastEntrance_2F_Text_RightBinoculars, MSGBOX_SIGN

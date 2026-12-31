@@ -3,37 +3,44 @@ PalletTown_RivalsHouse_MapScripts::
 	.byte 0
 
 PalletTown_RivalsHouse_Text_DaisyHello:
-	.string "DAISY: Hi! You're the one from HOENN.\n"
-	.string "BLUE goes on about you. He thinks that\l"
-	.string "he doesn't.\p"
-	.string "I'm DAISY, his sister. You're just in\n"
-	.string "time for tea.\p"
-	.string "…\p"
-	.string "It's quiet here with the two of them\n"
-	.string "gone. I pour four cups, and then I put\l"
-	.string "two back.$"
+	.string "DAISY: Hi! You must be {PLAYER}, from\n"
+	.string "HOENN! My brother BLUE talks about you\l"
+	.string "all the time, even though he says that\l"
+	.string "he doesn't!\p"
+	.string "I'm DAISY, his sister. You came at just\n"
+	.string "the right time, because I was about to\l"
+	.string "have some tea.\p"
+	.string "It's so quiet in PALLET now that BLUE\n"
+	.string "and RED are gone. I still pour out four\l"
+	.string "cups by mistake sometimes!$"
 
 PalletTown_RivalsHouse_Text_DaisyOffer:
 	.string "DAISY: Grandpa gave you a POKéMON when\n"
-	.string "you arrived, didn't he?\p"
-	.string "There are always three on his table. He\n"
-	.string "can't help it.\p"
-	.string "These two have been living with me. One\n"
-	.string "of them would like to see the world.\l"
-	.string "Which one? You tell me!$"
+	.string "you arrived, didn't he? He always\l"
+	.string "brings three of them, so there are\l"
+	.string "always two left over!\p"
+	.string "These two have been living here with me,\n"
+	.string "and one of them would love to go and\l"
+	.string "see the world.\p"
+	.string "Which one would you like to take with\n"
+	.string "you?$"
 
 PalletTown_RivalsHouse_Text_DaisyNoOak:
 	.string "DAISY: Grandpa wanted to be the first\n"
-	.string "to give you a POKéMON. He was at the\l"
-	.string "harbor in VERMILION for days!\p"
-	.string "Go and see him first. He'd be so hurt.$"
+	.string "one to give you a POKéMON. He was\l"
+	.string "waiting at the harbor in VERMILION for\l"
+	.string "days!\p"
+	.string "You should go and see him first, or\n"
+	.string "he'll be terribly disappointed!$"
 
 PalletTown_RivalsHouse_Text_DaisyChosen:
-	.string "DAISY: Oh, it's coming to you by itself!\n"
-	.string "You didn't have to choose at all.\p"
-	.string "BLUE has the third one's brother. If\n"
-	.string "you ask him nicely, he'll pretend that\l"
-	.string "he's too busy.$"
+	.string "DAISY: Oh, look, it's already coming\n"
+	.string "over to you! I think that it's the one\l"
+	.string "who chose you!\p"
+	.string "BLUE has a POKéMON just like the third\n"
+	.string "one. If you ask to see it, he'll tell you\l"
+	.string "that he's too busy, but he really loves\l"
+	.string "to show it off!$"
 
 PalletTown_RivalsHouse_EventScript_Daisy::
 	lock
@@ -200,12 +207,12 @@ PalletTown_RivalsHouse_EventScript_SquirtleDone::
 	end
 
 PalletTown_RivalsHouse_Text_TeaGroom:
-	.string "DAISY: Hi, {PLAYER}! Good timing. I'm\n"
+	.string "DAISY: Hi, {PLAYER}! Good timing! I'm\n"
 	.string "about to have some tea. Would you like\l"
 	.string "to join me?\p"
-	.string "Oh, but look. Your POKéMON are a little\n"
-	.string "dirty.\p"
-	.string "Would you like me to groom one?$"
+	.string "Oh, but look at your POKéMON! They've\n"
+	.string "gotten a little dirty.\p"
+	.string "Would you like me to groom one of them?$"
 
 PalletTown_RivalsHouse_Text_NoGrooming:
 	.string "You don't need any grooming done?\n"
@@ -229,12 +236,15 @@ PalletTown_RivalsHouse_Text_NoEgg:
 	.string "EGG.$"
 
 PalletTown_RivalsHouse_Text_JustTea:
-	.string "DAISY: There's still some in the pot.\p"
-	.string "BLUE rings on Sundays. He says that\n"
-	.string "he's checking on Grandpa. He asks\l"
-	.string "about everyone except who he means.\p"
-	.string "I tell him that nobody's heard from\n"
-	.string "RED. He says, “Who asked?”$"
+	.string "DAISY: There's still some tea left in\n"
+	.string "the pot, so please help yourself!\p"
+	.string "BLUE phones me every Sunday. He says\n"
+	.string "that he's only checking on Grandpa,\l"
+	.string "but then he starts asking about\l"
+	.string "everybody in town, one after another.\p"
+	.string "When I told him that nobody's heard\n"
+	.string "from RED, he got all grumpy and said\l"
+	.string "that he hadn't asked!$"
 
 PalletTown_RivalsHouse_EventScript_DaisyTea::
 	goto_if_set FLAG_TEMP_2, PalletTown_RivalsHouse_EventScript_JustTea

@@ -11,8 +11,9 @@ KantoSafariZone_North_EventScript_RestHouseSign::
 
 KantoSafariZone_North_Text_TrainerTips1:
 	.string "TRAINER TIPS\p"
-	.string "The SECRET HOUSE is still ahead.\p"
-	.string "It used to say how far. That spoiled it.$"
+	.string "The SECRET HOUSE is still ahead!\p"
+	.string "We used to say how far away it was, but\n"
+	.string "that took all the fun out of it!$"
 
 KantoSafariZone_North_EventScript_TrainerTips1::
 	msgbox KantoSafariZone_North_Text_TrainerTips1, MSGBOX_SIGN
@@ -27,9 +28,9 @@ KantoSafariZone_North_EventScript_AreaSign::
 
 KantoSafariZone_North_Text_TrainerTips2:
 	.string "TRAINER TIPS\p"
-	.string "POKéMON hide in tall grass.\p"
-	.string "Zigzag through it to flush them out.\n"
-	.string "Say sorry as you go.$"
+	.string "POKéMON hide in tall grass! Zigzag\n"
+	.string "through it to flush them out, but\l"
+	.string "please be nice about it!$"
 
 KantoSafariZone_North_EventScript_TrainerTips2::
 	msgbox KantoSafariZone_North_Text_TrainerTips2, MSGBOX_SIGN

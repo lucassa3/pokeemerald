@@ -62,10 +62,10 @@ PewterCity_Text_ClefairyCameFromMoon:
 
 PewterCity_Text_BrockOnlySeriousTrainerHere:
 	.string "Most of us TRAINERS here are just\n"
-	.string "hobbyists. We lose to BROCK, and we go\l"
+	.string "hobbyists, so we lose to BROCK and go\l"
 	.string "home.\p"
-	.string "Then we go back. He remembers every one\n"
-	.string "of our names.$"
+	.string "But we always go back again, because he\n"
+	.string "remembers every one of our names!$"
 
 PewterCity_Text_DoYouKnowWhatImDoing:
 	.string "Psssst!\n"
@@ -90,8 +90,8 @@ PewterCity_Text_CallPoliceIfInfoOnThieves:
 	.string "fossils from MT. MOON.\p"
 	.string "Please call the PEWTER POLICE if you\n"
 	.string "have any information.\p"
-	.string "…Someone has written below: “Only one\n"
-	.string "left. Seems lonely.”$"
+	.string "Somebody has added, “There's only one\n"
+	.string "thief left now, and he looks lonely.”$"
 
 PewterCity_Text_MuseumOfScience:
 	.string "PEWTER MUSEUM OF SCIENCE$"
@@ -107,12 +107,11 @@ PewterCity_Text_CitySign:
 
 PewterCity_Text_GymGuide:
 	.string "Hey, you're a TRAINER! BROCK's looking\n"
-	.string "for…\p"
-	.string "Oh. You know the way?\p"
-	.string "…I used to walk everybody over there.\n"
-	.string "All the way across town!\p"
-	.string "They hated it. I think I just liked the\n"
-	.string "company.$"
+	.string "for new challengers, so follow me!\p"
+	.string "…Oh, you already know the way?\p"
+	.string "I used to walk everybody over to the\n"
+	.string "GYM, all the way across town. They hated\l"
+	.string "it, but I really enjoyed the company!$"
 
 PewterCity_EventScript_GymGuide::
 	msgbox PewterCity_Text_GymGuide, MSGBOX_NPC
@@ -121,9 +120,10 @@ PewterCity_EventScript_GymGuide::
 PewterCity_Text_MuseumGuide:
 	.string "Did you check out the MUSEUM? You have\n"
 	.string "to!\p"
-	.string "There's a man upstairs who hasn't\n"
-	.string "blinked since Tuesday. I don't think\l"
-	.string "he's part of the exhibit.$"
+	.string "There's a man upstairs who's been\n"
+	.string "staring at the same stone since\l"
+	.string "Tuesday! At first, I thought that he\l"
+	.string "was part of the exhibit!$"
 
 PewterCity_EventScript_MuseumGuide::
 	msgbox PewterCity_Text_MuseumGuide, MSGBOX_NPC

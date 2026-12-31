@@ -24,8 +24,8 @@ PokemonTower_6F_Text_AngelicaDefeat:
 	.string "Groan!$"
 
 PokemonTower_6F_Text_AngelicaPostBattle:
-	.string "I feel faint and weak… I stood up too\n"
-	.string "fast.$"
+	.string "I feel so faint and weak… I think that I\n"
+	.string "stood up too fast!$"
 
 PokemonTower_6F_Text_EmiliaIntro:
 	.string "Urff… Kwaah! So much dust!$"
@@ -44,8 +44,8 @@ PokemonTower_6F_Text_JenniferDefeat:
 	.string "Keee!$"
 
 PokemonTower_6F_Text_JenniferPostBattle:
-	.string "No, I'm not possessed. That's my\n"
-	.string "laugh.$"
+	.string "No, I'm not possessed! That's just the\n"
+	.string "way I laugh!$"
 
 PokemonTower_6F_EventScript_ItemRareCandy::
 	finditem ITEM_RARE_CANDY

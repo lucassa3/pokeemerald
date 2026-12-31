@@ -36,11 +36,12 @@ ViridianCity_Mart_EventScript_Youngster::
 	end
 
 ViridianCity_Mart_Text_Woman:
-	.string "The clerk once gave a boy a parcel for\n"
-	.string "PROF. OAK. He was out of the door before\l"
-	.string "the end of the sentence.\p"
-	.string "He'd come in for a POTION. He never did\n"
-	.string "get it.$"
+	.string "The clerk once asked a boy to take a\n"
+	.string "parcel to PROF. OAK, and he ran out of\l"
+	.string "the door before the clerk had even\l"
+	.string "finished talking!\p"
+	.string "He'd only come in here to buy a POTION,\n"
+	.string "and he forgot all about it!$"
 
 ViridianCity_Mart_EventScript_Woman::
 	msgbox ViridianCity_Mart_Text_Woman, MSGBOX_NPC

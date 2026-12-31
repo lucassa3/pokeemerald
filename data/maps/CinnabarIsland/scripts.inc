@@ -14,10 +14,10 @@ CinnabarIsland_EventScript_UnlockGym::
 
 CinnabarIsland_Text_DoorIsLocked:
 	.string "The door is locked.\p"
-	.string "There's a note on it, in big, hot\n"
-	.string "letters.\p"
-	.string "“I've lost the key. It's wherever I\n"
-	.string "was thinking last. BLAINE”$"
+	.string "There's a note on it, written in big\n"
+	.string "letters. “I've lost the key! It must be\l"
+	.string "wherever I was the last time I was\l"
+	.string "thinking! BLAINE”$"
 
 CinnabarIsland_Movement_ForcePlayerFromDoor:
 	walk_down
@@ -36,15 +36,17 @@ CinnabarIsland_EventScript_GymDoorLocked::
 	end
 
 CinnabarIsland_Text_Woman:
-	.string "BLAINE's lived on the island since long\n"
-	.string "before the LAB was built. He helped to\l"
-	.string "build it, you know.\p"
-	.string "He'd shout, and MR. FUJI would nod.\n"
-	.string "That's how you got a wall.$"
+	.string "BLAINE has lived on this island since\n"
+	.string "long before the LAB was built. In fact,\l"
+	.string "he helped MR. FUJI to build it!\p"
+	.string "BLAINE would shout about where\n"
+	.string "everything should go, and MR. FUJI\l"
+	.string "would just nod and do it.$"
 
 CinnabarIsland_Text_WomanLater:
-	.string "BLAINE was whistling this morning! I\n"
-	.string "dropped my shopping.$"
+	.string "I heard BLAINE whistling this morning! I\n"
+	.string "was so surprised that I dropped all of\l"
+	.string "my shopping!$"
 
 CinnabarIsland_EventScript_Woman::
 	lock
@@ -60,18 +62,20 @@ CinnabarIsland_EventScript_WomanLater::
 	end
 
 CinnabarIsland_Text_OldMan:
-	.string "Most evenings, BLAINE goes up to that\n"
-	.string "burned-out mansion. He takes a folding\l"
-	.string "chair.\p"
-	.string "I asked him once what he does in there.\n"
-	.string "“Homework,” he said. He's older than\l"
-	.string "me!$"
+	.string "Most evenings, BLAINE takes a folding\n"
+	.string "chair and goes up to that burned-out\l"
+	.string "mansion.\p"
+	.string "I once asked him what he does up there,\n"
+	.string "and he told me that he was doing his\l"
+	.string "homework. But he's even older than I\l"
+	.string "am!$"
 
 CinnabarIsland_Text_OldManLater:
-	.string "So you've been right down to the\n"
-	.string "bottom of it. Did you read the diaries?\p"
-	.string "I wouldn't take them away. I wouldn't\n"
-	.string "read them twice, either.$"
+	.string "So you went all the way down to the\n"
+	.string "bottom of the mansion. Did you read the\l"
+	.string "diaries there?\p"
+	.string "I read them once myself, but I've never\n"
+	.string "wanted to read them again.$"
 
 CinnabarIsland_EventScript_OldMan::
 	lock

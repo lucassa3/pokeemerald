@@ -8,25 +8,26 @@ SaffronCity_OnTransition::
 	end
 
 SaffronCity_Text_DoorGuard:
-	.string "Good morning! Welcome to SILPH CO.\p"
-	.string "We're TEAM ROCKET. We've taken over\n"
-	.string "the building. Mind the step, please.\p"
-	.string "…\p"
-	.string "There used to be forty of us at this\n"
-	.string "door. I do both sides now.$"
+	.string "Good morning, and welcome to SILPH CO.!\n"
+	.string "We're TEAM ROCKET, and we've taken\l"
+	.string "over the building. Please mind the step!\p"
+	.string "…There used to be forty of us guarding\n"
+	.string "this place, but now I have to do both\l"
+	.string "sides of the door by myself!$"
 
 SaffronCity_EventScript_DoorGuard::
 	msgbox SaffronCity_Text_DoorGuard, MSGBOX_NPC
 	end
 
 SaffronCity_Text_GymClosed:
-	.string "Yo! CHAMP in the making! …No. You're\n"
-	.string "already one. Sorry. Habit.\p"
-	.string "The GYM's closed until SILPH CO. is\n"
-	.string "sorted out. SABRINA says you'll go\l"
-	.string "there first.\p"
-	.string "She said it on Monday. You weren't even\n"
-	.string "in town on Monday.$"
+	.string "Yo! CHAMP in the making! …Oh, sorry, you\n"
+	.string "already are one! It's just a habit.\p"
+	.string "The GYM's going to stay closed until\n"
+	.string "somebody sorts out SILPH CO. SABRINA\l"
+	.string "says that you're going to go there\l"
+	.string "first.\p"
+	.string "She told me that on Monday, when you\n"
+	.string "weren't even in town yet!$"
 
 SaffronCity_EventScript_GymClosed::
 	msgbox SaffronCity_Text_GymClosed, MSGBOX_NPC
@@ -35,8 +36,9 @@ SaffronCity_EventScript_GymClosed::
 SaffronCity_Text_Youngster:
 	.string "TEAM ROCKET is back! They're inside\n"
 	.string "SILPH CO.!\p"
-	.string "One of them helped my grandma up the\n"
-	.string "steps. She gave him a mint.$"
+	.string "But when my grandma walked past, one of\n"
+	.string "them helped her up the steps, so she\l"
+	.string "gave him a mint!$"
 
 SaffronCity_Text_YoungsterLater:
 	.string "They left through the front door. One\n"
@@ -59,15 +61,17 @@ SaffronCity_EventScript_YoungsterLater::
 	end
 
 SaffronCity_Text_WorkerM:
-	.string "I work at SILPH, on the third floor.\n"
-	.string "They told us to act natural.\p"
-	.string "So I came out for lunch. I've never\n"
-	.string "once come out for lunch.$"
+	.string "I work at SILPH, up on the third floor.\n"
+	.string "TEAM ROCKET told us to act natural, so I\l"
+	.string "came out here for lunch.\p"
+	.string "But I've never gone out for lunch in my\n"
+	.string "life, so I don't know where to go!$"
 
 SaffronCity_Text_WorkerMLater:
-	.string "I went back up to the third floor.\n"
-	.string "Nobody had touched my desk.\p"
-	.string "Somebody had watered the plant.$"
+	.string "I went back up to my office on the third\n"
+	.string "floor. TEAM ROCKET hadn't touched\l"
+	.string "anything on my desk, and somebody had\l"
+	.string "even been watering my plant!$"
 
 SaffronCity_EventScript_WorkerM::
 	lock
@@ -83,17 +87,21 @@ SaffronCity_EventScript_WorkerMLater::
 	end
 
 SaffronCity_Text_Man:
-	.string "They used to stand on every corner. You\n"
-	.string "couldn't buy bread.\p"
-	.string "Now there's one, at the door. I asked\n"
-	.string "him where the others were.\p"
-	.string "He said that he was hoping I knew.$"
+	.string "TEAM ROCKET used to stand on every\n"
+	.string "corner in town! You couldn't even go\l"
+	.string "out to buy bread without running into\l"
+	.string "one of them.\p"
+	.string "Now there's just one of them at SILPH\n"
+	.string "CO.'s door. I asked him where all of the\l"
+	.string "others were, and he told me that he'd\l"
+	.string "been hoping I knew!$"
 
 SaffronCity_Text_ManLater:
-	.string "Every corner's empty again. That's\n"
-	.string "good. It is.\p"
-	.string "You just look at a corner for a second\n"
-	.string "longer, once somebody's stood there.$"
+	.string "There aren't any ROCKETS standing on\n"
+	.string "the street corners any more, and\l"
+	.string "that's a good thing.\p"
+	.string "But I'd gotten so used to them that I\n"
+	.string "still look for them whenever I walk by!$"
 
 SaffronCity_EventScript_Man::
 	lock
@@ -111,8 +119,8 @@ SaffronCity_EventScript_ManLater::
 SaffronCity_Text_Boy:
 	.string "I flew here on my PIDGEOT! We come from\n"
 	.string "PALLET TOWN.\p"
-	.string "It's a small town. When somebody\n"
-	.string "leaves, you can tell which light is out.$"
+	.string "It's such a small town that everybody\n"
+	.string "notices when somebody goes away!$"
 
 SaffronCity_EventScript_Boy::
 	msgbox SaffronCity_Text_Boy, MSGBOX_NPC
@@ -132,22 +140,24 @@ SaffronCity_EventScript_Pidgeot::
 	end
 
 SaffronCity_Text_Lass:
-	.string "If you want to know who's in town, ask\n"
-	.string "the COPYCAT. She's done everybody.\p"
-	.string "She did me last week. I didn't know I\n"
-	.string "sighed that much.$"
+	.string "If you want to know what somebody in\n"
+	.string "town is like, just ask the COPYCAT! She\l"
+	.string "can mimic everybody!\p"
+	.string "She did me last week, and I had no idea\n"
+	.string "that I sigh so much!$"
 
 SaffronCity_EventScript_Lass::
 	msgbox SaffronCity_Text_Lass, MSGBOX_NPC
 	end
 
 SaffronCity_Text_CrushGirl:
-	.string "The FIGHTING DOJO used to be the GYM.\n"
-	.string "SABRINA's people beat them, once.\p"
-	.string "They still practice next door every day.\n"
-	.string "You can hear them through the wall. She\l"
-	.string "likes it, I think. It's the only thing\l"
-	.string "she doesn't hear coming.$"
+	.string "The FIGHTING DOJO used to be\n"
+	.string "SAFFRON's GYM, until SABRINA's people\l"
+	.string "beat them.\p"
+	.string "They still train next door every day,\n"
+	.string "and they shout so loudly that you can\l"
+	.string "hear them right through the wall! I\l"
+	.string "think that SABRINA secretly likes it!$"
 
 SaffronCity_EventScript_CrushGirl::
 	msgbox SaffronCity_Text_CrushGirl, MSGBOX_NPC
@@ -178,10 +188,10 @@ SaffronCity_EventScript_GymSign::
 	end
 
 SaffronCity_Text_SilphProductSign:
-	.string "SILPH CO.'s latest product! Release to\n"
-	.string "be determined…\p"
-	.string "“To be determined” has had a fresh\n"
-	.string "coat of paint.$"
+	.string "SILPH CO.'s latest product!\n"
+	.string "Release to be determined…\p"
+	.string "It looks like somebody has just given\n"
+	.string "the sign a fresh coat of paint.$"
 
 SaffronCity_EventScript_SilphProductSign::
 	msgbox SaffronCity_Text_SilphProductSign, MSGBOX_SIGN
@@ -197,9 +207,9 @@ SaffronCity_EventScript_SilphCoSign::
 
 SaffronCity_Text_TrainerTips1:
 	.string "TRAINER TIPS\p"
-	.string "When a POKéMON is holding something, it\n"
-	.string "can't be given anything else to hold.\p"
-	.string "Take the old thing first. Say thank you.$"
+	.string "If a POKéMON is already holding an item,\n"
+	.string "you have to take it away first before\l"
+	.string "you can give it a new one!$"
 
 SaffronCity_EventScript_TrainerTips1::
 	msgbox SaffronCity_Text_TrainerTips1, MSGBOX_SIGN
@@ -208,9 +218,8 @@ SaffronCity_EventScript_TrainerTips1::
 SaffronCity_Text_TrainerTips2:
 	.string "TRAINER TIPS\p"
 	.string "The SILPH CO. elevator stops on every\n"
-	.string "floor.\p"
-	.string "If it doesn't come, somebody is holding\n"
-	.string "it for somebody.$"
+	.string "floor! If it doesn't come, please check\l"
+	.string "if somebody is holding the doors open.$"
 
 SaffronCity_EventScript_TrainerTips2::
 	msgbox SaffronCity_Text_TrainerTips2, MSGBOX_SIGN

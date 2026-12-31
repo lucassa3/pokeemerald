@@ -18,17 +18,20 @@ PokemonMansion_2F_EventScript_Statue::
 	end
 
 PokemonMansion_2F_Text_ArnieIntro:
-	.string "I came in here to rob the place! I'm\n"
-	.string "nearly at the door! I've been nearly at\l"
-	.string "the door for ages!$"
+	.string "I came in here to rob the place, but I\n"
+	.string "can't find the way out! I always think\l"
+	.string "that I've almost made it to the door!$"
 
 PokemonMansion_2F_Text_ArnieDefeat:
 	.string "Oh, no! My bag of loot!$"
 
 PokemonMansion_2F_Text_ArniePostBattle:
-	.string "The switches open some doors and close\n"
-	.string "others. There's nothing left to steal.\p"
-	.string "These days, I sweep up a bit.$"
+	.string "The switches in here open some of the\n"
+	.string "doors, but then they close all of the\l"
+	.string "others!\p"
+	.string "There's nothing left to steal, so I've\n"
+	.string "started sweeping the floor to pass the\l"
+	.string "time.$"
 
 PokemonMansion_2F_EventScript_Arnie::
 	trainerbattle_single TRAINER_BURGLAR_ARNIE, PokemonMansion_2F_Text_ArnieIntro, PokemonMansion_2F_Text_ArnieDefeat

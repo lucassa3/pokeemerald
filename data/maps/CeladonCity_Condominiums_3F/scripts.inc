@@ -19,17 +19,18 @@ CeladonCity_Condominiums_3F_EventScript_Computer1::
 
 CeladonCity_Condominiums_3F_Text_Computer2:
 	.string "It's the graphic artist's desk.\n"
-	.string "There's a sticky note.\p"
-	.string "“I drew you! Sorry about the hat.”$"
+	.string "There's a sticky note on the screen.\p"
+	.string "“I drew a picture of you! I'm sorry\n"
+	.string "about the hat!”$"
 
 CeladonCity_Condominiums_3F_EventScript_Computer2::
 	msgbox CeladonCity_Condominiums_3F_Text_Computer2, MSGBOX_SIGN
 	end
 
 CeladonCity_Condominiums_3F_Text_Computer3:
-	.string "It's the script! Better not look at the\n"
-	.string "ending!\p"
-	.string "…The last line says “Come back any\n"
+	.string "It's the script for a game! Better not\n"
+	.string "look at the ending!\p"
+	.string "…The very last line says “Come back any\n"
 	.string "time.”$"
 
 CeladonCity_Condominiums_3F_EventScript_Computer3::
@@ -38,36 +39,39 @@ CeladonCity_Condominiums_3F_EventScript_Computer3::
 
 CeladonCity_Condominiums_3F_Text_Programmer:
 	.string "Me? I'm the programmer!\p"
-	.string "The others moved to a motel in\n"
-	.string "LILYCOVE. You can hear the sea, they\l"
-	.string "say.\p"
-	.string "I stayed. Somebody has to look after\n"
-	.string "what we made.\p"
-	.string "What I'd like most is to see a PORYGON\n"
-	.string "again. Ours never learned to walk\l"
-	.string "properly.\p"
-	.string "Have you got one with you?$"
+	.string "The others all moved to a motel in\n"
+	.string "LILYCOVE, where they can hear the sea.\l"
+	.string "I stayed behind, because somebody has\l"
+	.string "to look after the games that we made.\p"
+	.string "What I'd really like is to see a PORYGON\n"
+	.string "again. We made one of our own once, but\l"
+	.string "it never learned to walk properly.\p"
+	.string "You wouldn't happen to have one with\n"
+	.string "you, would you?$"
 
 CeladonCity_Condominiums_3F_Text_ProgrammerNo:
-	.string "No? They're hard to come by. I ought to\n"
-	.string "know.$"
+	.string "No? Well, I can't blame you. I know\n"
+	.string "better than anybody how hard they are\l"
+	.string "to come by!$"
 
 CeladonCity_Condominiums_3F_Text_ProgrammerWrong:
-	.string "That's a {STR_VAR_1}. It's a good one.\p"
-	.string "But it isn't a PORYGON.$"
+	.string "That's a very nice {STR_VAR_1}, but it\n"
+	.string "isn't a PORYGON.$"
 
 CeladonCity_Condominiums_3F_Text_ProgrammerThanks:
-	.string "It walks! Look at it walk!\p"
-	.string "Somebody must have been patient with\n"
-	.string "it.\p"
-	.string "These are what I eat when I'm fixing\n"
-	.string "things. Take them. I'm going to bed.$"
+	.string "It's walking! Just look at how well it\n"
+	.string "walks! Somebody must have been really\l"
+	.string "patient with it.\p"
+	.string "Here, take these! They're what I eat\n"
+	.string "when I'm up all night fixing bugs, but I\l"
+	.string "think that I'll finally go to bed\l"
+	.string "tonight!$"
 
 CeladonCity_Condominiums_3F_Text_ProgrammerAfter:
-	.string "I wrote to the others in LILYCOVE. “It\n"
-	.string "walks”, I wrote.\p"
-	.string "They wrote back in one day. I didn't\n"
-	.string "know that you could.$"
+	.string "I wrote to the others in LILYCOVE to\n"
+	.string "tell them that your PORYGON can walk,\l"
+	.string "and they were so excited that they\l"
+	.string "wrote back the very next day!$"
 
 CeladonCity_Condominiums_3F_EventScript_Programmer::
 	lock

@@ -215,72 +215,73 @@ VermilionCity_EventScript_HarborSign::
 	end
 
 VermilionCity_Text_OakIntroduction:
-	.string "OAK: Ah! Over here! Over here!\p"
-	.string "You must be {PLAYER}.\n"
-	.string "BIRCH writes about you often.\p"
-	.string "My name is OAK. People call me\n"
-	.string "the POKéMON PROF!\p"
-	.string "Welcome to KANTO, {PLAYER}.\n"
-	.string "I'm so glad you came.$"
+	.string "OAK: Ah, there you are! Over here! You\n"
+	.string "must be {PLAYER}! PROF. BIRCH writes to\l"
+	.string "me about you all the time.\p"
+	.string "My name is OAK. People affectionately\n"
+	.string "refer to me as the POKéMON PROFESSOR!\p"
+	.string "Welcome to KANTO, {PLAYER}! I'm so glad\n"
+	.string "that you could come.$"
 
 VermilionCity_Text_OakMetBefore:
-	.string "OAK: {PLAYER}! Over here!\p"
-	.string "The last time we met, you had\n"
-	.string "just beaten my grandson.\p"
-	.string "He's still going on about it.\n"
-	.string "It has been good for him.\p"
-	.string "Welcome back to KANTO.\n"
-	.string "The proper way in, this time!$"
+	.string "OAK: {PLAYER}! Over here! It's good to\n"
+	.string "see you again!\p"
+	.string "The last time that we met, you'd just\n"
+	.string "beaten my grandson. He still goes on\l"
+	.string "about it, but I think that it's done him\l"
+	.string "a lot of good!\p"
+	.string "Welcome back to KANTO! And this time,\n"
+	.string "you came in through the front door!$"
 
 VermilionCity_Text_OakWouldYou:
-	.string "OAK: I sent two children out from\n"
-	.string "PALLET TOWN last year.\p"
-	.string "One is the CHAMPION now. He's far\n"
-	.string "too busy to call his sister.\p"
-	.string "The other hasn't called at all.\n"
-	.string "But then, he never was a talker.\p"
-	.string "I'd asked them to finish something\n"
-	.string "for me.\p"
-	.string "A guide to every POKéMON in the\n"
-	.string "world. That was my dream.\p"
-	.string "It's rather rude to hand an old\n"
-	.string "man's dream to a guest.\p"
-	.string "But… Would you?$"
+	.string "OAK: Last year, I sent two children from\n"
+	.string "PALLET TOWN out on a journey.\p"
+	.string "One of them is the CHAMPION now, and\n"
+	.string "he's far too busy to call his sister.\l"
+	.string "The other one hasn't called at all, but\l"
+	.string "then, he never was much of a talker!\p"
+	.string "I'd asked them to help me make a\n"
+	.string "complete guide to all the POKéMON in\l"
+	.string "the world. That was my dream!\p"
+	.string "I know that it's rather rude to ask a\n"
+	.string "guest for something like this, but would\l"
+	.string "you help an old man to finish it?$"
 
 VermilionCity_Text_OakThanks:
-	.string "OAK: …Thank you, {PLAYER}.\p"
-	.string "You've made an old man very happy\n"
-	.string "on a very windy pier.$"
+	.string "OAK: …Thank you, {PLAYER}! You've made\n"
+	.string "this old man very happy!$"
 
 VermilionCity_Text_OakTakeOneAnyway:
-	.string "OAK: Haha! An honest answer!\n"
-	.string "I respect it.\p"
-	.string "But I've carried these all the way\n"
-	.string "here. You'll help me with that?$"
+	.string "OAK: Haha! That's an honest answer,\n"
+	.string "and I respect that!\p"
+	.string "But I've carried these heavy POKé\n"
+	.string "BALLS all the way out here, so would you\l"
+	.string "at least help me with one of them?$"
 
 VermilionCity_Text_OakWhichStarter:
-	.string "OAK: Three POKéMON. Please take\n"
-	.string "one along. Which will it be?$"
+	.string "OAK: I've brought three POKéMON.\n"
+	.string "Which one would you like to have?$"
 
 VermilionCity_Text_ReceivedStarter:
 	.string "{PLAYER} received {STR_VAR_2}\n"
 	.string "from PROF. OAK!$"
 
 VermilionCity_Text_OakNoRoom:
-	.string "OAK: Oh, dear. You have no room\n"
-	.string "for it, not even in your PC.\p"
-	.string "I'll wait right here.\n"
-	.string "I have my hat to hold on to.$"
+	.string "OAK: Oh, dear! You don't have any room\n"
+	.string "for it, not even in your PC!\p"
+	.string "Don't worry. I'll wait for you right\n"
+	.string "here until you've made some space.$"
 
 VermilionCity_Text_OakFarewell:
-	.string "OAK: Be good to each other.\p"
-	.string "The GYM LEADER here, LT. SURGE, is\n"
-	.string "loud. Don't let it scare you.\p"
-	.string "And, {PLAYER}?\p"
-	.string "If you ever cross paths with that\n"
-	.string "quiet boy of mine…\p"
-	.string "…No. Never mind.\n"
-	.string "He'll come home when he's ready.$"
+	.string "OAK: I'm sure that you two will get\n"
+	.string "along very well!\p"
+	.string "The GYM LEADER in this town, LT. SURGE,\n"
+	.string "can be very loud, but don't let him\l"
+	.string "scare you.\p"
+	.string "And, {PLAYER}? If you ever happen to run\n"
+	.string "into that quiet boy, RED…\p"
+	.string "…No, never mind. I'm sure that he'll\n"
+	.string "come home when he's ready.$"
 
 VermilionCity_Text_SailToSlateport:
 	.string "The S.S. ANNE is at your service!\p"
@@ -301,19 +302,18 @@ VermilionCity_Text_GrimerMultipliesInSludge:
 	.string "toxic sludge.$"
 
 VermilionCity_Text_SSAnneIsBack:
-	.string "Did you see the S.S. ANNE moored\n"
-	.string "in the harbor?\p"
-	.string "I said she'd be back about this\n"
-	.string "time, and here she is.\p"
-	.string "It's nice when something comes\n"
-	.string "back the way it said it would.$"
+	.string "Did you see the S.S. ANNE moored in the\n"
+	.string "harbor? I told everybody that she'd be\l"
+	.string "back at about this time, and here she\l"
+	.string "is!$"
 
 VermilionCity_Text_BuildingOnThisLand:
 	.string "I'm putting up a building on this plot\n"
-	.string "of land. I own it all.\p"
+	.string "of land. I own it all!\p"
 	.string "My POKéMON is tamping the land to lay\n"
-	.string "the foundation.\p"
-	.string "It's very thorough.$"
+	.string "the foundation. It's been so thorough\l"
+	.string "that we still haven't gotten around to\l"
+	.string "the building!$"
 
 VermilionCity_Text_Machop:
 	.string "MACHOP: Guoh! Gogogoh!$"
@@ -328,10 +328,11 @@ VermilionCity_Text_CitySign:
 
 VermilionCity_Text_SnorlaxNotice:
 	.string "NOTICE!\p"
-	.string "The sleeping POKéMON on ROUTE 12\n"
-	.string "is no longer blocking the road.\p"
-	.string "We don't know who to thank.\n"
-	.string "He didn't leave his name.\p"
+	.string "The sleeping POKéMON on ROUTE 12 is no\n"
+	.string "longer blocking the road.\p"
+	.string "We'd like to thank the TRAINER who\n"
+	.string "woke it up, but he left without telling\l"
+	.string "us his name!\l"
 	.string "VERMILION POLICE$"
 
 VermilionCity_Text_PokemonFanClubSign:
@@ -352,17 +353,17 @@ VermilionCity_Text_NorthGuard:
 	.string "ROUTE 6 is open again, kid! They\n"
 	.string "finished repaving it.\p"
 	.string "SAFFRON CITY's gate is still shut,\n"
-	.string "though.\p"
-	.string "Take the UNDERGROUND PATH if you're\n"
-	.string "headed for CERULEAN.$"
+	.string "though, so take the UNDERGROUND PATH\l"
+	.string "if you're headed for CERULEAN.$"
 
 VermilionCity_Text_Angler:
-	.string "I've fished off this pier for thirty\n"
-	.string "years. Nothing yet.\p"
-	.string "If it's a ship you want, talk to the\n"
-	.string "sailor by the S.S. ANNE. He sells every\l"
-	.string "trip there is, and he never stops\l"
-	.string "talking about it.$"
+	.string "I've been fishing off this pier for\n"
+	.string "thirty years, and I haven't caught a\l"
+	.string "single thing yet!\p"
+	.string "If you want to go somewhere by ship,\n"
+	.string "talk to the sailor by the S.S. ANNE. He\l"
+	.string "sells tickets for every trip there is,\l"
+	.string "and he never stops talking about it!$"
 
 VermilionCity_EventScript_Angler::
 	msgbox VermilionCity_Text_Angler, MSGBOX_NPC

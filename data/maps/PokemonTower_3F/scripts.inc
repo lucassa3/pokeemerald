@@ -24,19 +24,22 @@ PokemonTower_3F_Text_HopeDefeat:
 	.string "Hwa! I'm saved!$"
 
 PokemonTower_3F_Text_HopePostBattle:
-	.string "Seven floors! The spirits don't mind.\n"
-	.string "They float.$"
+	.string "There are seven whole floors in this\n"
+	.string "tower! It's all right for the spirits,\l"
+	.string "because they can just float up!$"
 
 PokemonTower_3F_Text_CarlyIntro:
 	.string "Kekeke… Kwaaah!\p"
-	.string "…Ahem. My throat.$"
+	.string "…Ahem! Excuse me, I have something in\n"
+	.string "my throat.$"
 
 PokemonTower_3F_Text_CarlyDefeat:
 	.string "Hmm? What was I saying?$"
 
 PokemonTower_3F_Text_CarlyPostBattle:
-	.string "I was possessed for a whole summer. It\n"
-	.string "ruined my singing voice.$"
+	.string "I was possessed for one whole summer,\n"
+	.string "and all of that shouting completely\l"
+	.string "ruined my singing voice!$"
 
 PokemonTower_3F_Text_PatriciaIntro:
 	.string "Be gone! Malevolent sp…\p"

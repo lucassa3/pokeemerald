@@ -42,10 +42,11 @@ CeruleanCity_PokemonCenter_1F_Text_BillDoesWhateverForRareMons:
 	.string "I mean that literally.$"
 
 CeruleanCity_PokemonCenter_1F_Text_EveryoneCallsBillPokemaniac:
-	.string "Have you heard about BILL?\p"
-	.string "Everyone calls him a POKéMANIAC!\p"
-	.string "He posts a letter to HOENN every single\n"
-	.string "week. A thick one!$"
+	.string "Have you heard about BILL? Everyone\n"
+	.string "calls him a POKéMANIAC!\p"
+	.string "He sends a letter to HOENN every single\n"
+	.string "week, and they're so thick that they\l"
+	.string "hardly fit into the mailbox!$"
 
 CeruleanCity_PokemonCenter_1F_Text_BillCollectsRareMons:
 	.string "BILL has lots of POKéMON!\n"

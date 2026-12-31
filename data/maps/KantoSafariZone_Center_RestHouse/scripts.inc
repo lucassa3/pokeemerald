@@ -13,20 +13,20 @@ KantoSafariZone_Center_RestHouse_EventScript_Scientist::
 	end
 
 KantoSafariZone_Center_RestHouse_Text_WhereDidErikGo:
-	.string "SARA: Where did ERIK go? We said the\n"
-	.string "usual place!\p"
-	.string "He'll be lost again. I'll just wait here.\n"
-	.string "It's what you're supposed to do,\l"
-	.string "isn't it? Wait where you are?\p"
-	.string "That's how we both do it. That's the\n"
-	.string "trouble.$"
+	.string "SARA: Where did my boyfriend, ERIK, go?\n"
+	.string "We said that we'd meet at the usual\l"
+	.string "place!\p"
+	.string "He must be lost again, so I'll just wait\n"
+	.string "right here until he finds me.\p"
+	.string "I just hope that he isn't waiting\n"
+	.string "somewhere for me to find him!$"
 
 KantoSafariZone_Center_RestHouse_Text_HesAtTheZoo:
-	.string "SARA: He's where? At the zoo? In\n"
-	.string "FRONT?\p"
-	.string "…He's been standing still. He never\n"
-	.string "stands still. He did that for me.\p"
-	.string "I've got to run!$"
+	.string "SARA: What, he's waiting for me in front\n"
+	.string "of the zoo?\p"
+	.string "ERIK can never stand still, so he must\n"
+	.string "have stayed there just for me! I've\l"
+	.string "got to run!$"
 
 KantoSafariZone_Center_RestHouse_EventScript_Sara::
 	lock

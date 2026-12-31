@@ -95,13 +95,16 @@ PowerPlant_EventScript_Electrode2::
 	end
 
 PowerPlant_Text_Engineer:
-	.string "They want to start this old place up\n"
-	.string "again.\p"
-	.string "There's talk of a train, all the way to\n"
-	.string "JOHTO! It'll need a lot of power.\p"
+	.string "They want to get this old place running\n"
+	.string "again! They're talking about building a\l"
+	.string "train that goes all the way to JOHTO,\l"
+	.string "and that's going to need a lot of\l"
+	.string "power!\p"
 	.string "I'm just here to count the lamps.\p"
-	.string "…There's something very big asleep in\n"
-	.string "the back. I counted it as one lamp.$"
+	.string "…There's something really big and\n"
+	.string "bright sleeping in the back, but I was\l"
+	.string "too scared to go near it, so I just\l"
+	.string "counted it as one lamp!$"
 
 PowerPlant_EventScript_Engineer::
 	msgbox PowerPlant_Text_Engineer, MSGBOX_NPC

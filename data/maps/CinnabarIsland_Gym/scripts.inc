@@ -638,11 +638,12 @@ CinnabarIsland_Gym_EventScript_OpenDoor6::
 	return
 
 CinnabarIsland_Gym_Text_BlaineIntro:
-	.string "Hah! So it was you who found my key!\p"
-	.string "And the chair, and the cup. And what's\n"
-	.string "written down there.\p"
-	.string "You didn't come to ask me about it. You\n"
-	.string "came to have a battle. Good! I like you!\p"
+	.string "Hah! So it was you who found my key!\n"
+	.string "Then you must have seen my chair, too,\l"
+	.string "and those diaries down there.\p"
+	.string "But you didn't come all this way to ask\n"
+	.string "me about that, did you? You came here\l"
+	.string "to battle! Good! I like you!\p"
 	.string "I am BLAINE, the red-hot LEADER of\n"
 	.string "CINNABAR GYM! Hah! You'd better have\l"
 	.string "BURN HEAL!$"
@@ -653,15 +654,17 @@ CinnabarIsland_Gym_Text_BlaineDefeat:
 
 CinnabarIsland_Gym_Text_ErikIntro:
 	.string "Do you know how hot POKéMON fire\n"
-	.string "breath can get? Hold my notes!$"
+	.string "breath can get? Hold my notes, and I'll\l"
+	.string "show you!$"
 
 CinnabarIsland_Gym_Text_ErikDefeat:
 	.string "Yow! Hot, hot, hot!$"
 
 CinnabarIsland_Gym_Text_ErikPostBattle:
-	.string "Fire is only something changing very\n"
-	.string "fast. That's what BLAINE says.\p"
-	.string "Then he goes quiet.$"
+	.string "BLAINE says that fire is just something\n"
+	.string "changing very quickly.\p"
+	.string "Whenever he tells us that, he always\n"
+	.string "goes quiet for a while.$"
 
 CinnabarIsland_Gym_Text_QuinnIntro:
 	.string "I was a thief, but I went straight as a\n"
@@ -671,32 +674,39 @@ CinnabarIsland_Gym_Text_QuinnDefeat:
 	.string "I surrender!$"
 
 CinnabarIsland_Gym_Text_QuinnPostBattle:
-	.string "I still count the exits when I come in.\n"
-	.string "There's one. It has a quiz on it.$"
+	.string "I still look for the exits whenever I\n"
+	.string "walk into a building. This one has only\l"
+	.string "got one, and there's a quiz machine in\l"
+	.string "front of it!$"
 
 CinnabarIsland_Gym_Text_AveryIntro:
-	.string "I've studied POKéMON thoroughly. I\n"
-	.string "failed twice! That means I've studied\l"
-	.string "it three times!$"
+	.string "I've studied POKéMON thoroughly! I\n"
+	.string "failed the exam twice, so that means\l"
+	.string "that I've studied them three times!$"
 
 CinnabarIsland_Gym_Text_AveryDefeat:
 	.string "Waah! My studies were insufficient!$"
 
 CinnabarIsland_Gym_Text_AveryPostBattle:
 	.string "My theories are too complicated for\n"
-	.string "you. They're too complicated for me.$"
+	.string "you! To be honest, they're too\l"
+	.string "complicated for me, too!$"
 
 CinnabarIsland_Gym_Text_RamonIntro:
-	.string "I like FIRE-type POKéMON. They never\n"
-	.string "ask what you did before.$"
+	.string "I like FIRE-type POKéMON, because they\n"
+	.string "don't care about what you used to do\l"
+	.string "for a living!$"
 
 CinnabarIsland_Gym_Text_RamonDefeat:
 	.string "Too hot to handle!$"
 
 CinnabarIsland_Gym_Text_RamonPostBattle:
-	.string "BLAINE knows what I used to do. He gave\n"
-	.string "me the spare key.\p"
-	.string "I lost it. He was so happy.$"
+	.string "BLAINE knows that I used to be a\n"
+	.string "burglar, but he still trusted me with his\l"
+	.string "spare key!\p"
+	.string "Then I lost it, and he laughed so hard\n"
+	.string "that he almost fell over! He said that I\l"
+	.string "fit right in.$"
 
 CinnabarIsland_Gym_Text_DerekIntro:
 	.string "I know why BLAINE became a TRAINER!$"
@@ -705,44 +715,51 @@ CinnabarIsland_Gym_Text_DerekDefeat:
 	.string "Ow!$"
 
 CinnabarIsland_Gym_Text_DerekPostBattle:
-	.string "He got lost in the mountains, long ago.\n"
-	.string "Night fell, and a bird on fire lit his way\l"
-	.string "down.\p"
-	.string "He's never found it again. He says\n"
-	.string "that's fine. It wasn't lost.$"
+	.string "A long time ago, BLAINE got lost in the\n"
+	.string "mountains at night, and a bird that was\l"
+	.string "on fire lit up the path for him.\p"
+	.string "He's never found it again, but he says\n"
+	.string "that he doesn't mind, because it\l"
+	.string "wasn't the one that was lost!$"
 
 CinnabarIsland_Gym_Text_DustyIntro:
-	.string "I've been thrown out of six GYMS. This\n"
-	.string "one's got locks. I like locks!$"
+	.string "I've been thrown out of six other GYMS,\n"
+	.string "but this one has the best locks that\l"
+	.string "I've ever seen, so I'm staying!$"
 
 CinnabarIsland_Gym_Text_DustyDefeat:
 	.string "Yowza! Too hot!$"
 
 CinnabarIsland_Gym_Text_DustyPostBattle:
-	.string "PONYTA, NINETALES… The warm ones like\n"
-	.string "it here. So do I.$"
+	.string "PONYTA, NINETALES and all the other\n"
+	.string "warm POKéMON love it in here, and so do\l"
+	.string "I!$"
 
 CinnabarIsland_Gym_Text_ZacIntro:
-	.string "Fire is weak against water. I tell\n"
-	.string "everyone who comes in here. BLAINE\l"
-	.string "hates it.$"
+	.string "Fire is weak against water! I tell that\n"
+	.string "to everybody who comes in here, and\l"
+	.string "BLAINE can't stand it!$"
 
 CinnabarIsland_Gym_Text_ZacDefeat:
 	.string "Oh! Snuffed out!$"
 
 CinnabarIsland_Gym_Text_ZacPostBattle:
-	.string "That last machine wasn't here before.\n"
-	.string "He built it in one night, without a word.\p"
-	.string "It buzzes whichever button you press.\n"
-	.string "I think that he can't get it to stop.$"
+	.string "That very last quiz machine is a new\n"
+	.string "one. BLAINE built it all by himself in\l"
+	.string "just one night!\p"
+	.string "It makes that buzzing noise no matter\n"
+	.string "which button you press, and I don't\l"
+	.string "think that he knows how to make it\l"
+	.string "stop!$"
 
 CinnabarIsland_Gym_Text_GymGuyAdvice:
 	.string "Yo! CHAMP from HOENN!\p"
 	.string "The hotheaded BLAINE is a FIRE POKéMON\n"
 	.string "pro! Douse his spirits with water!\p"
-	.string "Answer the machines right, and the\n"
-	.string "doors open. Answer them wrong, and\l"
-	.string "you'll have company.$"
+	.string "If you answer the quiz machines right,\n"
+	.string "the doors will open for you. But if you\l"
+	.string "get one wrong, you'll have to battle a\l"
+	.string "TRAINER!$"
 
 CinnabarIsland_Gym_Text_GymGuyPostVictory:
 	.string "{PLAYER}! You beat that firebrand!$"
@@ -789,9 +806,9 @@ CinnabarIsland_Gym_Text_QuizQuestion5:
 
 CinnabarIsland_Gym_Text_QuizQuestion6:
 	.string "POKéMON Quiz!\p"
-	.string "A friend did something terrible, and\n"
-	.string "meant well by it.\p"
-	.string "Is he still your friend?$"
+	.string "If a friend of yours did something\n"
+	.string "terrible, but he meant well by it, is he\l"
+	.string "still your friend?$"
 
 CinnabarIsland_Gym_Text_CorrectGoOnThrough:
 	.string "You're absolutely correct!\p"
@@ -820,21 +837,23 @@ CinnabarIsland_Gym_Text_BlaineBadge:
 
 CinnabarIsland_Gym_Text_BlaineAboutBadge:
 	.string "BLAINE took off his dark glasses.\p"
-	.string "BLAINE: That last machine. You want to\n"
-	.string "know the right answer? Hah! It has\l"
-	.string "none! Nor do I!$"
+	.string "BLAINE: Do you want to know what the\n"
+	.string "right answer was on that last machine?\l"
+	.string "Hah! I don't know it, either! I've been\l"
+	.string "trying to work it out for years!$"
 
 CinnabarIsland_Gym_Text_BlaineTakeGift:
-	.string "Hah! I said that not even ashes\n"
-	.string "remained. I lied! Here!$"
+	.string "Hah! When I told you that not even\n"
+	.string "ashes remained, I was lying! Here, take\l"
+	.string "this!$"
 
 CinnabarIsland_Gym_Text_BlaineExplainGift:
-	.string "SACRED ASH! It wakes up every POKéMON\n"
-	.string "in your party that has fainted. But only\l"
-	.string "once!\p"
-	.string "I found it after the volcano blew. It\n"
-	.string "was the only thing on the whole island\l"
-	.string "that wasn't burning.$"
+	.string "That's SACRED ASH! It'll wake up every\n"
+	.string "fainted POKéMON in your party, but you\l"
+	.string "can only use it once!\p"
+	.string "I found it after the volcano erupted.\n"
+	.string "It was the only thing on this whole\l"
+	.string "island that wasn't on fire!$"
 
 CinnabarIsland_Gym_EventScript_BlaineDefeated::
 	message CinnabarIsland_Gym_Text_BlaineBadge
@@ -867,32 +886,37 @@ CinnabarIsland_Gym_EventScript_GymStatuePlayerWon::
 	end
 
 CinnabarIsland_Gym_Text_BlainePhoto:
-	.string "BLAINE: FUJI and I built something here\n"
-	.string "once. He left. I stayed.\p"
-	.string "A year I've been meaning to go and see\n"
-	.string "him. It's not a long boat ride!\p"
-	.string "…It's the longest there is.\p"
-	.string "You get around, don't you? Then you\n"
-	.string "take this to him. I've looked at it\l"
-	.string "enough.$"
+	.string "BLAINE: FUJI and I built something on\n"
+	.string "this island together. Then he left, and\l"
+	.string "I stayed here.\p"
+	.string "I've been meaning to go and see him for\n"
+	.string "a year now, and it isn't even a long\l"
+	.string "boat ride! But somehow, I never get on\l"
+	.string "the boat.\p"
+	.string "You travel around a lot, don't you?\n"
+	.string "Then would you take this to him for me?\l"
+	.string "I've looked at it for long enough.$"
 
 CinnabarIsland_Gym_Text_GotPhoto:
 	.string "{PLAYER} received an old photo from\n"
 	.string "BLAINE.\p"
-	.string "Two young men, shoulder to shoulder,\n"
-	.string "with big grins.$"
+	.string "It shows two young men with big grins,\n"
+	.string "standing shoulder to shoulder in front\l"
+	.string "of a building.$"
 
 CinnabarIsland_Gym_Text_BlaineLater:
-	.string "BLAINE: He lives in LAVENDER TOWN. It's\n"
-	.string "full of POKéMON, and he makes terrible\l"
-	.string "tea.\p"
-	.string "…That's what I hear.$"
+	.string "BLAINE: FUJI lives in LAVENDER TOWN\n"
+	.string "now. His house is full of POKéMON, and he\l"
+	.string "makes terrible tea!\p"
+	.string "…At least, that's what people tell me!$"
 
 CinnabarIsland_Gym_Text_BlaineDelivered:
 	.string "BLAINE: You gave it to him? What did he\n"
-	.string "say? No! Don't tell me!\p"
-	.string "…Is he still so thin?\p"
-	.string "Where did I put my hat?$"
+	.string "say? …No, wait! Don't tell me!\p"
+	.string "Is he still as thin as he used to be?\p"
+	.string "…Hah! Enough of this! I'm going to go\n"
+	.string "and ask him myself! Now, where did I put\l"
+	.string "my hat?$"
 
 CinnabarIsland_Gym_EventScript_BlainePhoto::
 	msgbox CinnabarIsland_Gym_Text_BlainePhoto, MSGBOX_DEFAULT
@@ -911,9 +935,11 @@ CinnabarIsland_Gym_EventScript_BlaineDelivered::
 	end
 
 CinnabarIsland_Gym_Text_GymGuyBlaineAway:
-	.string "Yo! BLAINE's in LAVENDER TOWN! On\n"
-	.string "Thursdays, he said.\p"
-	.string "It's been Thursday all week.$"
+	.string "Yo! BLAINE has gone to LAVENDER TOWN\n"
+	.string "again! He told us that he'd only be\l"
+	.string "going there on Thursdays.\p"
+	.string "But he's been gone every day this\n"
+	.string "week!$"
 
 CinnabarIsland_Gym_EventScript_GymGuyBlaineAway::
 	msgbox CinnabarIsland_Gym_Text_GymGuyBlaineAway, MSGBOX_DEFAULT

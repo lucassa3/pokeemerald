@@ -25,21 +25,25 @@ FuchsiaCity_EventScript_ShowKabuto::
 	return
 
 FuchsiaCity_Text_Janine:
-	.string "JANINE: The birds in this zoo can tell\n"
-	.string "that it's me. They always can.\p"
-	.string "POKéMON aren't fooled by a costume.\n"
-	.string "They look at how you're standing.\p"
-	.string "Has my father finished laughing yet?$"
+	.string "JANINE: The POKéMON here in the zoo\n"
+	.string "always know that it's me, no matter how\l"
+	.string "I dress up!\p"
+	.string "You can't fool them with a costume,\n"
+	.string "because they look at the way you're\l"
+	.string "standing.\p"
+	.string "By the way, has my father finished\n"
+	.string "laughing yet?$"
 
 FuchsiaCity_Text_JanineLater:
-	.string "JANINE: You beat him? Did he do the\n"
-	.string "thing with the smoke?\p"
-	.string "He burned my toast this morning, and\n"
-	.string "said that it was a technique.\p"
-	.string "They say the ELITE FOUR wants him, one\n"
-	.string "of these years. Then the GYM would be\l"
-	.string "mine.\p"
-	.string "…I'd have to do my own laugh.$"
+	.string "JANINE: You beat my father? Did he do\n"
+	.string "that thing with the smoke?\p"
+	.string "He burned my toast this morning, and he\n"
+	.string "tried to tell me that it was a secret\l"
+	.string "technique!\p"
+	.string "They say that the ELITE FOUR might ask\n"
+	.string "him to join them someday. Then I'd be\l"
+	.string "the LEADER of the GYM, so I'd have to\l"
+	.string "practice my laugh!$"
 
 FuchsiaCity_EventScript_Janine::
 	lock
@@ -55,10 +59,11 @@ FuchsiaCity_EventScript_JanineLater::
 	end
 
 FuchsiaCity_Text_LittleBoy:
-	.string "Did you try the SAFARI GAME? They\n"
-	.string "changed all the rules!\p"
-	.string "You used to throw rocks. My dad says it\n"
-	.string "was a different time.$"
+	.string "Did you try the SAFARI GAME? They've\n"
+	.string "changed all of the rules!\p"
+	.string "You used to be able to throw rocks in\n"
+	.string "there! My dad says that things were\l"
+	.string "very different back then.$"
 
 FuchsiaCity_EventScript_LittleBoy::
 	msgbox FuchsiaCity_Text_LittleBoy, MSGBOX_NPC
@@ -78,8 +83,9 @@ FuchsiaCity_EventScript_OldMan::
 
 FuchsiaCity_Text_Youngster:
 	.string "That item ball in there hasn't moved\n"
-	.string "once. I've been keeping an eye on it.\p"
-	.string "It's been keeping an eye on me.$"
+	.string "once! I've been keeping an eye on it,\l"
+	.string "and I'm starting to think that it's\l"
+	.string "keeping an eye on me, too!$"
 
 FuchsiaCity_Text_YoungsterLater:
 	.string "It winked!$"
@@ -98,33 +104,37 @@ FuchsiaCity_EventScript_YoungsterLater::
 	end
 
 FuchsiaCity_Text_WheresSara:
-	.string "ERIK: Where's SARA? I said I'd meet\n"
-	.string "her here at noon.\p"
-	.string "We've done this before. It took all day.\p"
-	.string "I thought this time I'd just stand\n"
-	.string "still.$"
+	.string "ERIK: Where's SARA? I told her that\n"
+	.string "I'd meet her here at noon!\p"
+	.string "The last time this happened, we both\n"
+	.string "went looking for each other, and it took\l"
+	.string "us the whole day!\p"
+	.string "So this time I thought that I'd better\n"
+	.string "just stay right here and wait for her.$"
 
 FuchsiaCity_Text_Together:
-	.string "ERIK: She was in the rest house! In the\n"
-	.string "SAFARI ZONE! I was in the zoo in front\l"
-	.string "of it!\p"
-	.string "SARA: You said “the usual place.”\p"
+	.string "ERIK: You were in the rest house inside\n"
+	.string "the SAFARI ZONE? But I was waiting for\l"
+	.string "you in front of the zoo!\p"
+	.string "SARA: You said that we'd meet at the\n"
+	.string "usual place!\p"
 	.string "ERIK: This is the usual place!\p"
-	.string "SARA: It's where you were LOST!$"
+	.string "SARA: No, this is where you were LOST\n"
+	.string "the last time!$"
 
 FuchsiaCity_Text_Candy:
-	.string "SARA: Thank you for finding him.\p"
-	.string "ERIK: I wasn't… Thank you for finding\n"
-	.string "her.\p"
-	.string "SARA: We each bought the other a\n"
-	.string "present. Look, it's the same one. We\l"
-	.string "can't both give the same one.\p"
-	.string "You have them. Please.$"
+	.string "SARA: Thank you so much for finding him!\p"
+	.string "ERIK: What do you mean? You're the one\n"
+	.string "who was lost!\p"
+	.string "SARA: We both bought each other a\n"
+	.string "present, and it turned out to be the\l"
+	.string "very same thing! So we'd like you to\l"
+	.string "have them instead.$"
 
 FuchsiaCity_Text_ErikAfter:
-	.string "ERIK: Next year, we're meeting at the\n"
-	.string "station.\p"
-	.string "SARA: Which station?$"
+	.string "ERIK: From now on, we're always going\n"
+	.string "to meet at the station!\p"
+	.string "SARA: Okay! …Wait, which station?$"
 
 FuchsiaCity_EventScript_Erik::
 	lock
@@ -158,23 +168,24 @@ FuchsiaCity_EventScript_SaraAndErikAfter::
 
 FuchsiaCity_Text_SubstituteTutorAsk:
 	.string "Aww, I wish I was this KANGASKHAN's\n"
-	.string "baby. I'd love to be a substitute for\l"
-	.string "the baby.\p"
-	.string "I got really good at it. I can teach a\n"
-	.string "POKéMON to do SUBSTITUTE. Do you want\l"
-	.string "one of yours to learn it?$"
+	.string "baby! I'd love to be a substitute for\l"
+	.string "it!\p"
+	.string "I've practiced so much that I'm really\n"
+	.string "good at it now, so I can teach a POKéMON\l"
+	.string "how to use SUBSTITUTE. Do you want one\l"
+	.string "of yours to learn it?$"
 
 FuchsiaCity_Text_SubstituteTutorNo:
-	.string "Oh, really? SUBSTITUTE's so nice,\n"
-	.string "though. You leave a little you behind,\l"
-	.string "and it's very brave.$"
+	.string "Oh, really? But SUBSTITUTE is so much\n"
+	.string "fun! You leave a little doll of yourself\l"
+	.string "behind, and it's very brave!$"
 
 FuchsiaCity_Text_SubstituteTutorWhich:
 	.string "Which one wants to learn it?$"
 
 FuchsiaCity_Text_SubstituteTutorThanks:
-	.string "Now you try! Go in the pouch! …No, I'm\n"
-	.string "next.$"
+	.string "There! Now you can go in the pouch, too!\n"
+	.string "…No, wait! I'm next!$"
 
 FuchsiaCity_EventScript_SubstituteTutor::
 	lock
@@ -291,8 +302,8 @@ FuchsiaCity_EventScript_KabutoCries::
 
 FuchsiaCity_Text_ChanseySign:
 	.string "Name: CHANSEY\p"
-	.string "Catching one is all up to chance.\p"
-	.string "This one came by itself.$"
+	.string "Catching one is all up to chance. This\n"
+	.string "one just walked in all by itself!$"
 
 FuchsiaCity_EventScript_ChanseySign::
 	lockall
@@ -330,8 +341,9 @@ FuchsiaCity_EventScript_KangaskhanSign::
 
 FuchsiaCity_Text_SlowpokeSign:
 	.string "Name: SLOWPOKE\p"
-	.string "Friendly and very slow moving.\p"
-	.string "It was told about the new sign in May.$"
+	.string "Friendly and very slow moving. We told it\n"
+	.string "about this new sign in May, and we're\l"
+	.string "still waiting for it to turn around!$"
 
 FuchsiaCity_EventScript_SlowpokeSign::
 	lockall
@@ -343,8 +355,8 @@ FuchsiaCity_EventScript_SlowpokeSign::
 
 FuchsiaCity_Text_LaprasSign:
 	.string "Name: LAPRAS\p"
-	.string "AKA the king of the seas. It likes to be\n"
-	.string "sung to.$"
+	.string "AKA the king of the seas. It loves it\n"
+	.string "when people sing to it!$"
 
 FuchsiaCity_EventScript_LaprasSign::
 	lockall
@@ -395,7 +407,8 @@ FuchsiaCity_EventScript_SafariZoneSign::
 FuchsiaCity_Text_SafariGameSign:
 	.string "SAFARI GAME\n"
 	.string "POKéMON-U-CATCH!\p"
-	.string "New rules! No more rocks!$"
+	.string "We have new rules! Please don't throw\n"
+	.string "any rocks at the POKéMON!$"
 
 FuchsiaCity_EventScript_SafariGameSign::
 	msgbox FuchsiaCity_Text_SafariGameSign, MSGBOX_SIGN

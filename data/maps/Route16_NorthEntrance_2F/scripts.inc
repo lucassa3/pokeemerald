@@ -3,18 +3,19 @@ Route16_NorthEntrance_2F_MapScripts::
 	.byte 0
 
 Route16_NorthEntrance_2F_Text_LittleBoy:
-	.string "I came to ride my bike with my\n"
-	.string "girlfriend. But the road's closed.\p"
-	.string "So we're looking at it.$"
+	.string "I came here to ride my bike with my\n"
+	.string "girlfriend, but the road's closed!\p"
+	.string "So we're just going to look at the view\n"
+	.string "from up here instead.$"
 
 Route16_NorthEntrance_2F_EventScript_LittleBoy::
 	msgbox Route16_NorthEntrance_2F_Text_LittleBoy, MSGBOX_NPC
 	end
 
 Route16_NorthEntrance_2F_Text_LittleGirl:
-	.string "We rode around the binoculars eleven\n"
-	.string "times.\p"
-	.string "It's nearly as good.$"
+	.string "CYCLING ROAD was closed, so we rode our\n"
+	.string "bikes around these binoculars eleven\l"
+	.string "times! It was almost as much fun!$"
 
 Route16_NorthEntrance_2F_EventScript_LittleGirl::
 	msgbox Route16_NorthEntrance_2F_Text_LittleGirl, MSGBOX_NPC
@@ -24,7 +25,8 @@ Route16_NorthEntrance_2F_Text_LeftBinoculars:
 	.string "Let's see what the binoculars have to\n"
 	.string "show…\p"
 	.string "It's the CELADON DEPT. STORE!\n"
-	.string "Somebody on the roof is waving a can.$"
+	.string "Somebody on the roof is waving a can\l"
+	.string "around!$"
 
 Route16_NorthEntrance_2F_EventScript_LeftBinoculars::
 	msgbox Route16_NorthEntrance_2F_Text_LeftBinoculars, MSGBOX_SIGN
@@ -33,8 +35,8 @@ Route16_NorthEntrance_2F_EventScript_LeftBinoculars::
 Route16_NorthEntrance_2F_Text_RightBinoculars:
 	.string "Let's see what the binoculars have to\n"
 	.string "show…\p"
-	.string "There's a long path over the water, far\n"
-	.string "away. It's empty.$"
+	.string "There's a long road over the water, far\n"
+	.string "away. Nobody's on it.$"
 
 Route16_NorthEntrance_2F_EventScript_RightBinoculars::
 	msgbox Route16_NorthEntrance_2F_Text_RightBinoculars, MSGBOX_SIGN
@@ -42,22 +44,23 @@ Route16_NorthEntrance_2F_EventScript_RightBinoculars::
 
 Route16_NorthEntrance_2F_Text_AideAsk:
 	.string "Hi! Remember me? I'm one of PROF.\n"
-	.string "OAK's AIDES. There are more of us than\l"
-	.string "you'd think.\p"
-	.string "If your POKéDEX has data on\n"
-	.string "{STR_VAR_1} kinds of POKéMON, I have a\l"
-	.string "{STR_VAR_2} for you.\p"
-	.string "Let's see…$"
+	.string "OAK's AIDES. There are a lot more of us\l"
+	.string "than you'd think!\p"
+	.string "If your POKéDEX has complete data on\n"
+	.string "{STR_VAR_1} kinds of POKéMON, I'm\l"
+	.string "supposed to give you a {STR_VAR_2}.\p"
+	.string "So, let's see how many you've caught!$"
 
 Route16_NorthEntrance_2F_Text_AideFew:
-	.string "You've caught {STR_VAR_3} kinds so\n"
-	.string "far. Come back at {STR_VAR_1}!\p"
-	.string "I'll be watching for you. I've got the\n"
-	.string "binoculars.$"
+	.string "You've caught {STR_VAR_3} kinds of\n"
+	.string "POKéMON so far. Please come back when\l"
+	.string "you've caught {STR_VAR_1}!\p"
+	.string "I'll be watching out for you with these\n"
+	.string "binoculars!$"
 
 Route16_NorthEntrance_2F_Text_AideThanks:
-	.string "{STR_VAR_3} kinds of POKéMON!\n"
-	.string "Congratulations! Here you go!$"
+	.string "You've caught {STR_VAR_3} kinds of\n"
+	.string "POKéMON! Congratulations! Here you go!$"
 
 Route16_NorthEntrance_2F_Text_AideAfter:
 	.string "A POKéMON in a pinch eats its LIECHI\n"

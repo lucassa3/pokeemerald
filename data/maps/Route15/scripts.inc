@@ -10,11 +10,12 @@ Route15_Text_KindraDefeat:
 	.string "Oh, DUMPLING!$"
 
 Route15_Text_KindraPostBattle:
-	.string "You can't change a traded POKéMON's\n"
-	.string "nickname.\p"
-	.string "At first I minded. But somebody chose\n"
-	.string "that name. Somebody was thinking very\l"
-	.string "hard about a dumpling.$"
+	.string "You can't change the nickname of a\n"
+	.string "POKéMON that you got in a trade.\p"
+	.string "I didn't like that at first, but then I\n"
+	.string "realized that somebody must have\l"
+	.string "thought really hard before calling it\l"
+	.string "DUMPLING!$"
 
 Route15_EventScript_Kindra::
 	trainerbattle_single TRAINER_PICNICKER_KINDRA, Route15_Text_KindraIntro, Route15_Text_KindraDefeat
@@ -22,16 +23,17 @@ Route15_EventScript_Kindra::
 	end
 
 Route15_Text_BeckyIntro:
-	.string "You look gentle! I thought the BIKERS\n"
-	.string "looked mean, but then one helped me\l"
-	.string "with my tent.$"
+	.string "You look gentle! I used to think that\n"
+	.string "all BIKERS were mean, but then one of\l"
+	.string "them helped me to put up my tent!$"
 
 Route15_Text_BeckyDefeat:
 	.string "Gentle! Ha!$"
 
 Route15_Text_BeckyPostBattle:
-	.string "He was very good at knots. He said that\n"
-	.string "his grandma taught him.$"
+	.string "He was really good at tying knots, too!\n"
+	.string "He told me that his grandma taught him\l"
+	.string "how to do it!$"
 
 Route15_EventScript_Becky::
 	trainerbattle_single TRAINER_PICNICKER_BECKY, Route15_Text_BeckyIntro, Route15_Text_BeckyDefeat
@@ -40,16 +42,16 @@ Route15_EventScript_Becky::
 
 Route15_Text_EdwinIntro:
 	.string "When I whistle, I can summon bird\n"
-	.string "POKéMON!\p"
-	.string "I'm still working on how to make them\n"
-	.string "leave.$"
+	.string "POKéMON! I just haven't worked out how\l"
+	.string "to make them leave again!$"
 
 Route15_Text_EdwinDefeat:
 	.string "Whistle…$"
 
 Route15_Text_EdwinPostBattle:
-	.string "You say thank you. That's all they were\n"
-	.string "waiting for.$"
+	.string "I tried saying thank you to them, and\n"
+	.string "they all flew off! That's what they'd\l"
+	.string "been waiting for the whole time!$"
 
 Route15_EventScript_Edwin::
 	trainerbattle_single TRAINER_BIRD_KEEPER_EDWIN, Route15_Text_EdwinIntro, Route15_Text_EdwinDefeat
@@ -57,16 +59,16 @@ Route15_EventScript_Edwin::
 	end
 
 Route15_Text_ChesterIntro:
-	.string "Hmm? My birds are shivering! You're\n"
-	.string "good, aren't you?$"
+	.string "Hmm? My birds are shivering! That must\n"
+	.string "mean that you're really good!$"
 
 Route15_Text_ChesterDefeat:
 	.string "Brrr!$"
 
 Route15_Text_ChesterPostBattle:
-	.string "EARTHQUAKE can't hit a bird. That\n"
-	.string "isn't strategy. It's just manners,\l"
-	.string "keeping off the ground.$"
+	.string "You can't hit a bird POKéMON with\n"
+	.string "EARTHQUAKE, because it just flies up\l"
+	.string "out of the way!$"
 
 Route15_EventScript_Chester::
 	trainerbattle_single TRAINER_BIRD_KEEPER_CHESTER, Route15_Text_ChesterIntro, Route15_Text_ChesterDefeat
@@ -74,15 +76,17 @@ Route15_EventScript_Chester::
 	end
 
 Route15_Text_GraceIntro:
-	.string "Oh, a CHAMPION! And so tired-looking!\n"
-	.string "Sit down. No, wait, battle first.$"
+	.string "Oh, it's a CHAMPION! You look so tired,\n"
+	.string "so you should sit down and rest! …After\l"
+	.string "we've had our battle, of course!$"
 
 Route15_Text_GraceDefeat:
 	.string "Now sit down!$"
 
 Route15_Text_GracePostBattle:
-	.string "You can take it, I can take it. But it's\n"
-	.string "nice when nobody has to.$"
+	.string "You and I are both tough enough to\n"
+	.string "keep on going, but it's nice to sit down\l"
+	.string "and take a break sometimes!$"
 
 Route15_EventScript_Grace::
 	trainerbattle_single TRAINER_BEAUTY_GRACE, Route15_Text_GraceIntro, Route15_Text_GraceDefeat
@@ -124,16 +128,17 @@ Route15_EventScript_Ernest::
 	end
 
 Route15_Text_AlexIntro:
-	.string "Fork over all your cash! …I'm kidding. I\n"
-	.string "always say that. Nobody ever laughs.$"
+	.string "Fork over all your cash! …I'm only\n"
+	.string "kidding! I say that to everybody, but\l"
+	.string "nobody ever laughs!$"
 
 Route15_Text_AlexDefeat:
 	.string "You laughed! A bit!$"
 
 Route15_Text_AlexPostBattle:
-	.string "Somebody actually did it, once. Gave me\n"
-	.string "the lot. I ran after him for a mile to\l"
-	.string "give it back.$"
+	.string "Somebody actually gave me all of his\n"
+	.string "money once! I had to run after him for a\l"
+	.string "mile to give it back!$"
 
 Route15_EventScript_Alex::
 	trainerbattle_single TRAINER_BIKER_ALEX, Route15_Text_AlexIntro, Route15_Text_AlexDefeat
@@ -149,9 +154,11 @@ Route15_Text_CeliaDefeat:
 	.string "It learned things!$"
 
 Route15_Text_CeliaPostBattle:
-	.string "It didn't run to me at first. It stood\n"
-	.string "there and checked.\p"
-	.string "Then it ran.$"
+	.string "When my POKéMON came back to me, it\n"
+	.string "just stood there at first and looked me\l"
+	.string "up and down.\p"
+	.string "But then it remembered me and came\n"
+	.string "running as fast as it could!$"
 
 Route15_EventScript_Celia::
 	trainerbattle_single TRAINER_PICNICKER_CELIA, Route15_Text_CeliaIntro, Route15_Text_CeliaDefeat
@@ -159,17 +166,18 @@ Route15_EventScript_Celia::
 	end
 
 Route15_Text_YazminIntro:
-	.string "Do you want to play with my POKéMON?\n"
-	.string "They've had a lot of sugar.$"
+	.string "Do you want to play with my POKéMON? I\n"
+	.string "gave them a lot of candy, so they're\l"
+	.string "really excited!$"
 
 Route15_Text_YazminDefeat:
 	.string "Now they want a nap!$"
 
 Route15_Text_YazminPostBattle:
-	.string "I said I'd train with weaker people. My\n"
-	.string "teacher asked me what THEY were\l"
-	.string "supposed to do, then.\p"
-	.string "I'm still thinking about it.$"
+	.string "I once said that I only wanted to train\n"
+	.string "with people who are weaker than me.\l"
+	.string "Then my teacher asked me who THEY were\l"
+	.string "supposed to train with!$"
 
 Route15_EventScript_Yazmin::
 	trainerbattle_single TRAINER_PICNICKER_YAZMIN, Route15_Text_YazminIntro, Route15_Text_YazminDefeat
@@ -188,8 +196,9 @@ Route15_Text_MyaDefeat:
 	.string "MYA: Not that far up!$"
 
 Route15_Text_MyaPostBattle:
-	.string "MYA: He beat me this spring. Once. I was\n"
-	.string "so angry that I hugged him.$"
+	.string "MYA: He finally beat me in a battle this\n"
+	.string "spring! I was so angry and so proud\l"
+	.string "that I ended up hugging him!$"
 
 Route15_EventScript_Mya::
 	trainerbattle_double TRAINER_CRUSH_KIN_RON_MYA, Route15_Text_MyaIntro, Route15_Text_MyaDefeat, Route15_Text_MyaNotEnough
@@ -197,8 +206,8 @@ Route15_EventScript_Mya::
 	end
 
 Route15_Text_RonIntro:
-	.string "RON: My sister gets scary when we lose.\n"
-	.string "She gets scarier when we win.$"
+	.string "RON: My sister gets scary when we lose,\n"
+	.string "but she gets even scarier when we win!$"
 
 Route15_Text_RonDefeat:
 	.string "RON: Uh-oh!$"

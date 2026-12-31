@@ -57,40 +57,33 @@ old man who hasn't had his coffee. This time you meet him from the other side.
 After you become Hoenn Champion, Dad is waiting in Petalburg Gym.
 
 ```
-DAD: {PLAYER}. Good timing.
-PROF. BIRCH left this for you.
+DAD: Ah, {PLAYER}! You came at just the right time. PROF. BIRCH left
+something here for you.
 
-It's from a colleague of his in
-KANTO. A PROF. OAK.
+It's an invitation from a colleague of his in KANTO, somebody called
+PROF. OAK. He's even arranged a cabin for you on the S.S. ANNE, and
+it's leaving from SLATEPORT!
 
-He's arranged a cabin for you on
-the S.S. ANNE, out of SLATEPORT.
+…KANTO, huh? I went there myself once, years ago. I wanted to
+challenge the GYM in VIRIDIAN CITY.
 
-…KANTO.
-I went there once, years ago.
+But the door was locked. I waited outside for three whole days, and
+nobody ever came to open it. I still think about that door sometimes.
 
-I wanted to challenge the GYM in
-VIRIDIAN CITY.
-
-The door was locked.
-I waited three days.
-
-I still think about that door.
-
-Go on, {PLAYER}.
-One of us ought to see it open.
+You should go, {PLAYER}! At least one of us ought to see what's behind
+it!
 ```
 
 On the S.S. Anne, the Captain is seasick. Of course he is. You rub his back.
 
 ```
-CAPTAIN: Whew… Thank you.
+CAPTAIN: Whew… Thank you! I feel much better now.
 
-A boy did that for me, this time
-last year.
+You know, a boy rubbed my back just like that, this time last year. He
+never said a single word, but he was the best passenger that I've ever
+had!
 
-Never said a word, that one.
-Best passenger I ever carried.
+…Well, then! Let's bring her into port!
 ```
 
 ---
@@ -101,25 +94,17 @@ Best passenger I ever carried.
 Kanto starter, and the reason for the whole chapter.
 
 ```
-OAK: I sent two children out from
-PALLET TOWN last year.
+OAK: Last year, I sent two children from PALLET TOWN out on a journey.
 
-One is the CHAMPION now. He's far
-too busy to call his sister.
+One of them is the CHAMPION now, and he's far too busy to call his
+sister. The other one hasn't called at all, but then, he never was
+much of a talker!
 
-The other hasn't called at all.
-But then, he never was a talker.
+I'd asked them to help me make a complete guide to all the POKéMON in
+the world. That was my dream!
 
-I'd asked them to finish something
-for me.
-
-A guide to every POKéMON in the
-world. That was my dream.
-
-It's rather rude to hand an old
-man's dream to a guest.
-
-But… Would you?
+I know that it's rather rude to ask a guest for something like this,
+but would you help an old man to finish it?
 ```
 
 *In town:* the man with the building plot is still tamping the ground with his Machop. One year. No building. He's
@@ -128,44 +113,42 @@ very happy with the progress.
 **Lt. Surge** is loud, and FireRed quietly tells us he's cautious. After the battle we learn why.
 
 ```
-SURGE: Hey, kid! One question!
-Somebody know where you are?
+SURGE: Hey, kid! Before you go, I've got one question for you! Does
+somebody back home know where you are?
 
-I ask everyone who comes through.
-
-In the war, that's the first thing
-we wrote down.
-
-Not your rank. Who to tell.
+I ask everyone who comes through here! In the war, that was the very
+first thing they had us write down: who to tell back home if anything
+happened to us!
 ```
 
 **Cerulean City.** The Nugget Bridge is empty except for the Rocket recruiter, who never left.
 
 ```
-Congratulations!
-You beat our five…
+Congratulations! You beat our five contest TRAINERS! …Oh, that's
+right. They all went home.
 
-Oh. Right. They all went home.
+Well, you can have a fabulous prize, anyway! It's a NUGGET!
 
-Here. Have a NUGGET anyway.
+By the way, how would you like to join TEAM ROCKET?
 
-By the way, how would you like to
-join TEAM ROCKET?
-
-…No? That's okay.
-You're the first to let me finish.
+No? Well, that's okay. You're the first person who's ever let me
+finish asking!
 ```
 
 **Misty** asks every challenger what their policy is. One of them never answered.
 
 ```
-MISTY: I asked RED that, too.
-He just looked at me!
+You know, you never answered my question! What's your approach when
+you catch and train POKéMON?
 
-It drove me up the wall!
+…I once asked RED the same thing, and he just stared at me! It drove
+me up the wall!
 
-…I've thought about it more than
-any answer I ever got.
+But I've thought about it a lot since then. Maybe it isn't something
+that you can explain. Maybe you just have to show people by battling
+with your POKéMON!
+
+And you showed me a pretty good answer, by the way!
 ```
 
 At the Sea Cottage, Bill is delighted: you use Lanette's storage system, and he's her pen pal. He explains that the link
@@ -175,14 +158,16 @@ before you heard his name.*
 **Pewter City.** **Brock** is the one who stays so that others can go.
 
 ```
-BROCK: Every TRAINER around here
-loses to me first.
+BROCK: Most TRAINERS around here lose their very first GYM battle to
+me.
 
-They cry. They go home.
-Then they come back.
+They go home crying, but then they train hard and come back again, so
+I always have to be here for them.
 
-Somebody has to be the first wall.
-A wall that wanders off is no use.
+And then there's you! You already saved a whole region, and you still
+lined up behind all of the BUG CATCHERS to battle me!
+
+…Heh. Heheh…
 ```
 
 FireRed says Brock rarely laughs but can't stop once he starts. He finally starts, right after handing you the badge, and
@@ -209,31 +194,26 @@ his coffee yet.
 **Lavender Town.** Mr. Fuji's house is full of Pokémon nobody came back for. Cubone lives here now.
 
 ```
-MR. FUJI: Everyone in this house
-was left by someone.
+MR. FUJI: Every POKéMON in this house was left behind by somebody.
 
-People expect it to be a sad
-place.
-
-Come back at feeding time.
+People always expect it to be a sad place, but you should see how
+lively it gets at feeding time!
 ```
 
 Ask him about Red:
 
 ```
-MR. FUJI: He came to the TOWER
-before he went away.
+MR. FUJI: RED came to POKéMON TOWER before he went away. He stood by
+CUBONE's mother until all of the candles had burned down.
 
-He stood by CUBONE's mother until
-the candles burned low.
+Then he pointed at my old map, and I told him about the place where I
+would go if I were younger.
 
-Then he pointed at my old map.
-
-I told him where I would go, if my
-legs were younger.
+…No, I'm afraid that I can't tell you where that is. I think that he
+should be the one to tell people.
 ```
 
-He won't tell you where. "That's his to say." (He almost smiles.)
+He won't tell you where. "I think that he should be the one to tell people."
 
 **Celadon City.** Someone has turned the lights back on under the Game Corner. The hideout is swept clean. The guards stand
 where guards stood last year. In Giovanni's office a chair is pulled out and the coffee is fresh. The man in charge is
@@ -243,16 +223,15 @@ like someone caught setting a table for a guest who isn't coming.
 On the desk, under the coffee, are plans for a suit of armor.
 
 ```
-It's a drawing of a suit of armor.
+There are two cups of coffee on the desk. Nobody has touched one of
+them.
 
-The arms are too long. There's a
-space for a tail.
+There's an old drawing underneath it, of a suit of armor with very
+long arms and room for a tail.
 
-Someone has written in the corner:
-"So it can't hurt itself. G."
+Somebody wrote in the corner, "So that it can't hurt itself. G."
 
-"Itself" is crossed out.
-It says "anyone" now.
+But the word "itself" has been crossed out and changed to "anyone."
 ```
 
 He leaves in a hurry, and he drops a page: the floor plan of Silph Co., with the president's room circled.
@@ -265,13 +244,19 @@ one of them is asking people at the Department Store if they'd like a bag.
 **Erika** nods off mid-sentence, as ever. The white flowers in her Gym go to Lavender every week.
 
 ```
-ERIKA: …Oh! Forgive me.
-I was having such a nice dream.
+ERIKA: …Oh! Please forgive me. I was having such a lovely dream.
 
-Someone was very late, and I had
-kept the tea warm.
+I dreamed that somebody was coming to visit me, and that I was keeping
+the tea warm for them.
 
-I do hope they come.
+And you must be the CHAMPION of HOENN! I am ERIKA, the LEADER of
+CELADON GYM.
+
+I teach the art of flower arranging, and all of my POKéMON are of the
+GRASS type.
+
+Would you like to challenge me? Very well! I'm wide awake now, so I
+shall not lose.{PLAY_BGM}{MUS_RG_ENCOUNTER_GYM_LEADER}
 ```
 
 Beat her, and she asks you to carry this week's flowers up the Tower yourself. While you're putting them down, Cubone comes
@@ -280,17 +265,21 @@ in. It has always waited until nobody was there. This time it stays.
 **Saffron City.** Copycat opens with the greatest impression of her career.
 
 ```
-COPYCAT: …
+COPYCAT: Hi! Do you like POKéMON?
+
+{PLAYER}: …
 
 COPYCAT: …
 
-COPYCAT: That wasn't you, silly!
-That was RED!
+{PLAYER}: …
 
-He's the hardest one I know.
+COPYCAT: …
 
-I practice every day, so I won't
-forget how he goes.
+COPYCAT: That wasn't you, silly! I was being RED!
+
+He's the hardest person that I've ever tried to mimic, because he
+never says anything! I practice him every day so that I won't forget
+how to do it.
 ```
 
 Then **Silph Co.** The Rockets are back in the building, and it's all wrong: they hold the doors for the staff. The
@@ -299,14 +288,12 @@ that is what it's for: while everyone smiles at the doors, the Admin is upstairs
 voice comes over the speakers.
 
 ```
-This is TEAM ROCKET.
-We have taken SILPH CO.
+This is TEAM ROCKET. We have taken SILPH CO.
 
-BOSS. If you can hear this…
-We've got the building back.
+BOSS, if you can hear this, please come back! We've got the building
+again!
 
-A guard on every floor.
-Just the way you taught us.
+We've put a guard on every floor, just the way that you taught us!
 
 …BOSS?
 
@@ -316,49 +303,63 @@ We don't know what comes next.
 You reach the top floor. He turns around in the president's chair.
 
 ```
-ADMIN: …A kid.
-It's always a kid.
+ADMIN: …It's a kid. Why does it always have to be a kid?
+
+You're the one from CELADON, aren't you? So you did read my plan! I'm
+glad, because I was starting to think that I'd drawn it for nothing!
+
+Well, come on, then. There's no need to hurry.
 ```
 
 He loses. Then he smiles for the first time, and opens his hand. It holds a **Master Ball**.
 
 ```
-ADMIN: You won. That's fine.
-I only had to keep you busy.
+The ADMIN smiled and opened his hand. There was a MASTER BALL in it!
 
-He wanted one thing. He took this
-whole building for it.
+ADMIN: You won, but that doesn't matter. All that I had to do was keep
+you busy!
 
-He never told us what it was for.
-He never told us anything.
+Everybody was so busy looking at my polite guards that nobody noticed
+me trying to open the safe! It took me until this morning.
 
-But he'll come home for this.
+The BOSS once took over this whole company just to get one of these.
+He never told us what he needed it for. He never told us anything!
+
+But when he hears that I've got this, he'll come home to us!
 ```
 
 He's gone before anyone reaches the elevator. The others ride down together, and still hold the doors. The president is
 more puzzled than angry.
 
 ```
-PRESIDENT: We only ever made the
-one. A boy has it.
+PRESIDENT: Thank you for saving SILPH! At least, I think that's what
+you did. I'm still a little confused by all of this!
 
-This was the second. We made it to
-prove that we still could.
+The first MASTER BALL that we made went to a boy from PALLET TOWN.
+This was the second one, and we only made it to prove that we could do
+it again.
 
-What POKéMON would you even need
-two for?
+But who would ever need two of them? What sort of POKéMON would you
+even catch with it?
+
+…I can't give you a MASTER BALL, but please take this instead! It
+isn't new, but it makes good things last a little longer.
 ```
 
 **Sabrina** saw all of it coming, and says the thing that opens Act 3.
 
 ```
-SABRINA: People ask me if someone
-is coming back.
+The MARSHBADGE is yours. I already polished it for you on Monday!
 
-I can see it, sometimes.
-I no longer say.
+I saw what happened at SILPH CO., too, and I saw that man smile. I
+could even have told the police where he would be standing.
 
-They would stop living until then.
+But when I try to see what he's looking for, all I ever see is a door,
+and somebody who isn't standing on either side of it.
+
+People often ask me if someone is going to come back to them.
+Sometimes I can see the answer, but I don't tell them any more,
+because they'd do nothing but wait until that day.
 ```
 
 ---
@@ -368,16 +369,15 @@ They would stop living until then.
 **Fuchsia City.** **Koga** is training his daughter. He hides behind the ninja laugh until she's out of earshot.
 
 ```
-KOGA: Fwahahaha! …Is she gone?
+KOGA: Fwahahaha! …Is my daughter gone? She very nearly beat me this
+morning!
 
-She nearly had me this morning.
+There is one last technique that every parent must learn, and that is
+to lose to your child and be happy about it. Even I have not mastered
+it yet!
 
-There is one last technique every
-parent must learn.
-
-To lose, and be glad of it.
-
-I have not mastered it!
+…Ahem! You dare to challenge a ninja master? Then prepare for despair,
+because my poison will creep up on you before you even notice it!
 ```
 
 (If you fought your own father in Petalburg, you know he has. Koga asks you about it afterwards.)
@@ -387,41 +387,50 @@ His daughter, **Janine**, meets you first, at the Gym's door, disguised as him. 
 **The Warden**, once he has his teeth, remembers a man who came on Sundays with a red-haired boy. This is Fuchsia's piece of Giovanni's story.
 
 ```
-WARDEN: He asked me what a wild
-POKéMON does, if you leave its
-gate open. I told him. It goes.
+WARDEN: A man in a very good coat used to come here on Sundays,
+together with his little boy, who had bright red hair.
 
-And if it was happy here? he said.
+The boy would run around in the grass while the man just stood by the
+fence.
 
-Then it comes back, I said. But you
-can't stand in the gate while it's
-deciding.
+He once asked me what a wild POKéMON would do if you left its gate
+open. I told him that it would leave, of course.
+
+Then he asked me if it would still leave if it had been happy here.
+
+I told him that it might come back someday, but not if he was standing
+in the gate the whole time.
+
+They never came again after that. I've often thought that I should
+have said it more kindly.
 ```
 
 **Cinnabar Island.** The Gym still runs on quizzes. The last machine asks one that wasn't there before.
 
 ```
-POKéMON QUIZ!
+POKéMON Quiz!
 
-A friend did something terrible,
-and meant well by it.
-
-Is he still your friend?
+If a friend of yours did something terrible, but he meant well by it,
+is he still your friend?
 ```
 
 Yes or No, the door opens. **Blaine**, afterwards, with his dark glasses off:
 
 ```
-BLAINE: Hah! That machine has no
-right answer! Nor do I!
+BLAINE took off his dark glasses.
 
-FUJI and I built something here
-once. He left. I stayed.
+BLAINE: Do you want to know what the right answer was on that last
+machine? Hah! I don't know it, either! I've been trying to work it out
+for years!
 
-A year I've been meaning to go see
-him. It's not a long boat ride!
+BLAINE: FUJI and I built something on this island together. Then he
+left, and I stayed here.
 
-…It's the longest there is.
+I've been meaning to go and see him for a year now, and it isn't even
+a long boat ride! But somehow, I never get on the boat.
+
+You travel around a lot, don't you? Then would you take this to him
+for me? I've looked at it for long enough.
 ```
 
 He gives you the photo from the lab, the two of them shoulder to shoulder with big grins. Bring it to Lavender, and next
@@ -430,33 +439,32 @@ time you pass, two old men are sitting outside the Pokémon House.
 ```
 BLAINE: Your tea is terrible!
 
-MR. FUJI: It always was.
+MR. FUJI: It always has been, and you always come back for another
+cup.
 ```
 
 The diaries in the Mansion stay exactly as they are. But outside the Pokémon House, once the tea is poured, they answer the
 question the diaries leave open: who paid.
 
 ```
-BLAINE: It takes money to do
-something that foolish.
+BLAINE: Go on, FUJI. {PLAYER} has been down there and read the
+diaries, so you might as well tell the rest of it. Where did we get
+the money for something that foolish?
 
-MR. FUJI: A man came. Polite.
-A very good coat.
+MR. FUJI: A man came to see us. He was very polite, and he wore a very
+good coat.
 
-He didn't ask if it would be
-strong.
-
-He asked if it would stay.
+I expected him to ask me how strong it would be. But the only thing
+that he wanted to know was if it would stay with him.
 ```
 
 And if you ask where it is now:
 
 ```
-MR. FUJI: In a cave, near
-CERULEAN. It isn't hiding.
+MR. FUJI: You want to know where it is now, don't you?
 
-It is waiting for everybody to
-stop wanting something.
+It's in a cave near CERULEAN. It isn't hiding from anybody. It's only
+waiting until people stop wanting something from it.
 ```
 
 **Pallet Town.** You come in from the sea at the bottom of the map. The music starts. There are two houses and a lab.
@@ -464,44 +472,43 @@ stop wanting something.
 Daisy pours tea, grooms one of your Pokémon and gives you the second Kanto starter. Then you go next door.
 
 ```
-MOM: Oh! Come in, come in.
-HOENN? You're far from home!
+MOM: Oh, hello! Come in, come in! You're from HOENN? Then you're a
+very long way from home!
 
-Have you eaten? Sit, sit.
-There's a chair.
+You must be hungry, so sit down and eat something. I always have a
+spare chair.
 
 …
 
-All boys leave home someday.
-It said so on TV.
+All boys leave home someday. It said so on TV.
 
-It never says what you do the
-day after.
+But they never tell you what you're supposed to do with yourself the
+day after that!
 ```
 
 She isn't sad at you. She's a good host. She shows you a postcard from Lilycove City with nothing written on it.
 
 ```
-MOM: No message. Just the stamp.
-That's how I know it's from him.
+She took a postcard down from the refrigerator. It has a picture of
+LILYCOVE CITY on it, but nobody wrote anything on the back.
 
-When he was small, I'd ask if he
-was hungry.
+MOM: He didn't write a message, so that's how I know that it's from
+him!
 
-He'd just look at the pot.
+Even when he was small, he never told me that he was hungry. He'd just
+stand there and look at the pot until I noticed!
 
-…If you should run into him,
-would you give him this?
-
-It's nothing important.
+…If you should happen to run into him, would you give him this letter?
+It isn't anything important. I just thought that he might like to have
+it.
 ```
 
 **{PLAYER} received the LETTER.** The bag description reads: *"A letter to RED from his mother. It is sealed."* You can
 never open it, and the game never tells you what it says.
 
 ```
-MOM: And call your own mother.
-She won't say so, but she waits.
+MOM: And please give your own mother a call! She'll never tell you,
+but I'm sure that she's waiting for one.
 ```
 
 ---
@@ -518,49 +525,40 @@ on. Everyone has a theory, and nobody has tried the door.
 Inside there are no trainers. The spin tiles turn for nobody. At the far end, in a plain coat, is **Giovanni**.
 
 ```
-GIOVANNI: So. Someone finally
-tried the door.
+GIOVANNI: So! Somebody finally thought of trying the door.
 
-There is no TEAM ROCKET here.
-I came to train.
+You will not find TEAM ROCKET here. I came back to this GYM alone, to
+train.
 
-You're from HOENN. NORMAN's child.
-You stand the way he does.
+You are from HOENN, are you not? You must be NORMAN's child. You stand
+in exactly the same way that he does.
 
-A man once waited outside this GYM
-for three days.
+He once waited outside this GYM for three whole days. I was in here
+the entire time, but I had business to attend to, so I never opened
+the door.
 
-I was in here the entire time.
-I had business.
+All that he wanted from me was a battle! I no longer remember what
+that business was, but I still remember him.
 
-He wanted nothing from me but
-a battle.
-
-I've forgotten the business.
-I remember him.
-
-…You've beaten him, I hear.
-What did he do, when he lost?
+…I hear that you have beaten your father. Tell me, what did he do when
+he lost to you?
 ```
 
 The game gives you no text box here. The camera waits, and he understands.
 
 ```
-GIOVANNI: …He was glad.
+GIOVANNI: …He was glad, you say?
 
-I have a child, too.
-Red hair. My glare.
+I have a child, too, with red hair and a glare just like mine.
 
-I was asked how the greatest
-TRAINER could lose once, and run.
+When I lost, my child asked me how the greatest TRAINER in the world
+could lose just once and then run away. I had no answer to give, and I
+have not been asked again since.
 
-I gave no answer.
-I've not been asked again.
+But enough of this! In this room, I am only the VIRIDIAN GYM LEADER,
+just as I was before there was a TEAM ROCKET!
 
-Enough! In this room I am only a
-GYM LEADER. I was that first.
-
-Show me what he was so glad of!
+Now, show me what it was that made your father so glad!
 ```
 
 He uses the full Gym Leader theme, not Rocket music. When you win:
@@ -568,63 +566,62 @@ He uses the full Gym Leader theme, not Rocket music. When you win:
 ```
 GIOVANNI: …So that's how it feels.
 
-To lose, and stay in the room.
+GIOVANNI: The last time that I lost in this room, I walked out and
+left everything behind. This time, I believe that I will stay.
+
+…
+
+Take this. A GYM LEADER is supposed to give these away, and I have
+been holding on to this one for far too long.
 ```
 
 He gives you the Earth Badge. Then the Admin bursts in with the last few grunts behind him.
 
 ```
-ADMIN: BOSS! It's really you!
-We kept everything ready for you!
+ADMIN: BOSS! It's really you! We've kept everything ready for you,
+just the way that you left it!
 
 GIOVANNI: TEAM ROCKET is finished.
 
-ADMIN: You never told us that!
-Some kid told us!
+ADMIN: But you never told us that yourself! We had to hear it from
+some kid!
 
-GIOVANNI: …No. I never did.
+GIOVANNI: …No, I never did tell you. I should have, so I am telling
+you now. TEAM ROCKET is finished, and all of you should go home.
 
-I am telling you now.
-It's finished. Go home.
-
-ADMIN: …
-
-Then we'll wait. One year.
-Three years. We're good at it.
+ADMIN: …Then we'll just wait for you! We don't care if it takes one
+more year or even three! We've gotten really good at waiting!
 ```
 
 The grunts go. Some of them, for the first time, look like they might actually go home. The Admin doesn't. He holds out the
 Master Ball.
 
 ```
-ADMIN: Then what about this?
-I got it for you. All by myself.
+ADMIN: But BOSS, look what I got for you! I did it all by myself!
+
+The ADMIN held out the MASTER BALL.
 
 GIOVANNI: …Put that away.
 
-ADMIN: You wanted it more than you
-ever wanted us!
+ADMIN: You always wanted that POKéMON more than you ever wanted us!
 
-Fine. I'll fetch it for you.
-You'll see. You'll come home.
+Fine! Then I'll go and catch it for you, and once you've got it back,
+you'll come home to us! You'll see!
 ```
 
 He runs. It's the only time in the chapter that Giovanni looks frightened.
 
 ```
-GIOVANNI: I paid for it to be
-made. Then it opened its eyes.
+GIOVANNI: That fool! I was the one who paid to have that POKéMON made.
 
-It asked me what it was for.
-I told it. "For me."
+When it first opened its eyes, it asked me what it was made for, and I
+told it that it was made for me. That was the wrong answer, so it
+left.
 
-It was the wrong answer.
+I have had a year to think of a better one.
 
-It left. I've had a year to think
-of a better one.
-
-He'll wake it. CERULEAN.
-You're faster than I am. Go!
+It is sleeping in the cave near CERULEAN CITY, and now it is going to
+be woken up! You are faster than I am, so go!
 ```
 
 The grave comes later, after the cave (see below).
@@ -633,11 +630,11 @@ The grave comes later, after the cave (see below).
 look at their trainers. Misty has everybody indoors and is standing on the bridge by herself.
 
 ```
-MISTY: Don't send out anything you
-love. It won't listen.
+MISTY: Don't send out any of your POKéMON right now! They won't listen
+to you.
 
-Something in that cave is having a
-nightmare. We're all in it.
+Something in CERULEAN CAVE is having a terrible nightmare, and every
+POKéMON in town can feel it!
 ```
 
 The swimmer who kept people out of the cave is gone, and for once nobody stops you. At the bottom, the Admin sits against the
@@ -647,16 +644,11 @@ footsteps. Giovanni has come after all. He picks up the ball.
 ```
 GIOVANNI: There you are.
 
-…
+GIOVANNI: There is something that I came here to tell you. I have been
+thinking about how to say it for a whole year.
 
-I had something to say.
-I practiced it for a year.
-
-…
-
-You were never for anything.
-
-I should have told you that first.
+GIOVANNI: You were never made for me, or for anybody else. That is
+what I should have told you from the start.
 ```
 
 He looks at the Master Ball for a long time. Then he puts it down on the rock, helps the Admin to his feet, and they walk out.
@@ -669,14 +661,14 @@ You can take it. What you do with it is up to you.
 Outside, Giovanni stops beside you.
 
 ```
-GIOVANNI: There is a grave in
-LAVENDER I have never visited.
+GIOVANNI: There is a grave in LAVENDER TOWN that I have never visited.
+I always told myself that I had no right to go there.
 
-I told myself I had no right to.
-That was convenient.
+I am afraid that was only a convenient excuse.
 
-…Tell your father.
-The door is open.
+GIOVANNI: …Give your father a message from me. Tell him that the door
+of my GYM is open now, and that he does not have to wait outside any
+more.
 ```
 
 *After this:*
@@ -684,12 +676,10 @@ The door is open.
 - **Lavender.** A Channeler in the Tower:
 
 ```
-A man came at dawn with flowers
-for CUBONE's mother.
+A man came here at dawn and brought some flowers for CUBONE's mother.
 
-CUBONE wouldn't go near him.
-
-He said that was as it should be.
+CUBONE wouldn't go anywhere near him. The man just nodded and said
+that he couldn't blame it.
 ```
 
 - **Nugget Bridge.** The recruiter is back, out of uniform, at the end of a full line of trainers. "Beat us **six**
@@ -697,43 +687,53 @@ He said that was as it should be.
 - **Petalburg.** Dad:
 
 ```
-DAD: It was open?
+{PLAYER} told DAD about the door.
 
-…What was he like?
-No. Don't tell me.
+DAD: What? VIRIDIAN GYM was open? And you actually met the GYM LEADER?
 
-MOM! Where's my good coat?
+What was he like? …No, wait! Don't tell me! I want to go and see it
+for myself!
+
+DAD picked up the telephone.
+
+DAD: Hello, dear? It's me! Do you know where I put my good coat?
 ```
 
 **Route 22.** Blue is leaning on the ledge where he used to ambush Red.
 
 ```
-BLUE: Relax.
-I'm not here to battle.
+BLUE: Hey, relax! I'm not here to battle you.
 
-I used to wait for someone here.
-Then I'd act all surprised.
+I used to wait for RED right here, and then I'd act all surprised when
+he showed up. I never told him that I'd been standing here since six
+in the morning!
 
-I'd been standing here since six
-in the morning.
+So VIRIDIAN GYM was open, huh? It's been closed for so long that
+somebody really ought to take care of that place…
 
-So VIRIDIAN was open, huh?
+…Never mind! Just hurry up and get through VICTORY ROAD! I'll be
+waiting for you in the very last room, and I'll try to act surprised
+when you get there!
 
-That GYM's been shut more than
-it's been open. Somebody ought…
-
-Never mind! Get up that mountain!
-I'll be in the last room.
-
-I'll try to act surprised.
 Smell ya later!
 ```
 
 **Indigo Plateau.** The League you already have, with small edits. Blue's new first line, when you walk in:
 
 ```
-BLUE: What? {PLAYER}!
-What a surprise to see you here!
+BLUE: What? {PLAYER}! What a surprise to see you here!
+
+…So, how was that? I've been practicing it all day!
+
+You really came all the way through KANTO, huh? You even beat every
+single GYM, including that one in VIRIDIAN!
+
+Well, this is the last room! I won this title back fair and square,
+and I'm not about to lose it to some kid from HOENN!
+
+{PLAYER}! Do you know what that means?
+
+I'm the most powerful TRAINER in the world!
 ```
 
 He still gives you the last Kanto starter, and he still tells you about the mountain in Hoenn where Pokémon are laid to
@@ -772,35 +772,30 @@ The battle and everything after it stay exactly as you have them.
 **Pallet Town**, the next time you visit:
 
 ```
-MOM: {PLAYER}!
-The phone rang last night!
+MOM: {PLAYER}! The phone rang last night!
 
-I said hello. Nobody answered.
-I could hear wind.
+I said hello, but nobody answered me. All that I could hear was the
+wind.
 
-So I told him what I'd had for
-dinner.
-
-He stayed on until I finished.
+So I just told him what I'd had for dinner, and all about what's been
+going on in town. And do you know what? He stayed on the line until I
+was finished!
 ```
 
 **Pallet Town, the lab**, when the National Pokédex is complete:
 
 ```
-OAK: Let me find my glasses…
+OAK: Let me just find my glasses…
 
 …
 
-Every page.
+You've filled in every single page!
 
-The first one I ever drew was a
-PIDGEY. I got the feet wrong.
+The very first page that I ever drew was for PIDGEY, and I got its
+feet all wrong. I've dreamed of seeing this finished ever since then.
 
-{PLAYER}. When a dream comes true,
-do you know what you do next?
-
-You put the kettle on.
-And you tell someone.
+{PLAYER}, do you know what the best thing is about a dream coming
+true? You get to tell somebody about it!
 ```
 
 He picks up the phone. "BLUE? It's your grandfather. No, nothing's wrong…"

@@ -10,9 +10,10 @@ Route21_South_Text_JackDefeat:
 	.string "Diver!! Down!!$"
 
 Route21_South_Text_JackPostBattle:
-	.string "From here, you can see CINNABAR's\n"
-	.string "smoke and PALLET's chimneys. If you\l"
-	.string "turn your head.$"
+	.string "If you turn your head, you can see the\n"
+	.string "smoke from CINNABAR on one side and\l"
+	.string "the chimneys of PALLET TOWN on the\l"
+	.string "other!$"
 
 Route21_South_EventScript_Jack::
 	trainerbattle_single TRAINER_SWIMMER_MALE_JACK, Route21_South_Text_JackIntro, Route21_South_Text_JackDefeat
@@ -27,9 +28,11 @@ Route21_South_Text_JeromeDefeat:
 	.string "Pant… Pant… Pant…$"
 
 Route21_South_Text_JeromePostBattle:
-	.string "The others all finished. The judges\n"
-	.string "went home. Nobody's told me to stop,\l"
-	.string "though.$"
+	.string "The others all finished a long time ago,\n"
+	.string "and I think that even the judges have\l"
+	.string "gone home by now!\p"
+	.string "But nobody's told me to stop, so I'm\n"
+	.string "going to keep on swimming!$"
 
 Route21_South_EventScript_Jerome::
 	trainerbattle_single TRAINER_SWIMMER_MALE_JEROME, Route21_South_Text_JeromeIntro, Route21_South_Text_JeromeDefeat
@@ -43,8 +46,9 @@ Route21_South_Text_RolandDefeat:
 	.string "Yow! I lost!$"
 
 Route21_South_Text_RolandPostBattle:
-	.string "I'm burnt to a crisp. BLAINE says that\n"
-	.string "it suits me.$"
+	.string "I've got such a bad sunburn that I\n"
+	.string "look like a tomato! BLAINE says that it\l"
+	.string "suits me!$"
 
 Route21_South_EventScript_Roland::
 	trainerbattle_single TRAINER_SWIMMER_MALE_ROLAND, Route21_South_Text_RolandIntro, Route21_South_Text_RolandDefeat
@@ -52,20 +56,22 @@ Route21_South_EventScript_Roland::
 	end
 
 Route21_South_Text_ClaudeIntro:
-	.string "Hey! Don't scare the fish! I'm nearly\n"
-	.string "friends with one!$"
+	.string "Hey! Don't scare the fish away! I'm\n"
+	.string "just about to make friends with one of\l"
+	.string "them!$"
 
 Route21_South_Text_ClaudeDefeat:
 	.string "Sorry! It's only that I've caught\n"
 	.string "nothing for days.$"
 
 Route21_South_Text_ClaudePostBattle:
-	.string "A man had himself rowed across here at\n"
-	.string "night, not long ago. A good coat, in a\l"
-	.string "rowing boat!\p"
-	.string "He asked me nothing. He looked at the\n"
-	.string "smoke from the island, and he held on to\l"
-	.string "the side.$"
+	.string "Not long ago, a man had himself rowed\n"
+	.string "across here in the middle of the night.\l"
+	.string "He was wearing a very good coat, and he\l"
+	.string "was in this tiny little rowboat!\p"
+	.string "He never said a word to me. He just held\n"
+	.string "on tight and looked at the smoke rising\l"
+	.string "from CINNABAR ISLAND.$"
 
 Route21_South_EventScript_Claude::
 	trainerbattle_single TRAINER_FISHERMAN_CLAUDE, Route21_South_Text_ClaudeIntro, Route21_South_Text_ClaudeDefeat
@@ -79,9 +85,12 @@ Route21_South_Text_NolanDefeat:
 	.string "That burned some time.$"
 
 Route21_South_Text_NolanPostBattle:
-	.string "You're from HOENN? They've got a rod\n"
-	.string "for everything there. I've got this\l"
-	.string "one. It's my dad's.$"
+	.string "You're from HOENN? I hear that\n"
+	.string "they've got a rod for everything over\l"
+	.string "there!\p"
+	.string "This old one is all that I've got, but it\n"
+	.string "used to be my dad's, so I wouldn't\l"
+	.string "swap it for any of them.$"
 
 Route21_South_EventScript_Nolan::
 	trainerbattle_single TRAINER_FISHERMAN_NOLAN, Route21_South_Text_NolanIntro, Route21_South_Text_NolanDefeat

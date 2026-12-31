@@ -41,9 +41,10 @@ Route4_Text_RouteSign:
 Route4_Text_PeopleLikeAndRespectBrock:
 	.string "Oh, wow, that's the BOULDERBADGE! You\n"
 	.string "got it from BROCK, didn't you?\p"
-	.string "You made him LAUGH?! You could hear it\n"
-	.string "from up here?\p"
-	.string "I thought that was a landslide!$"
+	.string "Wait, you made him LAUGH? So that's\n"
+	.string "what that noise was! You could hear it\l"
+	.string "all the way up here, and I thought that\l"
+	.string "it was a landslide!$"
 
 Route4_EventScript_Crissy::
 	trainerbattle_single TRAINER_LASS_CRISSY, Route4_Text_CrissyIntro, Route4_Text_CrissyDefeat
@@ -76,8 +77,9 @@ Route4_Text_MegaPunchTutorWhich:
 Route4_Text_MegaPunchTutorThanks:
 	.string "Now, we are comrades in the way of\n"
 	.string "punching!\p"
-	.string "Don't tell the kicking fool over there.\n"
-	.string "We aren't speaking.\p"
+	.string "Don't tell that kicking fool over there\n"
+	.string "about this! We aren't speaking to each\l"
+	.string "other!\p"
 	.string "…How is he, by the way?$"
 
 Route4_EventScript_MegaPunchTutor::
@@ -119,9 +121,9 @@ Route4_Text_MegaKickTutorWhich:
 Route4_Text_MegaKickTutorThanks:
 	.string "Now, we are soul mates in the way of\n"
 	.string "kicking!\p"
-	.string "Don't mention me to the punching\n"
-	.string "nitwit over there.\p"
-	.string "…Unless he asks.$"
+	.string "And don't you say a word about me to\n"
+	.string "that punching nitwit over there!\p"
+	.string "…Unless he asks about me, that is!$"
 
 Route4_EventScript_MegaKickTutor::
 	lock
@@ -151,7 +153,8 @@ Route4_EventScript_BoyBadge::
 Route4_Text_BrockLaughs:
 	.string "BROCK is cool. He's not just tough.\n"
 	.string "People like and respect him.\p"
-	.string "I've never once seen him laugh, though.$"
+	.string "But you know, I've never seen him\n"
+	.string "laugh, not even once!$"
 
 Route4_EventScript_ItemTM05::
 	finditem ITEM_TM05

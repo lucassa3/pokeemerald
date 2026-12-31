@@ -5,8 +5,9 @@ CeladonCity_Restaurant_MapScripts::
 CeladonCity_Restaurant_Text_Chef:
 	.string "Hi! Sorry, but we're taking a break\n"
 	.string "right now.\p"
-	.string "…It's been a long one. I've started\n"
-	.string "reading the menu. It sounds good!$"
+	.string "It's gone on for so long that I've\n"
+	.string "started reading our own menu, and now\l"
+	.string "I'm getting hungry!$"
 
 CeladonCity_Restaurant_EventScript_Chef::
 	msgbox CeladonCity_Restaurant_Text_Chef, MSGBOX_NPC
@@ -15,18 +16,18 @@ CeladonCity_Restaurant_EventScript_Chef::
 CeladonCity_Restaurant_Text_Woman:
 	.string "My POKéMON are weak, so I often have to\n"
 	.string "go to the DRUGSTORE.\p"
-	.string "They know me there. They know my\n"
-	.string "POKéMON, too. They bring me a chair.$"
+	.string "I'm there so much that they bring me a\n"
+	.string "chair as soon as I walk in!$"
 
 CeladonCity_Restaurant_EventScript_Woman::
 	msgbox CeladonCity_Restaurant_Text_Woman, MSGBOX_NPC
 	end
 
 CeladonCity_Restaurant_Text_FatMan:
-	.string "Munch… The man at that table lost it all\n"
-	.string "at the slots.\p"
-	.string "Then he won it back. That was the worst\n"
-	.string "part.$"
+	.string "Munch… The man at that table lost all\n"
+	.string "his money at the slots.\p"
+	.string "And then he won it all back, so of\n"
+	.string "course he had to go and lose it again!$"
 
 CeladonCity_Restaurant_EventScript_FatMan::
 	msgbox CeladonCity_Restaurant_Text_FatMan, MSGBOX_NPC
@@ -34,12 +35,13 @@ CeladonCity_Restaurant_EventScript_FatMan::
 
 CeladonCity_Restaurant_Text_WorkerM:
 	.string "Psst! There's a basement under the\n"
-	.string "GAME CORNER.\p"
-	.string "I said it as a joke once, and then it was\n"
-	.string "in the paper.\p"
-	.string "Now the lights are on down there again.\n"
-	.string "I'm not joking. I wasn't the first\l"
-	.string "time, either.$"
+	.string "GAME CORNER!\p"
+	.string "I once said that as a joke, and it\n"
+	.string "turned out to be true! It was even in\l"
+	.string "the newspaper!\p"
+	.string "Now the lights are on down there again,\n"
+	.string "but nobody believes me, because they\l"
+	.string "all think that I'm still joking!$"
 
 CeladonCity_Restaurant_EventScript_WorkerM::
 	msgbox CeladonCity_Restaurant_Text_WorkerM, MSGBOX_NPC
@@ -47,29 +49,34 @@ CeladonCity_Restaurant_EventScript_WorkerM::
 
 CeladonCity_Restaurant_Text_CoinCaseMan:
 	.string "Go ahead! Laugh! I'm flat-out busted!\p"
-	.string "…I've quit for good before. But I kept\n"
-	.string "my COIN CASE. That's how you know that\l"
-	.string "somebody hasn't quit.\p"
-	.string "Here! That's how you'll know this time.$"
+	.string "I've told everyone that I was quitting\n"
+	.string "the slots before, but I always kept my\l"
+	.string "COIN CASE, so it never lasted very long.\p"
+	.string "This time I really mean it, so please\n"
+	.string "take it away from me!$"
 
 CeladonCity_Restaurant_Text_CoinCaseManCoins:
-	.string "Go ahead! Laugh! I said I'd quit for\n"
-	.string "good, but I kept these.\p"
-	.string "You've got a COIN CASE? Then do me a\n"
-	.string "favor, and take them where I can't see.$"
+	.string "Go ahead! Laugh! I told everyone that\n"
+	.string "I'd quit the slots for good, but I still\l"
+	.string "kept these.\p"
+	.string "Oh, you've got a COIN CASE? Then do me\n"
+	.string "a favor and take these somewhere that\l"
+	.string "I can't see them!$"
 
 CeladonCity_Restaurant_Text_CoinCaseManGot:
 	.string "{PLAYER} received 50 COINS from the\n"
 	.string "man.$"
 
 CeladonCity_Restaurant_Text_CoinCaseManFull:
-	.string "…It's full? Then you're worse off than\n"
-	.string "I am. Sit down.$"
+	.string "What, your COIN CASE is full? Then\n"
+	.string "you're even worse than I am! Maybe\l"
+	.string "you're the one who should think about\l"
+	.string "quitting!$"
 
 CeladonCity_Restaurant_Text_CoinCaseManAfter:
-	.string "I had the soup today.\p"
-	.string "I'd forgotten that soup tastes of\n"
-	.string "something.$"
+	.string "I spent my money on a bowl of soup\n"
+	.string "instead of the slots today, and it was\l"
+	.string "delicious!$"
 
 CeladonCity_Restaurant_EventScript_CoinCaseMan::
 	lock

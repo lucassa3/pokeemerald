@@ -52,8 +52,9 @@ SSAnne_1F_Room2_EventScript_ItemTM31::
 	end
 
 SSAnne_1F_Room2_Text_Woman:
-	.string "We're cruising round the world, my\n"
-	.string "children and I. This is our third time\l"
-	.string "round.\p"
-	.string "They keep battling the sailors. The\n"
-	.string "sailors have started to hide.$"
+	.string "My children and I are cruising around\n"
+	.string "the world, and this is already our third\l"
+	.string "time around!\p"
+	.string "They've battled the sailors so many\n"
+	.string "times that some of them have started\l"
+	.string "hiding from us!$"

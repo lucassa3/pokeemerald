@@ -6,28 +6,34 @@ FuchsiaCity_House2_Text_FishingGurusBrotherAsk:
 	.string "I'm the FISHING GURU's older brother.\n"
 	.string "I simply looove fishing! I can't bear to\l"
 	.string "go without.\p"
-	.string "There are three of us, and one pond's\n"
-	.string "never enough.\p"
+	.string "There are three of us brothers, so we\n"
+	.string "had to spread out to have enough fish\l"
+	.string "for everybody!\p"
 	.string "Tell me, do you like to fish?$"
 
 FuchsiaCity_House2_Text_FishingGurusBrotherNo:
 	.string "Oh… That's so disappointing…$"
 
 FuchsiaCity_House2_Text_FishingGurusBrotherLacks:
-	.string "Grand! And you've no GOOD ROD? Take\n"
-	.string "this and fish, young friend!$"
+	.string "Grand! But you don't have a GOOD ROD?\n"
+	.string "Then take this and go fishing, young\l"
+	.string "friend!$"
 
 FuchsiaCity_House2_Text_FishingGurusBrotherHas:
-	.string "Grand! And look, you've got a GOOD ROD!\n"
-	.string "Somebody raised you well.\p"
-	.string "Then take these. They're good for\n"
-	.string "things that come out of the water.$"
+	.string "Grand! And I see that you already have\n"
+	.string "a GOOD ROD! Somebody must have taught\l"
+	.string "you well!\p"
+	.string "Then take these instead. They're\n"
+	.string "perfect for POKéMON that come out of\l"
+	.string "the water!$"
 
 FuchsiaCity_House2_Text_FishingGurusBrotherThen:
 	.string "Fishing is a way of life! It is like the\n"
 	.string "finest poetry.\p"
-	.string "It's mostly waiting, and now and then\n"
-	.string "something pulls.$"
+	.string "You might have to wait for a very long\n"
+	.string "time, but there's nothing like that\l"
+	.string "feeling when something finally tugs on\l"
+	.string "your line!$"
 
 FuchsiaCity_House2_EventScript_FishingGurusBrother::
 	lock
@@ -67,8 +73,8 @@ FuchsiaCity_House2_EventScript_FishingGurusBrotherThen::
 FuchsiaCity_House2_Text_FishingGurusBrotherAfter:
 	.string "Hello there, {PLAYER}! How are the fish\n"
 	.string "biting?\p"
-	.string "I caught a boot today. I put it back. It\n"
-	.string "wasn't ready.$"
+	.string "I caught a boot today, but it was such a\n"
+	.string "small one that I threw it back!$"
 
 FuchsiaCity_House2_EventScript_FishingGurusBrotherAfter::
 	msgbox FuchsiaCity_House2_Text_FishingGurusBrotherAfter, MSGBOX_DEFAULT

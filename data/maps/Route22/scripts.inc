@@ -15,18 +15,23 @@ Route22_EventScript_TryShowBlue::
 	return
 
 Route22_Text_Blue:
-	.string "BLUE: Relax. I'm not here to battle.\p"
-	.string "I used to wait for someone here. Then\n"
-	.string "I'd act all surprised.\p"
-	.string "I'd been standing here since six in the\n"
-	.string "morning.\p"
-	.string "So VIRIDIAN was open, huh?\p"
-	.string "That GYM's been shut more than it's\n"
-	.string "been open. Somebody ought…\p"
-	.string "Never mind! Get up that mountain! I'll\n"
-	.string "be in the last room.\p"
-	.string "I'll try to act surprised. Smell ya\n"
-	.string "later!$"
+	.string "BLUE: Hey, relax! I'm not here to battle\n"
+	.string "you.\p"
+	.string "I used to wait for RED right here, and\n"
+	.string "then I'd act all surprised when he\l"
+	.string "showed up. I never told him that I'd\l"
+	.string "been standing here since six in the\l"
+	.string "morning!\p"
+	.string "So VIRIDIAN GYM was open, huh? It's\n"
+	.string "been closed for so long that somebody\l"
+	.string "really ought to take care of that\l"
+	.string "place…\p"
+	.string "…Never mind! Just hurry up and get\n"
+	.string "through VICTORY ROAD! I'll be waiting\l"
+	.string "for you in the very last room, and I'll\l"
+	.string "try to act surprised when you get\l"
+	.string "there!\p"
+	.string "Smell ya later!$"
 
 Route22_EventScript_Blue::
 	lockall

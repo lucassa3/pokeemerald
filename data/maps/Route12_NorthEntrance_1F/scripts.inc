@@ -8,21 +8,25 @@ Route12_NorthEntrance_1F_OnTransition::
 	end
 
 Route12_NorthEntrance_1F_Text_Shut:
-	.string "The boardwalk is closed! A SNORLAX\n"
-	.string "stood up on it.\p"
-	.string "I measured the hole. It's bigger than\n"
-	.string "my house.\p"
-	.string "You can still go upstairs. The view is\n"
-	.string "magnificent, if you don't look down.$"
+	.string "The boardwalk is closed, because a\n"
+	.string "SNORLAX stood up on it and broke it!\p"
+	.string "I went out and measured the hole, and it\n"
+	.string "turned out to be bigger than my house!\p"
+	.string "You can still go upstairs, though. The\n"
+	.string "view is magnificent, as long as you\l"
+	.string "don't look down at the hole!$"
 
 Route12_NorthEntrance_1F_Text_Opened:
 	.string "The new boardwalk's open! SABRINA\n"
-	.string "rang to say you'd be the first across.\p"
-	.string "We tested it with four wardrobes and my\n"
-	.string "mother-in-law.\p"
-	.string "FUCHSIA CITY is a long way south.\n"
-	.string "There's a house halfway, if you like\l"
-	.string "fishing. Even if you don't, he'll ask.$"
+	.string "phoned us to say that you'd be the\l"
+	.string "first one to walk across it!\p"
+	.string "We tested it with four big wardrobes\n"
+	.string "and my mother-in-law, so I'm sure that\l"
+	.string "it'll hold!\p"
+	.string "FUCHSIA CITY is a long way south of\n"
+	.string "here. There's a house on the way there\l"
+	.string "where a man will ask you if you like to\l"
+	.string "fish. He asks everybody!$"
 
 Route12_NorthEntrance_1F_Movement_StepUp:
 	walk_up

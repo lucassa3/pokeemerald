@@ -48,7 +48,7 @@ def daisy(g):
     print(' '.join(g.settle('a', 6000)))
     g.screenshot('daisy_after.png')
     talk()
-    check('BLUE rings' in ' '.join(g.settle('a')), 'one grooming a visit')
+    check('BLUE phones' in ' '.join(g.settle('a')), 'one grooming a visit')
 
 
 def lab(g):

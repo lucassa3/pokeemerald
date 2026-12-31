@@ -44,31 +44,33 @@ PokemonTower_5F_EventScript_Janae::
 	end
 
 PokemonTower_5F_Text_RestHereInPurifiedSpace:
-	.string "Come, child! I have purified this space.\n"
-	.string "You can rest here.\p"
-	.string "There's nothing left to purify, to be\n"
-	.string "honest. I just like it tidy.$"
+	.string "Come, child! I have purified this space,\n"
+	.string "so you can rest here.\p"
+	.string "To be honest, there isn't really\n"
+	.string "anything left to purify, but I like to\l"
+	.string "keep it tidy.$"
 
 PokemonTower_5F_Text_TammyIntro:
 	.string "Give…me… your…all…\p"
-	.string "In battle, I mean.$"
+	.string "…In our battle, I mean!$"
 
 PokemonTower_5F_Text_TammyDefeat:
 	.string "Gasp!$"
 
 PokemonTower_5F_Text_TammyPostBattle:
-	.string "I always give it my all. In here, it feels\n"
-	.string "rude not to.$"
+	.string "I always give it my all, because it would\n"
+	.string "feel rude not to in a place like this.$"
 
 PokemonTower_5F_Text_RuthIntro:
 	.string "You…shall… join…us…\p"
-	.string "We have tea at four.$"
+	.string "…for some tea at four o'clock!$"
 
 PokemonTower_5F_Text_RuthDefeat:
 	.string "What a nightmare!$"
 
 PokemonTower_5F_Text_RuthPostBattle:
-	.string "I'll put the kettle on anyway.$"
+	.string "The kettle's already on, so you're\n"
+	.string "welcome to stay for some tea anyway!$"
 
 PokemonTower_5F_Text_KarinaIntro:
 	.string "Zombies!\p"
@@ -78,19 +80,22 @@ PokemonTower_5F_Text_KarinaDefeat:
 	.string "Ha?$"
 
 PokemonTower_5F_Text_KarinaPostBattle:
-	.string "I regained my senses a while ago.\p"
-	.string "I still count them every morning.$"
+	.string "I regained my senses a while ago, but I\n"
+	.string "still count them every morning, just to\l"
+	.string "make sure that they're all there!$"
 
 PokemonTower_5F_Text_JanaeIntro:
 	.string "Urgah… Urff…\p"
-	.string "That's my stomach.$"
+	.string "I'm sorry, that was just my stomach! I\n"
+	.string "skipped breakfast.$"
 
 PokemonTower_5F_Text_JanaeDefeat:
 	.string "Whoo!$"
 
 PokemonTower_5F_Text_JanaePostBattle:
-	.string "I trained in the mountains on one rice\n"
-	.string "ball a day. I do not recommend it.$"
+	.string "I once trained in the mountains on just\n"
+	.string "one rice ball a day. I really don't\l"
+	.string "recommend it!$"
 
 PokemonTower_5F_Text_PurifiedZoneMonsFullyHealed:
 	.string "Entered the purified and protected\n"

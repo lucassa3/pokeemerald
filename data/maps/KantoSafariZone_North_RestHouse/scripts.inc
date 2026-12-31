@@ -15,23 +15,25 @@ KantoSafariZone_North_RestHouse_EventScript_Gentleman::
 	end
 
 KantoSafariZone_North_RestHouse_Text_Scientist:
-	.string "Go to the deepest part of the SAFARI\n"
-	.string "ZONE. You will win a prize!\p"
-	.string "West, then north, then west. That's not\n"
-	.string "a hint. It's only a direction.$"
+	.string "You can win a prize if you get to the\n"
+	.string "deepest part of the SAFARI ZONE!\p"
+	.string "You have to go west, then north, and\n"
+	.string "then west again. But you didn't hear\l"
+	.string "that from me!$"
 
 KantoSafariZone_North_RestHouse_EventScript_Scientist::
 	msgbox KantoSafariZone_North_RestHouse_Text_Scientist, MSGBOX_NPC
 	end
 
 KantoSafariZone_North_RestHouse_Text_Fisher:
-	.string "My EEVEE evolved into FLAREON. A\n"
-	.string "friend's turned into VAPOREON.\p"
-	.string "And in HOENN they've got ones that\n"
-	.string "turn out by how much you love them. By\l"
-	.string "day, or by night.\p"
-	.string "I never thought to ask mine what time\n"
-	.string "it was.$"
+	.string "My EEVEE evolved into FLAREON! But a\n"
+	.string "friend's EEVEE turned into a VAPOREON.\p"
+	.string "And I hear that in HOENN, they've got\n"
+	.string "ones that evolve because they really\l"
+	.string "love their TRAINER! It even depends on\l"
+	.string "whether it's day or night!\p"
+	.string "I had no idea about that, so I just gave\n"
+	.string "mine a stone!$"
 
 KantoSafariZone_North_RestHouse_EventScript_Fisher::
 	msgbox KantoSafariZone_North_RestHouse_Text_Fisher, MSGBOX_NPC

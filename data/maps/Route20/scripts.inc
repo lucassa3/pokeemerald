@@ -29,17 +29,18 @@ Route20_EventScript_ResetSeafoamBouldersForB4F::
 	return
 
 Route20_Text_BarryIntro:
-	.string "The water's warm here, and then it's\n"
-	.string "freezing, and then it's warm. You get\l"
-	.string "used to it!$"
+	.string "The water here is warm one moment, and\n"
+	.string "then it's absolutely freezing the\l"
+	.string "next! You'll get used to it!$"
 
 Route20_Text_BarryDefeat:
 	.string "Splash!$"
 
 Route20_Text_BarryPostBattle:
-	.string "The cold comes from SEAFOAM.\n"
-	.string "Something's back in there, and it's in\l"
-	.string "a mood.$"
+	.string "The cold water's coming from the\n"
+	.string "SEAFOAM ISLANDS. Something's come\l"
+	.string "back to live in there, and I think that\l"
+	.string "it's in a bad mood!$"
 
 Route20_EventScript_Barry::
 	trainerbattle_single TRAINER_SWIMMER_MALE_BARRY, Route20_Text_BarryIntro, Route20_Text_BarryDefeat
@@ -47,16 +48,18 @@ Route20_EventScript_Barry::
 	end
 
 Route20_Text_ShirleyIntro:
-	.string "Shh! I'm listening! …All right, it's\n"
-	.string "stopped. Now I've got time for you!$"
+	.string "Shh! I'm trying to listen to something!\p"
+	.string "…Oh, it's stopped now. All right, then\n"
+	.string "I've got time to battle you!$"
 
 Route20_Text_ShirleyDefeat:
 	.string "Quit it!$"
 
 Route20_Text_ShirleyPostBattle:
-	.string "Something sings under the islands at\n"
-	.string "night. It isn't sad. It's only very far\l"
-	.string "away.$"
+	.string "I can hear something singing under the\n"
+	.string "islands at night. It's such a beautiful\l"
+	.string "song, but it always sounds like it's\l"
+	.string "coming from very far away.$"
 
 Route20_EventScript_Shirley::
 	trainerbattle_single TRAINER_SWIMMER_FEMALE_SHIRLEY, Route20_Text_ShirleyIntro, Route20_Text_ShirleyDefeat
@@ -71,9 +74,9 @@ Route20_Text_TiffanyDefeat:
 	.string "Yowch!$"
 
 Route20_Text_TiffanyPostBattle:
-	.string "Lie on your back. Put your ears under.\n"
-	.string "You can hear the ice crack, all the way\l"
-	.string "down.$"
+	.string "If you lie on your back and put your\n"
+	.string "ears under the water, you can hear the\l"
+	.string "ice cracking deep inside the islands!$"
 
 Route20_EventScript_Tiffany::
 	trainerbattle_single TRAINER_SWIMMER_FEMALE_TIFFANY, Route20_Text_TiffanyIntro, Route20_Text_TiffanyDefeat
@@ -88,8 +91,9 @@ Route20_Text_IreneDefeat:
 	.string "No mercy at all!$"
 
 Route20_Text_IrenePostBattle:
-	.string "I sent a letter home. “Back on Sunday.”\n"
-	.string "I didn't say which.$"
+	.string "I sent a letter home to say that I'd be\n"
+	.string "back on Sunday. Luckily, I didn't tell\l"
+	.string "them which Sunday!$"
 
 Route20_EventScript_Irene::
 	trainerbattle_single TRAINER_PICNICKER_IRENE, Route20_Text_IreneIntro, Route20_Text_IreneDefeat
@@ -104,8 +108,9 @@ Route20_Text_DeanDefeat:
 	.string "Wimpy! Still!$"
 
 Route20_Text_DeanPostBattle:
-	.string "My POKéMON and I train together now.\n"
-	.string "They do the push-ups. I count.$"
+	.string "My POKéMON and I always train together\n"
+	.string "now. They do all of the push-ups, and I\l"
+	.string "count them out loud!$"
 
 Route20_EventScript_Dean::
 	trainerbattle_single TRAINER_SWIMMER_MALE_DEAN, Route20_Text_DeanIntro, Route20_Text_DeanDefeat
@@ -113,15 +118,16 @@ Route20_EventScript_Dean::
 	end
 
 Route20_Text_DarrinIntro:
-	.string "Why are you riding a POKéMON? Did you\n"
-	.string "ask it nicely?$"
+	.string "Why are you riding on a POKéMON? Did you\n"
+	.string "ask it nicely first?$"
 
 Route20_Text_DarrinDefeat:
 	.string "Ouch! Torpedoed!$"
 
 Route20_Text_DarrinPostBattle:
-	.string "I tried riding one. It looked at me the\n"
-	.string "whole way. I swim now.$"
+	.string "I tried riding on one once, but it kept\n"
+	.string "on looking back at me the whole way, so\l"
+	.string "I felt bad and learned how to swim!$"
 
 Route20_EventScript_Darrin::
 	trainerbattle_single TRAINER_SWIMMER_MALE_DARRIN, Route20_Text_DarrinIntro, Route20_Text_DarrinDefeat
@@ -129,16 +135,17 @@ Route20_EventScript_Darrin::
 	end
 
 Route20_Text_RogerIntro:
-	.string "I rode my bird POKéMON here. They were\n"
-	.string "too tired to fly me home. We've sort of\l"
-	.string "settled in.$"
+	.string "I rode here on my bird POKéMON, but they\n"
+	.string "were too tired to fly me back home, so\l"
+	.string "we've just sort of moved in here!$"
 
 Route20_Text_RogerDefeat:
 	.string "Oh, no! Now what am I to do?$"
 
 Route20_Text_RogerPostBattle:
-	.string "They could make it now. I don't bring it\n"
-	.string "up, and neither do they.$"
+	.string "I think that my birds could fly me home\n"
+	.string "by now, but we like it so much here that\l"
+	.string "none of us ever brings it up!$"
 
 Route20_EventScript_Roger::
 	trainerbattle_single TRAINER_BIRD_KEEPER_ROGER, Route20_Text_RogerIntro, Route20_Text_RogerDefeat
@@ -153,8 +160,9 @@ Route20_Text_NoraDefeat:
 	.string "Oh, no! CLOYSTER, hold on to them!$"
 
 Route20_Text_NoraPostBattle:
-	.string "They did grow! CLOYSTER won't open up\n"
-	.string "any more. I think it's proud.$"
+	.string "I think that the pearls got bigger! But\n"
+	.string "CLOYSTER is so proud of them that it\l"
+	.string "won't open up and show me any more!$"
 
 Route20_EventScript_Nora::
 	trainerbattle_single TRAINER_SWIMMER_FEMALE_NORA, Route20_Text_NoraIntro, Route20_Text_NoraDefeat
@@ -182,16 +190,18 @@ Route20_EventScript_Missy::
 
 Route20_Text_MelissaIntro:
 	.string "My daddy works in the LAB on CINNABAR!\n"
-	.string "He's bringing back things that died!$"
+	.string "He brings POKéMON back to life, even\l"
+	.string "ones that died a really long time ago!$"
 
 Route20_Text_MelissaDefeat:
 	.string "Wait! You're supposed to wait!$"
 
 Route20_Text_MelissaPostBattle:
-	.string "Daddy says that they don't bring them\n"
-	.string "back, really. They just start again.\p"
-	.string "I said, isn't that better? He wrote it\n"
-	.string "down.$"
+	.string "Daddy told me that they don't really\n"
+	.string "bring the old ones back. They just help\l"
+	.string "a new one to get started!\p"
+	.string "I said that I liked that even better,\n"
+	.string "and he wrote it down in his notebook!$"
 
 Route20_EventScript_Melissa::
 	trainerbattle_single TRAINER_SWIMMER_FEMALE_MELISSA, Route20_Text_MelissaIntro, Route20_Text_MelissaDefeat
@@ -206,12 +216,13 @@ Route20_EventScript_SeafoamIslandsSign::
 	end
 
 Route20_Text_Camper:
-	.string "MISTY trains here when CERULEAN gets\n"
-	.string "too loud for her.\p"
-	.string "She came out of the cave last week with\n"
-	.string "ice in her hair, grinning. “It's still in\l"
-	.string "there,” she said. She wouldn't say\l"
-	.string "what.$"
+	.string "MISTY comes here to train whenever it\n"
+	.string "gets too noisy for her in CERULEAN.\p"
+	.string "Last week, she came out of the cave\n"
+	.string "with ice in her hair and a big grin on her\l"
+	.string "face! She told me that it was still in\l"
+	.string "there, but she wouldn't say what it\l"
+	.string "was!$"
 
 Route20_EventScript_Camper::
 	msgbox Route20_Text_Camper, MSGBOX_NPC

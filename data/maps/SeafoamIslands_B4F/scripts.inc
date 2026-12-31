@@ -159,8 +159,8 @@ SeafoamIslands_B4F_EventScript_ItemUltraBall::
 SeafoamIslands_B4F_Text_BoulderHintSign:
 	.string "Boulders might change the flow of\n"
 	.string "water.\p"
-	.string "Underneath, somebody has scratched:\n"
-	.string "“They did. Thanks. MISTY”$"
+	.string "Somebody has added, “They really did!\n"
+	.string "Thanks for the hint! MISTY”$"
 
 SeafoamIslands_B4F_EventScript_BoulderHintSign::
 	msgbox SeafoamIslands_B4F_Text_BoulderHintSign, MSGBOX_SIGN

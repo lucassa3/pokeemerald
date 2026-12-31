@@ -32,19 +32,19 @@ CeruleanCity_House4_Text_NothingEntertaining:
 	.string "anywhere? Do you have any news?$"
 
 CeruleanCity_House4_Text_IncredibleNews:
-	.string "…A cave under the sea?\n"
-	.string "And the rain wouldn't stop?\p"
-	.string "And a POKéMON came down out of the\n"
-	.string "sky?!\p"
-	.string "And you were THERE?!\p"
+	.string "…What? There was a cave under the sea?\n"
+	.string "And it wouldn't stop raining? And then\l"
+	.string "a POKéMON came flying down out of the\l"
+	.string "sky?! And you were really THERE?!\p"
 	.string "I haven't heard a story this incredible\n"
-	.string "in too long a time!\p"
-	.string "Have a bunch of BERRIES!$"
+	.string "in ages! Please have a bunch of\l"
+	.string "BERRIES!$"
 
 CeruleanCity_House4_Text_Sigh:
 	.string "Sigh…$"
 
 CeruleanCity_House4_Text_ToldTheNeighbors:
-	.string "I told the neighbors about HOENN.\p"
-	.string "They don't believe a word of it.\p"
-	.string "I've never had so much fun!$"
+	.string "I told all of my neighbors about what\n"
+	.string "happened in HOENN, and they don't\l"
+	.string "believe a single word of it! I've never\l"
+	.string "had so much fun!$"

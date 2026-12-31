@@ -64,9 +64,9 @@ CeruleanCity_Gym_Text_MistyDefeat:
 	.string "show you beat me.$"
 
 CeruleanCity_Gym_Text_DianaIntro:
-	.string "What? You?\n"
-	.string "I'm more than good enough for you!\p"
-	.string "MISTY won't have to be bothered.$"
+	.string "What, you? I'm more than good enough\n"
+	.string "for you! MISTY won't even have to get\l"
+	.string "out of the pool!$"
 
 CeruleanCity_Gym_Text_DianaDefeat:
 	.string "You overwhelmed me!$"
@@ -156,49 +156,55 @@ CeruleanCity_Gym_Text_ReceivedCascadeBadge:
 	.string "from MISTY.$"
 
 CeruleanCity_Gym_Text_IAskedRedThatToo:
-	.string "You know, you never answered me!\n"
-	.string "What's your approach?\p"
-	.string "…I asked RED that, too.\n"
-	.string "He just looked at me!\p"
-	.string "It drove me up the wall!\p"
-	.string "…I've thought about it more than any\n"
-	.string "answer I ever got.\p"
-	.string "Maybe it's not something you say.\n"
-	.string "Maybe you just show up with your\l"
-	.string "POKéMON, and there it is.\p"
-	.string "Yours was pretty good, by the way.$"
+	.string "You know, you never answered my\n"
+	.string "question! What's your approach when\l"
+	.string "you catch and train POKéMON?\p"
+	.string "…I once asked RED the same thing, and\n"
+	.string "he just stared at me! It drove me up the\l"
+	.string "wall!\p"
+	.string "But I've thought about it a lot since\n"
+	.string "then. Maybe it isn't something that\l"
+	.string "you can explain. Maybe you just have to\l"
+	.string "show people by battling with your\l"
+	.string "POKéMON!\p"
+	.string "And you showed me a pretty good answer,\n"
+	.string "by the way!$"
 
 CeruleanCity_Gym_Text_WhichOne:
-	.string "And one more thing! I dived for these\n"
-	.string "myself, off the SEAFOAM ISLANDS.\p"
-	.string "CAPT. STERN collects them, too. He only\n"
-	.string "ever lets people have one, so I'm being\l"
-	.string "just as mean.\p"
+	.string "Oh, and one more thing! I dived for\n"
+	.string "these myself, off the SEAFOAM ISLANDS.\p"
+	.string "CAPT. STERN collects them, too, and he\n"
+	.string "only ever lets people have one. So I'm\l"
+	.string "going to be just as mean about it as he\l"
+	.string "is!\p"
 	.string "Which one do you want?$"
 
 CeruleanCity_Gym_Text_ExplainGift:
-	.string "That's for a CLAMPERL! With the TOOTH,\n"
-	.string "its SP. ATK doubles. With the SCALE,\l"
-	.string "it's the SP. DEF.\p"
-	.string "I'm keeping the other one. I'm not\n"
-	.string "THAT nice.$"
+	.string "That's for a CLAMPERL! It doubles its\n"
+	.string "SP. ATK if it holds the TOOTH, and its SP.\l"
+	.string "DEF if it holds the SCALE.\p"
+	.string "I'm keeping the other one for myself,\n"
+	.string "because I'm not THAT nice!$"
 
 CeruleanCity_Gym_Text_MistyPostBattle:
-	.string "I walk out to the cape sometimes, up\n"
-	.string "past ROUTE 25.\p"
-	.string "It's a good place to think.\p"
-	.string "…What? I'm allowed to think!$"
+	.string "Sometimes I walk out to the cape, up\n"
+	.string "past ROUTE 25, because it's a good\l"
+	.string "place to think.\p"
+	.string "…Why are you looking at me like that?\n"
+	.string "I'm allowed to think, too, you know!$"
 
 CeruleanCity_Gym_Text_MistyToPewter:
-	.string "Off to see BROCK? Then don't take\n"
-	.string "ROUTE 4! The ledges only let you jump\l"
-	.string "this way.\p"
-	.string "Go back to VERMILION. DIGLETT's CAVE\n"
-	.string "is on ROUTE 11, and it comes out by\l"
-	.string "PEWTER.\p"
-	.string "You'll need CUT for the last bit.\p"
-	.string "…He'll tell you he never laughs. Don't\n"
-	.string "believe him.$"
+	.string "Are you going to see BROCK next? Then\n"
+	.string "don't take ROUTE 4, because you can\l"
+	.string "only jump down the ledges in this\l"
+	.string "direction!\p"
+	.string "You should go back to VERMILION\n"
+	.string "instead. There's a cave called\l"
+	.string "DIGLETT'S CAVE on ROUTE 11, and it\l"
+	.string "goes all the way to PEWTER! You'll need\l"
+	.string "CUT for the last part, though.\p"
+	.string "…Oh, and BROCK's going to tell you that\n"
+	.string "he never laughs. Don't you believe him!$"
 
 CeruleanCity_Gym_EventScript_MistyToPewter::
 	msgbox CeruleanCity_Gym_Text_MistyToPewter, MSGBOX_DEFAULT
@@ -206,14 +212,16 @@ CeruleanCity_Gym_EventScript_MistyToPewter::
 	end
 
 CeruleanCity_Gym_Text_MistyLights:
-	.string "MISTY: The lights came on, and every\n"
-	.string "POKéMON in the street turned around\l"
-	.string "and went home. Just like that!\p"
-	.string "My STARMIE wouldn't look at me all\n"
-	.string "evening. I think it was embarrassed.\p"
-	.string "I don't know what you said in there.\p"
-	.string "…You're not going to tell me, are you?\n"
-	.string "You two are exactly alike.$"
+	.string "MISTY: The lights came back on, and\n"
+	.string "every POKéMON in the street just\l"
+	.string "turned around and went home, as if\l"
+	.string "nothing had happened!\p"
+	.string "My STARMIE wouldn't even look at me all\n"
+	.string "evening. I think that it was\l"
+	.string "embarrassed!\p"
+	.string "So, what did you do in that cave?\n"
+	.string "…You're not going to tell me, are you?\l"
+	.string "You and RED are exactly alike!$"
 
 CeruleanCity_Gym_EventScript_MistyLights::
 	msgbox CeruleanCity_Gym_Text_MistyLights, MSGBOX_DEFAULT
@@ -221,9 +229,9 @@ CeruleanCity_Gym_EventScript_MistyLights::
 	end
 
 CeruleanCity_Gym_Text_GiftLater:
-	.string "Take your time. They've been on the\n"
-	.string "bottom of the sea for ages. They can\l"
-	.string "wait.$"
+	.string "You can take your time. They were lying\n"
+	.string "on the bottom of the sea for ages, so\l"
+	.string "they can wait a little longer!$"
 
 CeruleanCity_Gym_EventScript_ChooseScale::
 	setvar VAR_0x8009, ITEM_DEEP_SEA_SCALE

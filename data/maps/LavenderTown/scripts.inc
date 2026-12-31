@@ -68,22 +68,23 @@ LavenderTown_Text_TownKnownAsMonGraveSite:
 
 LavenderTown_Text_GhostsAppearedInTower:
 	.string "The ghosts are gone from POKéMON\n"
-	.string "TOWER!\p"
-	.string "…The sad ones are. There are still a few\n"
-	.string "GASTLY.\p"
-	.string "They were never lost. They just live\n"
-	.string "there.$"
+	.string "TOWER! Well, at least the unhappy ones\l"
+	.string "are.\p"
+	.string "There are still a few GASTLY in there,\n"
+	.string "but they were never lost. They just live\l"
+	.string "there!$"
 
 LavenderTown_Text_TownSign:
 	.string "LAVENDER TOWN\n"
 	.string "The Noble Purple Town$"
 
 LavenderTown_Text_SilphScopeNotice:
-	.string "New SILPH SCOPE! Make the Invisible\n"
-	.string "Plain to See!\p"
+	.string "New SILPH SCOPE!\n"
+	.string "Make the Invisible Plain to See!\l"
 	.string "SILPH CO.\p"
-	.string "…Someone has written below: “We can see\n"
-	.string "fine now. Thank you.”$"
+	.string "Someone has written underneath,\n"
+	.string "“Thank you, but we can see just fine\l"
+	.string "now!”$"
 
 LavenderTown_Text_VolunteerPokemonHouse:
 	.string "LAVENDER VOLUNTEER\n"
@@ -107,30 +108,36 @@ LavenderTown_EventScript_HideOldFriends::
 
 LavenderTown_Text_OldFriends:
 	.string "BLAINE: Your tea is terrible!\p"
-	.string "MR. FUJI: It always was.\p"
+	.string "MR. FUJI: It always has been, and you\n"
+	.string "always come back for another cup.\p"
 	.string "…\p"
-	.string "BLAINE: Go on. The child's been down\n"
-	.string "there. Tell the rest of it.\p"
-	.string "It takes money to do something that\n"
-	.string "foolish.\p"
-	.string "MR. FUJI: A man came. Polite. A very good\n"
+	.string "BLAINE: Go on, FUJI. {PLAYER} has been\n"
+	.string "down there and read the diaries, so you\l"
+	.string "might as well tell the rest of it. Where\l"
+	.string "did we get the money for something that\l"
+	.string "foolish?\p"
+	.string "MR. FUJI: A man came to see us. He was\n"
+	.string "very polite, and he wore a very good\l"
 	.string "coat.\p"
-	.string "He didn't ask if it would be strong.\p"
-	.string "He asked if it would stay.$"
+	.string "I expected him to ask me how strong it\n"
+	.string "would be. But the only thing that he\l"
+	.string "wanted to know was if it would stay with\l"
+	.string "him.$"
 
 LavenderTown_Text_FujiCave:
 	.string "MR. FUJI: You want to know where it is\n"
-	.string "now.\p"
-	.string "In a cave, near CERULEAN. It isn't\n"
-	.string "hiding.\p"
-	.string "It is waiting for everybody to stop\n"
-	.string "wanting something.$"
+	.string "now, don't you?\p"
+	.string "It's in a cave near CERULEAN. It isn't\n"
+	.string "hiding from anybody. It's only waiting\l"
+	.string "until people stop wanting something\l"
+	.string "from it.$"
 
 LavenderTown_Text_BlaineAfter:
-	.string "BLAINE: I shouted for a year so that I\n"
-	.string "wouldn't have to hear it was quiet!\p"
-	.string "…This really is terrible tea. Is there\n"
-	.string "any more?$"
+	.string "BLAINE: I've been shouting for a whole\n"
+	.string "year, because I couldn't stand how\l"
+	.string "quiet it was at home without him!\p"
+	.string "…This really is terrible tea! Is there\n"
+	.string "any more of it?$"
 
 LavenderTown_EventScript_MeetOldFriends::
 	msgbox LavenderTown_Text_OldFriends, MSGBOX_DEFAULT

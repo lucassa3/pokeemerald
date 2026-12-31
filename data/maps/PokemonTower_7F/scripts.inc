@@ -4,11 +4,13 @@ PokemonTower_7F_MapScripts::
 	.byte 0
 
 PokemonTower_7F_Text_GraveKeeper:
-	.string "This is where CUBONE's mother rests.\p"
-	.string "MR. FUJI comes to see her every morning.\n"
-	.string "CUBONE comes every evening.\p"
-	.string "They never come together. Each of them\n"
-	.string "thinks the other one wants to be alone.$"
+	.string "This is where CUBONE's mother was laid\n"
+	.string "to rest.\p"
+	.string "MR. FUJI visits her every morning, and\n"
+	.string "CUBONE comes to see her every evening.\p"
+	.string "They never come here at the same time,\n"
+	.string "though, because each of them thinks\l"
+	.string "that the other one wants to be alone.$"
 
 PokemonTower_7F_EventScript_GraveKeeper::
 	lock
@@ -20,10 +22,11 @@ PokemonTower_7F_EventScript_GraveKeeper::
 	end
 
 PokemonTower_7F_Text_Grave:
-	.string "There are white flowers here, and a\n"
+	.string "There are some white flowers here, and a\n"
 	.string "candle.\p"
-	.string "Next to them lies a small bone. It has\n"
-	.string "been polished until it shines.$"
+	.string "A small bone is lying next to them.\n"
+	.string "Somebody has polished it until it\l"
+	.string "shines.$"
 
 PokemonTower_7F_EventScript_Grave::
 	lockall
@@ -42,12 +45,13 @@ PokemonTower_7F_EventScript_HideCubone::
 	return
 
 PokemonTower_7F_Text_GraveKeeperAfter:
-	.string "CUBONE has been here since you came\n"
-	.string "with the flowers.\p"
-	.string "This morning MR. FUJI climbed up, and\n"
-	.string "there it was.\p"
-	.string "Neither of them said a word. They sat\n"
-	.string "down.$"
+	.string "CUBONE has stayed here ever since you\n"
+	.string "came with the flowers.\p"
+	.string "This morning, MR. FUJI climbed all the\n"
+	.string "way up here and found it waiting by the\l"
+	.string "grave.\p"
+	.string "Neither of them made a sound. They just\n"
+	.string "sat down together.$"
 
 PokemonTower_7F_EventScript_GraveKeeperAfter::
 	msgbox PokemonTower_7F_Text_GraveKeeperAfter, MSGBOX_DEFAULT
@@ -60,19 +64,20 @@ PokemonTower_7F_Text_PutFlowers:
 
 PokemonTower_7F_Text_CuboneSees:
 	.string "CUBONE: …\p"
-	.string "It always waits until nobody is here.\p"
-	.string "It's looking at the flowers. It's\n"
-	.string "looking at you.$"
+	.string "CUBONE always waits until nobody else\n"
+	.string "is here.\p"
+	.string "It looked at the flowers, and then it\n"
+	.string "looked at {PLAYER}.$"
 
 PokemonTower_7F_Text_CuboneStays:
-	.string "CUBONE sat down.\p"
-	.string "This time, it stays.$"
+	.string "CUBONE sat down next to the grave. This\n"
+	.string "time, it isn't running away.$"
 
 PokemonTower_7F_Text_GraveAfter:
-	.string "There are white flowers here, and a\n"
+	.string "There are some white flowers here, and a\n"
 	.string "candle.\p"
-	.string "The small bone is gone. CUBONE is\n"
-	.string "holding it.$"
+	.string "The small bone that was lying here is\n"
+	.string "gone. CUBONE must be holding it.$"
 
 PokemonTower_7F_EventScript_GraveAfter::
 	msgbox PokemonTower_7F_Text_GraveAfter, MSGBOX_DEFAULT
@@ -141,10 +146,11 @@ PokemonTower_7F_EventScript_Cubone::
 	end
 
 PokemonTower_7F_Text_GraveKeeperFlowers:
-	.string "A man came at dawn with flowers for\n"
-	.string "CUBONE's mother.\p"
-	.string "CUBONE wouldn't go near him.\p"
-	.string "He said that was as it should be.$"
+	.string "A man came here at dawn and brought\n"
+	.string "some flowers for CUBONE's mother.\p"
+	.string "CUBONE wouldn't go anywhere near him.\n"
+	.string "The man just nodded and said that he\l"
+	.string "couldn't blame it.$"
 
 PokemonTower_7F_EventScript_GraveKeeperFlowers::
 	msgbox PokemonTower_7F_Text_GraveKeeperFlowers, MSGBOX_DEFAULT

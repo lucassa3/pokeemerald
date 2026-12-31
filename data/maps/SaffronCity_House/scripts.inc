@@ -16,17 +16,20 @@ SaffronCity_House_EventScript_Pidgey::
 	end
 
 SaffronCity_House_Text_Lass:
-	.string "The COPYCAT is so good at everybody. I\n"
-	.string "wonder who does her.\p"
-	.string "My brother says she wants a POKé DOLL.\n"
-	.string "They sell them in CELADON, on the\l"
-	.string "fourth floor.$"
+	.string "The girl next door can mimic absolutely\n"
+	.string "everybody, but I've never heard what\l"
+	.string "she really sounds like!\p"
+	.string "My brother says that she wants a POKé\n"
+	.string "DOLL. They sell them on the fourth floor\l"
+	.string "of the DEPT. STORE in CELADON.$"
 
 SaffronCity_House_Text_LassLater:
-	.string "You gave her a doll? I heard her laugh\n"
-	.string "through two walls!\p"
-	.string "It was her own laugh. I'd never heard it\n"
-	.string "before.$"
+	.string "Did you give the girl next door a doll? I\n"
+	.string "heard her laughing right through the\l"
+	.string "wall!\p"
+	.string "She always laughs like somebody else,\n"
+	.string "so this was the first time that I'd\l"
+	.string "ever heard her own laugh!$"
 
 SaffronCity_House_EventScript_Lass::
 	lock
@@ -49,9 +52,10 @@ SaffronCity_House_Text_YoungsterGift:
 	.string "in. Nobody does that.$"
 
 SaffronCity_House_Text_YoungsterAfter:
-	.string "I'm writing back about you. I hope\n"
-	.string "that's all right.\p"
-	.string "I've made you a bit taller.$"
+	.string "I'm writing back to my pen pal, and I'm\n"
+	.string "telling her all about you! I made you a\l"
+	.string "little bit taller, though. I hope that's\l"
+	.string "all right!$"
 
 SaffronCity_House_EventScript_Youngster::
 	lock
@@ -70,10 +74,11 @@ SaffronCity_House_EventScript_YoungsterAfter::
 	end
 
 SaffronCity_House_Text_Letter:
-	.string "…Thank you for writing. Do you have\n"
-	.string "TRICK HOUSES in KANTO? I hope to see\l"
-	.string "you some day!\p"
-	.string "It's from somebody on ROUTE 110.$"
+	.string "“…Thank you for writing to me! Do you\n"
+	.string "have any TRICK HOUSES in KANTO? I hope\l"
+	.string "to see you someday!”\p"
+	.string "It's from somebody who lives near\n"
+	.string "ROUTE 110.$"
 
 SaffronCity_House_EventScript_Letter::
 	msgbox SaffronCity_House_Text_Letter, MSGBOX_SIGN

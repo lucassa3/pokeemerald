@@ -3,10 +3,11 @@ FuchsiaCity_House3_MapScripts::
 	.byte 0
 
 FuchsiaCity_House3_Text_MoveDeleter:
-	.string "Uh… Oh, yes. I'm the MOVE DELETER.\p"
-	.string "There's another one in LILYCOVE CITY.\n"
-	.string "My brother. Or I'm his. One of us said\l"
-	.string "that we'd write.$"
+	.string "Uh… Oh, yes, I'm the MOVE DELETER.\p"
+	.string "My brother does the same thing in\n"
+	.string "LILYCOVE CITY. One of us promised to\l"
+	.string "write to the other, but neither of us\l"
+	.string "can remember which one it was!$"
 
 FuchsiaCity_House3_EventScript_MoveDeleter::
 	lock

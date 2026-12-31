@@ -31,12 +31,14 @@ PewterCity_Museum_1F_Text_BeautifulPieceOfAmber:
 PewterCity_Museum_1F_Text_Scientist1:
 	.string "Welcome to the PEWTER MUSEUM OF\n"
 	.string "SCIENCE!\p"
-	.string "A child's ticket is ¥50, but yours is\n"
-	.string "paid. So is everyone's.\p"
+	.string "A child's ticket is ¥50, but yours has\n"
+	.string "already been paid for! So has everybody\l"
+	.string "else's!\p"
 	.string "There's a gentleman from HOENN\n"
-	.string "upstairs. He felt bad about staying\l"
-	.string "past closing.\p"
-	.string "He's been here since Tuesday.$"
+	.string "upstairs who's been here since\l"
+	.string "Tuesday. He felt so bad about staying\l"
+	.string "past closing time that he bought\l"
+	.string "tickets for the whole town!$"
 
 PewterCity_Museum_1F_EventScript_Scientist1::
 	msgbox PewterCity_Museum_1F_Text_Scientist1, MSGBOX_NPC
@@ -61,23 +63,23 @@ PewterCity_Museum_1F_EventScript_AlreadyGotOldAmber::
 	end
 
 PewterCity_Museum_1F_Text_AmberWokeUp:
-	.string "Ssh! Listen!\p"
-	.string "I gave a boy a chunk of AMBER once. My\n"
-	.string "colleagues all laughed at me.\p"
-	.string "Then a letter came from the LAB on\n"
-	.string "CINNABAR. Something in that AMBER had\l"
-	.string "woken up!\p"
-	.string "Nobody laughs now. They even let me dig\n"
-	.string "for another piece.\p"
-	.string "It shouldn't sit in a case. Would you\n"
-	.string "take it? You travel. It's been in one\l"
-	.string "place long enough.$"
+	.string "Ssh! I think that this chunk of AMBER\n"
+	.string "contains POKéMON DNA!\p"
+	.string "I once gave a boy another piece just\n"
+	.string "like it, and all of my colleagues laughed\l"
+	.string "at me. But then the LAB on CINNABAR\l"
+	.string "wrote to tell us that they'd brought it\l"
+	.string "back to life!\p"
+	.string "Now they let me dig wherever I like, and\n"
+	.string "I've found one more!\p"
+	.string "It would be such a shame to keep it in a\n"
+	.string "glass case. You travel around a lot, so\l"
+	.string "would you take it to the LAB?$"
 
 PewterCity_Museum_1F_Text_TakeItToCinnabar:
 	.string "The LAB is on CINNABAR ISLAND, far to\n"
-	.string "the south.\p"
-	.string "Tell them it's from me. They know my\n"
-	.string "name now!$"
+	.string "the south. Tell them that I sent you!\l"
+	.string "They know my name now!$"
 
 PewterCity_Museum_1F_Text_AerodactylFossil:
 	.string "AERODACTYL Fossil\n"

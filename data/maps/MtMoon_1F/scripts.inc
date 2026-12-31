@@ -107,14 +107,15 @@ MtMoon_1F_Text_IrisPostBattle:
 
 MtMoon_1F_Text_KentIntro:
 	.string "There was a suspicious man down here!\n"
-	.string "He asked me if I was warm enough!$"
+	.string "He even asked me if I was warm enough!$"
 
 MtMoon_1F_Text_KentDefeat:
 	.string "You got me!$"
 
 MtMoon_1F_Text_KentPostBattle:
-	.string "I'm sure he's from TEAM ROCKET! …He\n"
-	.string "gave me a sandwich.$"
+	.string "I'm sure that he was from TEAM ROCKET!\n"
+	.string "…He gave me a sandwich, though, and it\l"
+	.string "was really good!$"
 
 MtMoon_1F_Text_RobbyIntro:
 	.string "You need to go through this cave\n"
@@ -135,10 +136,10 @@ MtMoon_1F_Text_ZubatIsABloodsucker:
 MtMoon_1F_Text_BrockHelpsExcavateFossils:
 	.string "I'm digging for fossils here under MT.\n"
 	.string "MOON.\p"
-	.string "BROCK still comes to lend me a hand. He\n"
-	.string "won't let me pay him.\p"
-	.string "He just likes to know what's under the\n"
-	.string "town.$"
+	.string "BROCK still comes by to lend me a hand\n"
+	.string "sometimes, and he won't ever let me pay\l"
+	.string "him for it! He just loves rocks that\l"
+	.string "much!$"
 
 MtMoon_1F_EventScript_BaldingMan::
 	lock

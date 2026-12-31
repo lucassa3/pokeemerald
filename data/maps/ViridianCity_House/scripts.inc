@@ -15,9 +15,10 @@ ViridianCity_House_EventScript_BaldingMan::
 	end
 
 ViridianCity_House_Text_LittleGirl:
-	.string "SPEARY could be a FEAROW by now!\p"
-	.string "Daddy says it's waiting for me to be\n"
-	.string "tall enough.$"
+	.string "SPEARY could already be a FEAROW by\n"
+	.string "now!\p"
+	.string "Daddy says that it's waiting until I'm\n"
+	.string "tall enough to ride on it!$"
 
 ViridianCity_House_EventScript_LittleGirl::
 	msgbox ViridianCity_House_Text_LittleGirl, MSGBOX_NPC
@@ -39,9 +40,9 @@ ViridianCity_House_EventScript_Speary::
 ViridianCity_House_Text_NicknameSign:
 	.string "SPEAROW\n"
 	.string "Name: SPEARY\p"
-	.string "There's a pencil line on the wall.\n"
-	.string "“SPEARY, one year.” It's the same\l"
-	.string "height as the one below.$"
+	.string "There are pencil marks on the wall to\n"
+	.string "show how much SPEARY has grown. All of\l"
+	.string "them are at the same height!$"
 
 ViridianCity_House_EventScript_NicknameSign::
 	msgbox ViridianCity_House_Text_NicknameSign, MSGBOX_SIGN

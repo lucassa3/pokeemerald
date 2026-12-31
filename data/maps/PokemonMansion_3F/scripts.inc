@@ -25,9 +25,10 @@ PokemonMansion_3F_Text_SimonDefeat:
 	.string "Ayah!$"
 
 PokemonMansion_3F_Text_SimonPostBattle:
-	.string "My partner's downstairs somewhere. We\n"
-	.string "shout “good night” through the holes\l"
-	.string "in the floor.$"
+	.string "My partner's somewhere downstairs,\n"
+	.string "but we can't find each other. We shout\l"
+	.string "“good night” to each other through the\l"
+	.string "holes in the floor!$"
 
 PokemonMansion_3F_EventScript_Simon::
 	trainerbattle_single TRAINER_BURGLAR_SIMON, PokemonMansion_3F_Text_SimonIntro, PokemonMansion_3F_Text_SimonDefeat
@@ -35,15 +36,17 @@ PokemonMansion_3F_EventScript_Simon::
 	end
 
 PokemonMansion_3F_Text_BraydonIntro:
-	.string "My mentor once lived here. I come to\n"
-	.string "look after his books.$"
+	.string "My mentor used to live here, so I come\n"
+	.string "by every now and then to look after his\l"
+	.string "books.$"
 
 PokemonMansion_3F_Text_BraydonDefeat:
 	.string "Whew! Overwhelming!$"
 
 PokemonMansion_3F_Text_BraydonPostBattle:
-	.string "There aren't any books. They all\n"
-	.string "burned. I dust the shelves.\p"
+	.string "All of the books in here burned up a\n"
+	.string "long time ago, but I still come by to\l"
+	.string "dust the shelves.\p"
 	.string "If you're stuck, try jumping off over\n"
 	.string "there!$"
 

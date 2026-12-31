@@ -21,22 +21,23 @@ Route25_SeaCottage_EventScript_BillAgain::
 	end
 
 Route25_SeaCottage_Text_ImBill:
-	.string "Hiya! I'm a POKéMON…\n"
-	.string "…No, I'm not!\p"
-	.string "Sorry! Old joke. Call me BILL!\n"
-	.string "I'm a true-blue POKéMANIAC!\p"
-	.string "Hey, hang on. {PLAYER}?\n"
-	.string "{PLAYER}, from HOENN?$"
+	.string "Hiya! I'm a POKéMON… …No, I'm not!\n"
+	.string "Sorry, that's an old joke of mine!\p"
+	.string "Call me BILL! I'm a true-blue\n"
+	.string "POKéMANIAC!\p"
+	.string "Hey, hang on a second! Are you {PLAYER}?\n"
+	.string "The {PLAYER} from HOENN?$"
 
 Route25_SeaCottage_Text_LanetteWrites:
-	.string "LANETTE writes to me about you!\p"
-	.string "You keep your POKéMON in her STORAGE\n"
-	.string "SYSTEM, don't you?\p"
-	.string "I built the first one, right here. She's\n"
-	.string "the one who made it something people\l"
-	.string "like to use.\p"
-	.string "We've never met, she and I.\n"
-	.string "We just write.$"
+	.string "LANETTE writes to me about you all the\n"
+	.string "time! You keep your POKéMON in her\l"
+	.string "STORAGE SYSTEM, don't you?\p"
+	.string "I built the very first one right here in\n"
+	.string "this cottage, but she's the one who\l"
+	.string "made it so easy for everybody to use!\p"
+	.string "It's funny, though. We've been writing\n"
+	.string "to each other for years, but we've\l"
+	.string "never actually met!$"
 
 Route25_SeaCottage_Text_TwoGems:
 	.string "Do you know why a PC in KANTO can find\n"
@@ -71,9 +72,10 @@ Route25_SeaCottage_EventScript_Computer::
 	end
 
 Route25_SeaCottage_Text_Teleporter:
-	.string "The TELEPORTER is switched off.\p"
-	.string "There's a note taped to it.\n"
-	.string "“NOT with a CLEFAIRY nearby!!”$"
+	.string "The TELEPORTER is switched off.\n"
+	.string "There's a note taped to it.\p"
+	.string "“Do NOT use this when there's a\n"
+	.string "CLEFAIRY nearby!!”$"
 
 Route25_SeaCottage_EventScript_Teleporter::
 	msgbox Route25_SeaCottage_Text_Teleporter, MSGBOX_SIGN

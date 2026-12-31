@@ -13,9 +13,10 @@ SSAnne_1F_Room1_Text_ImAGlobalPoliceAgent:
 	.string "They're up to nothing good!$"
 
 SSAnne_1F_Room1_Text_Gentleman:
-	.string "Shh! I'm a GLOBAL POLICE agent. I've\n"
-	.string "been on the trail of TEAM ROCKET for\l"
-	.string "two years.\p"
-	.string "They disbanded? …When?\p"
-	.string "…Nobody tell the office. The food on\n"
-	.string "this ship is excellent.$"
+	.string "Shh! I'm a GLOBAL POLICE agent, and\n"
+	.string "I've been on the trail of TEAM ROCKET\l"
+	.string "for two years now!\p"
+	.string "…What? They disbanded? When did that\n"
+	.string "happen?\p"
+	.string "Please don't tell my office about it!\n"
+	.string "The food on this ship is excellent!$"

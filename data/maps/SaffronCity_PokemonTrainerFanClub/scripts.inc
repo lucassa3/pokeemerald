@@ -3,57 +3,63 @@ SaffronCity_PokemonTrainerFanClub_MapScripts::
 	.byte 0
 
 SaffronCity_PokemonTrainerFanClub_Text_LittleGirl:
-	.string "RED! RED! RED!\p"
-	.string "…We do it once an hour. So that it's\n"
-	.string "ready.$"
+	.string "RED! RED! RED! RED!\p"
+	.string "We shout for him once every hour, so\n"
+	.string "that we'll be ready if he ever comes\l"
+	.string "back!$"
 
 SaffronCity_PokemonTrainerFanClub_EventScript_LittleGirl::
 	msgbox SaffronCity_PokemonTrainerFanClub_Text_LittleGirl, MSGBOX_NPC
 	end
 
 SaffronCity_PokemonTrainerFanClub_Text_Youngster:
-	.string "This was his fan club. RED's. There were\n"
-	.string "so many of us that we had to stand on\l"
-	.string "the stairs.\p"
-	.string "There aren't any stairs. We built some.$"
+	.string "This used to be RED's fan club! There\n"
+	.string "were so many of us that people had to\l"
+	.string "stand on the stairs!\p"
+	.string "We didn't have any stairs, so we built\n"
+	.string "some just for that!$"
 
 SaffronCity_PokemonTrainerFanClub_EventScript_Youngster::
 	msgbox SaffronCity_PokemonTrainerFanClub_Text_Youngster, MSGBOX_NPC
 	end
 
 SaffronCity_PokemonTrainerFanClub_Text_Gentleman:
-	.string "I've written to him every week. The\n"
-	.string "letters come back, very neatly, with a\l"
-	.string "different stamp on each.\p"
-	.string "He's seen such a lot of places.$"
+	.string "I still write a letter to RED every\n"
+	.string "single week! They always get sent back\l"
+	.string "to me, because nobody can find him, but\l"
+	.string "they've got such lovely stamps on\l"
+	.string "them!$"
 
 SaffronCity_PokemonTrainerFanClub_EventScript_Gentleman::
 	msgbox SaffronCity_PokemonTrainerFanClub_Text_Gentleman, MSGBOX_NPC
 	end
 
 SaffronCity_PokemonTrainerFanClub_Text_CrushGirl:
-	.string "The others say he's coming back. I say,\n"
-	.string "a fan isn't somebody who waits.\p"
-	.string "A fan's somebody who trains!$"
+	.string "The others just sit around and wait for\n"
+	.string "RED to come back. But if you're really a\l"
+	.string "fan of a TRAINER, you should go out and\l"
+	.string "train, too!$"
 
 SaffronCity_PokemonTrainerFanClub_EventScript_CrushGirl::
 	msgbox SaffronCity_PokemonTrainerFanClub_Text_CrushGirl, MSGBOX_NPC
 	end
 
 SaffronCity_PokemonTrainerFanClub_Text_BlackBelt:
-	.string "I'm a BRUNO man. BRUNO answers his\n"
-	.string "letters.\p"
-	.string "He writes, “Hoo hah.” It's a comfort.$"
+	.string "I'm a BRUNO fan, because he answers\n"
+	.string "every single one of my letters!\p"
+	.string "He only ever writes “Hoo hah!” but it\n"
+	.string "really cheers me up when I'm feeling\l"
+	.string "down.$"
 
 SaffronCity_PokemonTrainerFanClub_EventScript_BlackBelt::
 	msgbox SaffronCity_PokemonTrainerFanClub_Text_BlackBelt, MSGBOX_NPC
 	end
 
 SaffronCity_PokemonTrainerFanClub_Text_Rocker:
-	.string "You can like someone who never calls,\n"
-	.string "you know. I like a band that broke up in\l"
-	.string "the seventies.\p"
-	.string "The records still go round.$"
+	.string "It doesn't bother me that RED never\n"
+	.string "comes by. My favorite band broke up\l"
+	.string "years ago, but I still listen to their\l"
+	.string "records every day!$"
 
 SaffronCity_PokemonTrainerFanClub_EventScript_Rocker::
 	msgbox SaffronCity_PokemonTrainerFanClub_Text_Rocker, MSGBOX_NPC
@@ -71,19 +77,20 @@ SaffronCity_PokemonTrainerFanClub_EventScript_Beauty::
 	end
 
 SaffronCity_PokemonTrainerFanClub_Text_WomanGift:
-	.string "Oh! It's you! The CHAMPION from HOENN!\n"
-	.string "We took a vote.\p"
-	.string "You can't be our favorite. That's\n"
-	.string "taken. But there's a chair free, and\l"
-	.string "it's got your name on it now.\p"
-	.string "We'd bought these for him. They don't\n"
-	.string "keep, you know. Well, they do. It's us\l"
-	.string "who don't.$"
+	.string "Oh, it's you! You're the CHAMPION from\n"
+	.string "HOENN! We just took a vote about you!\p"
+	.string "You can't be our favorite TRAINER,\n"
+	.string "because RED still is. But we've got a\l"
+	.string "free chair here, so we put your name on\l"
+	.string "it!\p"
+	.string "We bought these for RED, but he never\n"
+	.string "came by to eat them. We'd like you to\l"
+	.string "have them instead!$"
 
 SaffronCity_PokemonTrainerFanClub_Text_WomanAfter:
-	.string "A POKéMON that lives in a LUXURY BALL\n"
-	.string "gets fond of you faster.\p"
-	.string "It's the cushions.$"
+	.string "If you catch a POKéMON in a LUXURY\n"
+	.string "BALL, it'll grow fond of you faster. It\l"
+	.string "must be really comfortable in there!$"
 
 SaffronCity_PokemonTrainerFanClub_EventScript_Woman::
 	lock
@@ -103,9 +110,10 @@ SaffronCity_PokemonTrainerFanClub_EventScript_WomanAfter::
 	end
 
 SaffronCity_PokemonTrainerFanClub_Text_WomanEarly:
-	.string "We're choosing somebody new to cheer\n"
-	.string "for. It isn't easy. Nobody waves the\l"
-	.string "way he didn't.$"
+	.string "We're trying to choose somebody new to\n"
+	.string "cheer for, but it isn't easy.\p"
+	.string "RED never even waved at us, and he was\n"
+	.string "so cool when he didn't do it!$"
 
 SaffronCity_PokemonTrainerFanClub_EventScript_WomanEarly::
 	msgbox SaffronCity_PokemonTrainerFanClub_Text_WomanEarly, MSGBOX_DEFAULT
@@ -113,12 +121,15 @@ SaffronCity_PokemonTrainerFanClub_EventScript_WomanEarly::
 	end
 
 SaffronCity_PokemonTrainerFanClub_Text_PokemonJournalBruno:
-	.string "POKéMON JOURNAL Special feature on\n"
-	.string "BRUNO of the ELITE FOUR.\p"
-	.string "BRUNO trains in the mountains. He only\n"
-	.string "comes down for the hot springs.\p"
-	.string "He says he once passed a boy on the way\n"
-	.string "up. They nodded.$"
+	.string "POKéMON JOURNAL\n"
+	.string "Special Feature: BRUNO of the ELITE\l"
+	.string "FOUR!\p"
+	.string "“BRUNO trains deep in the mountains,\n"
+	.string "and he only comes down for the hot\l"
+	.string "springs. He says that he once passed a\l"
+	.string "boy who was on his way up. They nodded\l"
+	.string "to each other, and neither of them said\l"
+	.string "a word.”$"
 
 SaffronCity_PokemonTrainerFanClub_EventScript_PokemonJournalBruno::
 	msgbox SaffronCity_PokemonTrainerFanClub_Text_PokemonJournalBruno, MSGBOX_SIGN

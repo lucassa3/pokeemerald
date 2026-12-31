@@ -10,10 +10,11 @@ Route19_Text_RichardDefeat:
 	.string "Warm enough!$"
 
 Route19_Text_RichardPostBattle:
-	.string "It's a good poster. There's a man on it\n"
-	.string "with a whistle.\p"
-	.string "I've never been in the water. I'm very\n"
-	.string "well prepared.$"
+	.string "It's a really good poster! There's a\n"
+	.string "man with a whistle on it.\p"
+	.string "I've read it so many times that I know\n"
+	.string "it by heart, but I haven't actually\l"
+	.string "been in the water yet!$"
 
 Route19_EventScript_Richard::
 	trainerbattle_single TRAINER_SWIMMER_MALE_RICHARD, Route19_Text_RichardIntro, Route19_Text_RichardDefeat
@@ -21,15 +22,17 @@ Route19_EventScript_Richard::
 	end
 
 Route19_Text_ReeceIntro:
-	.string "Wait! Have you eaten? You have to wait\n"
-	.string "after eating!$"
+	.string "Wait! Have you just eaten something?\n"
+	.string "You're supposed to wait for a while\l"
+	.string "before you go in the water!$"
 
 Route19_Text_ReeceDefeat:
 	.string "I told you to wait!$"
 
 Route19_Text_ReecePostBattle:
-	.string "TENTACOOL sting. They don't mean it.\n"
-	.string "It's how they shake hands.$"
+	.string "A TENTACOOL might sting you, but it\n"
+	.string "doesn't mean any harm. I think that\l"
+	.string "it's just their way of shaking hands!$"
 
 Route19_EventScript_Reece::
 	trainerbattle_single TRAINER_SWIMMER_MALE_REECE, Route19_Text_ReeceIntro, Route19_Text_ReeceDefeat
@@ -37,16 +40,18 @@ Route19_EventScript_Reece::
 	end
 
 Route19_Text_MatthewIntro:
-	.string "I love swimming! I raced a DEWGONG once!\n"
-	.string "It let me win!$"
+	.string "I love swimming! I raced against a\n"
+	.string "DEWGONG once, and it was so nice that it\l"
+	.string "let me win!$"
 
 Route19_Text_MatthewDefeat:
 	.string "You didn't let me!$"
 
 Route19_Text_MatthewPostBattle:
-	.string "It clapped. Do you know how hard it is\n"
-	.string "to stay proud when something claps at\l"
-	.string "you like that?$"
+	.string "After our race, the DEWGONG even\n"
+	.string "clapped for me! It's really hard to act\l"
+	.string "proud when something is clapping at you\l"
+	.string "like that!$"
 
 Route19_EventScript_Matthew::
 	trainerbattle_single TRAINER_SWIMMER_MALE_MATTHEW, Route19_Text_MatthewIntro, Route19_Text_MatthewDefeat
@@ -54,15 +59,16 @@ Route19_EventScript_Matthew::
 	end
 
 Route19_Text_DouglasIntro:
-	.string "What's beyond the horizon? I used to\n"
-	.string "ask everyone.$"
+	.string "What's beyond the horizon? I ask\n"
+	.string "everybody that, but nobody ever tells\l"
+	.string "me!$"
 
 Route19_Text_DouglasDefeat:
 	.string "More water!$"
 
 Route19_Text_DouglasPostBattle:
-	.string "HOENN, it turns out! Somebody could've\n"
-	.string "just said!$"
+	.string "You mean HOENN is over there? Somebody\n"
+	.string "could've just told me that!$"
 
 Route19_EventScript_Douglas::
 	trainerbattle_single TRAINER_SWIMMER_MALE_DOUGLAS, Route19_Text_DouglasIntro, Route19_Text_DouglasDefeat
@@ -70,17 +76,19 @@ Route19_EventScript_Douglas::
 	end
 
 Route19_Text_DavidIntro:
-	.string "In HOENN, they dive! All the way down!\n"
-	.string "Is it true?$"
+	.string "Is it true that people in HOENN can dive\n"
+	.string "all the way down to the bottom of the\l"
+	.string "sea?$"
 
 Route19_Text_DavidDefeat:
 	.string "All the way down!$"
 
 Route19_Text_DavidPostBattle:
-	.string "I tried it here. It's a nice, sandy\n"
-	.string "bottom, with one shoe.\p"
-	.string "I left the shoe. It's somebody's\n"
-	.string "landmark by now.$"
+	.string "I tried diving here, but there was\n"
+	.string "nothing down there except for sand and\l"
+	.string "somebody's old shoe.\p"
+	.string "I left it where it was, because the fish\n"
+	.string "seemed to like it!$"
 
 Route19_EventScript_David::
 	trainerbattle_single TRAINER_SWIMMER_MALE_DAVID, Route19_Text_DavidIntro, Route19_Text_DavidDefeat
@@ -95,9 +103,10 @@ Route19_Text_TonyDefeat:
 	.string "That was one of them!$"
 
 Route19_Text_TonyPostBattle:
-	.string "The funny thing is, I can't remember\n"
-	.string "what they were. I still come. I like the\l"
-	.string "sea.$"
+	.string "It worked so well that I can't even\n"
+	.string "remember what I was trying to forget!\l"
+	.string "But I like the sea, so I still come here\l"
+	.string "every day.$"
 
 Route19_EventScript_Tony::
 	trainerbattle_single TRAINER_SWIMMER_MALE_TONY, Route19_Text_TonyIntro, Route19_Text_TonyDefeat
@@ -105,17 +114,17 @@ Route19_EventScript_Tony::
 	end
 
 Route19_Text_AnyaIntro:
-	.string "I love your ride! I swam all this way, and\n"
-	.string "you're not even wet!$"
+	.string "I love your ride! I had to swim all this\n"
+	.string "way, but you're not even wet!$"
 
 Route19_Text_AnyaDefeat:
 	.string "Splash!$"
 
 Route19_Text_AnyaPostBattle:
 	.string "It's still a long way to the SEAFOAM\n"
-	.string "ISLANDS…\p"
-	.string "I meant to turn back. Then I got the\n"
-	.string "hang of floating.$"
+	.string "ISLANDS… I was going to turn back, but\l"
+	.string "floating around out here is so much fun\l"
+	.string "that I forgot!$"
 
 Route19_EventScript_Anya::
 	trainerbattle_single TRAINER_SWIMMER_FEMALE_ANYA, Route19_Text_AnyaIntro, Route19_Text_AnyaDefeat
@@ -123,17 +132,18 @@ Route19_EventScript_Anya::
 	end
 
 Route19_Text_AliceIntro:
-	.string "Swimming's great! Sunburns aren't!\n"
-	.string "I've got the hat, the cream and the\l"
-	.string "POKéMON!$"
+	.string "Swimming's great, but sunburns aren't!\n"
+	.string "That's why I brought my hat, my sun\l"
+	.string "cream and all of my POKéMON!$"
 
 Route19_Text_AliceDefeat:
 	.string "I lost the hat!$"
 
 Route19_Text_AlicePostBattle:
 	.string "My boyfriend wanted to see SEAFOAM\n"
-	.string "ISLANDS. He's from a hot town. He'd\l"
-	.string "never touched snow.$"
+	.string "ISLANDS. He comes from a really hot\l"
+	.string "town, so he'd never touched snow\l"
+	.string "before!$"
 
 Route19_EventScript_Alice::
 	trainerbattle_single TRAINER_SWIMMER_FEMALE_ALICE, Route19_Text_AliceIntro, Route19_Text_AliceDefeat
@@ -148,10 +158,11 @@ Route19_Text_AxleDefeat:
 	.string "Treachery!$"
 
 Route19_Text_AxlePostBattle:
-	.string "My leg cramped up out here once. A\n"
-	.string "LAPRAS put me on its back and took me\l"
-	.string "to the beach.\p"
-	.string "It wouldn't take any money.$"
+	.string "My leg cramped up out here once, but\n"
+	.string "then a LAPRAS came along and carried me\l"
+	.string "to the beach on its back!\p"
+	.string "I tried to pay it for the ride, but it\n"
+	.string "wouldn't take my money!$"
 
 Route19_EventScript_Axle::
 	trainerbattle_single TRAINER_SWIMMER_MALE_AXLE, Route19_Text_AxleIntro, Route19_Text_AxleDefeat
@@ -159,16 +170,18 @@ Route19_EventScript_Axle::
 	end
 
 Route19_Text_ConnieIntro:
-	.string "My friends all swam ahead! They do it\n"
-	.string "every time! I like it back here!$"
+	.string "My friends all swam ahead without me!\n"
+	.string "They do it every single time, but I kind\l"
+	.string "of like it back here.$"
 
 Route19_Text_ConnieDefeat:
 	.string "Wait for me!$"
 
 Route19_Text_ConniePostBattle:
-	.string "From behind, you see everybody get\n"
-	.string "there. It's the best place to swim,\l"
-	.string "really.$"
+	.string "When you swim behind everybody else,\n"
+	.string "you get to see all of them arrive!\l"
+	.string "That's why it's my favorite place to\l"
+	.string "be.$"
 
 Route19_EventScript_Connie::
 	trainerbattle_single TRAINER_SWIMMER_FEMALE_CONNIE, Route19_Text_ConnieIntro, Route19_Text_ConnieDefeat
@@ -176,12 +189,13 @@ Route19_EventScript_Connie::
 	end
 
 Route19_Text_LiaNotEnough:
-	.string "LIA: Bring two POKéMON! LUC gets lonely\n"
-	.string "if I watch.$"
+	.string "LIA: You have to bring two POKéMON! LUC\n"
+	.string "gets lonely if I just watch!$"
 
 Route19_Text_LiaIntro:
 	.string "LIA: My brother is a real TRAINER now! I\n"
-	.string "hold the towels!$"
+	.string "used to just hold his towel, but now I\l"
+	.string "battle with him!$"
 
 Route19_Text_LiaDefeat:
 	.string "LIA: Towels!$"

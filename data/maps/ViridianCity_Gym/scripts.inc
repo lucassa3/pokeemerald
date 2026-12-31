@@ -20,116 +20,141 @@ ViridianCity_Gym_EventScript_TryShowDad::
 	return
 
 ViridianCity_Gym_Text_GiovanniIntro:
-	.string "GIOVANNI: So. Someone finally tried the\n"
-	.string "door.\p"
-	.string "There is no TEAM ROCKET here. I came to\n"
-	.string "train.\p"
-	.string "You're from HOENN. NORMAN's child. You\n"
-	.string "stand the way he does.\p"
-	.string "A man once waited outside this GYM for\n"
-	.string "three days.\p"
-	.string "I was in here the entire time. I had\n"
-	.string "business.\p"
-	.string "He wanted nothing from me but a battle.\p"
-	.string "I've forgotten the business. I\n"
-	.string "remember him.\p"
-	.string "…You've beaten him, I hear. What did he\n"
-	.string "do, when he lost?$"
+	.string "GIOVANNI: So! Somebody finally thought\n"
+	.string "of trying the door.\p"
+	.string "You will not find TEAM ROCKET here. I\n"
+	.string "came back to this GYM alone, to train.\p"
+	.string "You are from HOENN, are you not? You\n"
+	.string "must be NORMAN's child. You stand in\l"
+	.string "exactly the same way that he does.\p"
+	.string "He once waited outside this GYM for\n"
+	.string "three whole days. I was in here the\l"
+	.string "entire time, but I had business to\l"
+	.string "attend to, so I never opened the door.\p"
+	.string "All that he wanted from me was a battle!\n"
+	.string "I no longer remember what that\l"
+	.string "business was, but I still remember him.\p"
+	.string "…I hear that you have beaten your\n"
+	.string "father. Tell me, what did he do when he\l"
+	.string "lost to you?$"
 
 ViridianCity_Gym_Text_GiovanniGlad:
-	.string "GIOVANNI: …He was glad.\p"
-	.string "I have a child, too. Red hair. My glare.\p"
-	.string "I was asked how the greatest TRAINER\n"
-	.string "could lose once, and run.\p"
-	.string "I gave no answer. I've not been asked\n"
-	.string "again.\p"
-	.string "Enough! In this room I am only a GYM\n"
-	.string "LEADER. I was that first.\p"
-	.string "Show me what he was so glad of!$"
+	.string "GIOVANNI: …He was glad, you say?\p"
+	.string "I have a child, too, with red hair and a\n"
+	.string "glare just like mine.\p"
+	.string "When I lost, my child asked me how the\n"
+	.string "greatest TRAINER in the world could\l"
+	.string "lose just once and then run away. I had\l"
+	.string "no answer to give, and I have not been\l"
+	.string "asked again since.\p"
+	.string "But enough of this! In this room, I am\n"
+	.string "only the VIRIDIAN GYM LEADER, just as I\l"
+	.string "was before there was a TEAM ROCKET!\p"
+	.string "Now, show me what it was that made your\n"
+	.string "father so glad!$"
 
 ViridianCity_Gym_Text_GiovanniAgain:
-	.string "GIOVANNI: You came back.\p"
-	.string "…So that's how it's done.\p"
-	.string "Once more, then!$"
+	.string "GIOVANNI: You lost to me, and yet you\n"
+	.string "came back again.\p"
+	.string "…So that is how it is done. Very well! We\n"
+	.string "shall battle once more!$"
 
 ViridianCity_Gym_Text_GiovanniDefeat:
 	.string "GIOVANNI: …So that's how it feels.$"
 
 ViridianCity_Gym_Text_GiovanniStay:
-	.string "GIOVANNI: To lose, and stay in the room.\p"
+	.string "GIOVANNI: The last time that I lost in\n"
+	.string "this room, I walked out and left\l"
+	.string "everything behind. This time, I believe\l"
+	.string "that I will stay.\p"
 	.string "…\p"
-	.string "Here. It was made to be given away.\n"
-	.string "I've carried it long enough.$"
+	.string "Take this. A GYM LEADER is supposed to\n"
+	.string "give these away, and I have been\l"
+	.string "holding on to this one for far too long.$"
 
 ViridianCity_Gym_Text_GiovanniBadge:
 	.string "{PLAYER} received the EARTH BADGE from\n"
 	.string "GIOVANNI.$"
 
 ViridianCity_Gym_Text_GiovanniTM:
-	.string "GIOVANNI: And this. I wrote it myself,\n"
-	.string "before there was a TEAM ROCKET. It's\l"
-	.string "the last honest thing I made.$"
+	.string "GIOVANNI: And take this, too. I made it\n"
+	.string "myself when I was only a GYM LEADER. It\l"
+	.string "may be the last honest thing that I\l"
+	.string "ever made.$"
 
 ViridianCity_Gym_Text_GiovanniExplainTM:
-	.string "GIOVANNI: TM26 is EARTHQUAKE. It\n"
-	.string "strikes everything that's standing.\l"
-	.string "Friends, too.\p"
-	.string "I ought to have read my own label.$"
+	.string "GIOVANNI: TM26 contains EARTHQUAKE. It\n"
+	.string "is a powerful attack, but it strikes\l"
+	.string "everybody who is standing nearby, even\l"
+	.string "your own friends.\p"
+	.string "I should have paid more attention to\n"
+	.string "that myself.$"
 
 ViridianCity_Gym_Text_AdminBoss:
-	.string "ADMIN: BOSS! It's really you! We kept\n"
-	.string "everything ready for you!$"
+	.string "ADMIN: BOSS! It's really you! We've\n"
+	.string "kept everything ready for you, just the\l"
+	.string "way that you left it!$"
 
 ViridianCity_Gym_Text_Finished:
 	.string "GIOVANNI: TEAM ROCKET is finished.$"
 
 ViridianCity_Gym_Text_NeverTold:
-	.string "ADMIN: You never told us that! Some kid\n"
-	.string "told us!$"
+	.string "ADMIN: But you never told us that\n"
+	.string "yourself! We had to hear it from some\l"
+	.string "kid!$"
 
 ViridianCity_Gym_Text_NeverDid:
-	.string "GIOVANNI: …No. I never did.\p"
-	.string "I am telling you now. It's finished. Go\n"
-	.string "home.$"
+	.string "GIOVANNI: …No, I never did tell you. I\n"
+	.string "should have, so I am telling you now.\l"
+	.string "TEAM ROCKET is finished, and all of you\l"
+	.string "should go home.$"
 
 ViridianCity_Gym_Text_WellWait:
-	.string "ADMIN: …\p"
-	.string "Then we'll wait. One year. Three years.\n"
-	.string "We're good at it.$"
+	.string "ADMIN: …Then we'll just wait for you! We\n"
+	.string "don't care if it takes one more year or\l"
+	.string "even three! We've gotten really good\l"
+	.string "at waiting!$"
 
 ViridianCity_Gym_Text_GruntHome:
-	.string "GRUNT: …Home?\p"
-	.string "GRUNT: My mom kept my room. I've got a\n"
-	.string "bus timetable. I know it by heart.$"
+	.string "GRUNT: …Did he say that we can go home?\p"
+	.string "GRUNT: My mom kept my old room for me!\n"
+	.string "I've even got the bus timetable, and I\l"
+	.string "know it by heart!$"
 
 ViridianCity_Gym_Text_AdminBall:
-	.string "ADMIN: Then what about this? I got it\n"
-	.string "for you. All by myself.\p"
-	.string "He holds out the MASTER BALL.$"
+	.string "ADMIN: But BOSS, look what I got for\n"
+	.string "you! I did it all by myself!\p"
+	.string "The ADMIN held out the MASTER BALL.$"
 
 ViridianCity_Gym_Text_PutAway:
 	.string "GIOVANNI: …Put that away.$"
 
 ViridianCity_Gym_Text_AdminRuns:
-	.string "ADMIN: You wanted it more than you ever\n"
-	.string "wanted us!\p"
-	.string "Fine. I'll fetch it for you. You'll see.\n"
-	.string "You'll come home.$"
+	.string "ADMIN: You always wanted that POKéMON\n"
+	.string "more than you ever wanted us!\p"
+	.string "Fine! Then I'll go and catch it for you,\n"
+	.string "and once you've got it back, you'll\l"
+	.string "come home to us! You'll see!$"
 
 ViridianCity_Gym_Text_GiovanniGo:
-	.string "GIOVANNI: I paid for it to be made. Then\n"
-	.string "it opened its eyes.\p"
-	.string "It asked me what it was for. I told it.\n"
-	.string "“For me.”\p"
-	.string "It was the wrong answer.\p"
-	.string "It left. I've had a year to think of a\n"
-	.string "better one.\p"
-	.string "He'll wake it. CERULEAN. You're faster\n"
-	.string "than I am. Go!$"
+	.string "GIOVANNI: That fool! I was the one who\n"
+	.string "paid to have that POKéMON made.\p"
+	.string "When it first opened its eyes, it asked\n"
+	.string "me what it was made for, and I told it\l"
+	.string "that it was made for me. That was the\l"
+	.string "wrong answer, so it left.\p"
+	.string "I have had a year to think of a better\n"
+	.string "one.\p"
+	.string "It is sleeping in the cave near\n"
+	.string "CERULEAN CITY, and now it is going to be\l"
+	.string "woken up! You are faster than I am, so\l"
+	.string "go!$"
 
 ViridianCity_Gym_Text_GiovanniGoAgain:
-	.string "GIOVANNI: CERULEAN! Don't wait for me.\n"
-	.string "People have done enough of that.$"
+	.string "GIOVANNI: Hurry to CERULEAN CITY! And\n"
+	.string "do not wait for me! Too many people\l"
+	.string "have wasted their time doing that\l"
+	.string "already.$"
 
 ViridianCity_Gym_EventScript_Giovanni::
 	lock
@@ -313,23 +338,28 @@ ViridianCity_Gym_EventScript_GymStatuePlayerWon::
 	end
 
 ViridianCity_Gym_Text_Dad:
-	.string "DAD: {PLAYER}.\p"
-	.string "It's smaller than I thought.\p"
-	.string "I've walked around this room in my head\n"
-	.string "for years. In my head it had a higher\l"
-	.string "ceiling.\p"
+	.string "DAD: Oh, {PLAYER}! So this is the room.\n"
+	.string "It's a lot smaller than I thought it\l"
+	.string "would be!\p"
+	.string "I've been imagining this GYM for so\n"
+	.string "many years that I'd given it a much\l"
+	.string "higher ceiling.\p"
 	.string "…\p"
-	.string "There's a worn spot on the floor, at\n"
-	.string "the far end. That's what happens when\l"
-	.string "somebody stands in one place every day.\p"
-	.string "I've got one just like it at home.\p"
-	.string "…Go on ahead. I'll stay a little longer.\n"
-	.string "Then I'll go and do something about\l"
-	.string "mine.$"
+	.string "Do you see that worn spot on the floor,\n"
+	.string "over at the far end? That's what\l"
+	.string "happens when a GYM LEADER stands in\l"
+	.string "the same place every single day.\p"
+	.string "I've got a spot just like it back in\n"
+	.string "PETALBURG.\p"
+	.string "…You go on ahead, {PLAYER}. I'd like to\n"
+	.string "stay here a little longer, and then I'm\l"
+	.string "going to go home and do something\l"
+	.string "about mine!$"
 
 ViridianCity_Gym_Text_DadAgain:
-	.string "DAD: I'm fine. It's only that somebody\n"
-	.string "has left a light on.$"
+	.string "DAD: Don't worry, I'm fine! I only\n"
+	.string "wanted to look around a little more. And\l"
+	.string "somebody has left the lights on in here!$"
 
 ViridianCity_Gym_EventScript_Dad::
 	lock
@@ -359,10 +389,11 @@ ViridianCity_Gym_Text_BoneToPC:
 	.string "to the PC.$"
 
 ViridianCity_Gym_Text_GiovanniBone:
-	.string "GIOVANNI: …And a bone. TEAM ROCKET sold\n"
-	.string "hundreds. I kept this one on my desk.$"
+	.string "GIOVANNI: …And there is one more thing.\n"
+	.string "TEAM ROCKET sold hundreds of these\l"
+	.string "bones, but I kept this one on my desk.$"
 
 ViridianCity_Gym_Text_GiovanniExplainBone:
-	.string "GIOVANNI: It was never mine. A CUBONE\n"
-	.string "should have it.\p"
-	.string "They don't let me come near.$"
+	.string "GIOVANNI: That bone was never mine to\n"
+	.string "keep. It should belong to a CUBONE, but\l"
+	.string "none of them will ever let me come near.$"

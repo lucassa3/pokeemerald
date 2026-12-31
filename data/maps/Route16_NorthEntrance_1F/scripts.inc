@@ -10,19 +10,22 @@ Route16_NorthEntrance_1F_OnTransition::
 	end
 
 Route16_NorthEntrance_1F_Text_Shut:
-	.string "CYCLING ROAD is closed! It's the wind.\p"
-	.string "Nobody can stop until FUCHSIA CITY.\n"
-	.string "One of them went through a hedge. He\l"
-	.string "said that it was the best day of his\l"
-	.string "life.\p"
-	.string "They're putting in a second hedge.$"
+	.string "CYCLING ROAD is closed, because the\n"
+	.string "wind is much too strong!\p"
+	.string "People can't stop until they get to\n"
+	.string "FUCHSIA CITY! One of them went flying\l"
+	.string "right through a hedge, and he told us\l"
+	.string "that it was the best day of his life!\p"
+	.string "We're putting in a second hedge now,\n"
+	.string "just to be safe.$"
 
 Route16_NorthEntrance_1F_Text_Opened:
-	.string "The second hedge is up! CYCLING ROAD is\n"
-	.string "open!\p"
-	.string "It's downhill all the way to the sea.\n"
-	.string "Hold the B Button to brake.\p"
-	.string "…Nobody ever holds the B Button.$"
+	.string "CYCLING ROAD is open again! We finally\n"
+	.string "finished putting up the second hedge!\p"
+	.string "It's downhill all the way to the sea, so\n"
+	.string "hold the B Button if you need to brake.\p"
+	.string "…I tell that to everybody, but I've\n"
+	.string "never seen anyone do it!$"
 
 Route16_NorthEntrance_1F_Movement_StepRight:
 	walk_right
@@ -66,8 +69,9 @@ Route16_NorthEntrance_1F_EventScript_CheckForBike::
 Route16_NorthEntrance_1F_Text_NeedBike:
 	.string "Excuse me! You need a BIKE to go out on\n"
 	.string "CYCLING ROAD!\p"
-	.string "It's a slope. People on foot arrive all\n"
-	.string "at once.$"
+	.string "It's such a steep slope that people\n"
+	.string "without one end up rolling down the\l"
+	.string "whole way!$"
 
 Route16_NorthEntrance_1F_EventScript_SayShut::
 	msgbox Route16_NorthEntrance_1F_Text_Shut, MSGBOX_DEFAULT
@@ -90,11 +94,13 @@ Route16_NorthEntrance_1F_EventScript_LeaveCyclingRoad::
 	end
 
 Route16_NorthEntrance_1F_Text_OldMan:
-	.string "They all want to go down CYCLING ROAD.\n"
-	.string "It's downhill. It's by the sea.\p"
-	.string "I go through here on foot. Nobody ever\n"
-	.string "asks me what's on the other side.\p"
-	.string "It's a very nice house.$"
+	.string "All of those young people only care\n"
+	.string "about racing down CYCLING ROAD to the\l"
+	.string "sea.\p"
+	.string "I just walk through here every day, and\n"
+	.string "nobody ever asks me what's on the\l"
+	.string "other side. There's a very nice house\l"
+	.string "there, you know!$"
 
 Route16_NorthEntrance_1F_EventScript_OldMan::
 	msgbox Route16_NorthEntrance_1F_Text_OldMan, MSGBOX_NPC

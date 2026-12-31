@@ -52,31 +52,33 @@ SSAnne_CaptainsOffice_Text_RubbedCaptainsBack:
 	.string "Rub-rub…$"
 
 SSAnne_CaptainsOffice_Text_ThankYou:
-	.string "CAPTAIN: Whew… Thank you.\p"
-	.string "A boy did that for me, this time\n"
-	.string "last year.\p"
-	.string "Never said a word, that one.\n"
-	.string "Best passenger I ever carried.\p"
-	.string "…Well! Let's bring her in!$"
+	.string "CAPTAIN: Whew… Thank you! I feel much\n"
+	.string "better now.\p"
+	.string "You know, a boy rubbed my back just like\n"
+	.string "that, this time last year. He never said\l"
+	.string "a single word, but he was the best\l"
+	.string "passenger that I've ever had!\p"
+	.string "…Well, then! Let's bring her into port!$"
 
 SSAnne_CaptainsOffice_Text_ArrivedInVermilion:
-	.string "CAPTAIN: Here we are!\n"
-	.string "VERMILION CITY, KANTO!\p"
-	.string "Go on ashore. I hear someone's\n"
-	.string "waiting for you on the pier.$"
+	.string "CAPTAIN: Here we are! This is VERMILION\n"
+	.string "CITY, in the KANTO region!\p"
+	.string "You can go ashore now. I hear that\n"
+	.string "somebody's waiting for you on the pier.$"
 
 SSAnne_CaptainsOffice_Text_CabinIsYours:
-	.string "CAPTAIN: There's always a cabin\n"
-	.string "for you on this ship, {PLAYER}.\p"
-	.string "Whenever you miss HOENN, tell the\n"
-	.string "sailor on the pier.\p"
-	.string "And… bring your hands along.\n"
-	.string "The sea is rough out there.$"
+	.string "CAPTAIN: There will always be a cabin\n"
+	.string "for you on this ship, {PLAYER}! If you\l"
+	.string "ever get homesick for HOENN, just tell\l"
+	.string "the sailor on the pier.\p"
+	.string "And, um… Could you rub my back again if\n"
+	.string "the sea gets rough?$"
 
 SSAnne_CaptainsOffice_Text_YuckShouldntHaveLooked:
 	.string "Yuck!\n"
 	.string "Shouldn't have looked!$"
 
 SSAnne_CaptainsOffice_Text_HowToConquerSeasickness:
-	.string "How to Conquer Seasickness…\p"
-	.string "The bookmark is on page one.$"
+	.string "“How to Conquer Seasickness”\p"
+	.string "The bookmark is still on page one. The\n"
+	.string "CAPTAIN must get sick when he reads!$"

@@ -98,23 +98,25 @@ CeladonCity_DepartmentStore_3F_Text_RedGreenBothArePokemon:
 	.string "Both are POKéMON!$"
 
 CeladonCity_DepartmentStore_3F_Text_CounterTutorAsk:
-	.string "Oh, hi! I just finished POKéMON again.\n"
-	.string "That's the fourth time.\p"
-	.string "You learn things the fourth time. Like\n"
-	.string "when to wait, and hit back.\p"
-	.string "Want me to teach one of your POKéMON\n"
-	.string "to COUNTER?$"
+	.string "Oh, hi! I just finished playing POKéMON\n"
+	.string "for the fourth time!\p"
+	.string "You notice all sorts of things the\n"
+	.string "fourth time around, like when it's\l"
+	.string "better to take a hit and give it right\l"
+	.string "back.\p"
+	.string "That's how COUNTER works! Do you want\n"
+	.string "me to teach it to one of your POKéMON?$"
 
 CeladonCity_DepartmentStore_3F_Text_CounterTutorNo:
-	.string "Not now? I'll be here. I'm starting\n"
-	.string "over tonight.$"
+	.string "Not now? Well, you know where to find\n"
+	.string "me. I'm starting a new game tonight!$"
 
 CeladonCity_DepartmentStore_3F_Text_CounterTutorWhich:
 	.string "Which POKéMON wants to learn COUNTER?$"
 
 CeladonCity_DepartmentStore_3F_Text_CounterTutorThanks:
-	.string "It has to get hit first. That's the\n"
-	.string "hard part.$"
+	.string "You have to get hit first to use\n"
+	.string "COUNTER, and that's the hard part!$"
 
 CeladonCity_DepartmentStore_3F_EventScript_CounterTutorDeclined::
 	msgbox CeladonCity_DepartmentStore_3F_Text_CounterTutorNo, MSGBOX_DEFAULT
@@ -123,14 +125,14 @@ CeladonCity_DepartmentStore_3F_EventScript_CounterTutorDeclined::
 
 CeladonCity_DepartmentStore_3F_Text_GBAKid3:
 	.string "My HAUNTER turned into a GENGAR while I\n"
-	.string "was trading it!\p"
-	.string "I wanted a HAUNTER! I was so angry with\n"
-	.string "it.\p"
-	.string "…It's my best friend. Don't tell it I\n"
-	.string "said that.$"
+	.string "was trading it! I wanted a HAUNTER, so I\l"
+	.string "was really angry about it!\p"
+	.string "…But now it's my best friend. Please\n"
+	.string "don't tell it that I was angry!$"
 
 CeladonCity_DepartmentStore_3F_Text_GBAKid2:
 	.string "My buddy traded me his KANGASKHAN for\n"
 	.string "my HAUNTER.\p"
-	.string "He wants to trade it back now. The\n"
-	.string "KANGASKHAN won't get in the BALL.$"
+	.string "He wants to trade it back now, but the\n"
+	.string "KANGASKHAN likes it here and won't get\l"
+	.string "back in its BALL!$"

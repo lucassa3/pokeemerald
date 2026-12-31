@@ -44,19 +44,22 @@ PewterCity_Museum_1F_Text_BoughtColorTVForMoonLanding:
 
 PewterCity_Museum_1F_Text_RunningSpaceExhibitThisMonth:
 	.string "This month, we're running a space\n"
-	.string "exhibit.\p"
-	.string "We say that every month. Nobody wants\n"
-	.string "to be the one to take down the shuttle.$"
+	.string "exhibit!\p"
+	.string "We've been saying that every month,\n"
+	.string "because nobody wants to be the one who\l"
+	.string "has to take down the space shuttle!$"
 
 PewterCity_Museum_1F_Text_AskedDaddyToCatchPikachu:
-	.string "I want a PIKACHU! It's so cute!\p"
-	.string "I asked my daddy to catch me one!\p"
-	.string "He says he's still looking. He came home\n"
-	.string "with twigs in his hair.$"
+	.string "I want a PIKACHU! It's so cute! I asked\n"
+	.string "my daddy to catch me one!\p"
+	.string "He says that he's still looking for one,\n"
+	.string "but he always comes home with nothing\l"
+	.string "but twigs in his hair!$"
 
 PewterCity_Museum_1F_Text_PikachuSoonIPromise:
-	.string "Yeah, a PIKACHU, soon!\p"
-	.string "…Say, you're a TRAINER. Do they bite?$"
+	.string "Yeah, a PIKACHU, soon! I promise!\p"
+	.string "…Say, you're a TRAINER, so you'd know.\n"
+	.string "Do those things bite?$"
 
 PewterCity_Museum_1F_Text_SpaceShuttle:
 	.string "Space Shuttle$"
@@ -89,15 +92,16 @@ PewterCity_Museum_2F_EventScript_StevenLater::
 	end
 
 PewterCity_Museum_2F_Text_StevenMet:
-	.string "STEVEN: Hm? …{PLAYER}! In KANTO!\p"
-	.string "I came to see this stone. It fell from\n"
-	.string "the sky onto MT. MOON.\p"
-	.string "I got here on Tuesday, meaning to stay\n"
-	.string "an hour.\p"
-	.string "…What day is it?\p"
-	.string "Never mind. I went up the mountain and\n"
-	.string "found a small one. Here. You should have\l"
-	.string "it.$"
+	.string "STEVEN: Hm? …Oh, {PLAYER}! I didn't\n"
+	.string "expect to see you in KANTO!\p"
+	.string "I came here to look at this stone, which\n"
+	.string "fell from the sky onto MT. MOON.\p"
+	.string "I only meant to stay for an hour, but\n"
+	.string "that was on Tuesday, and I completely\l"
+	.string "lost track of time!\p"
+	.string "I went up the mountain, too, and I found\n"
+	.string "this small one there. I'd like you to\l"
+	.string "have it.$"
 
 PewterCity_Museum_2F_Text_StevenBelongs:
 	.string "STEVEN: I thought about making them an\n"
@@ -110,8 +114,9 @@ PewterCity_Museum_2F_Text_StevenBelongs:
 	.string "and nobody can take it home.$"
 
 PewterCity_Museum_2F_Text_StevenLater:
-	.string "STEVEN: I really am leaving soon.\p"
-	.string "…Did you know it changes a little when\n"
-	.string "the sun reaches that window? At about\l"
-	.string "four o'clock.\p"
-	.string "I'll just see it once more.$"
+	.string "STEVEN: I really was about to leave, but\n"
+	.string "then I noticed something!\p"
+	.string "When the sun shines through that\n"
+	.string "window at about four o'clock, the color\l"
+	.string "of this stone changes a little. I simply\l"
+	.string "have to see that one more time!$"

@@ -12,27 +12,30 @@ Route2_EastBuilding_Text_CanGetThroughRockTunnel:
 
 Route2_EastBuilding_Text_AideAsk:
 	.string "Hi! I'm one of PROF. OAK's AIDES.\p"
-	.string "If your POKéDEX has data on\n"
-	.string "{STR_VAR_1} kinds of POKéMON, I have\l"
-	.string "{STR_VAR_2} for you.\p"
-	.string "Let's see…$"
+	.string "If your POKéDEX has complete data on\n"
+	.string "{STR_VAR_1} kinds of POKéMON, I'm\l"
+	.string "supposed to give you some {STR_VAR_2}.\p"
+	.string "So, let's see how many you've caught!$"
 
 Route2_EastBuilding_Text_AideFew:
-	.string "You've caught {STR_VAR_3} kinds so\n"
-	.string "far. {STR_VAR_1} isn't far off!\p"
-	.string "I'll be here. I've brought sandwiches.$"
+	.string "You've caught {STR_VAR_3} kinds of\n"
+	.string "POKéMON so far, so you're not that far\l"
+	.string "away from {STR_VAR_1}!\p"
+	.string "I've brought plenty of sandwiches, so\n"
+	.string "I'll be waiting for you right here.$"
 
 Route2_EastBuilding_Text_AideThanks:
-	.string "{STR_VAR_3} kinds of POKéMON!\n"
-	.string "Congratulations!\p"
-	.string "…Oh! You said thank you! I'm not used\n"
-	.string "to that!$"
+	.string "You've caught {STR_VAR_3} kinds of\n"
+	.string "POKéMON! Congratulations!\p"
+	.string "…Oh, you said thank you! Most TRAINERS\n"
+	.string "just grab it and run, so I'm not used to\l"
+	.string "that!$"
 
 Route2_EastBuilding_Text_AideAfter:
 	.string "SILVERPOWDER makes BUG-type moves\n"
-	.string "stronger.\p"
-	.string "It comes off the BUTTERFREE in the\n"
-	.string "forest. It won't come off my coat.$"
+	.string "stronger. It comes off the wings of the\l"
+	.string "BUTTERFREE in the forest, and now it\l"
+	.string "won't come off my coat!$"
 
 Route2_EastBuilding_EventScript_Aide::
 	lock

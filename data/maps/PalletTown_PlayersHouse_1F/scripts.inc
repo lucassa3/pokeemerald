@@ -3,47 +3,54 @@ PalletTown_PlayersHouse_1F_MapScripts::
 	.byte 0
 
 PalletTown_PlayersHouse_1F_Text_MomHello:
-	.string "MOM: Oh! Come in, come in. HOENN? You're\n"
-	.string "far from home!\p"
-	.string "Have you eaten? Sit, sit. There's a\n"
-	.string "chair.\p"
+	.string "MOM: Oh, hello! Come in, come in! You're\n"
+	.string "from HOENN? Then you're a very long\l"
+	.string "way from home!\p"
+	.string "You must be hungry, so sit down and eat\n"
+	.string "something. I always have a spare chair.\p"
 	.string "…\p"
 	.string "All boys leave home someday. It said so\n"
 	.string "on TV.\p"
-	.string "It never says what you do the day\n"
-	.string "after.$"
+	.string "But they never tell you what you're\n"
+	.string "supposed to do with yourself the day\l"
+	.string "after that!$"
 
 PalletTown_PlayersHouse_1F_Text_MomPostcard:
-	.string "She takes a postcard from the\n"
-	.string "refrigerator door. It shows LILYCOVE\l"
-	.string "CITY, by the sea.\p"
-	.string "There's nothing written on it.\p"
-	.string "MOM: No message. Just the stamp.\n"
-	.string "That's how I know it's from him.\p"
-	.string "When he was small, I'd ask if he was\n"
-	.string "hungry.\p"
-	.string "He'd just look at the pot.\p"
-	.string "…If you should run into him, would you\n"
-	.string "give him this?\p"
-	.string "It's nothing important.$"
+	.string "She took a postcard down from the\n"
+	.string "refrigerator. It has a picture of\l"
+	.string "LILYCOVE CITY on it, but nobody wrote\l"
+	.string "anything on the back.\p"
+	.string "MOM: He didn't write a message, so\n"
+	.string "that's how I know that it's from him!\p"
+	.string "Even when he was small, he never told me\n"
+	.string "that he was hungry. He'd just stand\l"
+	.string "there and look at the pot until I\l"
+	.string "noticed!\p"
+	.string "…If you should happen to run into him,\n"
+	.string "would you give him this letter? It isn't\l"
+	.string "anything important. I just thought\l"
+	.string "that he might like to have it.$"
 
 PalletTown_PlayersHouse_1F_Text_MomNoRoom:
-	.string "MOM: Your BAG's so full! You sound just\n"
-	.string "like… Well. It'll keep. It's kept this\l"
-	.string "long.$"
+	.string "MOM: Your BAG is completely full! You're\n"
+	.string "just like my son!\p"
+	.string "That's all right, though. I'll hold on\n"
+	.string "to it until you've made some room.$"
 
 PalletTown_PlayersHouse_1F_Text_MomCallHome:
-	.string "MOM: And call your own mother. She\n"
-	.string "won't say so, but she waits.$"
+	.string "MOM: And please give your own mother a\n"
+	.string "call! She'll never tell you, but I'm\l"
+	.string "sure that she's waiting for one.$"
 
 PalletTown_PlayersHouse_1F_Text_MomRest:
-	.string "MOM: {PLAYER}! Sit down a minute. Your\n"
-	.string "POKéMON, too.$"
+	.string "MOM: {PLAYER}! You look tired. You should\n"
+	.string "sit down and rest for a while, and your\l"
+	.string "POKéMON should, too.$"
 
 PalletTown_PlayersHouse_1F_Text_MomLetterAgain:
-	.string "MOM: You haven't seen him? No, no.\n"
-	.string "There's no hurry. You're both very\l"
-	.string "busy.$"
+	.string "MOM: You haven't seen him yet? That's\n"
+	.string "all right. There's no hurry, and I'm\l"
+	.string "sure that you're both very busy.$"
 
 PalletTown_PlayersHouse_1F_EventScript_Mom::
 	lock
@@ -80,8 +87,9 @@ PalletTown_PlayersHouse_1F_EventScript_MomRest::
 PalletTown_PlayersHouse_1F_Text_TVMovie:
 	.string "There's a movie on TV. Four boys are\n"
 	.string "walking on railroad tracks.\p"
-	.string "…It's paused. It looks as if it's been\n"
-	.string "paused for a long time.$"
+	.string "…It's been paused, as if somebody was\n"
+	.string "going to come back and watch the rest\l"
+	.string "of it.$"
 
 PalletTown_PlayersHouse_1F_Text_TVBack:
 	.string "Oops, wrong side…$"
@@ -101,10 +109,12 @@ PalletTown_PlayersHouse_1F_EventScript_TVMovie::
 PalletTown_PlayersHouse_1F_Text_MomPhone:
 	.string "MOM: {PLAYER}! The phone rang last\n"
 	.string "night!\p"
-	.string "I said hello. Nobody answered. I could\n"
-	.string "hear wind.\p"
-	.string "So I told him what I'd had for dinner.\p"
-	.string "He stayed on until I finished.$"
+	.string "I said hello, but nobody answered me. All\n"
+	.string "that I could hear was the wind.\p"
+	.string "So I just told him what I'd had for\n"
+	.string "dinner, and all about what's been going\l"
+	.string "on in town. And do you know what? He\l"
+	.string "stayed on the line until I was finished!$"
 
 PalletTown_PlayersHouse_1F_EventScript_MomPhone::
 	msgbox PalletTown_PlayersHouse_1F_Text_MomPhone, MSGBOX_DEFAULT

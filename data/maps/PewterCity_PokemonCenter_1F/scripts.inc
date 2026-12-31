@@ -64,10 +64,11 @@ PewterCity_PokemonCenter_1F_Text_WhenJiggylypuffSingsMonsGetDrowsy:
 PewterCity_PokemonCenter_1F_Text_TradingMyClefairyForPikachu:
 	.string "I really wanted a PIKACHU, so I traded\n"
 	.string "my CLEFAIRY for one.\p"
-	.string "PIKACHU is great! …I wonder if CLEFAIRY\n"
-	.string "still sleeps with one eye open.$"
+	.string "PIKACHU is great! …But I still wonder\n"
+	.string "how my CLEFAIRY's doing.$"
 
 PewterCity_PokemonCenter_1F_Text_TradingPikachuWithKid:
-	.string "CLEFAIRY's great! Really!\p"
-	.string "…I kind of want to trade back. But I\n"
-	.string "don't want to be the one who asks.$"
+	.string "CLEFAIRY's great! No, really, it is!\p"
+	.string "…To be honest, I kind of want to trade\n"
+	.string "back for my PIKACHU, but I don't want\l"
+	.string "to be the one who asks!$"

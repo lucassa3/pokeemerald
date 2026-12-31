@@ -11,15 +11,17 @@ PewterCity_Gym_Text_LiamIntro:
 	.string "Stop right there, kid! You're ten\n"
 	.string "thousand light-years from facing\l"
 	.string "BROCK!\p"
-	.string "That's a distance. I looked it up!$"
+	.string "And light-years measure distance, not\n"
+	.string "time! I looked it up!$"
 
 PewterCity_Gym_Text_LiamDefeat:
 	.string "Darn! Only nine thousand…$"
 
 PewterCity_Gym_Text_LiamPostBattle:
-	.string "I'm still the one everybody beats\n"
-	.string "before BROCK.\p"
-	.string "He says a wall needs a doorstep.$"
+	.string "Everybody has to beat me before they\n"
+	.string "can battle BROCK! He told me that every\l"
+	.string "good wall needs a doorstep, and I think\l"
+	.string "that he meant it as a compliment!$"
 
 PewterCity_Gym_EventScript_Brock::
 	trainerbattle_single TRAINER_LEADER_BROCK, PewterCity_Gym_Text_BrockIntro, PewterCity_Gym_Text_BrockDefeat, PewterCity_Gym_EventScript_BrockDefeated, NO_MUSIC
@@ -50,15 +52,14 @@ PewterCity_Gym_EventScript_GiveGift::
 PewterCity_Gym_Text_BrockIntro:
 	.string "So, you're here. I'm BROCK, PEWTER's\n"
 	.string "GYM LEADER.\p"
-	.string "You're the CHAMPION of HOENN. And\n"
-	.string "you've come to the very first GYM in\l"
-	.string "KANTO.\p"
-	.string "You could have walked around me. A lot\n"
-	.string "of strong people do.\p"
+	.string "You're already the CHAMPION of HOENN,\n"
+	.string "but you still came to challenge the very\l"
+	.string "first GYM in KANTO. I respect that!\p"
 	.string "My rock-hard willpower is evident even\n"
-	.string "in my POKéMON.\p"
-	.string "I won't budge for a CHAMPION. Show me\n"
-	.string "your best!$"
+	.string "in my POKéMON. My POKéMON are all rock\l"
+	.string "hard, and have true-grit determination.\p"
+	.string "I won't go easy on a CHAMPION, so show\n"
+	.string "me your best!$"
 
 PewterCity_Gym_Text_BrockDefeat:
 	.string "The wall came down… Well done!$"
@@ -68,36 +69,37 @@ PewterCity_Gym_Text_ReceivedBoulderBadge:
 	.string "from BROCK!$"
 
 PewterCity_Gym_Text_FirstWall:
-	.string "BROCK: Every TRAINER around here loses\n"
-	.string "to me first.\p"
-	.string "They cry. They go home. Then they come\n"
-	.string "back.\p"
-	.string "Somebody has to be the first wall. A wall\n"
-	.string "that wanders off is no use.\p"
-	.string "…And then there's you. You took on a\n"
-	.string "whole region, saved it…\p"
-	.string "…and THEN you lined up behind the BUG\n"
-	.string "CATCHERS.\p"
-	.string "…Heh.$"
+	.string "BROCK: Most TRAINERS around here lose\n"
+	.string "their very first GYM battle to me.\p"
+	.string "They go home crying, but then they\n"
+	.string "train hard and come back again, so I\l"
+	.string "always have to be here for them.\p"
+	.string "And then there's you! You already\n"
+	.string "saved a whole region, and you still lined\l"
+	.string "up behind all of the BUG CATCHERS to\l"
+	.string "battle me!\p"
+	.string "…Heh. Heheh…$"
 
 PewterCity_Gym_Text_TakeThisWithYou:
-	.string "BROCK: Heheh… Sorry. I don't usually…\n"
-	.string "Fuhaha!\p"
-	.string "Fuhahahaha! Here! T-take this! Quick!\n"
-	.string "Before I… FUHAHAHAHA!$"
+	.string "BROCK: Heheh… I'm sorry, I don't\n"
+	.string "usually… Fuhaha! Fuhahahaha!\p"
+	.string "Here, t-take this! Quick, before I\n"
+	.string "start… FUHAHAHAHA!$"
 
 PewterCity_Gym_Text_ExplainGift:
-	.string "BROCK: It's… hee hee… a METAL COAT.\p"
-	.string "It m-makes STEEL-type moves stronger.\n"
-	.string "My ONIX never would put it on…\p"
-	.string "It's t-ticklish! FUHAHAHAHA!$"
+	.string "BROCK: It's… hee hee… a METAL COAT!\p"
+	.string "It m-makes STEEL-type moves stronger,\n"
+	.string "but my ONIX would never put it on,\l"
+	.string "because it's so t-ticklish!\l"
+	.string "FUHAHAHAHA!$"
 
 PewterCity_Gym_Text_BrockPostBattle:
-	.string "BROCK: …Whew. All right. I'm fine now.\p"
-	.string "As I was saying. A GYM LEADER must have\n"
-	.string "rock-hard…\p"
-	.string "Rock-hard… Pff…\p"
-	.string "FUHAHAHAHA! Go! Go on! I'll be all right!$"
+	.string "BROCK: …Whew. All right, I'm fine now.\p"
+	.string "As I was saying, a GYM LEADER must\n"
+	.string "always have rock-hard… Rock-hard…\l"
+	.string "Pff…\p"
+	.string "FUHAHAHAHA! Just go on without me! I'll\n"
+	.string "be all right in a minute!$"
 
 PewterCity_Gym_EventScript_GymGuy::
 	lock
@@ -114,20 +116,22 @@ PewterCity_Gym_EventScript_GymGuyPostVictory::
 
 PewterCity_Gym_Text_GymGuyAdvice:
 	.string "Hiya! Do you want to dream big?\p"
-	.string "I say that to everybody. To you, I\n"
-	.string "should say: do you want to dream small,\l"
-	.string "for old times' sake?\p"
+	.string "…Oh, you're already the CHAMPION of\n"
+	.string "HOENN? Then you must be here to have\l"
+	.string "some fun!\p"
 	.string "BROCK uses ROCK-type POKéMON. They're\n"
-	.string "tough, but they can't stand WATER or\l"
-	.string "GRASS.\p"
-	.string "FIRE types have an awful time in here.\n"
-	.string "Some of them come back for more!$"
+	.string "really tough, but they can't stand\l"
+	.string "WATER or GRASS moves!\p"
+	.string "FIRE-type POKéMON have an awful time\n"
+	.string "in here, so think twice before you use\l"
+	.string "them!$"
 
 PewterCity_Gym_Text_GymGuyPostVictory:
 	.string "You beat BROCK! Just as I thought!\p"
-	.string "Can you hear that? He's LAUGHING!\p"
-	.string "He does it about once every five years.\n"
-	.string "I'm going to sit down and enjoy it.$"
+	.string "But can you hear that? He's LAUGHING!\n"
+	.string "That only happens about once every\l"
+	.string "five years, so I'm going to sit down and\l"
+	.string "enjoy it!$"
 
 PewterCity_Gym_Text_GymStatue:
 	.string "PEWTER POKéMON GYM\n"

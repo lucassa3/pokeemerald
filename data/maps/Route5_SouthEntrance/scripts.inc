@@ -17,11 +17,12 @@ Route5_SouthEntrance_EventScript_Guard::
 Route5_SouthEntrance_Text_SaffronClosed:
 	.string "I'm on guard duty. Gee, I'm thirsty,\n"
 	.string "though!\p"
-	.string "Oh, wait there. The road's closed.\n"
-	.string "They're repaving SAFFRON CITY.\p"
-	.string "A kid gave us some TEA once. We shared\n"
-	.string "it, all four gates of us.\p"
-	.string "…Best day I ever had here.$"
+	.string "Oh, wait there, the road's closed.\n"
+	.string "They're repaving all of SAFFRON CITY.\p"
+	.string "You know, a kid once gave us some TEA,\n"
+	.string "and we shared it between all four of our\l"
+	.string "gates! That was the best day that I've\l"
+	.string "ever had on this job!$"
 
 Route5_SouthEntrance_Movement_StepUp:
 	walk_up
@@ -40,35 +41,40 @@ Route5_SouthEntrance_EventScript_GuardStopsPlayer::
 Route5_SouthEntrance_Text_Open:
 	.string "The road's open! They're done\n"
 	.string "repaving SAFFRON CITY.\p"
-	.string "Well. They were done in the spring. Then\n"
-	.string "SILPH CO. telephoned, and asked us to\l"
-	.string "keep it closed for a while. Very\l"
-	.string "politely.\p"
-	.string "This morning they asked us to open it.$"
+	.string "To tell you the truth, they were done in\n"
+	.string "the spring! But SILPH CO. phoned us and\l"
+	.string "asked very politely if we could keep it\l"
+	.string "closed for a while longer.\p"
+	.string "And then this morning, they phoned\n"
+	.string "again and asked us to open it.$"
 
 Route5_SouthEntrance_Text_Tea:
-	.string "That's… Is that TEA?\p"
-	.string "…\p"
-	.string "It's the same one. It's exactly the\n"
-	.string "same one.$"
+	.string "Wait, is that TEA?\p"
+	.string "…It's the same one! It tastes exactly\n"
+	.string "the same as the TEA that we had back\l"
+	.string "then!$"
 
 Route5_SouthEntrance_Text_AfterTea:
-	.string "Four gates, one flask. We're on the\n"
-	.string "phone to each other about it.$"
+	.string "All four of us guards are drinking from\n"
+	.string "the same flask today! We keep phoning\l"
+	.string "each other to talk about how good it is!$"
 
 Route5_SouthEntrance_Text_AllTea:
-	.string "That's the last of it? Then all four of\n"
-	.string "us have had some.\p"
-	.string "The others and I were talking. A year\n"
-	.string "ago somebody was kind to us, and all we\l"
-	.string "did was let him through.\p"
-	.string "So we put our money together. Here.$"
+	.string "You brought some TEA to all four of us!\n"
+	.string "Thank you so much!\p"
+	.string "The other guards and I were talking\n"
+	.string "about it. The last time somebody was\l"
+	.string "this kind to us, all that we did was let\l"
+	.string "him through the gate.\p"
+	.string "So this time, we put our money together\n"
+	.string "and bought you something!$"
 
 Route5_SouthEntrance_Text_AfterBand:
-	.string "A POKéMON that holds the FOCUS BAND\n"
-	.string "sometimes gets through the hit that\l"
-	.string "should have finished it.\p"
-	.string "You know. Like a long shift.$"
+	.string "If a POKéMON holds a FOCUS BAND, it can\n"
+	.string "sometimes hold on even after a hit that\l"
+	.string "should have knocked it out!\p"
+	.string "I could use one of those myself at the\n"
+	.string "end of a long shift!$"
 
 Route5_SouthEntrance_EventScript_GuardClosed::
 	msgbox Route5_SouthEntrance_Text_SaffronClosed, MSGBOX_DEFAULT

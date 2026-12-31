@@ -18,27 +18,29 @@ PokemonTower_4F_EventScript_Jody::
 	end
 
 PokemonTower_4F_Text_PaulaIntro:
-	.string "Ghost! No! Kwaaah!\p"
-	.string "…Oh. You have feet.$"
+	.string "A ghost! No! Kwaaah!\p"
+	.string "…Oh, you've got feet, so you can't be\n"
+	.string "one!$"
 
 PokemonTower_4F_Text_PaulaDefeat:
 	.string "Where is the ghost?$"
 
 PokemonTower_4F_Text_PaulaPostBattle:
-	.string "There are GASTLY here still. They were\n"
-	.string "born here. It's their home, too.$"
+	.string "There are still some GASTLY living here.\n"
+	.string "They were born in this tower, so it's\l"
+	.string "their home, too.$"
 
 PokemonTower_4F_Text_LaurelIntro:
 	.string "Be cursed with me!\p"
-	.string "No, wait. Be BLESSED. I always mix those\n"
-	.string "up.$"
+	.string "…No, wait, I meant to say BLESSED! I\n"
+	.string "always get those two mixed up!$"
 
 PokemonTower_4F_Text_LaurelDefeat:
 	.string "What!$"
 
 PokemonTower_4F_Text_LaurelPostBattle:
-	.string "May you be… One moment. I have it\n"
-	.string "written down.$"
+	.string "May you be… Hold on a moment. I know\n"
+	.string "that I wrote it down somewhere!$"
 
 PokemonTower_4F_Text_JodyIntro:
 	.string "Huhuhu… Beat me not!$"

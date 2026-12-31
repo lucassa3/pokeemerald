@@ -4,14 +4,17 @@ Route14_MapScripts::
 
 Route14_Text_CarterIntro:
 	.string "They told me to teach my birds better\n"
-	.string "moves. Now they're better than me.$"
+	.string "moves, so I did, and now they're better\l"
+	.string "at battling than I am!$"
 
 Route14_Text_CarterDefeat:
 	.string "See?$"
 
 Route14_Text_CarterPostBattle:
-	.string "They bring me breakfast. It's worms.\n"
-	.string "You have to eat at least one.$"
+	.string "My bird POKéMON bring me breakfast\n"
+	.string "every morning. It's always worms, but\l"
+	.string "they look so proud that I have to eat\l"
+	.string "at least one!$"
 
 Route14_EventScript_Carter::
 	trainerbattle_single TRAINER_BIRD_KEEPER_CARTER, Route14_Text_CarterIntro, Route14_Text_CarterDefeat
@@ -26,8 +29,9 @@ Route14_Text_MitchDefeat:
 	.string "And now you've seen!$"
 
 Route14_Text_MitchPostBattle:
-	.string "Thank you for watching. It's hard to\n"
-	.string "find somebody who'll stand still.$"
+	.string "Thank you for watching! Most people are\n"
+	.string "in such a hurry that they never let me\l"
+	.string "show off my birds' new moves!$"
 
 Route14_EventScript_Mitch::
 	trainerbattle_single TRAINER_BIRD_KEEPER_MITCH, Route14_Text_MitchIntro, Route14_Text_MitchDefeat
@@ -43,9 +47,11 @@ Route14_Text_BeckDefeat:
 	.string "It was the wrong one!$"
 
 Route14_Text_BeckPostBattle:
-	.string "A move of the same type as the POKéMON\n"
-	.string "hits harder. It's on the box.\p"
-	.string "I'd thrown away the box.$"
+	.string "Moves get stronger if they're the same\n"
+	.string "type as the POKéMON that uses them.\p"
+	.string "It said so right on the box my TM came\n"
+	.string "in, but I'd already thrown the box\l"
+	.string "away!$"
 
 Route14_EventScript_Beck::
 	trainerbattle_single TRAINER_BIRD_KEEPER_BECK, Route14_Text_BeckIntro, Route14_Text_BeckDefeat
@@ -78,12 +84,11 @@ Route14_Text_DonaldDefeat:
 	.string "A mirage!$"
 
 Route14_Text_DonaldPostBattle:
-	.string "ARTICUNO, ZAPDOS and MOLTRES. Three of\n"
-	.string "them, all in KANTO.\p"
-	.string "People ask me which one I'd catch. I\n"
-	.string "say, why would you catch the weather?\p"
-	.string "…I'd like to stand under it once,\n"
-	.string "though.$"
+	.string "ARTICUNO, ZAPDOS and MOLTRES are the\n"
+	.string "three legendary birds of KANTO!\p"
+	.string "I'm not good enough to catch any of\n"
+	.string "them, but I'd love to see one flying\l"
+	.string "over my head, even if it's just once!$"
 
 Route14_EventScript_Donald::
 	trainerbattle_single TRAINER_BIRD_KEEPER_DONALD, Route14_Text_DonaldIntro, Route14_Text_DonaldDefeat
@@ -91,16 +96,17 @@ Route14_EventScript_Donald::
 	end
 
 Route14_Text_BennyIntro:
-	.string "Winning, losing… It's all very small,\n"
-	.string "under this big sky.$"
+	.string "Winning and losing both seem so small\n"
+	.string "when you're standing under this big\l"
+	.string "sky!$"
 
 Route14_Text_BennyDefeat:
 	.string "Small, but ouch!$"
 
 Route14_Text_BennyPostBattle:
-	.string "I said that to my wife, about the\n"
-	.string "dishes. She said that the sky could dry\l"
-	.string "them.$"
+	.string "I once said that to my wife when she\n"
+	.string "asked me to do the dishes, and she sent\l"
+	.string "me out here to think about it!$"
 
 Route14_EventScript_Benny::
 	trainerbattle_single TRAINER_BIRD_KEEPER_BENNY, Route14_Text_BennyIntro, Route14_Text_BennyDefeat
@@ -115,8 +121,9 @@ Route14_Text_LukasDefeat:
 	.string "Stop, stop, stop!$"
 
 Route14_Text_LukasPostBattle:
-	.string "What, what, what? …I'm trying to say\n"
-	.string "things once. It's hard, hard.$"
+	.string "What, what, what? …I'm trying to stop\n"
+	.string "repeating everything that I say, but\l"
+	.string "it's really hard, hard!$"
 
 Route14_EventScript_Lukas::
 	trainerbattle_single TRAINER_BIKER_LUKAS, Route14_Text_LukasIntro, Route14_Text_LukasDefeat
@@ -131,10 +138,12 @@ Route14_Text_IsaacDefeat:
 	.string "What a drag!$"
 
 Route14_Text_IsaacPostBattle:
-	.string "It didn't float for two days.\p"
-	.string "I say it's all right, now. I say it's\n"
-	.string "pretty good, even. It's up near the\l"
-	.string "ceiling.$"
+	.string "When my KOFFING heard me say that, it\n"
+	.string "was so upset that it wouldn't float for\l"
+	.string "two whole days!\p"
+	.string "So now I always tell it how well it did,\n"
+	.string "and it goes all the way up to the\l"
+	.string "ceiling!$"
 
 Route14_EventScript_Isaac::
 	trainerbattle_single TRAINER_BIKER_ISAAC, Route14_Text_IsaacIntro, Route14_Text_IsaacDefeat
@@ -142,18 +151,20 @@ Route14_EventScript_Isaac::
 	end
 
 Route14_Text_GeraldIntro:
-	.string "Out here it's all wide-open space!\n"
-	.string "That's why we ride!\p"
-	.string "And because the neighbors asked us to.$"
+	.string "It's all wide-open space out here, so\n"
+	.string "we can ride as much as we want!\p"
+	.string "And our neighbors are really happy that\n"
+	.string "we moved out here, too!$"
 
 Route14_Text_GeraldDefeat:
 	.string "Wide open!$"
 
 Route14_Text_GeraldPostBattle:
-	.string "Might is right, I used to say. Then\n"
-	.string "somebody mightier came by, and he said\l"
-	.string "nothing at all.\p"
-	.string "It got me thinking.$"
+	.string "I always used to say that might is\n"
+	.string "right! But then somebody much mightier\l"
+	.string "came along and beat me, and he never\l"
+	.string "even bragged about it. That really got\l"
+	.string "me thinking!$"
 
 Route14_EventScript_Gerald::
 	trainerbattle_single TRAINER_BIKER_GERALD, Route14_Text_GeraldIntro, Route14_Text_GeraldDefeat
@@ -167,9 +178,9 @@ Route14_Text_MalikDefeat:
 	.string "Tumble!$"
 
 Route14_Text_MalikPostBattle:
-	.string "You and me one-on-one? Nah. You'd win\n"
-	.string "that, too. You've got the look of\l"
-	.string "somebody who walks a lot.$"
+	.string "You want to go one-on-one without\n"
+	.string "POKéMON? Nah, you'd win that, too! You\l"
+	.string "look like you walk all day long!$"
 
 Route14_EventScript_Malik::
 	trainerbattle_single TRAINER_BIKER_MALIK, Route14_Text_MalikIntro, Route14_Text_MalikDefeat
@@ -178,7 +189,7 @@ Route14_EventScript_Malik::
 
 Route14_Text_KiriNotEnough:
 	.string "KIRI: You need two POKéMON! JAN and I\n"
-	.string "do everything two at a time.$"
+	.string "always do everything together!$"
 
 Route14_Text_KiriIntro:
 	.string "KIRI: JAN, let's try really, really hard\n"

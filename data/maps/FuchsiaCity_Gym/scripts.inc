@@ -8,31 +8,30 @@ FuchsiaCity_Gym_OnTransition::
 	end
 
 FuchsiaCity_Gym_Text_FakeKoga:
-	.string "KOGA: Fwahahaha!\p"
-	.string "So! A CHAMPION dares to walk into my\n"
-	.string "GYM!\p"
-	.string "I am KOGA! Master of poison! Terror of\n"
-	.string "the night! Father of one very talented\l"
-	.string "daughter!\p"
-	.string "…\p"
-	.string "It's the voice, isn't it? It's always\n"
-	.string "the voice.$"
+	.string "KOGA: Fwahahaha! So a CHAMPION dares\n"
+	.string "to walk into my GYM!\p"
+	.string "I am KOGA, the master of poison and the\n"
+	.string "terror of the night! And I have a very\l"
+	.string "talented daughter!\p"
+	.string "…You're not fooled, are you? It's my\n"
+	.string "voice, isn't it? It's always the voice\l"
+	.string "that gives me away!$"
 
 FuchsiaCity_Gym_Text_Janine:
-	.string "JANINE: I'm JANINE. I'm the very\n"
-	.string "talented daughter.\p"
-	.string "It works on the JUGGLERS. They bow.\p"
-	.string "He taught me himself. Last Tuesday we\n"
-	.string "both came down to breakfast as my\l"
-	.string "aunt.\p"
-	.string "The walls in here are invisible.\n"
-	.string "Everybody bumps into them. He bumps\l"
-	.string "into them, when he thinks nobody's\l"
-	.string "home.\p"
-	.string "He's right in the middle. I'm going out\n"
-	.string "to see the POKéMON.\p"
-	.string "Don't tell him that you saw through me.\n"
-	.string "…Say it took you a minute.$"
+	.string "JANINE: I'm JANINE, the very talented\n"
+	.string "daughter! My disguise works on all of\l"
+	.string "the JUGGLERS here. They even bow to me!\p"
+	.string "My father taught me how to do it\n"
+	.string "himself. Last Tuesday, we both came\l"
+	.string "down to breakfast dressed up as my\l"
+	.string "aunt!\p"
+	.string "He's waiting for you right in the middle\n"
+	.string "of the GYM, but watch out for the\l"
+	.string "invisible walls. Even he bumps into them\l"
+	.string "when he thinks that nobody's looking!\p"
+	.string "I'm going out to see the POKéMON now.\n"
+	.string "And please don't tell him that you saw\l"
+	.string "through me so quickly!$"
 
 FuchsiaCity_Gym_EventScript_DisguiseLeft::
 	setvar VAR_TEMP_3, 1
@@ -102,16 +101,16 @@ FuchsiaCity_Gym_Movement_JanineLeavesRight:
 	step_end
 
 FuchsiaCity_Gym_Text_KaydenIntro:
-	.string "POKéMON is about strategy, not\n"
-	.string "strength! My strategy is that you're\l"
-	.string "standing in the right spot!$"
+	.string "POKéMON battles are about strategy,\n"
+	.string "not strength! And my strategy was to\l"
+	.string "get you to stand right there!$"
 
 FuchsiaCity_Gym_Text_KaydenDefeat:
 	.string "I was standing in the wrong one!$"
 
 FuchsiaCity_Gym_Text_KaydenPostBattle:
-	.string "You mixed brawn with brains. I mixed up\n"
-	.string "my left with my right.$"
+	.string "You mixed brawn with brains, but I just\n"
+	.string "mixed up my left and my right!$"
 
 FuchsiaCity_Gym_EventScript_Kayden::
 	trainerbattle_single TRAINER_JUGGLER_KAYDEN, FuchsiaCity_Gym_Text_KaydenIntro, FuchsiaCity_Gym_Text_KaydenDefeat
@@ -119,16 +118,18 @@ FuchsiaCity_Gym_EventScript_Kayden::
 	end
 
 FuchsiaCity_Gym_Text_KirkIntro:
-	.string "I was a magician once. Then I dreamed of\n"
-	.string "becoming a ninja.\p"
-	.string "Now I can disappear, and nobody claps.$"
+	.string "I used to be a magician, but I always\n"
+	.string "dreamed of becoming a ninja!\p"
+	.string "Now I really can disappear, but nobody\n"
+	.string "ever claps for me when I do it!$"
 
 FuchsiaCity_Gym_Text_KirkDefeat:
 	.string "I'm still here!$"
 
 FuchsiaCity_Gym_Text_KirkPostBattle:
-	.string "MASTER KOGA claps. Very softly. You\n"
-	.string "have to know that he's doing it.$"
+	.string "If you battle well, MASTER KOGA will clap\n"
+	.string "for you. He does it so softly that\l"
+	.string "hardly anyone ever notices, though!$"
 
 FuchsiaCity_Gym_EventScript_Kirk::
 	trainerbattle_single TRAINER_JUGGLER_KIRK, FuchsiaCity_Gym_Text_KirkIntro, FuchsiaCity_Gym_Text_KirkDefeat
@@ -136,17 +137,17 @@ FuchsiaCity_Gym_EventScript_Kirk::
 	end
 
 FuchsiaCity_Gym_Text_NateIntro:
-	.string "Did you bow to KOGA at the door? I\n"
-	.string "bowed. Twice.\p"
-	.string "…It was JANINE again, wasn't it?$"
+	.string "Did you see KOGA at the door? I bowed\n"
+	.string "to him twice when I came in!\p"
+	.string "…Wait, was that JANINE again?$"
 
 FuchsiaCity_Gym_Text_NateDefeat:
 	.string "Fooled again!$"
 
 FuchsiaCity_Gym_Text_NatePostBattle:
 	.string "Poison and sleep both linger after a\n"
-	.string "battle. So does having bowed to a\l"
-	.string "thirteen-year-old.$"
+	.string "battle. And I'm never going to forget\l"
+	.string "that I bowed to a thirteen-year-old!$"
 
 FuchsiaCity_Gym_EventScript_Nate::
 	trainerbattle_single TRAINER_JUGGLER_NATE, FuchsiaCity_Gym_Text_NateIntro, FuchsiaCity_Gym_Text_NateDefeat
@@ -155,7 +156,8 @@ FuchsiaCity_Gym_EventScript_Nate::
 
 FuchsiaCity_Gym_Text_ShawnIntro:
 	.string "MASTER KOGA comes from a long line of\n"
-	.string "ninjas. My family makes noodles.$"
+	.string "ninjas! My family makes noodles, but\l"
+	.string "I'm working hard at it!$"
 
 FuchsiaCity_Gym_Text_ShawnDefeat:
 	.string "Overcooked!$"
@@ -172,16 +174,19 @@ FuchsiaCity_Gym_EventScript_Shawn::
 	end
 
 FuchsiaCity_Gym_Text_PhilIntro:
-	.string "Stop right there! …You did stop. That\n"
-	.string "was the wall.$"
+	.string "Stop right there! …Oh, you really did\n"
+	.string "stop!\p"
+	.string "I guess that you just walked into the\n"
+	.string "wall.$"
 
 FuchsiaCity_Gym_Text_PhilDefeat:
 	.string "Whoa! You found a gap!$"
 
 FuchsiaCity_Gym_Text_PhilPostBattle:
-	.string "Look closely. The gaps are where the\n"
-	.string "floor's a little cleaner.\p"
-	.string "Somebody has to mop around them.$"
+	.string "If you look closely, the floor is a little\n"
+	.string "cleaner wherever there's a gap\l"
+	.string "between the walls, because that's\l"
+	.string "where we can mop!$"
 
 FuchsiaCity_Gym_EventScript_Phil::
 	trainerbattle_single TRAINER_TAMER_PHIL, FuchsiaCity_Gym_Text_PhilIntro, FuchsiaCity_Gym_Text_PhilDefeat
@@ -189,14 +194,18 @@ FuchsiaCity_Gym_EventScript_Phil::
 	end
 
 FuchsiaCity_Gym_Text_EdgarIntro:
-	.string "A ninja works with animals! That's how\n"
-	.string "I got in. I came about the ARBOK.$"
+	.string "Ninjas work together with animals, so\n"
+	.string "they needed somebody who's good with\l"
+	.string "POKéMON. That's how I got into this\l"
+	.string "GYM!$"
 
 FuchsiaCity_Gym_Text_EdgarDefeat:
 	.string "Awoo!$"
 
 FuchsiaCity_Gym_Text_EdgarPostBattle:
-	.string "The ARBOK got the job. I hold the door.$"
+	.string "It turned out that they really wanted\n"
+	.string "my ARBOK, so it got the good job, and I\l"
+	.string "just hold the door open!$"
 
 FuchsiaCity_Gym_EventScript_Edgar::
 	trainerbattle_single TRAINER_TAMER_EDGAR, FuchsiaCity_Gym_Text_EdgarIntro, FuchsiaCity_Gym_Text_EdgarDefeat
@@ -204,16 +213,16 @@ FuchsiaCity_Gym_EventScript_Edgar::
 	end
 
 FuchsiaCity_Gym_Text_KogaIntro:
-	.string "KOGA: Fwahahaha!\p"
-	.string "…Is she gone?\p"
-	.string "She nearly had me this morning.\p"
-	.string "There is one last technique every\n"
-	.string "parent must learn. To lose, and be glad\l"
-	.string "of it.\p"
-	.string "I have not mastered it!\p"
-	.string "…Ahem! You dare to face a ninja master?\n"
-	.string "Then despair! Poison creeps in quietly,\l"
-	.string "and it does not knock!$"
+	.string "KOGA: Fwahahaha! …Is my daughter gone?\n"
+	.string "She very nearly beat me this morning!\p"
+	.string "There is one last technique that every\n"
+	.string "parent must learn, and that is to lose\l"
+	.string "to your child and be happy about it.\l"
+	.string "Even I have not mastered it yet!\p"
+	.string "…Ahem! You dare to challenge a ninja\n"
+	.string "master? Then prepare for despair,\l"
+	.string "because my poison will creep up on you\l"
+	.string "before you even notice it!$"
 
 FuchsiaCity_Gym_Text_KogaDefeat:
 	.string "Humph! You have proven your worth!$"
@@ -224,37 +233,41 @@ FuchsiaCity_Gym_Text_KogaBadge:
 
 FuchsiaCity_Gym_Text_KogaAboutBadge:
 	.string "The SOULBADGE is yours.\p"
-	.string "They tell a story here about a GYM\n"
-	.string "LEADER in PETALBURG CITY. His own child\l"
-	.string "walked in and beat him, and he smiled for\l"
-	.string "a week. No one knows the technique.\p"
-	.string "…He's YOUR father?\p"
-	.string "Then you were there. You saw his face.\n"
-	.string "Did he mean it?\p"
-	.string "…He did.\p"
-	.string "Then it can be learned. Fwahaha… it can\n"
-	.string "be learned!$"
+	.string "I once heard about a GYM LEADER in\n"
+	.string "PETALBURG CITY. His own child walked in\l"
+	.string "and beat him, and he was smiling about\l"
+	.string "it for a whole week! Nobody knows how\l"
+	.string "he did it.\p"
+	.string "…What? He's YOUR father?\p"
+	.string "Then you were there, and you saw his\n"
+	.string "face! Tell me, was he really happy that\l"
+	.string "he'd lost?\p"
+	.string "…He was? Then it can be learned after\n"
+	.string "all! Fwahahaha!$"
 
 FuchsiaCity_Gym_Text_KogaTakeGift:
-	.string "Take this, too! Hold it by the blunt end!$"
+	.string "Take this, too! But be sure to hold it by\n"
+	.string "the blunt end!$"
 
 FuchsiaCity_Gym_Text_KogaExplainGift:
-	.string "A POISON BARB! It makes POISON-type\n"
-	.string "moves stronger. It has been in my family\l"
-	.string "for four hundred years.\p"
-	.string "My father handed it to me, and turned\n"
-	.string "away, and said that there was smoke in\l"
-	.string "his eyes.\p"
-	.string "There was no smoke.$"
+	.string "That is a POISON BARB! It makes\n"
+	.string "POISON-type moves stronger, and it has\l"
+	.string "been in my family for four hundred\l"
+	.string "years.\p"
+	.string "When my own father gave it to me, he\n"
+	.string "turned away and told me that he had\l"
+	.string "smoke in his eyes. But I am a ninja, so I\l"
+	.string "knew very well that there was no smoke!$"
 
 FuchsiaCity_Gym_Text_KogaLater:
-	.string "KOGA: When JANINE beats me, I have\n"
-	.string "decided what I shall say.\p"
-	.string "I shall say, “Humph.” And then I'll go\n"
-	.string "outside for a moment.\p"
-	.string "…Does he write to you? The one in\n"
-	.string "PETALBURG?\p"
-	.string "Write first. We're very bad at it.$"
+	.string "KOGA: I have already decided what I'll\n"
+	.string "do when JANINE beats me. I'll just say\l"
+	.string "“Humph!” and go outside, so that she\l"
+	.string "won't see my face.\p"
+	.string "Does your father in PETALBURG write to\n"
+	.string "you? If he doesn't, you should write to\l"
+	.string "him first. Fathers are terrible at that\l"
+	.string "sort of thing!$"
 
 FuchsiaCity_Gym_EventScript_Koga::
 	trainerbattle_single TRAINER_LEADER_KOGA, FuchsiaCity_Gym_Text_KogaIntro, FuchsiaCity_Gym_Text_KogaDefeat, FuchsiaCity_Gym_EventScript_KogaDefeated, NO_MUSIC
@@ -312,20 +325,24 @@ FuchsiaCity_Gym_EventScript_GymStatuePlayerWon::
 	end
 
 FuchsiaCity_Gym_Text_GymGuy:
-	.string "Yo! CHAMP in the… CHAMP! This GYM's\n"
-	.string "riddled with invisible walls! KOGA looks\l"
-	.string "close, but you'll have to find the gaps.\p"
-	.string "His POKéMON use poison. PSYCHIC and\n"
-	.string "GROUND moves work well. Bring something\l"
-	.string "for a long battle.\p"
-	.string "And if you meet two KOGAS, the short\n"
-	.string "one's nicer.$"
+	.string "Yo! CHAMP in the making! …Oh, right, you\n"
+	.string "already are one!\p"
+	.string "This GYM is riddled with invisible walls!\n"
+	.string "KOGA may look close, but you'll have to\l"
+	.string "find the gaps to get to him.\p"
+	.string "His POKéMON use poison, so PSYCHIC and\n"
+	.string "GROUND moves work well against them. Be\l"
+	.string "prepared for a long battle!\p"
+	.string "And if you run into two KOGAS, the short\n"
+	.string "one is a lot nicer.$"
 
 FuchsiaCity_Gym_Text_GymGuyLater:
-	.string "It's amazing how a ninja can terrify,\n"
-	.string "even now!\p"
-	.string "He asked me if he'd looked glad. I said,\n"
-	.string "about losing? He said, “Never mind.”$"
+	.string "It's amazing how a ninja can still\n"
+	.string "terrify people, even now!\p"
+	.string "KOGA came over and asked me if he'd\n"
+	.string "looked happy after that battle. I told\l"
+	.string "him that he'd lost it, and he said,\l"
+	.string "“Never mind.”$"
 
 FuchsiaCity_Gym_EventScript_GymGuy::
 	lock

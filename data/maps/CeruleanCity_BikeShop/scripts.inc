@@ -3,13 +3,15 @@ CeruleanCity_BikeShop_MapScripts::
 	.byte 0
 
 CeruleanCity_BikeShop_Text_Clerk:
-	.string "Hi! Welcome to our BIKE SHOP.\p"
-	.string "Oh! Is that one of RYDEL's, from\n"
-	.string "MAUVILLE CITY? Beautiful work!\p"
-	.string "RYDEL gives his away, you know.\n"
-	.string "Mine are ¥1,000,000.\p"
-	.string "…I've sold one bike in my life.\p"
-	.string "And that was for a voucher.$"
+	.string "Hi! Welcome to our BIKE SHOP!\p"
+	.string "Oh! Isn't that one of RYDEL's bikes,\n"
+	.string "from MAUVILLE CITY? That's beautiful\l"
+	.string "work!\p"
+	.string "RYDEL just gives them away for free,\n"
+	.string "you know. Mine cost ¥1,000,000 each!\p"
+	.string "…I've only ever gotten rid of one of\n"
+	.string "them, and the customer paid for it with\l"
+	.string "a voucher!$"
 
 CeruleanCity_BikeShop_EventScript_Clerk::
 	lock
@@ -38,8 +40,9 @@ CeruleanCity_BikeShop_EventScript_Woman::
 CeruleanCity_BikeShop_Text_Youngster:
 	.string "These bikes are cool, but they're way\n"
 	.string "expensive!\p"
-	.string "I come here every day, just to look. He\n"
-	.string "lets me ring the bells.$"
+	.string "I come here every day just to look at\n"
+	.string "them, and he lets me ring all of the\l"
+	.string "bells!$"
 
 CeruleanCity_BikeShop_EventScript_Youngster::
 	msgbox CeruleanCity_BikeShop_Text_Youngster, MSGBOX_NPC
@@ -59,19 +62,20 @@ CeruleanCity_BikeShop_Text_Switch:
 	.string "MACH for ACRO, or ACRO for MACH?$"
 
 CeruleanCity_BikeShop_Text_SwitchNo:
-	.string "No? Then ring the bell on your way out. I\n"
-	.string "like the sound.$"
+	.string "No? Then please ring your bell on the\n"
+	.string "way out! I love the sound of it.$"
 
 CeruleanCity_BikeShop_Text_SwitchPC:
-	.string "I don't see a bike on you, though. Did\n"
-	.string "you leave it in your PC?\p"
-	.string "Bring it in. I'd love to have a look at\n"
-	.string "it.$"
+	.string "Hey, I don't see your bike! Did you\n"
+	.string "leave it in your PC? You should bring it\l"
+	.string "in sometime, because I'd love to have a\l"
+	.string "look at it!$"
 
 CeruleanCity_BikeShop_Text_SwitchDone:
-	.string "There! It rides like a dream.\p"
-	.string "CYCLING ROAD is just past CELADON\n"
-	.string "CITY. A good bike deserves a good slope.$"
+	.string "There you go! It should ride like a\n"
+	.string "dream now.\p"
+	.string "You should try it out on CYCLING ROAD,\n"
+	.string "just past CELADON CITY!$"
 
 CeruleanCity_BikeShop_EventScript_ClerkBye::
 	release

@@ -24,8 +24,9 @@ CinnabarIsland_PokemonCenter_1F_Text_CooltrainerF:
 	.string "bottom, where it's cold.$"
 
 CinnabarIsland_PokemonCenter_1F_Text_CooltrainerFLater:
-	.string "The GYM's open again! I got the\n"
-	.string "CATERPIE one right!$"
+	.string "The GYM's open again! I went in there,\n"
+	.string "and I got the question about CATERPIE\l"
+	.string "right!$"
 
 CinnabarIsland_PokemonCenter_1F_EventScript_CooltrainerF::
 	lock
@@ -43,8 +44,9 @@ CinnabarIsland_PokemonCenter_1F_EventScript_CooltrainerFLater::
 CinnabarIsland_PokemonCenter_1F_Text_Youngster:
 	.string "You can stop a POKéMON from evolving,\n"
 	.string "and it'll still learn new moves.\p"
-	.string "Mine doesn't want to. I asked it nicely.\n"
-	.string "We're both fine with that.$"
+	.string "Mine never wants to evolve, so I always\n"
+	.string "stop it. It seems to be a lot happier\l"
+	.string "that way!$"
 
 CinnabarIsland_PokemonCenter_1F_EventScript_Youngster::
 	msgbox CinnabarIsland_PokemonCenter_1F_Text_Youngster, MSGBOX_NPC
@@ -64,29 +66,34 @@ CinnabarIsland_PokemonCenter_1F_EventScript_PokemonJournalMrFuji::
 	end
 
 CinnabarIsland_PokemonCenter_1F_Text_QuizAsk:
-	.string "Hohoho! BLAINE writes a hundred\n"
-	.string "questions a week. These are the ones\l"
-	.string "that he threw away!\p"
-	.string "I fish them out of the bin. Shall I try\n"
-	.string "three on you?$"
+	.string "Hohoho! BLAINE writes a hundred quiz\n"
+	.string "questions every week, and these are\l"
+	.string "the ones that he threw away!\p"
+	.string "I always fish them out of the bin. Would\n"
+	.string "you like to try answering three of\l"
+	.string "them?$"
 
 CinnabarIsland_PokemonCenter_1F_Text_QuizNo:
-	.string "Another time, then. There'll be more.\n"
-	.string "There are always more.$"
+	.string "Maybe another time, then. BLAINE is\n"
+	.string "always throwing more of them away!$"
 
 CinnabarIsland_PokemonCenter_1F_Text_QuizWrong:
-	.string "Bzzzt! …He does the noise better. Come\n"
-	.string "and have another go!$"
+	.string "Bzzzt! That's wrong! …BLAINE is much\n"
+	.string "better at making that noise than I am.\l"
+	.string "Come and try again!$"
 
 CinnabarIsland_PokemonCenter_1F_Text_QuizWon:
-	.string "Right, right and right! He never thinks\n"
-	.string "that anybody will know!\p"
-	.string "I found this in the bin, too. Best not to\n"
-	.string "ask.$"
+	.string "You got all three of them right! BLAINE\n"
+	.string "only threw those away because he\l"
+	.string "thought that nobody would know the\l"
+	.string "answers!\p"
+	.string "I found this in the bin, too, and I'd\n"
+	.string "like you to have it.$"
 
 CinnabarIsland_PokemonCenter_1F_Text_QuizLater:
-	.string "“Is a flame alive?” He threw that one\n"
-	.string "away, too. I kept it for myself.$"
+	.string "“Is a flame alive?” BLAINE threw that\n"
+	.string "question away, too, but I liked it so\l"
+	.string "much that I've kept it for myself.$"
 
 CinnabarIsland_PokemonCenter_1F_EventScript_Gentleman::
 	lock
@@ -108,17 +115,18 @@ CinnabarIsland_PokemonCenter_1F_EventScript_Gentleman::
 	end
 
 CinnabarIsland_PokemonCenter_1F_Text_Quiz1:
-	.string "Question one! In HOENN, a stone fell\n"
-	.string "from the sky. Did it land on MT.\l"
+	.string "Question one! A big stone once fell from\n"
+	.string "the sky in HOENN. Did it land on MT.\l"
 	.string "CHIMNEY?$"
 
 CinnabarIsland_PokemonCenter_1F_Text_Quiz2:
 	.string "Question two! TORKOAL breathes smoke\n"
-	.string "from its shell. Is it FIRE type?$"
+	.string "out of its shell. Is it a FIRE-type\l"
+	.string "POKéMON?$"
 
 CinnabarIsland_PokemonCenter_1F_Text_Quiz3:
-	.string "Question three! It's the last one, so\n"
-	.string "BLAINE got soft. Does CHARMANDER's\l"
+	.string "Question three! BLAINE went a little\n"
+	.string "easy on this one. Does CHARMANDER's\l"
 	.string "tail go out if it's happy?$"
 
 CinnabarIsland_PokemonCenter_1F_EventScript_QuizNo::

@@ -13,24 +13,29 @@ Route2_House_Text_FaintedMonsCanUseFieldMoves:
 	.string "outside of battle.$"
 
 Route2_House_Text_TradeAsk:
-	.string "My MR. MIME keeps building walls I can't\n"
-	.string "see. I've bumped my nose nine times!\p"
+	.string "My MR. MIME keeps on building walls that\n"
+	.string "I can't see, and I've already bumped\l"
+	.string "my nose on them nine times!\p"
 	.string "Would you trade me an ABRA for it?$"
 
 Route2_House_Text_TradeNo:
-	.string "Okay… Ow! Ten times.$"
+	.string "Okay, if you don't want to… Ow! That\n"
+	.string "makes ten times!$"
 
 Route2_House_Text_TradeWrong:
-	.string "That's no ABRA!\p"
-	.string "I need one that leaves when it's upset.$"
+	.string "That's not an ABRA! I need one so that\n"
+	.string "I can walk around my own house again!$"
 
 Route2_House_Text_TradeThanks:
-	.string "Thanks! Finally, I can walk to the\n"
-	.string "kitchen!$"
+	.string "Thanks! Now I can finally walk to the\n"
+	.string "kitchen without bumping into anything!$"
 
 Route2_House_Text_TradeAfter:
-	.string "My ABRA is great! It's never here!\p"
-	.string "…I kind of miss the walls.$"
+	.string "My ABRA is great, but it keeps\n"
+	.string "teleporting away, so it's hardly ever\l"
+	.string "home!\p"
+	.string "I'm kind of starting to miss those\n"
+	.string "invisible walls…$"
 
 Route2_House_EventScript_Reyley::
 	lock

@@ -11,10 +11,10 @@ SilphCo_Elevator_EventScript_FloorSelect::
 	end
 
 SilphCo_Elevator_Text_Held:
-	.string "It isn't moving.\p"
-	.string "A sign lights up: “DOORS OPEN - 9F.”\n"
-	.string "Somebody up there is being very polite\l"
-	.string "about it.$"
+	.string "The elevator isn't moving!\p"
+	.string "A sign lights up. “DOORS OPEN - 9F.”\n"
+	.string "Somebody must be holding the doors\l"
+	.string "open up there!$"
 
 SilphCo_Elevator_Text_WhichFloor:
 	.string "Which floor would you like?$"

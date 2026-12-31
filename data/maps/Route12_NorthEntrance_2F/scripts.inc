@@ -12,27 +12,30 @@ Route12_NorthEntrance_2F_EventScript_RightBinoculars::
 
 Route12_NorthEntrance_2F_Text_TheresManFishing:
 	.string "A look through the binoculars…\p"
-	.string "There's a man fishing. He's using the\n"
-	.string "hole the SNORLAX made.$"
+	.string "There's a man fishing in the hole that\n"
+	.string "the SNORLAX made!$"
 
 Route12_NorthEntrance_2F_Text_ItsPokemonTower:
 	.string "A look through the binoculars…\p"
-	.string "It's POKéMON TOWER! Somebody on the\n"
-	.string "top floor is lighting a candle.$"
+	.string "It's POKéMON TOWER! Somebody is\n"
+	.string "lighting a candle on the top floor.$"
 
 Route12_NorthEntrance_2F_Text_TakeThisTM:
-	.string "My POKéMON is in POKéMON TOWER.\p"
-	.string "I taught it this move. It got stronger\n"
-	.string "the more it liked me.\p"
-	.string "You can have it. I think it should be\n"
-	.string "used by someone.$"
+	.string "My POKéMON was laid to rest in POKéMON\n"
+	.string "TOWER.\p"
+	.string "I'd taught it this move, and it got\n"
+	.string "stronger the more we liked each other. I\l"
+	.string "think that somebody should be using it,\l"
+	.string "so I'd like you to have it.$"
 
 Route12_NorthEntrance_2F_Text_ExplainTM27:
-	.string "TM27 is a move called RETURN.\p"
-	.string "If you're good to your POKéMON, it will\n"
-	.string "be good to you.\p"
-	.string "…I have an egg at home now. I wasn't\n"
-	.string "ready. Then I was.$"
+	.string "TM27 is a move called RETURN. If you're\n"
+	.string "good to your POKéMON, it will be good to\l"
+	.string "you.\p"
+	.string "…I've got an EGG at home now. For a\n"
+	.string "long time, I didn't think that I was\l"
+	.string "ready for another POKéMON, but now I\l"
+	.string "can't wait for it to hatch!$"
 
 Route12_NorthEntrance_2F_EventScript_Lass::
 	lock

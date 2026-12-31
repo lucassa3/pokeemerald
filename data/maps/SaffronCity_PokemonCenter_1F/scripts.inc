@@ -17,16 +17,18 @@ SaffronCity_PokemonCenter_1F_EventScript_Nurse::
 	end
 
 SaffronCity_PokemonCenter_1F_Text_Gentleman:
-	.string "SILPH CO. has been taken again. It's a\n"
-	.string "victim of its own fame.\p"
-	.string "I heard their president let them in\n"
-	.string "himself. They'd asked so nicely.$"
+	.string "TEAM ROCKET has taken over SILPH CO.\n"
+	.string "again! It's become a victim of its own\l"
+	.string "fame.\p"
+	.string "And I hear that it was their own\n"
+	.string "PRESIDENT who let them in, because\l"
+	.string "they'd asked him so nicely!$"
 
 SaffronCity_PokemonCenter_1F_Text_GentlemanLater:
 	.string "SILPH CO.'s shares went up this\n"
-	.string "afternoon.\p"
-	.string "Nobody knows what they're selling.\n"
-	.string "They never do.$"
+	.string "afternoon! They must be selling\l"
+	.string "something new, but nobody seems to\l"
+	.string "know what it is.$"
 
 SaffronCity_PokemonCenter_1F_EventScript_Gentleman::
 	lock
@@ -43,14 +45,17 @@ SaffronCity_PokemonCenter_1F_EventScript_GentlemanLater::
 
 SaffronCity_PokemonCenter_1F_Text_Woman:
 	.string "Shouldn't somebody call the police?\p"
-	.string "…Well, we did. He's at the door with\n"
-	.string "them. They're sharing an umbrella.$"
+	.string "…Well, we did, and one of them came right\n"
+	.string "away. But it was raining, so now he's\l"
+	.string "just standing at the door with the\l"
+	.string "ROCKETS and sharing his umbrella!$"
 
 SaffronCity_PokemonCenter_1F_Text_WomanLater:
 	.string "TEAM ROCKET took off! We can go out\n"
-	.string "safely!\p"
-	.string "…We could go out safely before, too. It\n"
-	.string "was only a bit sad.$"
+	.string "safely again! That's great!\p"
+	.string "…To be honest, they never really\n"
+	.string "bothered anybody this time. I almost\l"
+	.string "felt a little sorry for them!$"
 
 SaffronCity_PokemonCenter_1F_EventScript_Woman::
 	lock
@@ -77,11 +82,12 @@ SaffronCity_PokemonCenter_1F_EventScript_Youngster::
 
 SaffronCity_PokemonCenter_1F_Text_PokemonJournalSabrina:
 	.string "POKéMON JOURNAL\n"
-	.string "Special feature on SABRINA.\p"
-	.string "SABRINA bent her first spoon at the\n"
-	.string "age of three. It was in the soup.\p"
-	.string "“I knew how this interview would go,”\n"
-	.string "she says. “But it's nice to have it.”$"
+	.string "Special Feature: GYM LEADER SABRINA!\p"
+	.string "“SABRINA bent her very first spoon\n"
+	.string "when she was three years old, and she\l"
+	.string "was still eating soup with it! She told\l"
+	.string "our reporter that she already knew\l"
+	.string "everything he was going to ask her.”$"
 
 SaffronCity_PokemonCenter_1F_EventScript_PokemonJournalSabrina::
 	msgbox SaffronCity_PokemonCenter_1F_Text_PokemonJournalSabrina, MSGBOX_SIGN

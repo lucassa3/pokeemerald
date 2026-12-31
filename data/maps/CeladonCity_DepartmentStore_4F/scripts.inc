@@ -51,6 +51,6 @@ CeladonCity_DepartmentStore_4F_Items::
 
 CeladonCity_DepartmentStore_4F_Text_Man:
 	.string "I'm getting a present for my wife.\p"
-	.string "It was a POKé DOLL that made her say\n"
-	.string "yes. I don't like to change a winning\l"
-	.string "team.$"
+	.string "I gave her a POKé DOLL when I asked her\n"
+	.string "to marry me, and she said yes, so I've\l"
+	.string "been buying her one every year!$"

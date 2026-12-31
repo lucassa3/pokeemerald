@@ -40,13 +40,14 @@ Route16_Text_PlayedFlute:
 
 Route16_Text_WokeUp:
 	.string "SNORLAX woke up!\p"
-	.string "It isn't angry. It wants to see what's\n"
-	.string "for breakfast.$"
+	.string "It doesn't look angry. It's just\n"
+	.string "wondering if there's anything to eat!$"
 
 Route16_Text_WentHome:
-	.string "SNORLAX yawned, and went back to the\n"
-	.string "mountains.\p"
-	.string "It'll be back. It likes this spot.$"
+	.string "SNORLAX gave a big yawn and went back\n"
+	.string "to the mountains.\p"
+	.string "It really seems to like this spot, so\n"
+	.string "it's sure to come back here again.$"
 
 Route16_EventScript_Snorlax::
 	lock
@@ -132,8 +133,9 @@ Route16_EventScript_Lea::
 	end
 
 Route16_Text_JedIntro:
-	.string "JED: Our love knows no bounds! Except\n"
-	.string "ROUTE 17. It's closed.$"
+	.string "JED: Our love knows no bounds! We'd\n"
+	.string "ride our bikes together forever if they\l"
+	.string "hadn't closed ROUTE 17!$"
 
 Route16_Text_JedDefeat:
 	.string "JED: Oh, no! My love has seen me as a\n"
@@ -165,16 +167,18 @@ Route16_EventScript_GetOnBike::
 	end
 
 Route16_Text_LaoIntro:
-	.string "The road's open! The road's OPEN!\p"
-	.string "I've been stuck revving in my mother's\n"
-	.string "garage!$"
+	.string "The road's open! The road's finally\n"
+	.string "OPEN!\p"
+	.string "I've been stuck revving my engine in my\n"
+	.string "mother's garage this whole time!$"
 
 Route16_Text_LaoDefeat:
 	.string "Out of gas!$"
 
 Route16_Text_LaoPostBattle:
-	.string "She said she'd miss the noise. I think\n"
-	.string "she meant it.$"
+	.string "My mother says that she's going to\n"
+	.string "miss all of the noise in her garage. I\l"
+	.string "think she really meant it!$"
 
 Route16_EventScript_Lao::
 	trainerbattle_single TRAINER_BIKER_LAO, Route16_Text_LaoIntro, Route16_Text_LaoDefeat
@@ -182,16 +186,18 @@ Route16_EventScript_Lao::
 	end
 
 Route16_Text_KojiIntro:
-	.string "You want to get past? We're lined up in\n"
-	.string "order of toughness!\p"
-	.string "I'm second. We drew straws.$"
+	.string "You want to get past us? We're all\n"
+	.string "lined up in order of toughness!\p"
+	.string "I'm the second toughest, because I\n"
+	.string "drew the second-longest straw!$"
 
 Route16_Text_KojiDefeat:
 	.string "I want a new straw.$"
 
 Route16_Text_KojiPostBattle:
-	.string "I'm just warming up, champ. I've been\n"
-	.string "warming up since spring.$"
+	.string "That was just my warm-up, champ! …I've\n"
+	.string "been warming up since the spring,\l"
+	.string "though.$"
 
 Route16_EventScript_Koji::
 	trainerbattle_single TRAINER_CUE_BALL_KOJI, Route16_Text_KojiIntro, Route16_Text_KojiDefeat
@@ -199,15 +205,17 @@ Route16_EventScript_Koji::
 	end
 
 Route16_Text_LukeIntro:
-	.string "See this head? I shine it so the ones\n"
-	.string "behind can see me at night!$"
+	.string "See how shiny my head is? I polish it so\n"
+	.string "that the BIKERS behind me can see me at\l"
+	.string "night!$"
 
 Route16_Text_LukeDefeat:
 	.string "Lights out!$"
 
 Route16_Text_LukePostBattle:
-	.string "Safety first. Nobody tells you that\n"
-	.string "it's the coolest part.$"
+	.string "Safety always comes first! And nobody\n"
+	.string "ever tells you that it looks really cool,\l"
+	.string "too!$"
 
 Route16_EventScript_Luke::
 	trainerbattle_single TRAINER_CUE_BALL_LUKE, Route16_Text_LukeIntro, Route16_Text_LukeDefeat
@@ -222,7 +230,9 @@ Route16_Text_HideoDefeat:
 	.string "Blown away. Again.$"
 
 Route16_Text_HideoPostBattle:
-	.string "It was a good fence. I send it a card.$"
+	.string "That fence saved my life when I\n"
+	.string "couldn't brake, so I send it a\l"
+	.string "thank-you card every year!$"
 
 Route16_EventScript_Hideo::
 	trainerbattle_single TRAINER_BIKER_HIDEO, Route16_Text_HideoIntro, Route16_Text_HideoDefeat
@@ -239,8 +249,10 @@ Route16_Text_RubenDefeat:
 	.string "You had an appointment?$"
 
 Route16_Text_RubenPostBattle:
-	.string "Be nice to small people. They go through\n"
-	.string "you, and then they climb a mountain.$"
+	.string "You should always be nice to little\n"
+	.string "kids! The last one I picked on beat all\l"
+	.string "of us, and then he went and became the\l"
+	.string "CHAMPION!$"
 
 Route16_EventScript_Ruben::
 	trainerbattle_single TRAINER_BIKER_RUBEN, Route16_Text_RubenIntro, Route16_Text_RubenDefeat
@@ -255,8 +267,8 @@ Route16_Text_CamronDefeat:
 	.string "I stopped!$"
 
 Route16_Text_CamronPostBattle:
-	.string "Hold the B Button if you get scared.\p"
-	.string "I sing, myself.$"
+	.string "Hold the B Button if you get scared on\n"
+	.string "the way down! I just sing really loudly!$"
 
 Route16_EventScript_Camron::
 	trainerbattle_single TRAINER_CUE_BALL_CAMRON, Route16_Text_CamronIntro, Route16_Text_CamronDefeat

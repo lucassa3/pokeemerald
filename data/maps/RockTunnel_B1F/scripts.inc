@@ -147,21 +147,26 @@ RockTunnel_B1F_EventScript_ItemMaxEther::
 
 RockTunnel_B1F_Text_RockSlideTutorAsk:
 	.string "Shh! Not so loud! When you're\n"
-	.string "underground, one shout can bring it all\l"
-	.string "down.\p"
-	.string "That's how I learned ROCK SLIDE.\p"
+	.string "underground, one shout can bring the\l"
+	.string "whole ceiling down on your head!\p"
+	.string "That's exactly how I learned to use\n"
+	.string "ROCK SLIDE.\p"
 	.string "Should I teach it to one of your\n"
-	.string "POKéMON? Quietly?$"
+	.string "POKéMON? We'll have to do it very\l"
+	.string "quietly!$"
 
 RockTunnel_B1F_Text_RockSlideTutorNo:
-	.string "Okay. Walk softly.$"
+	.string "Okay! Please walk softly on your way\n"
+	.string "out.$"
 
 RockTunnel_B1F_Text_RockSlideTutorWhich:
-	.string "Whisper it. Which POKéMON?$"
+	.string "Which POKéMON? You'll have to whisper\n"
+	.string "it to me!$"
 
 RockTunnel_B1F_Text_RockSlideTutorThanks:
-	.string "It's a loud move for a quiet person. I\n"
-	.string "think that's why I like it.$"
+	.string "I'm such a quiet person, but ROCK\n"
+	.string "SLIDE is a really loud move. Maybe\l"
+	.string "that's why I like it so much!$"
 
 RockTunnel_B1F_EventScript_RockSlideTutor::
 	lock

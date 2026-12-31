@@ -4,9 +4,11 @@ CeladonCity_DepartmentStore_Roof_MapScripts::
 
 CeladonCity_DepartmentStore_Roof_Text_CooltrainerM:
 	.string "My sister drank nine cans of pop\n"
-	.string "yesterday. She says that it's for her\l"
-	.string "training.\p"
-	.string "I paid for eight of them.$"
+	.string "yesterday! She told me that it was part\l"
+	.string "of her training.\p"
+	.string "I think that she just likes the vending\n"
+	.string "machines, and I had to pay for eight of\l"
+	.string "them!$"
 
 CeladonCity_DepartmentStore_Roof_EventScript_CooltrainerM::
 	msgbox CeladonCity_DepartmentStore_Roof_Text_CooltrainerM, MSGBOX_NPC
@@ -78,9 +80,9 @@ CeladonCity_DepartmentStore_Roof_Text_YayFreshWater:
 	.string "You can have this from me!$"
 
 CeladonCity_DepartmentStore_Roof_Text_ExplainTM16:
-	.string "TM16 contains LIGHT SCREEN.\p"
-	.string "It weakens your foe's special attacks.\n"
-	.string "I use it when it's sunny.$"
+	.string "TM16 contains LIGHT SCREEN. It weakens\n"
+	.string "your foe's special attacks.\p"
+	.string "I use it when the sun's too bright!$"
 
 CeladonCity_DepartmentStore_Roof_EventScript_OfferFreshWater::
 	msgbox CeladonCity_DepartmentStore_Roof_Text_OfferFreshWater, MSGBOX_YESNO
@@ -110,9 +112,10 @@ CeladonCity_DepartmentStore_Roof_Text_YaySodaPop:
 	.string "You can have this from me!$"
 
 CeladonCity_DepartmentStore_Roof_Text_ExplainTM20:
-	.string "TM20 contains SAFEGUARD.\p"
-	.string "It keeps your POKéMON from getting\n"
-	.string "sick. It doesn't work on tummy aches.$"
+	.string "TM20 contains SAFEGUARD. It keeps your\n"
+	.string "POKéMON from getting sick.\p"
+	.string "It doesn't help with a tummy ache from\n"
+	.string "drinking too much pop, though. I tried!$"
 
 CeladonCity_DepartmentStore_Roof_EventScript_OfferSodaPop::
 	msgbox CeladonCity_DepartmentStore_Roof_Text_OfferSodaPop, MSGBOX_YESNO
@@ -142,9 +145,9 @@ CeladonCity_DepartmentStore_Roof_Text_YayLemonade:
 	.string "You can have this from me!$"
 
 CeladonCity_DepartmentStore_Roof_Text_ExplainTM33:
-	.string "TM33 contains REFLECT.\p"
-	.string "It weakens physical attacks. My\n"
-	.string "brother can't pinch me any more.$"
+	.string "TM33 contains REFLECT. It weakens your\n"
+	.string "foe's physical attacks.\p"
+	.string "My brother can't pinch me any more!$"
 
 CeladonCity_DepartmentStore_Roof_EventScript_OfferLemonade::
 	msgbox CeladonCity_DepartmentStore_Roof_Text_OfferLemonade, MSGBOX_YESNO

@@ -4,15 +4,18 @@ Route21_North_MapScripts::
 
 Route21_North_Text_RonaldIntro:
 	.string "You want to know if the fish are biting?\n"
-	.string "So do I! Since March!$"
+	.string "So do I! I've been trying to find out\l"
+	.string "since March!$"
 
 Route21_North_Text_RonaldDefeat:
 	.string "Dang!$"
 
 Route21_North_Text_RonaldPostBattle:
 	.string "There's a woman in PALLET TOWN who\n"
-	.string "waves at every boat. I wave back.\p"
-	.string "You never know who she's hoping it is.$"
+	.string "waves to every boat that comes by, so I\l"
+	.string "always wave back.\p"
+	.string "She must be hoping that somebody she\n"
+	.string "knows is going to be on one of them.$"
 
 Route21_North_EventScript_Ronald::
 	trainerbattle_single TRAINER_FISHERMAN_RONALD, Route21_North_Text_RonaldIntro, Route21_North_Text_RonaldDefeat
@@ -27,9 +30,10 @@ Route21_North_Text_WadeDefeat:
 	.string "do they?$"
 
 Route21_North_Text_WadePostBattle:
-	.string "Twenty MAGIKARP. I name them. I throw\n"
-	.string "them back. I get the same ones the next\l"
-	.string "day.$"
+	.string "I caught twenty MAGIKARP today! I give\n"
+	.string "each one of them a name before I throw\l"
+	.string "it back, but the next day I just catch\l"
+	.string "the same ones again!$"
 
 Route21_North_EventScript_Wade::
 	trainerbattle_single TRAINER_FISHERMAN_WADE, Route21_North_Text_WadeIntro, Route21_North_Text_WadeDefeat
@@ -55,19 +59,22 @@ Route21_North_EventScript_Spencer::
 	end
 
 Route21_North_Text_LilNotEnough:
-	.string "LIL: We come as a pair. Bring two\n"
-	.string "POKéMON, won't you?$"
+	.string "LIL: We always battle as a pair, so you\n"
+	.string "have to bring two POKéMON!$"
 
 Route21_North_Text_LilIntro:
 	.string "LIL: Huh? A battle? IAN, can't you do it\n"
-	.string "alone? …Fine. Fine!$"
+	.string "alone? …Fine, I'm coming!$"
 
 Route21_North_Text_LilDefeat:
-	.string "LIL: Oh, see? We lost. …Again?$"
+	.string "LIL: Oh, see? We lost again, just like I\n"
+	.string "told you we would!$"
 
 Route21_North_Text_LilPostBattle:
-	.string "LIL: He always drags me out here. This\n"
-	.string "time I packed the bag. Don't tell him.$"
+	.string "LIL: He always drags me out here with\n"
+	.string "him, but this time I was the one who\l"
+	.string "packed our bag. Just don't tell him\l"
+	.string "that I like it!$"
 
 Route21_North_EventScript_Lil::
 	trainerbattle_double TRAINER_SIS_AND_BRO_LIL_IAN, Route21_North_Text_LilIntro, Route21_North_Text_LilDefeat, Route21_North_Text_LilNotEnough
@@ -75,15 +82,18 @@ Route21_North_EventScript_Lil::
 	end
 
 Route21_North_Text_IanIntro:
-	.string "IAN: My sis says that she hates\n"
-	.string "swimming! She swims every day!$"
+	.string "IAN: My sis always says that she hates\n"
+	.string "swimming, but she comes out here every\l"
+	.string "single day!$"
 
 Route21_North_Text_IanDefeat:
 	.string "IAN: Awww, Sis! Get it together!$"
 
 Route21_North_Text_IanPostBattle:
-	.string "IAN: She's faster than me now. I liked\n"
-	.string "it better before. No, I didn't.$"
+	.string "IAN: She used to be so slow, but now she\n"
+	.string "swims even faster than me! I'm not\l"
+	.string "jealous at all! …Okay, maybe I am a\l"
+	.string "little.$"
 
 Route21_North_EventScript_Ian::
 	trainerbattle_double TRAINER_SIS_AND_BRO_LIL_IAN, Route21_North_Text_IanIntro, Route21_North_Text_IanDefeat, Route21_North_Text_LilNotEnough

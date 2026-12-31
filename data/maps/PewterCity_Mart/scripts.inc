@@ -22,12 +22,13 @@ PewterCity_Mart_EventScript_Clerk::
 	.align 2
 
 PewterCity_Mart_Text_BoughtWeirdFishFromShadyGuy:
-	.string "A shady old guy sold me a weird fish\n"
+	.string "A shady old guy sold me this weird fish\n"
 	.string "POKéMON for ¥500!\p"
-	.string "It was totally weak! Everyone laughed\n"
+	.string "It was so weak that everybody laughed\n"
 	.string "at me!\p"
-	.string "…It's a GYARADOS now. Nobody's\n"
-	.string "laughing.$"
+	.string "But I kept on training it, and now it's\n"
+	.string "a GYARADOS, so nobody's laughing any\l"
+	.string "more!$"
 
 PewterCity_Mart_Text_GoodThingsIfRaiseMonsDiligently:
 	.string "Good things can happen if you raise\n"

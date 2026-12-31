@@ -21,17 +21,20 @@ Route18_EventScript_GetOnBike::
 	end
 
 Route18_Text_WiltonIntro:
-	.string "I check every patch of grass here for\n"
-	.string "new POKéMON. I've done it for ten\l"
-	.string "years.$"
+	.string "I've been checking every patch of\n"
+	.string "grass here for new POKéMON for ten\l"
+	.string "years!$"
 
 Route18_Text_WiltonDefeat:
 	.string "And you just walked in!$"
 
 Route18_Text_WiltonPostBattle:
-	.string "I found one, once. I didn't throw the\n"
-	.string "ball. We both just stood there.\p"
-	.string "Best day of the ten years.$"
+	.string "I actually found one once, but it was so\n"
+	.string "beautiful that I forgot to throw my\l"
+	.string "POKé BALL!\p"
+	.string "It just stood there and looked at me,\n"
+	.string "and that was the best day of all these\l"
+	.string "ten years!$"
 
 Route18_EventScript_Wilton::
 	trainerbattle_single TRAINER_BIRD_KEEPER_WILTON, Route18_Text_WiltonIntro, Route18_Text_WiltonDefeat
@@ -45,10 +48,12 @@ Route18_Text_RamiroDefeat:
 	.string "Kuru… cough!$"
 
 Route18_Text_RamiroPostBattle:
-	.string "Yesterday, one answered. We went on for\n"
-	.string "an hour.\p"
-	.string "It was the lady from next door. We're\n"
-	.string "having dinner.$"
+	.string "Yesterday, something finally answered\n"
+	.string "my birdcall, so we kept on calling to\l"
+	.string "each other for a whole hour!\p"
+	.string "Then it turned out to be the lady from\n"
+	.string "next door! We're having dinner\l"
+	.string "together tonight.$"
 
 Route18_EventScript_Ramiro::
 	trainerbattle_single TRAINER_BIRD_KEEPER_RAMIRO, Route18_Text_RamiroIntro, Route18_Text_RamiroDefeat
@@ -57,14 +62,17 @@ Route18_EventScript_Ramiro::
 
 Route18_Text_JacobIntro:
 	.string "This is my turf! Get out of here!\p"
-	.string "…That has never once worked!$"
+	.string "…I shout that at everybody, but it's\n"
+	.string "never worked even once!$"
 
 Route18_Text_JacobDefeat:
 	.string "It's yours, then!$"
 
 Route18_Text_JacobPostBattle:
-	.string "Honestly? It's the birds' turf. I'm\n"
-	.string "only the one who shouts.$"
+	.string "To be honest with you, this turf\n"
+	.string "belongs to the bird POKéMON. I'm just\l"
+	.string "the one who does all of the shouting\l"
+	.string "for them!$"
 
 Route18_EventScript_Jacob::
 	trainerbattle_single TRAINER_BIRD_KEEPER_JACOB, Route18_Text_JacobIntro, Route18_Text_JacobDefeat

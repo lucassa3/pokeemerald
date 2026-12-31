@@ -15,13 +15,13 @@ Route6_NorthEntrance_EventScript_Guard::
 	end
 
 Route6_NorthEntrance_Text_SaffronClosed:
-	.string "The road's closed. They're still\n"
-	.string "repaving SAFFRON CITY.\p"
-	.string "Take the UNDERGROUND PATH.\p"
-	.string "You wouldn't have any TEA on you, would\n"
-	.string "you?\p"
-	.string "…No? No. It's only that somebody did,\n"
-	.string "once.$"
+	.string "The road's closed, because they're\n"
+	.string "still repaving SAFFRON CITY. You'll\l"
+	.string "have to take the UNDERGROUND PATH.\p"
+	.string "You wouldn't happen to have any TEA on\n"
+	.string "you, would you?\p"
+	.string "…No? I'm only asking because somebody\n"
+	.string "once did!$"
 
 Route6_NorthEntrance_Movement_StepDown:
 	walk_down
@@ -38,35 +38,42 @@ Route6_NorthEntrance_EventScript_GuardStopsPlayer::
 	end
 
 Route6_NorthEntrance_Text_Open:
-	.string "You can go through. SAFFRON CITY is\n"
-	.string "open again.\p"
-	.string "Somebody came past at dawn, all in\n"
-	.string "black, and held my own door open for me.\p"
-	.string "I said thank you. What else do you say?$"
+	.string "You can go through now. SAFFRON CITY is\n"
+	.string "open again!\p"
+	.string "Somebody dressed all in black came past\n"
+	.string "here at dawn, and he held my own door\l"
+	.string "open for me! I was so surprised that I\l"
+	.string "just said thank you!$"
 
 Route6_NorthEntrance_Text_Tea:
-	.string "You wouldn't have any TEA on you, w…\p"
-	.string "…You do?\p"
-	.string "…\p"
-	.string "Sorry. Give me a moment.$"
+	.string "You wouldn't happen to have any TEA on\n"
+	.string "you, w…\p"
+	.string "…What, you really do?\p"
+	.string "…Sorry, I just need a moment. I ask\n"
+	.string "everybody that, but I never thought\l"
+	.string "that it would happen again!$"
 
 Route6_NorthEntrance_Text_AfterTea:
-	.string "Four gates, one flask. We're on the\n"
-	.string "phone to each other about it.$"
+	.string "All four of us guards are drinking from\n"
+	.string "the same flask today! We keep phoning\l"
+	.string "each other to talk about how good it is!$"
 
 Route6_NorthEntrance_Text_AllTea:
-	.string "That's the last of it? Then all four of\n"
-	.string "us have had some.\p"
-	.string "The others and I were talking. A year\n"
-	.string "ago somebody was kind to us, and all we\l"
-	.string "did was let him through.\p"
-	.string "So we put our money together. Here.$"
+	.string "You brought some TEA to all four of us!\n"
+	.string "Thank you so much!\p"
+	.string "The other guards and I were talking\n"
+	.string "about it. The last time somebody was\l"
+	.string "this kind to us, all that we did was let\l"
+	.string "him through the gate.\p"
+	.string "So this time, we put our money together\n"
+	.string "and bought you something!$"
 
 Route6_NorthEntrance_Text_AfterBand:
-	.string "A POKéMON that holds the FOCUS BAND\n"
-	.string "sometimes gets through the hit that\l"
-	.string "should have finished it.\p"
-	.string "You know. Like a long shift.$"
+	.string "If a POKéMON holds a FOCUS BAND, it can\n"
+	.string "sometimes hold on even after a hit that\l"
+	.string "should have knocked it out!\p"
+	.string "I could use one of those myself at the\n"
+	.string "end of a long shift!$"
 
 Route6_NorthEntrance_EventScript_GuardClosed::
 	msgbox Route6_NorthEntrance_Text_SaffronClosed, MSGBOX_DEFAULT

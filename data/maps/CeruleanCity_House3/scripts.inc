@@ -29,8 +29,9 @@ CeruleanCity_House3_Text_TradeThanks:
 
 CeruleanCity_House3_Text_TradeAfter:
 	.string "The {STR_VAR_1} you traded to me\n"
-	.string "follows my wife everywhere.\p"
-	.string "She pretends to mind.$"
+	.string "follows my wife everywhere! She\l"
+	.string "complains about it, but I saw her giving\l"
+	.string "it treats!$"
 
 CeruleanCity_House3_EventScript_Dontae::
 	lock

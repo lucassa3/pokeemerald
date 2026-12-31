@@ -41,9 +41,9 @@ SilphCo_11F_EventScript_OpenDoor::
 	return
 
 SilphCo_11F_Text_DoorLocked:
-	.string "It's the boardroom. It's the only\n"
-	.string "locked door in the building.\p"
-	.string "It needs a CARD KEY.$"
+	.string "It's the door to the boardroom, and\n"
+	.string "it's locked. You need a CARD KEY to\l"
+	.string "open it.$"
 
 SilphCo_11F_Text_DoorOpened:
 	.string "The CARD KEY opened the door!$"
@@ -76,20 +76,22 @@ SilphCo_11F_EventScript_PresidentsChair::
 	return
 
 SilphCo_11F_Text_Grunt1Intro:
-	.string "This is as far as it goes. The\n"
-	.string "boardroom's behind me and to the left.\p"
-	.string "I'm meant to stop you. I'm the last\n"
-	.string "one. It's a bit embarrassing, with only\l"
-	.string "one.$"
+	.string "This is as far as you go! The\n"
+	.string "boardroom's right behind me, so I'm\l"
+	.string "supposed to stop you.\p"
+	.string "There's nobody left except for me,\n"
+	.string "though, so this is a little bit\l"
+	.string "embarrassing!$"
 
 SilphCo_11F_Text_Grunt1Defeat:
 	.string "That was all of us.$"
 
 SilphCo_11F_Text_Grunt1PostBattle:
-	.string "Six of us, for eleven floors. We drew\n"
-	.string "straws for who'd get two.\p"
-	.string "Nobody ever came to check. I'd have\n"
-	.string "liked it if somebody had come to check.$"
+	.string "There were only six of us for eleven\n"
+	.string "whole floors, so we drew straws to see\l"
+	.string "who'd have to guard two of them.\p"
+	.string "I kept everything really tidy up here,\n"
+	.string "but nobody ever came to check!$"
 
 SilphCo_11F_EventScript_Grunt1::
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_40, SilphCo_11F_Text_Grunt1Intro, SilphCo_11F_Text_Grunt1Defeat
@@ -97,29 +99,35 @@ SilphCo_11F_EventScript_Grunt1::
 	end
 
 SilphCo_11F_Text_AdminIntro:
-	.string "ADMIN: …A kid.\p"
-	.string "It's always a kid.\p"
-	.string "You were in CELADON, too. You read the\n"
-	.string "plan. Good. I was starting to think I'd\l"
-	.string "drawn it for nobody.\p"
-	.string "Come on, then. Take your time.$"
+	.string "ADMIN: …It's a kid. Why does it always\n"
+	.string "have to be a kid?\p"
+	.string "You're the one from CELADON, aren't\n"
+	.string "you? So you did read my plan! I'm glad,\l"
+	.string "because I was starting to think that\l"
+	.string "I'd drawn it for nothing!\p"
+	.string "Well, come on, then. There's no need to\n"
+	.string "hurry.$"
 
 SilphCo_11F_Text_AdminDefeat:
 	.string "ADMIN: …\p"
 	.string "…Heh.$"
 
 SilphCo_11F_Text_AdminBall:
-	.string "He's smiling. He opens his hand.\n"
-	.string "There's a MASTER BALL in it.\p"
-	.string "ADMIN: You won. That's fine. I only had\n"
-	.string "to keep you busy.\p"
-	.string "They all looked at the doors, didn't\n"
-	.string "they? So polite. It took me until this\l"
-	.string "morning to get the safe open.\p"
-	.string "He wanted one thing. He took this whole\n"
-	.string "building for it. He never told us what it\l"
-	.string "was for. He never told us anything.\p"
-	.string "But he'll come home for this.$"
+	.string "The ADMIN smiled and opened his hand.\n"
+	.string "There was a MASTER BALL in it!\p"
+	.string "ADMIN: You won, but that doesn't\n"
+	.string "matter. All that I had to do was keep\l"
+	.string "you busy!\p"
+	.string "Everybody was so busy looking at my\n"
+	.string "polite guards that nobody noticed me\l"
+	.string "trying to open the safe! It took me\l"
+	.string "until this morning.\p"
+	.string "The BOSS once took over this whole\n"
+	.string "company just to get one of these. He\l"
+	.string "never told us what he needed it for. He\l"
+	.string "never told us anything!\p"
+	.string "But when he hears that I've got this,\n"
+	.string "he'll come home to us!$"
 
 SilphCo_11F_EventScript_AdminLeft::
 	lockall
@@ -208,29 +216,38 @@ SilphCo_11F_Movement_AdminToRight:
 
 SilphCo_11F_Text_PresidentBefore:
 	.string "PRESIDENT: Good afternoon. I'm the\n"
-	.string "president. He's in my chair.\p"
-	.string "I let them in myself, you know. They'd\n"
-	.string "asked so politely.$"
+	.string "PRESIDENT of SILPH CO., but as you can\l"
+	.string "see, he's sitting in my chair!\p"
+	.string "They asked me so politely if they could\n"
+	.string "come in that I opened the door for them\l"
+	.string "myself!$"
 
 SilphCo_11F_Text_PresidentThanks:
-	.string "PRESIDENT: Thank you. I think. I'm not\n"
-	.string "sure what's just happened to me.\p"
-	.string "We only ever made the one. A boy has it.\p"
-	.string "This was the second. We made it to prove\n"
-	.string "that we still could.\p"
-	.string "What POKéMON would you even need two\n"
-	.string "for?\p"
-	.string "…Take this, please. It's not a MASTER\n"
-	.string "BALL. It isn't even new. It only makes a\l"
-	.string "good thing last a bit longer.$"
+	.string "PRESIDENT: Thank you for saving SILPH!\n"
+	.string "At least, I think that's what you did.\l"
+	.string "I'm still a little confused by all of\l"
+	.string "this!\p"
+	.string "The first MASTER BALL that we made\n"
+	.string "went to a boy from PALLET TOWN. This\l"
+	.string "was the second one, and we only made it\l"
+	.string "to prove that we could do it again.\p"
+	.string "But who would ever need two of them?\n"
+	.string "What sort of POKéMON would you even\l"
+	.string "catch with it?\p"
+	.string "…I can't give you a MASTER BALL, but\n"
+	.string "please take this instead! It isn't new,\l"
+	.string "but it makes good things last a little\l"
+	.string "longer.$"
 
 SilphCo_11F_Text_PresidentAfter:
-	.string "PRESIDENT: He sat here for a week. He\n"
-	.string "never put his feet on the desk.\p"
-	.string "I asked him what he was waiting for, and\n"
-	.string "he said, “For somebody to tell me to get\l"
-	.string "out of this chair.”\p"
-	.string "I don't think that he meant me.$"
+	.string "PRESIDENT: He sat in my chair for a\n"
+	.string "whole week, but he never once put his\l"
+	.string "feet up on my desk!\p"
+	.string "When I asked him what he was waiting\n"
+	.string "for, he said, “I'm waiting for somebody\l"
+	.string "to tell me to get out of this chair.”\p"
+	.string "I don't think that he was waiting for\n"
+	.string "me to say it.$"
 
 SilphCo_11F_EventScript_President::
 	lock
@@ -255,14 +272,17 @@ SilphCo_11F_EventScript_PresidentAfter::
 	end
 
 SilphCo_11F_Text_Secretary:
-	.string "I've got them down in the diary. “TEAM\n"
-	.string "ROCKET, all week.”$"
+	.string "Have you got an appointment? I have\n"
+	.string "TEAM ROCKET down in the diary for the\l"
+	.string "whole week.$"
 
 SilphCo_11F_Text_SecretaryLater:
-	.string "I've crossed them out. All week.\p"
-	.string "SABRINA telephoned. She says to tell\n"
-	.string "you that she's ready now, and that\l"
-	.string "you'll go to the POKéMON CENTER first.$"
+	.string "I had TEAM ROCKET down in my diary for\n"
+	.string "the whole week, but I've crossed them\l"
+	.string "all out now!\p"
+	.string "SABRINA phoned to say that she's\n"
+	.string "ready for you. She also said that you'd\l"
+	.string "go to the POKéMON CENTER first!$"
 
 SilphCo_11F_EventScript_Secretary::
 	lock

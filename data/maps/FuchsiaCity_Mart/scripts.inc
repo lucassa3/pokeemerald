@@ -26,20 +26,22 @@ FuchsiaCity_Mart_Items::
 	pokemartlistend
 
 FuchsiaCity_Mart_Text_Gentleman:
-	.string "They have SAFARI ZONE pennants now!\n"
-	.string "And paper lanterns! And calendars!\p"
-	.string "I've been asking for those forever.\n"
-	.string "I've got nothing to say in here\l"
-	.string "anymore.$"
+	.string "They have SAFARI ZONE pennants now,\n"
+	.string "and paper lanterns, and even calendars!\p"
+	.string "I've been asking for those for so long\n"
+	.string "that I don't know what to complain\l"
+	.string "about any more!$"
 
 FuchsiaCity_Mart_EventScript_Gentleman::
 	msgbox FuchsiaCity_Mart_Text_Gentleman, MSGBOX_NPC
 	end
 
 FuchsiaCity_Mart_Text_CooltrainerF:
-	.string "KOGA's daughter buys her costumes by\n"
-	.string "the bolt. The clerk once sold her three\l"
-	.string "of himself.$"
+	.string "KOGA's daughter comes in here to buy\n"
+	.string "the cloth for her costumes. She once\l"
+	.string "came in dressed up as the clerk, and he\l"
+	.string "was so confused that he gave her a\l"
+	.string "discount!$"
 
 FuchsiaCity_Mart_EventScript_CooltrainerF::
 	msgbox FuchsiaCity_Mart_Text_CooltrainerF, MSGBOX_NPC

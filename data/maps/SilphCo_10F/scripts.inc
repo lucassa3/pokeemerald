@@ -23,10 +23,10 @@ SilphCo_10F_EventScript_FloorSign::
 	end
 
 SilphCo_10F_Text_TravisIntro:
-	.string "I helped to make the MASTER BALL! Both\n"
-	.string "of them!\p"
-	.string "I've never been so proud of something,\n"
-	.string "and so glad that it's in a safe!$"
+	.string "I helped to make the MASTER BALL! In\n"
+	.string "fact, I helped to make both of them!\p"
+	.string "I'm really proud of my work, but I'm\n"
+	.string "also glad that it's locked up in a safe!$"
 
 SilphCo_10F_Text_TravisDefeat:
 	.string "Is the safe all right?$"
@@ -43,17 +43,19 @@ SilphCo_10F_EventScript_Travis::
 	end
 
 SilphCo_10F_Text_WorkerF:
-	.string "There's only one floor above this one.\n"
-	.string "I made the president his coffee, and\l"
-	.string "the ROCKET told me that he takes his\l"
-	.string "black.\p"
-	.string "I'd only made one cup. I went back and\n"
-	.string "made another.$"
+	.string "There's only one more floor above this\n"
+	.string "one. I was bringing the PRESIDENT his\l"
+	.string "coffee when the ROCKET in his chair\l"
+	.string "told me that he takes his black!\p"
+	.string "I'd only made one cup, so I had to go\n"
+	.string "back and make another one for him!$"
 
 SilphCo_10F_Text_WorkerFLater:
-	.string "He never drank the coffee, that ROCKET.\n"
-	.string "It was still there, stone cold. He'd put\l"
-	.string "a saucer on it.$"
+	.string "That ROCKET never drank the coffee\n"
+	.string "that I made for him. When I went to\l"
+	.string "clear it away, it was stone cold, but\l"
+	.string "he'd put a saucer on top to keep it\l"
+	.string "warm!$"
 
 SilphCo_10F_EventScript_WorkerF::
 	lock
