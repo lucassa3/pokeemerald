@@ -111,6 +111,7 @@ SSAnne_Kitchen_Text_Chef2:
 SSAnne_Kitchen_Text_Chef7:
 	.string "Snivel… Sniff… I only ever get to peel\n"
 	.string "onions…\p"
-	.string "But the CAPTAIN says my onions are the\n"
-	.string "only thing that stays down. So that's\l"
-	.string "something.$"
+	.string "But the CAPTAIN told me that my onions\n"
+	.string "are the only thing he can eat when he's\l"
+	.string "seasick, so that makes me feel a little\l"
+	.string "better!$"

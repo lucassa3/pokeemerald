@@ -12,12 +12,12 @@ CinnabarIsland_PokemonLab_Entrance_EventScript_FossilReady::
 	return
 
 CinnabarIsland_PokemonLab_Entrance_Text_Scientist:
-	.string "We study POKéMON here. People bring\n"
-	.string "them in, and we give them back a little\l"
-	.string "better understood.\p"
-	.string "It used to be the other way around.\n"
-	.string "There's a rule about it now. It's on\l"
-	.string "the wall in every room.$"
+	.string "We study all sorts of POKéMON here.\n"
+	.string "People bring theirs in to us, and we\l"
+	.string "always give them back!\p"
+	.string "We used to be a bit careless about that,\n"
+	.string "so now there's a rule on the wall in\l"
+	.string "every room.$"
 
 CinnabarIsland_PokemonLab_Entrance_EventScript_Scientist::
 	msgbox CinnabarIsland_PokemonLab_Entrance_Text_Scientist, MSGBOX_NPC

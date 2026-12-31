@@ -41,11 +41,12 @@ CeladonCity_DepartmentStore_1F_EventScript_FloorSign::
 	end
 
 CeladonCity_DepartmentStore_1F_Text_BagBoy:
-	.string "Would you like a bag?\p"
-	.string "…I've never asked anybody that\n"
-	.string "before.\p"
-	.string "They gave me a hat. There's no R on it.\n"
-	.string "I keep checking.$"
+	.string "Hello! Would you like a bag for that?\p"
+	.string "I used to be in TEAM ROCKET, so I'm\n"
+	.string "still not used to asking people that!\l"
+	.string "They even gave me a new hat, and I keep\l"
+	.string "checking to make sure that there's no\l"
+	.string "R on it.$"
 
 CeladonCity_DepartmentStore_1F_EventScript_BagBoy::
 	msgbox CeladonCity_DepartmentStore_1F_Text_BagBoy, MSGBOX_NPC

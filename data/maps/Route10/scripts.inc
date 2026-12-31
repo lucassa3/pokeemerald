@@ -61,10 +61,10 @@ Route10_Text_HeidiDefeat:
 	.string "After all my training!$"
 
 Route10_Text_HeidiPostBattle:
-	.string "I noticed some POKéMANIACS\n"
-	.string "prowling around.\p"
-	.string "Can you imagine? Them?\n"
-	.string "Up here in the mountains?$"
+	.string "I noticed some POKéMANIACS prowling\n"
+	.string "around up here in the mountains.\p"
+	.string "I thought that they never went\n"
+	.string "outside!$"
 
 Route10_Text_TrentIntro:
 	.string "Ah!\n"

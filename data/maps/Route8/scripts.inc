@@ -266,22 +266,23 @@ Route8_EventScript_TunnelCleaner::
 Route8_Text_TunnelCleanerCoins:
 	.string "The UNDERGROUND PATH to CELADON CITY\n"
 	.string "is open again!\p"
-	.string "We picked up a whole crate of COINS\n"
-	.string "from the GAME CORNER. We put up a\l"
-	.string "notice. “Found: COINS.”\p"
-	.string "Nobody has claimed them. Nobody wants\n"
-	.string "to say where they were carrying them,\l"
-	.string "at night.\p"
-	.string "They can't stay here. Could you…?$"
+	.string "While we were cleaning it, we found a\n"
+	.string "whole crate of COINS from the GAME\l"
+	.string "CORNER. We put up a notice, but nobody\l"
+	.string "wants to tell us why they were carrying\l"
+	.string "it around at night!\p"
+	.string "We can't keep them down there forever,\n"
+	.string "so would you like to have them?$"
 
 Route8_Text_TunnelCleanerGot:
 	.string "{PLAYER} received 200 COINS from the\n"
 	.string "cleaner.$"
 
 Route8_Text_TunnelCleanerAfter:
-	.string "There's one COIN left down there. It's\n"
-	.string "in the drain.\p"
-	.string "I say good morning to it.$"
+	.string "There's still one COIN stuck in the\n"
+	.string "drain down there, and I can't get it\l"
+	.string "out! I've gotten so used to it that I\l"
+	.string "say good morning to it every day!$"
 
 Route8_Text_NoCoinCase:
 	.string "Oh. You've got no COIN CASE to put\n"

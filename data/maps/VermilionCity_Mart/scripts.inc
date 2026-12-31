@@ -38,11 +38,9 @@ VermilionCity_Mart_Text_MonsGoodOrBadDependingOnTrainer:
 	.string "bad. It depends on the TRAINER.$"
 
 VermilionCity_Mart_Text_TeamRocketDisbanded:
-	.string "TEAM ROCKET used POKéMON for\n"
-	.string "criminal acts.\p"
-	.string "They trafficked in rare ones, and\n"
-	.string "abandoned the rest.\p"
-	.string "Their BOSS disbanded them a year\n"
-	.string "ago. Just like that.\p"
-	.string "Still… You'd think someone would\n"
-	.string "have told us where they all went.$"
+	.string "TEAM ROCKET used POKéMON for criminal\n"
+	.string "acts. They trafficked in rare ones, and\l"
+	.string "just abandoned the rest!\p"
+	.string "Then their BOSS suddenly disbanded\n"
+	.string "them a year ago. I still wonder where all\l"
+	.string "of them went!$"

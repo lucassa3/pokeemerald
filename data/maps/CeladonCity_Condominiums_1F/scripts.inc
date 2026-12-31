@@ -50,18 +50,21 @@ CeladonCity_Condominiums_1F_EventScript_SuiteSign::
 	end
 
 CeladonCity_Condominiums_1F_Text_TeaWoman:
-	.string "Oh, hello, dearie. You've been on your\n"
-	.string "feet all day.\p"
-	.string "Sit down. All of you. There's always\n"
-	.string "enough in the pot.$"
+	.string "Oh, hello, dearie! You look like you've\n"
+	.string "been on your feet all day.\p"
+	.string "Sit down and rest for a while, all of you.\n"
+	.string "I always make enough TEA for\l"
+	.string "everybody!$"
 
 CeladonCity_Condominiums_1F_Text_TeaWomanAfter:
-	.string "There. Nothing beats thirst like some\n"
-	.string "hot TEA.\p"
-	.string "I gave some to a boy in a red cap once.\n"
-	.string "He carried it all the way to SAFFRON and\l"
-	.string "gave it to the guards.\p"
-	.string "He never told me. The guards did.$"
+	.string "There you go! Nothing beats thirst like\n"
+	.string "some hot TEA.\p"
+	.string "I once gave some to a boy in a red cap,\n"
+	.string "and he carried it all the way to SAFFRON\l"
+	.string "and shared it with the guards!\p"
+	.string "He never told me about it, though. I\n"
+	.string "only know because the guards came by\l"
+	.string "to thank me.$"
 
 CeladonCity_Condominiums_1F_EventScript_TeaWoman::
 	lock
@@ -75,17 +78,19 @@ CeladonCity_Condominiums_1F_EventScript_TeaWoman::
 	end
 
 CeladonCity_Condominiums_1F_Text_TeaForGuards:
-	.string "Oh, dearie. Are you going to SAFFRON\n"
-	.string "CITY? They say the road's open.\p"
-	.string "Then take this flask to the guards.\n"
-	.string "There are four of them, one at each\l"
-	.string "gate, and I don't think anybody ever\l"
-	.string "asks them to sit down.$"
+	.string "Oh, dearie, are you going to SAFFRON\n"
+	.string "CITY? They say that the road's open\l"
+	.string "again.\p"
+	.string "Then would you take this flask of TEA\n"
+	.string "to the guards? There's one of them at\l"
+	.string "each of the four gates, and I don't\l"
+	.string "think that anybody ever tells them to\l"
+	.string "sit down for a minute!$"
 
 CeladonCity_Condominiums_1F_Text_TeaForGuardsAfter:
-	.string "One cup each, mind.\p"
-	.string "And a small one for yourself, if it's a\n"
-	.string "long walk.$"
+	.string "There's enough in there for one cup\n"
+	.string "each. And you can have a little one\l"
+	.string "yourself if you get thirsty on the way!$"
 
 CeladonCity_Condominiums_1F_EventScript_TeaWomanAfter::
 	msgbox CeladonCity_Condominiums_1F_Text_TeaWomanAfter, MSGBOX_DEFAULT

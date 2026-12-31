@@ -31,29 +31,32 @@ LavenderTown_PokemonCenter_1F_EventScript_Youngster::
 LavenderTown_PokemonCenter_1F_Text_RocketsDoAnythingForMoney:
 	.string "TEAM ROCKET did terrible things in this\n"
 	.string "town.\p"
-	.string "People ask me if we've forgiven them.\p"
-	.string "Nobody has ever come here to ask us to.$"
+	.string "People sometimes ask me if we've\n"
+	.string "forgiven them, but not one of them has\l"
+	.string "ever come back here to say sorry.$"
 
 LavenderTown_PokemonCenter_1F_Text_CubonesMotherKilledByRockets:
-	.string "Every week, somebody sends white\n"
-	.string "flowers from CELADON CITY for the\l"
-	.string "TOWER.\p"
-	.string "There's never a card. They smell like a\n"
-	.string "nap in the sun.$"
+	.string "Every week, somebody in CELADON CITY\n"
+	.string "sends white flowers for the TOWER.\p"
+	.string "There's never a card with them, but\n"
+	.string "they smell so nice that they always\l"
+	.string "make me sleepy!$"
 
 LavenderTown_PokemonCenter_1F_Text_PeoplePayForCuboneSkulls:
-	.string "You know how CUBONE wear skulls, right?\p"
-	.string "People used to pay a lot for one.\p"
-	.string "I know exactly how much. I'm not proud\n"
-	.string "of that.$"
+	.string "You know how CUBONE wear skulls, right?\n"
+	.string "People used to pay a lot of money for\l"
+	.string "one.\p"
+	.string "I know exactly how much, because I used\n"
+	.string "to sell them. I'm really ashamed of\l"
+	.string "that now.$"
 
 LavenderTown_PokemonCenter_1F_EventScript_BaldingMan::
 	msgbox LavenderTown_PokemonCenter_1F_Text_BaldingMan, MSGBOX_NPC
 	end
 
 LavenderTown_PokemonCenter_1F_Text_BaldingMan:
-	.string "I moved here from far away. So did MR.\n"
-	.string "FUJI, I hear.\p"
-	.string "He used to live on an island, with a\n"
-	.string "friend. He doesn't like to talk about\l"
-	.string "it.$"
+	.string "I moved here from far away, and I hear\n"
+	.string "that MR. FUJI did, too.\p"
+	.string "They say that he used to live on an\n"
+	.string "island with a friend of his, but he\l"
+	.string "doesn't like to talk about it.$"

@@ -26,22 +26,22 @@ FuchsiaCity_SafariZone_Entrance_Text_Balls:
 FuchsiaCity_SafariZone_Entrance_Text_GoodLuck:
 	.string "We'll call you on the PA when you run\n"
 	.string "out of time or SAFARI BALLS.\p"
-	.string "They like it if you walk slowly. Good\n"
-	.string "luck!$"
+	.string "The POKéMON get scared if you run, so\n"
+	.string "try to walk slowly. Good luck!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_NoThanks:
 	.string "Okay. Please come again!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_NoMoney:
-	.string "Oops! Not enough money!\p"
-	.string "…The view's free, from the gate.$"
+	.string "Oops! You don't have enough money!\p"
+	.string "You can still enjoy the view from the\n"
+	.string "gate, though. That's free!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_PCFull:
-	.string "Excuse me! Your party and your PC are\n"
-	.string "both full.\p"
-	.string "Please make some room first. It'd be a\n"
-	.string "shame to say hello to one and not have\l"
-	.string "a chair for it.$"
+	.string "Excuse me! Your party and your PC BOXES\n"
+	.string "are both full, so you wouldn't have\l"
+	.string "anywhere to put the POKéMON that you\l"
+	.string "catch! Please make some room first.$"
 
 FuchsiaCity_SafariZone_Entrance_Text_Early:
 	.string "Are you going to leave the SAFARI ZONE\n"
@@ -66,10 +66,12 @@ FuchsiaCity_SafariZone_Entrance_EventScript_Attendant::
 	end
 
 FuchsiaCity_SafariZone_Entrance_Text_AttendantHello:
-	.string "Welcome to the SAFARI ZONE! Step up to\n"
-	.string "the counter when you're ready.\p"
-	.string "The WARDEN tests every SAFARI BALL\n"
-	.string "himself. He says “boop.”$"
+	.string "Welcome to the SAFARI ZONE! Please\n"
+	.string "step up to the counter when you're\l"
+	.string "ready.\p"
+	.string "The WARDEN checks every single SAFARI\n"
+	.string "BALL himself, and he says “boop” when\l"
+	.string "he finds a good one!$"
 
 FuchsiaCity_SafariZone_Entrance_EventScript_Counter::
 	lockall
@@ -197,20 +199,25 @@ FuchsiaCity_SafariZone_Entrance_Text_FirstTime:
 
 FuchsiaCity_SafariZone_Entrance_Text_Info:
 	.string "The SAFARI ZONE has four areas in it.\n"
-	.string "Each has different kinds of POKéMON,\l"
-	.string "even some rare ones.\p"
-	.string "You get 30 SAFARI BALLS, and 600 steps.\p"
-	.string "We used to hand out BAIT and ROCKS.\n"
-	.string "Then the WARDEN went to visit the\l"
-	.string "SAFARI ZONE in HOENN. They offer their\l"
-	.string "POKéMON a {POKEBLOCK} there.\p"
-	.string "He came home and buried the rocks in\n"
-	.string "the garden. He was very quiet about it.$"
+	.string "Each area has different kinds of\l"
+	.string "POKéMON, and some of them are really\l"
+	.string "rare!\p"
+	.string "You get 30 SAFARI BALLS, and you can\n"
+	.string "take 600 steps.\p"
+	.string "We used to hand out BAIT and ROCKS,\n"
+	.string "too. But then the WARDEN visited the\l"
+	.string "SAFARI ZONE in HOENN and saw that they\l"
+	.string "give their POKéMON {POKEBLOCK}S!\p"
+	.string "He was so ashamed of our ROCKS that he\n"
+	.string "buried every single one of them in the\l"
+	.string "garden as soon as he got home!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_Regular:
-	.string "Then you'll have noticed. No more\n"
-	.string "rocks.\p"
-	.string "There's a flower bed there now.$"
+	.string "Then you must have noticed that\n"
+	.string "nobody's allowed to throw rocks any\l"
+	.string "more.\p"
+	.string "They used all of the old rocks to build a\n"
+	.string "very nice flower bed!$"
 
 FuchsiaCity_SafariZone_Entrance_EventScript_InfoAttendant::
 	lock

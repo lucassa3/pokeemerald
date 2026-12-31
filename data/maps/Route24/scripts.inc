@@ -20,9 +20,10 @@ Route24_Text_ShaneDefeat:
 	.string "I thought not!$"
 
 Route24_Text_ShanePostBattle:
-	.string "I hid because the people on the bridge\n"
-	.string "frightened me.\p"
-	.string "They left. I'd gotten used to it here.$"
+	.string "The people on the bridge used to scare\n"
+	.string "me, so I always hid here in the grass.\p"
+	.string "They all left a while ago, but by then\n"
+	.string "I'd gotten to like it here!$"
 
 Route24_EventScript_Shane::
 	trainerbattle_single TRAINER_CAMPER_SHANE, Route24_Text_ShaneIntro, Route24_Text_ShaneDefeat
@@ -82,48 +83,55 @@ Route24_Movement_RocketApproach:
 	step_end
 
 Route24_Text_Congratulations:
-	.string "Congratulations!\n"
-	.string "You beat our five…\p"
-	.string "Oh. Right. They all went home.\p"
-	.string "Here. Have a NUGGET anyway.$"
+	.string "Congratulations! You beat our five\n"
+	.string "contest TRAINERS! …Oh, that's right.\l"
+	.string "They all went home.\p"
+	.string "Well, you can have a fabulous prize,\n"
+	.string "anyway! It's a NUGGET!$"
 
 Route24_Text_JoinTeamRocket:
 	.string "By the way, how would you like to join\n"
 	.string "TEAM ROCKET?$"
 
 Route24_Text_SaidNo:
-	.string "…No? That's okay.\n"
-	.string "You're the first to let me finish.$"
+	.string "No? Well, that's okay. You're the first\n"
+	.string "person who's ever let me finish asking!$"
 
 Route24_Text_SaidYes:
-	.string "…Really?\p"
-	.string "I don't know what to say. Nobody has\n"
-	.string "ever said yes.\p"
-	.string "I don't have the forms.\n"
-	.string "I don't think there are forms.\p"
-	.string "Keep the NUGGET, kid. Go home.$"
+	.string "Really? You would? I don't know what\n"
+	.string "to say! Nobody has ever said yes to me\l"
+	.string "before!\p"
+	.string "I don't think that we even have any\n"
+	.string "forms for you to fill in!\p"
+	.string "…You know what? Just keep the NUGGET\n"
+	.string "and go home, kid. You're much too nice\l"
+	.string "to join TEAM ROCKET.$"
 
 Route24_Text_RocketAfterwards:
-	.string "The BOSS said, “Hold the bridge until I\n"
-	.string "send word.”\p"
-	.string "That was before he left.\p"
-	.string "It's a nice bridge, though.$"
+	.string "The BOSS told me to hold this bridge\n"
+	.string "until he sent word. That was before he\l"
+	.string "went away, though, so I'm still waiting\l"
+	.string "to hear from him.\p"
+	.string "It's a really nice bridge, so I don't\n"
+	.string "mind that much!$"
 
 Route24_EventScript_ItemTM45::
 	finditem ITEM_TM_ATTRACT
 	end
 
 Route24_Text_EthanIntro:
-	.string "I'm number five! They asked for\n"
-	.string "volunteers, and I ran all the way.$"
+	.string "I'm number five! They asked if anybody\n"
+	.string "wanted to join in, and I ran here as\l"
+	.string "fast as I could!$"
 
 Route24_Text_EthanDefeat:
 	.string "I'm the last! …Of the first five.$"
 
 Route24_Text_EthanPostBattle:
-	.string "He measured the bridge. He says that we\n"
-	.string "have to stand exactly this far apart.\l"
-	.string "He's got a string.$"
+	.string "He measured the whole bridge with a\n"
+	.string "piece of string so that we'd all be\l"
+	.string "standing exactly the same distance\l"
+	.string "apart!$"
 
 Route24_EventScript_Ethan::
 	trainerbattle_single TRAINER_CAMPER_ETHAN, Route24_Text_EthanIntro, Route24_Text_EthanDefeat
@@ -131,15 +139,17 @@ Route24_EventScript_Ethan::
 	end
 
 Route24_Text_ReliIntro:
-	.string "I'm No. 4! I'm always No. 4!$"
+	.string "I'm No. 4! No matter what we do around\n"
+	.string "here, I'm always No. 4!$"
 
 Route24_Text_ReliDefeat:
 	.string "Four is a good number.$"
 
 Route24_Text_ReliPostBattle:
-	.string "Nobody's trying to recruit anybody\n"
-	.string "this time. I asked. He said, “Into\l"
-	.string "what?”$"
+	.string "Don't worry, nobody's trying to\n"
+	.string "recruit people for TEAM ROCKET this\l"
+	.string "time! I asked him about it, and he had no\l"
+	.string "idea what I was talking about!$"
 
 Route24_EventScript_Reli::
 	trainerbattle_single TRAINER_LASS_RELI, Route24_Text_ReliIntro, Route24_Text_ReliDefeat
@@ -147,15 +157,17 @@ Route24_EventScript_Reli::
 	end
 
 Route24_Text_TimmyIntro:
-	.string "Number three! Last year I didn't know\n"
-	.string "who we were working for.$"
+	.string "I'm number three! When I did this last\n"
+	.string "year, I didn't even know that we were\l"
+	.string "working for TEAM ROCKET!$"
 
 Route24_Text_TimmyDefeat:
 	.string "I still had fun, though!$"
 
 Route24_Text_TimmyPostBattle:
-	.string "He came to my house to say sorry. My mom\n"
-	.string "made him stay for lunch.$"
+	.string "That ROCKET came to my house to say\n"
+	.string "sorry to me, and my mom made him stay\l"
+	.string "for lunch!$"
 
 Route24_EventScript_Timmy::
 	trainerbattle_single TRAINER_YOUNGSTER_TIMMY, Route24_Text_TimmyIntro, Route24_Text_TimmyDefeat
@@ -179,14 +191,16 @@ Route24_EventScript_Ali::
 
 Route24_Text_CaleIntro:
 	.string "Welcome back to NUGGET BRIDGE! I'm\n"
-	.string "number one! That means that I go first!$"
+	.string "number one around here, so that means I\l"
+	.string "get to go first!$"
 
 Route24_Text_CaleDefeat:
 	.string "That means that I lost first.$"
 
 Route24_Text_CalePostBattle:
-	.string "Go on! He's been practicing his speech\n"
-	.string "since six o'clock.$"
+	.string "You can go on to the next one! He's so\n"
+	.string "excited that he's been practicing his\l"
+	.string "speech since six o'clock this morning!$"
 
 Route24_EventScript_Cale::
 	trainerbattle_single TRAINER_BUG_CATCHER_CALE, Route24_Text_CaleIntro, Route24_Text_CaleDefeat
@@ -196,31 +210,34 @@ Route24_EventScript_Cale::
 Route24_Text_SixTrainers:
 	.string "Step right up! Beat us SIX TRAINERS,\n"
 	.string "and win a fabulous prize!\p"
-	.string "It used to be five. I count now. I've\n"
-	.string "never counted before!\p"
-	.string "Off you go. Start at the far end. It's\n"
-	.string "better in order.$"
+	.string "There used to be five of us, but then\n"
+	.string "they asked me to join in, too!\p"
+	.string "It's best to do it in the right order,\n"
+	.string "so please start at the far end of the\l"
+	.string "bridge!$"
 
 Route24_Text_SixthIntro:
 	.string "Congratulations! You beat our five\n"
 	.string "TRAINERS!\p"
-	.string "And here's the SIXTH. It's me! No\n"
-	.string "uniform. No forms. Just a battle!$"
+	.string "And that means that you've made it to\n"
+	.string "the SIXTH one, which is me! I don't\l"
+	.string "want you to join anything this time. I\l"
+	.string "just want to have a battle!$"
 
 Route24_Text_SixthDefeat:
 	.string "That was wonderful!$"
 
 Route24_Text_SixthPrize:
-	.string "And now, your FABULOUS PRIZE!\p"
-	.string "There's one from each of us. We had a\n"
-	.string "collection.$"
+	.string "And now, here's your FABULOUS PRIZE!\p"
+	.string "We all put our money together to buy it,\n"
+	.string "so there's one from each of us!$"
 
 Route24_Text_SixthAfter:
-	.string "The BOSS came over the bridge last\n"
-	.string "week. He stopped, and he looked at me.\p"
-	.string "He said, “I never sent word, did I?”\p"
-	.string "I said that it was all right. It's a nice\n"
-	.string "bridge.$"
+	.string "The BOSS walked across this bridge last\n"
+	.string "week! He stopped and looked at me, and\l"
+	.string "he said, “I never sent you word, did I?”\p"
+	.string "I told him that it was all right, because\n"
+	.string "I'd had a really good time here!$"
 
 Route24_EventScript_SixTrainers::
 	goto_if_not_defeated TRAINER_CAMPER_ETHAN, Route24_EventScript_SixTrainersNotYet

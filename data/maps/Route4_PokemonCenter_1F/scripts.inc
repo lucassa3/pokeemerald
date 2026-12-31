@@ -52,17 +52,18 @@ Route4_PokemonCenter_1F_Text_ShouldStoreMonsUsingPC:
 	.string "store some using any PC.$"
 
 Route4_PokemonCenter_1F_Text_ItsANewspaper:
-	.string "It's a newspaper.\p"
-	.string "Somebody has circled an ad:\p"
-	.string "“CLEANERS WANTED. Nights. Ask at the\n"
-	.string "GAME CORNER, CELADON CITY. No\l"
-	.string "questions.”$"
+	.string "It's a newspaper. Somebody has circled\n"
+	.string "one of the ads in it.\p"
+	.string "“CLEANERS WANTED for night work! Ask\n"
+	.string "at the GAME CORNER in CELADON CITY, but\l"
+	.string "please don't ask any questions!”$"
 
 Route4_PokemonCenter_1F_Text_OneYearSinceTeamRocket:
 	.string "“One year since TEAM ROCKET fell…”\p"
-	.string "It's on page nine. Under the weather.\p"
-	.string "Funny how fast people stop being\n"
-	.string "afraid.$"
+	.string "They put it all the way back on page\n"
+	.string "nine, underneath the weather! I guess\l"
+	.string "that people don't worry about them any\l"
+	.string "more.$"
 
 Route4_PokemonCenter_1F_EventScript_MagikarpSalesman::
 	lock
@@ -123,13 +124,12 @@ Route4_PokemonCenter_1F_EventScript_AlreadyBoughtMagikarp::
 
 Route4_PokemonCenter_1F_Text_BuyMagikarp:
 	.string "MAN: Hello there! Have I got a deal just\n"
-	.string "for you!\p"
-	.string "I'll let you have a secret POKéMON - a\n"
-	.string "MAGIKARP - for just ¥500!\p"
-	.string "What's that? A boy in PEWTER says his\n"
-	.string "turned into a GYARADOS?\p"
-	.string "…Then ¥500 is a steal! So, you'll buy it,\n"
-	.string "am I right?$"
+	.string "for you! I'll let you have a secret\l"
+	.string "POKéMON - a MAGIKARP - for just ¥500!\p"
+	.string "What's that? A boy in PEWTER said that\n"
+	.string "his turned into a GYARADOS?\p"
+	.string "…Then ¥500 is an absolute steal! So,\n"
+	.string "you'll buy it, am I right?$"
 
 Route4_PokemonCenter_1F_Text_PaidForMagikarp:
 	.string "{PLAYER} paid an outrageous ¥500 and\n"

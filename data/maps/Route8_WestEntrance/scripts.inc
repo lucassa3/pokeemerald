@@ -3,11 +3,12 @@ Route8_WestEntrance_MapScripts::
 	.byte 0
 
 Route8_WestEntrance_Text_SaffronClosed:
-	.string "Oh, wait there. The road's closed.\n"
-	.string "They're still repaving SAFFRON CITY.\p"
-	.string "TEA? No, thank you. I had a cup once.\p"
-	.string "It was so good, I don't want to spoil\n"
-	.string "it.$"
+	.string "Oh, wait there. The road's closed,\n"
+	.string "because they're still repaving SAFFRON\l"
+	.string "CITY.\p"
+	.string "TEA? No, thank you. I had a cup once\n"
+	.string "that was so good that I don't want to\l"
+	.string "spoil the memory of it!$"
 
 Route8_WestEntrance_Movement_StepRight:
 	walk_right
@@ -36,34 +37,41 @@ Route8_WestEntrance_EventScript_Guard::
 	end
 
 Route8_WestEntrance_Text_Open:
-	.string "The road's open. Mind the wet paint.\p"
-	.string "TEA? No, thank you. I had a cup once.\p"
-	.string "It was so good, I don't want to spoil\n"
-	.string "it.$"
+	.string "The road's open, but please watch out\n"
+	.string "for the wet paint.\p"
+	.string "TEA? No, thank you. I had a cup once\n"
+	.string "that was so good that I don't want to\l"
+	.string "spoil the memory of it!$"
 
 Route8_WestEntrance_Text_Tea:
-	.string "No, I told you, I don't want to spoil…\p"
-	.string "…Is it from her?\p"
-	.string "…\p"
-	.string "It's better. How can it be better?$"
+	.string "No, really, I told you that I don't want\n"
+	.string "to spoil the…\p"
+	.string "…Wait, did you get this from that old\n"
+	.string "lady in CELADON?\p"
+	.string "…It's even better than the last one! I\n"
+	.string "didn't think that was possible!$"
 
 Route8_WestEntrance_Text_AfterTea:
-	.string "Four gates, one flask. We're on the\n"
-	.string "phone to each other about it.$"
+	.string "All four of us guards are drinking from\n"
+	.string "the same flask today! We keep phoning\l"
+	.string "each other to talk about how good it is!$"
 
 Route8_WestEntrance_Text_AllTea:
-	.string "That's the last of it? Then all four of\n"
-	.string "us have had some.\p"
-	.string "The others and I were talking. A year\n"
-	.string "ago somebody was kind to us, and all we\l"
-	.string "did was let him through.\p"
-	.string "So we put our money together. Here.$"
+	.string "You brought some TEA to all four of us!\n"
+	.string "Thank you so much!\p"
+	.string "The other guards and I were talking\n"
+	.string "about it. The last time somebody was\l"
+	.string "this kind to us, all that we did was let\l"
+	.string "him through the gate.\p"
+	.string "So this time, we put our money together\n"
+	.string "and bought you something!$"
 
 Route8_WestEntrance_Text_AfterBand:
-	.string "A POKéMON that holds the FOCUS BAND\n"
-	.string "sometimes gets through the hit that\l"
-	.string "should have finished it.\p"
-	.string "You know. Like a long shift.$"
+	.string "If a POKéMON holds a FOCUS BAND, it can\n"
+	.string "sometimes hold on even after a hit that\l"
+	.string "should have knocked it out!\p"
+	.string "I could use one of those myself at the\n"
+	.string "end of a long shift!$"
 
 Route8_WestEntrance_EventScript_GuardClosed::
 	msgbox Route8_WestEntrance_Text_SaffronClosed, MSGBOX_DEFAULT

@@ -3,23 +3,25 @@ CinnabarIsland_PokemonLab_ExperimentRoom_MapScripts::
 	.byte 0
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_GarettTradeAsk:
-	.string "My {STR_VAR_2} loves it here. It's me\n"
-	.string "who's cold! Would you trade me a\l"
-	.string "{STR_VAR_1} for it?$"
+	.string "My {STR_VAR_2} loves the cold in here,\n"
+	.string "but I'm absolutely freezing!\p"
+	.string "Would you trade me a {STR_VAR_1} for it?$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_GarettTradeNo:
 	.string "Aww… Brrr.$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_GarettTradeWrong:
-	.string "What? That's no {STR_VAR_1}! That\n"
-	.string "won't warm anybody up!$"
+	.string "Hey, that's not a {STR_VAR_1}! That\n"
+	.string "isn't going to keep anybody warm!$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_GarettTradeThanks:
-	.string "Hey, thanks! Ahh. Nice and toasty.$"
+	.string "Hey, thanks! Ahh, it's so nice and\n"
+	.string "toasty!$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_GarettTradeAfter:
-	.string "SEELOR waves with its left. If it waves\n"
-	.string "with the right, it wants something.$"
+	.string "SEELOR always waves with its left\n"
+	.string "flipper. If it waves with the right one,\l"
+	.string "that means that it's hungry!$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_Garett::
 	lock
@@ -64,40 +66,45 @@ CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_GarettAlreadyTraded::
 	end
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilHello:
-	.string "Hiya! I'm an important doctor! Oh, yes,\n"
-	.string "very!\p"
-	.string "I study rare POKéMON fossils. All day!\n"
-	.string "And at night, I think about them!$"
+	.string "Hiya! I am an important doctor! Oh, yes,\n"
+	.string "very important!\p"
+	.string "I study rare POKéMON fossils all day\n"
+	.string "long, and then I dream about them all\l"
+	.string "night!$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilNone:
-	.string "You! Have you got a fossil for me? …No?\n"
-	.string "That's too bad!$"
+	.string "You! Do you have a fossil for me? …No?\n"
+	.string "Oh, that's too bad!$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilAsk:
-	.string "Oh! That's {STR_VAR_2}, that is!\p"
+	.string "Oh! That is {STR_VAR_2}, it is!\p"
 	.string "It's the fossil of {STR_VAR_1}, a\n"
-	.string "POKéMON that's long gone! My machine\l"
-	.string "can start it up again!\p"
-	.string "Do you want me to?$"
+	.string "POKéMON that is already extinct! But my\l"
+	.string "machine can make it live again!\p"
+	.string "Would you like me to do that for you?$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilNo:
-	.string "No? Then keep it warm! And come again!$"
+	.string "No? Then please keep it nice and warm,\n"
+	.string "and come again!$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilHanded:
 	.string "{PLAYER} handed over the {STR_VAR_2} to\n"
 	.string "the doctor.$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilWait:
-	.string "This takes a little while! Go for a walk!\n"
-	.string "Look at the sea!\p"
-	.string "It's the first thing they ask about,\n"
-	.string "you know. The sea.$"
+	.string "This is going to take a little while, so\n"
+	.string "you should go for a walk and look at the\l"
+	.string "sea!\p"
+	.string "They all come from the sea, you know, so\n"
+	.string "I'm sure that it will want to hear about\l"
+	.string "it.$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilAlive:
 	.string "Where were you? You missed it! It\n"
-	.string "opened its eyes, and it looked at me!\p"
-	.string "Your fossil's alive! It was {STR_VAR_1},\n"
-	.string "just like I thought!$"
+	.string "opened its eyes, and it looked right at\l"
+	.string "me!\p"
+	.string "Your fossil is alive again! It was\n"
+	.string "{STR_VAR_1}, just like I thought!$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_EventScript_FossilScientist::
 	lock

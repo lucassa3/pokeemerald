@@ -23,21 +23,23 @@ CeruleanCity_House1_EventScript_CascadeBadge::
 CeruleanCity_House1_Text_BadgesFromHoenn:
 	.string "Only skilled TRAINERS can collect\n"
 	.string "POKéMON BADGES.\p"
-	.string "Oh! Yours are from HOENN!\n"
-	.string "May I see them?\p"
-	.string "…Somebody has polished these.\n"
-	.string "Somebody is proud of you.$"
+	.string "Oh! Yours are all from HOENN! May I have\n"
+	.string "a look at them?\p"
+	.string "…They're so nice and shiny! You must\n"
+	.string "take very good care of them.$"
 
 CeruleanCity_House1_Text_ThunderBadge:
-	.string "And that's the THUNDERBADGE.\p"
-	.string "LT. SURGE hands it over like it weighs\n"
-	.string "something.$"
+	.string "And that's the THUNDERBADGE!\p"
+	.string "LT. SURGE always gives the winner such\n"
+	.string "a strong handshake that people come\l"
+	.string "out of there rubbing their hands!$"
 
 CeruleanCity_House1_Text_CascadeBadge:
 	.string "The CASCADEBADGE!\p"
-	.string "Hold it up to a window. It looks just\n"
-	.string "like the river outside.$"
+	.string "If you hold it up to the window, it\n"
+	.string "sparkles just like the river outside!$"
 
 CeruleanCity_House1_Text_ComeVisitAnytime:
-	.string "KANTO has eight BADGES of its own.\p"
-	.string "Come visit me anytime you find another.$"
+	.string "KANTO has eight BADGES of its own, so\n"
+	.string "please come and visit me anytime you\l"
+	.string "get another one!$"

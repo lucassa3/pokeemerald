@@ -27,18 +27,20 @@ CinnabarIsland_Mart_Items::
 	pokemartlistend
 
 CinnabarIsland_Mart_Text_Woman:
-	.string "BLAINE buys out the BURN HEALS every\n"
-	.string "Monday. They aren't for him. He hands\l"
-	.string "them to people on their way in!$"
+	.string "BLAINE comes in every Monday and buys\n"
+	.string "all of the BURN HEALS! They aren't for\l"
+	.string "him, though. He gives them to people who\l"
+	.string "come to challenge his GYM!$"
 
 CinnabarIsland_Mart_EventScript_Woman::
 	msgbox CinnabarIsland_Mart_Text_Woman, MSGBOX_NPC
 	end
 
 CinnabarIsland_Mart_Text_Scientist:
-	.string "The LAB has me fetch the milk. The\n"
-	.string "fossils don't drink it. The professor\l"
-	.string "does.$"
+	.string "The LAB sent me here to buy some milk.\n"
+	.string "You'd think that it was for the\l"
+	.string "fossils, but the professor drinks it all\l"
+	.string "himself!$"
 
 CinnabarIsland_Mart_EventScript_Scientist::
 	msgbox CinnabarIsland_Mart_Text_Scientist, MSGBOX_NPC

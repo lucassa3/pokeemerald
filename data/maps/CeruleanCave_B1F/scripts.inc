@@ -42,14 +42,17 @@ CeruleanCave_B1F_EventScript_TryRemoveMewtwo::
 	return
 
 CeruleanCave_B1F_Text_AdminWall:
-	.string "ADMIN: …It won't turn around.\p"
-	.string "I threw it. The best throw of my life. It\n"
-	.string "stopped in the air, a little way behind\l"
-	.string "its back. Then it just rolled over there.\p"
-	.string "It isn't angry with me. I don't think it\n"
-	.string "knows I'm here.\p"
-	.string "…I said I'd bring it to him. I said that\n"
-	.string "he'd come home.$"
+	.string "ADMIN: …It won't even turn around and\n"
+	.string "look at me.\p"
+	.string "I threw the MASTER BALL at it, and it\n"
+	.string "was the best throw of my whole life! But\l"
+	.string "the ball just stopped in midair behind\l"
+	.string "it, and then it rolled away over there.\p"
+	.string "It isn't angry with me. I don't think\n"
+	.string "that it even knows I'm here.\p"
+	.string "…I told the BOSS that I'd catch it for\n"
+	.string "him. I really thought that he'd come\l"
+	.string "home if I did.$"
 
 CeruleanCave_B1F_Text_Footsteps:
 	.string "There are footsteps on the stairs.$"
@@ -61,12 +64,15 @@ CeruleanCave_B1F_Text_There:
 	.string "GIOVANNI: There you are.$"
 
 CeruleanCave_B1F_Text_Practiced:
-	.string "GIOVANNI: I had something to say. I\n"
-	.string "practiced it for a year.$"
+	.string "GIOVANNI: There is something that I\n"
+	.string "came here to tell you. I have been\l"
+	.string "thinking about how to say it for a whole\l"
+	.string "year.$"
 
 CeruleanCave_B1F_Text_NeverFor:
-	.string "GIOVANNI: You were never for anything.\p"
-	.string "I should have told you that first.$"
+	.string "GIOVANNI: You were never made for me,\n"
+	.string "or for anybody else. That is what I\l"
+	.string "should have told you from the start.$"
 
 CeruleanCave_B1F_Text_LooksAtBall:
 	.string "He looked at the MASTER BALL for a long\n"
@@ -76,9 +82,10 @@ CeruleanCave_B1F_Text_PutDown:
 	.string "Then he put it down on the rock.$"
 
 CeruleanCave_B1F_Text_Stand:
-	.string "GIOVANNI: Can you stand?\p"
-	.string "ADMIN: …You came home.\p"
-	.string "GIOVANNI: No. I came to fetch you.$"
+	.string "GIOVANNI: Can you stand up?\p"
+	.string "ADMIN: BOSS! …You came home to us.\p"
+	.string "GIOVANNI: No. I came here to take you\n"
+	.string "home.$"
 
 CeruleanCave_B1F_Text_Lights:
 	.string "MEWTWO turned around.\p"
@@ -190,15 +197,15 @@ CeruleanCave_B1F_Movement_AdminLeaves:
 	step_end
 
 CeruleanCave_B1F_Text_Mewtwo:
-	.string "MEWTWO is looking at you. It isn't\n"
+	.string "MEWTWO is looking at you, and it isn't\n"
 	.string "angry any more.\p"
-	.string "Nobody has ever asked it for a battle\n"
-	.string "just for the fun of it.\p"
-	.string "Will you?$"
+	.string "It looks like it wants to battle, just\n"
+	.string "for the fun of it! Will you accept?$"
 
 CeruleanCave_B1F_Text_MewtwoNo:
-	.string "MEWTWO seems to think about that.\p"
-	.string "It isn't in any hurry.$"
+	.string "MEWTWO seems to be thinking about\n"
+	.string "that. It doesn't look like it's in any\l"
+	.string "hurry.$"
 
 CeruleanCave_B1F_Text_MewtwoYes:
 	.string "MEWTWO: …!$"
@@ -236,7 +243,7 @@ CeruleanCave_B1F_EventScript_MewtwoLeaves::
 	end
 
 CeruleanCave_B1F_Text_MewtwoLeaves:
-	.string "MEWTWO rose into the dark, and was\n"
-	.string "gone.\p"
-	.string "It looked as though it might be smiling.\n"
-	.string "It's hard to tell. It will be back.$"
+	.string "MEWTWO rose up into the darkness and\n"
+	.string "disappeared.\p"
+	.string "It almost looked as if it was smiling.\n"
+	.string "It's sure to come back here again.$"

@@ -72,9 +72,9 @@ KantoVictoryRoad_3F_Text_GeorgeDefeat:
 	.string "The rumors were true!$"
 
 KantoVictoryRoad_3F_Text_GeorgePostBattle:
-	.string "So it was you who beat GIOVANNI!\p"
-	.string "They say that he shook your hand. Did\n"
-	.string "he shake your hand?$"
+	.string "So you're the one who beat GIOVANNI!\n"
+	.string "Is it true that he was the GYM LEADER\l"
+	.string "of VIRIDIAN all along?$"
 
 KantoVictoryRoad_3F_Text_AlexaIntro:
 	.string "TRAINERS live to seek stronger\n"

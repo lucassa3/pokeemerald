@@ -8,52 +8,54 @@ SaffronCity_CopycatsHouse_2F_Text_Hi:
 	.string "COPYCAT: …\p"
 	.string "{PLAYER}: …\p"
 	.string "COPYCAT: …\p"
-	.string "COPYCAT: That wasn't you, silly! That\n"
-	.string "was RED!\p"
-	.string "He's the hardest one I know. There's\n"
-	.string "nothing to hold on to.\p"
-	.string "I practice every day, so I won't forget\n"
-	.string "how he goes.$"
+	.string "COPYCAT: That wasn't you, silly! I was\n"
+	.string "being RED!\p"
+	.string "He's the hardest person that I've\n"
+	.string "ever tried to mimic, because he never\l"
+	.string "says anything! I practice him every day\l"
+	.string "so that I won't forget how to do it.$"
 
 SaffronCity_CopycatsHouse_2F_Text_WantDoll:
-	.string "COPYCAT: He gave me a POKé DOLL once.\n"
-	.string "CLEFAIRY! I hugged it until its ear came\l"
-	.string "off.\p"
-	.string "I wish I had another one. Then I'd have\n"
-	.string "somebody to show it to.$"
+	.string "COPYCAT: RED once gave me a CLEFAIRY\n"
+	.string "POKé DOLL! I hugged it so much that one\l"
+	.string "of its ears came off!\p"
+	.string "I wish that I had another POKé DOLL so\n"
+	.string "that it wouldn't be so lonely!$"
 
 SaffronCity_CopycatsHouse_2F_Text_GiveDoll:
-	.string "COPYCAT: …Is that a POKé DOLL?\p"
-	.string "Is it for me? Really?\p"
+	.string "COPYCAT: Oh, wow, is that a POKé DOLL?\n"
+	.string "Is it really for me?\p"
 	.string "{PLAYER} handed over the POKé DOLL.$"
 
 SaffronCity_CopycatsHouse_2F_Text_Thanks:
-	.string "COPYCAT: Oh, wow! Wow!\p"
-	.string "…\p"
-	.string "That one was me. That's what I sound\n"
-	.string "like.\p"
-	.string "I'll teach you how to do it! You too can\n"
-	.string "be a COPYCAT!$"
+	.string "COPYCAT: Oh, wow! Thank you! I'm so\n"
+	.string "happy!\p"
+	.string "…Hey, I wasn't mimicking anybody just\n"
+	.string "now! That was really me!\p"
+	.string "I'll teach you how to do it, too, so\n"
+	.string "that you can also be a COPYCAT!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MimicAsk:
 	.string "COPYCAT: Do you want one of your\n"
-	.string "POKéMON to learn MIMIC?\p"
-	.string "It's easy. You just have to really look\n"
-	.string "at somebody.$"
+	.string "POKéMON to learn MIMIC? It's really\l"
+	.string "easy! You just have to watch somebody\l"
+	.string "very closely!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MimicNo:
 	.string "COPYCAT: Do you want one of your\n"
-	.string "POKéMON to learn MIMIC? No!\p"
-	.string "…That was you!$"
+	.string "POKéMON to learn MIMIC? No, thanks!\p"
+	.string "…See? I was mimicking you!$"
 
 SaffronCity_CopycatsHouse_2F_Text_MimicWhich:
 	.string "COPYCAT: Which one? Which one?$"
 
 SaffronCity_CopycatsHouse_2F_Text_MimicThanks:
-	.string "COPYCAT: Now it can be anybody!\p"
-	.string "If it does RED, tell it to breathe out,\n"
-	.string "just before. That's the bit everyone\l"
-	.string "gets wrong.$"
+	.string "COPYCAT: Now your POKéMON can copy\n"
+	.string "anybody!\p"
+	.string "If it wants to mimic RED, tell it to\n"
+	.string "stand very still and pull down its cap.\l"
+	.string "That's the part that everybody gets\l"
+	.string "wrong!$"
 
 SaffronCity_CopycatsHouse_2F_EventScript_Mimic::
 	lock
@@ -124,11 +126,11 @@ SaffronCity_CopycatsHouse_2F_EventScript_Doll::
 
 SaffronCity_CopycatsHouse_2F_Text_Computer:
 	.string "…\p"
-	.string "She's been writing down how people\n"
-	.string "talk. There's a page for everyone in\l"
-	.string "SAFFRON.\p"
-	.string "RED's page is blank. She's drawn a\n"
-	.string "neat box around it.$"
+	.string "She's been writing down how everybody\n"
+	.string "in SAFFRON talks. Each person has their\l"
+	.string "own page!\p"
+	.string "There's nothing on RED's page except\n"
+	.string "for “…”$"
 
 SaffronCity_CopycatsHouse_2F_EventScript_Computer::
 	msgbox SaffronCity_CopycatsHouse_2F_Text_Computer, MSGBOX_SIGN

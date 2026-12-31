@@ -3,17 +3,19 @@ RocketHideout_B2F_MapScripts::
 	.byte 0
 
 RocketHideout_B2F_Text_GruntIntro:
-	.string "Stop! I'm guarding this spot! Don't\n"
-	.string "ask me what's in it!$"
+	.string "Stop! I'm guarding this spot, but\n"
+	.string "don't ask me what's in it, because\l"
+	.string "nobody ever told me!$"
 
 RocketHideout_B2F_Text_GruntDefeat:
 	.string "There's nothing in it!$"
 
 RocketHideout_B2F_Text_GruntPostBattle:
-	.string "There used to be a machine here. They\n"
-	.string "took it away.\p"
-	.string "Nobody told me to stop guarding it.\p"
-	.string "It's all right. It's a good spot.$"
+	.string "There used to be a machine here, but\n"
+	.string "they took it away a long time ago.\p"
+	.string "Nobody told me to stop guarding it,\n"
+	.string "though, and I've grown pretty fond of\l"
+	.string "this spot.$"
 
 RocketHideout_B2F_EventScript_Grunt::
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_13, RocketHideout_B2F_Text_GruntIntro, RocketHideout_B2F_Text_GruntDefeat

@@ -7,8 +7,8 @@ DiglettsCave_SouthEntrance_EventScript_OldMan::
 	end
 
 DiglettsCave_SouthEntrance_Text_OldMan:
-	.string "DIGLETT dug this long tunnel! It comes\n"
-	.string "out near PEWTER CITY.\p"
-	.string "I only came to have a look at it.\p"
-	.string "…I'm still looking at it. It's a very\n"
-	.string "good tunnel.$"
+	.string "DIGLETT dug this long tunnel! It goes\n"
+	.string "all the way to PEWTER CITY.\p"
+	.string "I only came here to have a quick look at\n"
+	.string "it, but it's such a wonderful tunnel\l"
+	.string "that I've been here all day!$"

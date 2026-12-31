@@ -158,25 +158,31 @@ KantoVictoryRoad_2F_EventScript_ItemTM37::
 	end
 
 KantoVictoryRoad_2F_Text_DoubleEdgeTutorAsk:
-	.string "You should be proud of yourself, having\n"
-	.string "made it this far!\p"
-	.string "I lost to the same boy twice in here,\n"
-	.string "and I decided to be better before I\l"
-	.string "came out. My mail must be piling up.\p"
-	.string "I've perfected DOUBLE-EDGE. It hurts\n"
-	.string "you as well. I find that honest.\p"
-	.string "Shall I teach it to a POKéMON?$"
+	.string "You should be proud of yourself for\n"
+	.string "making it this far!\p"
+	.string "The same boy beat me twice in here, so I\n"
+	.string "decided that I wouldn't leave until\l"
+	.string "I'd gotten stronger. My mailbox at\l"
+	.string "home must be overflowing by now!\p"
+	.string "But I've perfected DOUBLE-EDGE! It\n"
+	.string "hurts you a little, but it hurts your\l"
+	.string "opponent a lot more!\p"
+	.string "Shall I teach it to one of your\n"
+	.string "POKéMON?$"
 
 KantoVictoryRoad_2F_Text_DoubleEdgeTutorNo:
-	.string "No? That's fair. It does hurt.$"
+	.string "No? I understand. It really does hurt,\n"
+	.string "after all.$"
 
 KantoVictoryRoad_2F_Text_DoubleEdgeTutorWhich:
 	.string "Which one will take the blow?$"
 
 KantoVictoryRoad_2F_Text_DoubleEdgeTutorThanks:
-	.string "Good! Hit hard, and mind yourself.\p"
-	.string "…I suppose I could go outside now. I'd\n"
-	.string "forgotten that was the idea.$"
+	.string "Good! Go in with all your might, but\n"
+	.string "don't forget to look after yourself!\p"
+	.string "…Come to think of it, I could go outside\n"
+	.string "now. I'd completely forgotten that I\l"
+	.string "was allowed to!$"
 
 KantoVictoryRoad_2F_EventScript_DoubleEdgeTutor::
 	lock

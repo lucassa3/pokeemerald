@@ -3,11 +3,14 @@ Route7_EastEntrance_MapScripts::
 	.byte 0
 
 Route7_EastEntrance_Text_SaffronClosed:
-	.string "Oh, wait there. The road's closed.\n"
-	.string "They're still repaving SAFFRON CITY.\p"
-	.string "The one on the LAVENDER side says that\n"
-	.string "he's off TEA? I'm not!\p"
-	.string "…The road would still be closed, though.$"
+	.string "Oh, wait there. The road's closed,\n"
+	.string "because they're still repaving SAFFRON\l"
+	.string "CITY.\p"
+	.string "The guard over on the LAVENDER side\n"
+	.string "says that he doesn't want any more\l"
+	.string "TEA, but I'd love to have some!\p"
+	.string "…I still couldn't let you through,\n"
+	.string "though.$"
 
 Route7_EastEntrance_Movement_StepLeft:
 	walk_left
@@ -37,33 +40,39 @@ Route7_EastEntrance_EventScript_Guard::
 
 Route7_EastEntrance_Text_Open:
 	.string "Go right ahead. The road's open.\p"
-	.string "It's a big city. It's quiet today,\n"
-	.string "though. I can hear the elevator at\l"
-	.string "SILPH CO. from here.$"
+	.string "It's strange, though. SAFFRON is such\n"
+	.string "a big city, but it's so quiet today that\l"
+	.string "I can hear SILPH CO.'s elevator all the\l"
+	.string "way from here!$"
 
 Route7_EastEntrance_Text_Tea:
-	.string "TEA? For me? In the middle of a shift?\p"
-	.string "…\p"
-	.string "I'm going to be nice to everybody until\n"
-	.string "Thursday.$"
+	.string "Is that TEA? You brought it for me,\n"
+	.string "right in the middle of my shift?\p"
+	.string "…This is so good that I'm going to be\n"
+	.string "nice to everybody for the rest of the\l"
+	.string "week!$"
 
 Route7_EastEntrance_Text_AfterTea:
-	.string "Four gates, one flask. We're on the\n"
-	.string "phone to each other about it.$"
+	.string "All four of us guards are drinking from\n"
+	.string "the same flask today! We keep phoning\l"
+	.string "each other to talk about how good it is!$"
 
 Route7_EastEntrance_Text_AllTea:
-	.string "That's the last of it? Then all four of\n"
-	.string "us have had some.\p"
-	.string "The others and I were talking. A year\n"
-	.string "ago somebody was kind to us, and all we\l"
-	.string "did was let him through.\p"
-	.string "So we put our money together. Here.$"
+	.string "You brought some TEA to all four of us!\n"
+	.string "Thank you so much!\p"
+	.string "The other guards and I were talking\n"
+	.string "about it. The last time somebody was\l"
+	.string "this kind to us, all that we did was let\l"
+	.string "him through the gate.\p"
+	.string "So this time, we put our money together\n"
+	.string "and bought you something!$"
 
 Route7_EastEntrance_Text_AfterBand:
-	.string "A POKéMON that holds the FOCUS BAND\n"
-	.string "sometimes gets through the hit that\l"
-	.string "should have finished it.\p"
-	.string "You know. Like a long shift.$"
+	.string "If a POKéMON holds a FOCUS BAND, it can\n"
+	.string "sometimes hold on even after a hit that\l"
+	.string "should have knocked it out!\p"
+	.string "I could use one of those myself at the\n"
+	.string "end of a long shift!$"
 
 Route7_EastEntrance_EventScript_GuardClosed::
 	msgbox Route7_EastEntrance_Text_SaffronClosed, MSGBOX_DEFAULT

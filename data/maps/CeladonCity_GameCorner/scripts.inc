@@ -50,18 +50,19 @@ CeladonCity_GameCorner_EventScript_PosterAfter::
 	end
 
 CeladonCity_GameCorner_Text_GruntIntro:
-	.string "I'm guarding this poster! There's\n"
-	.string "nothing behind it!\p"
-	.string "There has never been anything behind\n"
-	.string "it! Go away!$"
+	.string "I'm guarding this poster, but there's\n"
+	.string "nothing behind it! There's never been\l"
+	.string "anything behind it, so just go away!$"
 
 CeladonCity_GameCorner_Text_GruntDefeat:
 	.string "Dang!$"
 
 CeladonCity_GameCorner_Text_GruntPostBattle:
-	.string "I'd better tell the BOSS!\p"
-	.string "…There's no BOSS to tell.\p"
-	.string "I'll tell the others.$"
+	.string "I'd better go and tell the BOSS about\n"
+	.string "this!\p"
+	.string "…Oh, that's right. We don't have a BOSS\n"
+	.string "any more, so I guess I'll just tell the\l"
+	.string "others.$"
 
 CeladonCity_GameCorner_EventScript_RocketGrunt::
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_7, CeladonCity_GameCorner_Text_GruntIntro, CeladonCity_GameCorner_Text_GruntDefeat, CeladonCity_GameCorner_EventScript_GruntDefeated
@@ -109,8 +110,9 @@ CeladonCity_GameCorner_Movement_GruntExit:
 
 CeladonCity_GameCorner_Text_InfoClerk:
 	.string "Welcome! We're under new management!\p"
-	.string "…I haven't met them. The pay comes in\n"
-	.string "an envelope, under the door.\p"
+	.string "I've never actually met them, though.\n"
+	.string "They just slip my pay under the door in\l"
+	.string "an envelope!\p"
 	.string "You can exchange your COINS for prizes\n"
 	.string "next door.$"
 
@@ -215,9 +217,11 @@ CeladonCity_GameCorner_EventScript_FaceSlotMachine::
 	end
 
 CeladonCity_GameCorner_Text_BaldingMan:
-	.string "Keep this quiet. They say TEAM ROCKET\n"
-	.string "runs this place again.\p"
-	.string "They also say the coffee's better.$"
+	.string "Keep this quiet, but people are saying\n"
+	.string "that TEAM ROCKET is running this place\l"
+	.string "again!\p"
+	.string "They're also saying that the coffee\n"
+	.string "has gotten a lot better.$"
 
 CeladonCity_GameCorner_EventScript_BaldingMan::
 	lock
@@ -227,10 +231,11 @@ CeladonCity_GameCorner_EventScript_BaldingMan::
 	end
 
 CeladonCity_GameCorner_Text_Woman1:
-	.string "I think these machines have different\n"
-	.string "odds.\p"
-	.string "I'm testing every one of them. It's\n"
-	.string "going badly.$"
+	.string "I think that every one of these\n"
+	.string "machines has different odds, so I'm\l"
+	.string "testing all of them.\p"
+	.string "So far, I've only found out which ones\n"
+	.string "make me lose the fastest!$"
 
 CeladonCity_GameCorner_EventScript_Woman1::
 	lock
@@ -240,10 +245,11 @@ CeladonCity_GameCorner_EventScript_Woman1::
 	end
 
 CeladonCity_GameCorner_Text_Woman2:
-	.string "These slot games… Win or lose, it's only\n"
-	.string "by luck.\p"
-	.string "I tell the machine so. It doesn't\n"
-	.string "listen.$"
+	.string "These slot games are all about luck, so\n"
+	.string "there's no trick to winning.\p"
+	.string "I keep telling the machine that it's my\n"
+	.string "turn to be lucky, but it never listens\l"
+	.string "to me!$"
 
 CeladonCity_GameCorner_EventScript_Woman2::
 	lock
@@ -254,8 +260,8 @@ CeladonCity_GameCorner_EventScript_Woman2::
 
 CeladonCity_GameCorner_Text_OldMan:
 	.string "Games are scary! It's so easy to get\n"
-	.string "hooked!\p"
-	.string "I only came in to get out of the rain.$"
+	.string "hooked! I only came in here to get out\l"
+	.string "of the rain, and that was last week!$"
 
 CeladonCity_GameCorner_EventScript_OldMan::
 	lock
@@ -268,14 +274,19 @@ CeladonCity_GameCorner_Text_GymGuy:
 	.string "Hey! You have better things to do,\n"
 	.string "champ in the making!\p"
 	.string "ERIKA of CELADON GYM uses GRASS-type\n"
-	.string "POKéMON. FIRE, ice, wings: they all work.\p"
-	.string "She'll be asleep when you walk in. She\n"
-	.string "won't be when you walk out.$"
+	.string "POKéMON, so FIRE-, ICE- and\l"
+	.string "FLYING-type moves all work well against\l"
+	.string "her!\p"
+	.string "She might be asleep when you walk in,\n"
+	.string "but don't let that fool you. She's\l"
+	.string "very tough once she's awake!$"
 
 CeladonCity_GameCorner_Text_GymGuyAfter:
-	.string "You beat ERIKA! And I'm still on the\n"
-	.string "same five COINS.\p"
-	.string "You go on ahead, champ. I'll catch up.$"
+	.string "Whoa, you beat ERIKA already? I'm still\n"
+	.string "here trying to win something with the\l"
+	.string "same five COINS!\p"
+	.string "You go on ahead, champ, and I'll catch\n"
+	.string "up with you later!$"
 
 CeladonCity_GameCorner_EventScript_GymGuy::
 	lock

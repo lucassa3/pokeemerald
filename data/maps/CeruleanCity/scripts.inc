@@ -195,14 +195,16 @@ CeruleanCity_Text_YouCanCutDownSmallTrees:
 CeruleanCity_Text_PokemonEncyclopediaAmusing:
 	.string "You're making an encyclopedia on\n"
 	.string "POKéMON? That sounds amusing.\p"
-	.string "…Hm? PROF. OAK sent you?\n"
-	.string "How many of you does he have?$"
+	.string "…Oh, you're helping PROF. OAK with it? I\n"
+	.string "wonder how many of you he has running\l"
+	.string "around out there!$"
 
 CeruleanCity_Text_PeopleHereWereRobbed:
-	.string "The people here were robbed.\p"
-	.string "A year ago.\p"
-	.string "The case is still open.\n"
-	.string "So is the hole in their wall.$"
+	.string "The people here were robbed by TEAM\n"
+	.string "ROCKET.\p"
+	.string "The police still haven't closed the\n"
+	.string "case, and the people here still haven't\l"
+	.string "closed up the hole in their wall!$"
 
 CeruleanCity_Text_SlowbroUseSonicboom:
 	.string "Okay! SLOWBRO!\n"
@@ -240,19 +242,19 @@ CeruleanCity_Text_SlowbroIgnoredOrders:
 	.string "SLOWBRO ignored orders…$"
 
 CeruleanCity_Text_WantBrightRedBicycle:
-	.string "I want a bright red bicycle.\p"
+	.string "I want a bright red BICYCLE!\p"
 	.string "I'll keep it at home, so it won't get\n"
 	.string "dirty.$"
 
 CeruleanCity_Text_ThisIsCeruleanCave:
-	.string "This is CERULEAN CAVE.\p"
-	.string "Horribly strong POKéMON live inside\n"
-	.string "there.\p"
+	.string "This is CERULEAN CAVE. Horribly strong\n"
+	.string "POKéMON live inside there!\p"
 	.string "Only one TRAINER has ever gone in and\n"
-	.string "walked back out.\p"
-	.string "I asked him what he saw.\p"
-	.string "He just looked at me for a while.\p"
-	.string "Then he went back in.$"
+	.string "walked back out again. When I asked him\l"
+	.string "what he'd seen in there, he just looked\l"
+	.string "at me for a while.\p"
+	.string "And then he turned around and went\n"
+	.string "right back in!$"
 
 CeruleanCity_Text_CitySign:
 	.string "CERULEAN CITY\n"
@@ -288,10 +290,12 @@ CeruleanCity_Movement_StepLeft:
 	step_end
 
 CeruleanCity_Text_SwimmerStopsPlayer:
-	.string "Whoa, turn around!\n"
-	.string "CERULEAN CAVE is that way.\p"
-	.string "I only swim here to stop people.\p"
-	.string "…Well, and to show off to MISTY.$"
+	.string "Whoa, turn around! That way leads to\n"
+	.string "CERULEAN CAVE, and it's much too\l"
+	.string "dangerous!\p"
+	.string "I swim here all day long to keep people\n"
+	.string "away from it. …Well, and to show off to\l"
+	.string "MISTY.$"
 
 CeruleanCity_EventScript_SwimmerStopsPlayer::
 	lockall
@@ -303,22 +307,23 @@ CeruleanCity_EventScript_SwimmerStopsPlayer::
 	end
 
 CeruleanCity_Text_Route9NotYet:
-	.string "ROUTE 9 leads to ROCK TUNNEL. The\n"
-	.string "lights are out in there.\p"
-	.string "They've always been out. But now\n"
-	.string "there's a form for it.\p"
-	.string "“Three badges: BOULDER, CASCADE and\n"
-	.string "THUNDER. And something to see by.”\p"
-	.string "I don't write the form. I only hold it.$"
+	.string "ROUTE 9 leads to ROCK TUNNEL, and it's\n"
+	.string "pitch-black inside. People kept on\l"
+	.string "getting lost, so now we have to check\l"
+	.string "everyone who goes through.\p"
+	.string "You'll need the BOULDER, CASCADE and\n"
+	.string "THUNDER BADGES, and a POKéMON that can\l"
+	.string "light up the cave.\p"
+	.string "I didn't come up with the rules. I'm\n"
+	.string "only the one who has to stand here!$"
 
 CeruleanCity_Text_Route9Open:
-	.string "BOULDER, CASCADE, THUNDER… That's all\n"
-	.string "three!\p"
-	.string "Nobody has ever filled in the whole\n"
-	.string "form. I'll have to find out where it\l"
-	.string "goes.\p"
-	.string "LAVENDER TOWN is on the other side.\n"
-	.string "Mind the dark!$"
+	.string "The BOULDER, CASCADE and THUNDER\n"
+	.string "BADGES… You've got all three of them!\p"
+	.string "You're the first person who's ever had\n"
+	.string "everything on the list! LAVENDER TOWN\l"
+	.string "is on the other side of ROCK TUNNEL, so\l"
+	.string "watch your step in the dark!$"
 
 CeruleanCity_Text_Route9Later:
 	.string "Is it dark in there? It says here that\n"
@@ -365,27 +370,32 @@ CeruleanCity_EventScript_Route9TurnBack::
 	end
 
 CeruleanCity_Text_Misty:
-	.string "MISTY: Don't send out anything you\n"
-	.string "love. It won't listen.\p"
-	.string "Something in that cave is having a\n"
-	.string "nightmare. We're all in it.$"
+	.string "MISTY: Don't send out any of your\n"
+	.string "POKéMON right now! They won't listen\l"
+	.string "to you.\p"
+	.string "Something in CERULEAN CAVE is having a\n"
+	.string "terrible nightmare, and every POKéMON\l"
+	.string "in town can feel it!$"
 
 CeruleanCity_Text_MistyGo:
-	.string "MISTY: Everybody's indoors. The boy\n"
-	.string "who swims by the cave went home. He\l"
-	.string "didn't even argue.\p"
-	.string "I'm staying out here. Somebody should\n"
-	.string "be standing where people can see them.\p"
-	.string "…You're going in. I can tell. You've got\n"
-	.string "the same face RED had.\p"
-	.string "He came back out. So you come back out,\n"
-	.string "too. That's an order!$"
+	.string "MISTY: I sent everybody indoors. Even\n"
+	.string "that boy who's always swimming near\l"
+	.string "the cave went home without arguing!\p"
+	.string "I'm staying right here, because people\n"
+	.string "will feel better if they can see me from\l"
+	.string "their windows.\p"
+	.string "…You're going in there, aren't you?\n"
+	.string "RED had that exact same look on his\l"
+	.string "face, and he came back out again.\p"
+	.string "So you'd better come back out, too!\n"
+	.string "That's an order!$"
 
 CeruleanCity_Text_MistyAgain:
 	.string "MISTY: The river's on the other side of\n"
-	.string "the bridge. Follow it around to the\l"
-	.string "west.\p"
-	.string "I'll be right here.$"
+	.string "the bridge. Just follow it around to the\l"
+	.string "west!\p"
+	.string "I'm going to stay right here until you\n"
+	.string "get back.$"
 
 CeruleanCity_EventScript_MistyOnBridge::
 	lockall
@@ -405,10 +415,10 @@ CeruleanCity_EventScript_Misty::
 	end
 
 CeruleanCity_Text_Psyduck:
-	.string "PSYDUCK is holding its head in both\n"
+	.string "PSYDUCK is holding its head with both\n"
 	.string "hands.\p"
-	.string "Somebody is calling it from a window. It\n"
-	.string "doesn't turn around.$"
+	.string "Somebody is calling to it from a window,\n"
+	.string "but it doesn't seem to hear.$"
 
 CeruleanCity_EventScript_Psyduck::
 	lock
@@ -420,9 +430,9 @@ CeruleanCity_EventScript_Psyduck::
 	end
 
 CeruleanCity_Text_Slowpoke:
-	.string "SLOWPOKE is looking toward the cave.\p"
-	.string "It might have been looking at it for\n"
-	.string "days.$"
+	.string "SLOWPOKE is staring at the cave.\p"
+	.string "It looks like it may have been staring\n"
+	.string "at it for days!$"
 
 CeruleanCity_EventScript_Slowpoke::
 	lock
@@ -435,8 +445,8 @@ CeruleanCity_EventScript_Slowpoke::
 
 CeruleanCity_Text_Nidorino:
 	.string "NIDORINO is standing in the road with\n"
-	.string "its horn lowered.\p"
-	.string "There's nothing in front of it.$"
+	.string "its horn lowered, but there's nothing\l"
+	.string "in front of it.$"
 
 CeruleanCity_EventScript_Nidorino::
 	lock
@@ -461,9 +471,11 @@ CeruleanCity_EventScript_Clefairy::
 	end
 
 CeruleanCity_Text_Pikachu:
-	.string "Little sparks run along PIKACHU's\n"
-	.string "cheeks. On and off. On and off.\p"
-	.string "They keep time with something.$"
+	.string "Little sparks keep running along\n"
+	.string "PIKACHU's cheeks.\p"
+	.string "They're flashing on and off, as if\n"
+	.string "they're keeping time with something in\l"
+	.string "the cave.$"
 
 CeruleanCity_EventScript_Pikachu::
 	lock
@@ -476,19 +488,26 @@ CeruleanCity_EventScript_Pikachu::
 
 CeruleanCity_Text_GiovanniGrave:
 	.string "GIOVANNI: There is a grave in LAVENDER\n"
-	.string "I have never visited.\p"
-	.string "I told myself I had no right to. That\n"
-	.string "was convenient.$"
+	.string "TOWN that I have never visited. I\l"
+	.string "always told myself that I had no right\l"
+	.string "to go there.\p"
+	.string "I am afraid that was only a convenient\n"
+	.string "excuse.$"
 
 CeruleanCity_Text_AdminWhere:
-	.string "ADMIN: BOSS… Where do I go?\p"
-	.string "GIOVANNI: CELADON. There's an old man\n"
-	.string "there who makes too many noodles.\p"
-	.string "He always did set out one bowl too many.$"
+	.string "ADMIN: BOSS… Where am I supposed to go\n"
+	.string "now?\p"
+	.string "GIOVANNI: Go to CELADON. There's an\n"
+	.string "old man there who used to work for me,\l"
+	.string "and he always makes too many noodles.\p"
+	.string "I hear that he still puts out an extra\n"
+	.string "bowl every day.$"
 
 CeruleanCity_Text_GiovanniDoor:
-	.string "GIOVANNI: …Tell your father.\p"
-	.string "The door is open.$"
+	.string "GIOVANNI: …Give your father a message\n"
+	.string "from me. Tell him that the door of my GYM\l"
+	.string "is open now, and that he does not have\l"
+	.string "to wait outside any more.$"
 
 CeruleanCity_EventScript_GiovanniStopsPlayer::
 	lockall
@@ -533,13 +552,15 @@ CeruleanCity_EventScript_GiovanniGoodbye::
 	end
 
 CeruleanCity_Text_CaveGuardLater:
-	.string "It's gone quiet in there. It's a good\n"
-	.string "kind of quiet.\p"
-	.string "I used to say that only one TRAINER\n"
-	.string "ever walked back out. I'll have to\l"
-	.string "change my speech.\p"
-	.string "…I asked him what he saw, you know. I\n"
-	.string "don't think I'll ask you.$"
+	.string "It's gone really quiet in the cave, and\n"
+	.string "it doesn't feel scary at all any more!\p"
+	.string "I always used to tell people that only\n"
+	.string "one TRAINER had ever walked back out\l"
+	.string "of there, so now I have to change my\l"
+	.string "whole speech!\p"
+	.string "I never found out what he saw in there,\n"
+	.string "and I don't think that I'm going to\l"
+	.string "ask you, either.$"
 
 CeruleanCity_EventScript_CaveGuardLater::
 	msgbox CeruleanCity_Text_CaveGuardLater, MSGBOX_NPC

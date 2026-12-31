@@ -7,8 +7,9 @@ PokemonTower_2F_EventScript_Channeler::
 	end
 
 PokemonTower_2F_Text_SilphScopeCouldUnmaskGhosts:
-	.string "Even we couldn't see who the ghost\n"
-	.string "upstairs was.\p"
-	.string "A boy with a SILPH SCOPE could.\p"
-	.string "He came back down with his cap in his\n"
-	.string "hands. He never said a word.$"
+	.string "Even we CHANNELERS couldn't see who\n"
+	.string "the ghost upstairs really was.\p"
+	.string "A boy with a SILPH SCOPE could, though.\n"
+	.string "When he came back down, he was holding\l"
+	.string "his cap in his hands, and he didn't say\l"
+	.string "a single word.$"

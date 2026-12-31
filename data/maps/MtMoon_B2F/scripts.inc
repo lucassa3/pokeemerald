@@ -8,20 +8,21 @@ MtMoon_B2F_EventScript_Grunt1::
 	end
 
 MtMoon_B2F_Text_Grunt1Intro:
-	.string "Halt! TEAM ROCKET is digging here!\p"
-	.string "By order of… Well. Nobody ever told me\n"
-	.string "to stop.$"
+	.string "Halt! TEAM ROCKET is digging here, on\n"
+	.string "the orders of… Well, nobody ever told me\l"
+	.string "to stop!$"
 
 MtMoon_B2F_Text_Grunt1Defeat:
 	.string "All that digging, for this?!$"
 
 MtMoon_B2F_Text_Grunt1PostBattle:
-	.string "There were four of us. The others went\n"
-	.string "to CELADON.\p"
-	.string "They said somebody's turned the lights\n"
-	.string "back on.\p"
-	.string "I stayed. What if the BOSS comes HERE\n"
-	.string "first?$"
+	.string "There used to be four of us here, but\n"
+	.string "the others all went to CELADON. They\l"
+	.string "heard that somebody had turned the\l"
+	.string "lights back on in the HIDEOUT.\p"
+	.string "I stayed, though. What if the BOSS\n"
+	.string "comes back here first and there's\l"
+	.string "nobody around?$"
 
 MtMoon_B2F_EventScript_MiguelTrigger::
 	lockall
@@ -49,24 +50,28 @@ MtMoon_B2F_EventScript_MiguelLater::
 MtMoon_B2F_Text_MiguelBothFossils:
 	.string "Hey, stop! I found these fossils!\n"
 	.string "They're both mi…\p"
-	.string "…No. I said I wouldn't do that again.\p"
-	.string "Last year, I found two, just like these.\n"
-	.string "A boy in a red cap came by.\p"
-	.string "“We'll each take one,” I said. “No being\n"
-	.string "greedy!” I thought I was being fair.\p"
-	.string "But those two had been lying side by\n"
-	.string "side since before there were people.\p"
-	.string "And I split them up.\p"
-	.string "So I dug for a year, and I found another\n"
-	.string "pair. Take them. Take BOTH.$"
+	.string "…No, I promised myself that I wouldn't\n"
+	.string "do that again.\p"
+	.string "Last year, I found two fossils just like\n"
+	.string "these, and then a boy in a red cap came\l"
+	.string "by. I told him that we'd each take one,\l"
+	.string "because we shouldn't be greedy.\p"
+	.string "I thought that I was being fair, but\n"
+	.string "those two had been lying side by side\l"
+	.string "since before there were any people, and\l"
+	.string "I went and split them up!\p"
+	.string "I felt so bad about it that I kept on\n"
+	.string "digging until I found another pair. So\l"
+	.string "please, I want you to take BOTH of\l"
+	.string "them!$"
 
 MtMoon_B2F_Text_MiguelLater:
 	.string "There's a POKéMON LAB on CINNABAR\n"
-	.string "ISLAND. They can bring fossils back.\p"
-	.string "Ask them to do both on the same day,\n"
-	.string "would you?\p"
-	.string "I wouldn't want one of them to wake up\n"
-	.string "alone.$"
+	.string "ISLAND where they can bring fossils\l"
+	.string "back to life!\p"
+	.string "If you go there, could you have them do\n"
+	.string "both on the same day? I wouldn't want\l"
+	.string "one of them to wake up all by itself.$"
 
 MtMoon_B2F_Text_YouWantDomeFossil:
 	.string "Do you want the DOME FOSSIL?$"

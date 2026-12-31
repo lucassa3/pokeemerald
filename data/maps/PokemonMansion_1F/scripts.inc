@@ -19,16 +19,16 @@ PokemonMansion_1F_EventScript_Statue::
 
 PokemonMansion_1F_Text_TedIntro:
 	.string "Who are you? There shouldn't be anyone\n"
-	.string "here! Except me! And I shouldn't be,\l"
-	.string "either!$"
+	.string "in here! …Well, I'm not supposed to be\l"
+	.string "in here, either!$"
 
 PokemonMansion_1F_Text_TedDefeat:
 	.string "Ouch!$"
 
 PokemonMansion_1F_Text_TedPostBattle:
-	.string "BLAINE's key? He walked right past me\n"
-	.string "with it. I hid behind the statue. So did\l"
-	.string "he.$"
+	.string "You're looking for BLAINE's key? I saw\n"
+	.string "him walk right past me with it while I\l"
+	.string "was hiding behind the statue!$"
 
 PokemonMansion_1F_EventScript_Ted::
 	trainerbattle_single TRAINER_SCIENTIST_TED, PokemonMansion_1F_Text_TedIntro, PokemonMansion_1F_Text_TedDefeat
@@ -36,16 +36,17 @@ PokemonMansion_1F_EventScript_Ted::
 	end
 
 PokemonMansion_1F_Text_JohnsonIntro:
-	.string "W-w-waah! …Oh. I thought you were the\n"
-	.string "ghost!$"
+	.string "W-w-waah! …Oh, it's just a TRAINER! I\n"
+	.string "thought that you were a ghost!$"
 
 PokemonMansion_1F_Text_JohnsonDefeat:
 	.string "Tch! I can't get any wins.$"
 
 PokemonMansion_1F_Text_JohnsonPostBattle:
-	.string "There is one! It wears a white coat and\n"
-	.string "dark glasses, and it carries a folding\l"
-	.string "chair!$"
+	.string "There really is a ghost in here! It wears\n"
+	.string "a white coat and dark glasses, and it\l"
+	.string "always carries a folding chair around\l"
+	.string "with it!$"
 
 PokemonMansion_1F_EventScript_Johnson::
 	trainerbattle_single TRAINER_YOUNGSTER_JOHNSON, PokemonMansion_1F_Text_JohnsonIntro, PokemonMansion_1F_Text_JohnsonDefeat

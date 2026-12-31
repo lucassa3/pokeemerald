@@ -19,11 +19,13 @@ SSAnne_2F_Room6_Text_ManyPeopleGetSeasick:
 
 SSAnne_2F_Room6_Text_Woman1:
 	.string "The CAPTAIN looked so pale that I sent\n"
-	.string "him some soup. He sent back the bowl,\l"
-	.string "with a note.\p"
-	.string "“Thank you. It was lovely, twice.”$"
+	.string "him a bowl of soup. He sent back a\l"
+	.string "thank-you note, and it said that he'd\l"
+	.string "enjoyed it while it lasted!$"
 
 SSAnne_2F_Room6_Text_Woman2:
-	.string "I hear many people get seasick. I never\n"
-	.string "do. I think it's a matter of character.\p"
-	.string "…Is the floor moving?$"
+	.string "I hear that many people get seasick,\n"
+	.string "but I never do! You just have to have a\l"
+	.string "strong will.\p"
+	.string "…Um, is the floor supposed to be moving\n"
+	.string "like that?$"

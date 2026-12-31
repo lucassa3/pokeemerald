@@ -12,14 +12,15 @@ Route18_EastEntrance_1F_OnTransition::
 Route18_EastEntrance_1F_Text_Shut:
 	.string "Excuse me! You need a BIKE to go out on\n"
 	.string "CYCLING ROAD!\p"
-	.string "It's all uphill from here. You need one\n"
-	.string "to be miserable properly.$"
+	.string "It's uphill the whole way from this\n"
+	.string "side, so I'm really doing you a favor!$"
 
 Route18_EastEntrance_1F_Text_Opened:
-	.string "CYCLING ROAD is all uphill from here.\p"
-	.string "There's one who rides up it every day.\n"
-	.string "He says that the view's behind you\l"
-	.string "either way.$"
+	.string "CYCLING ROAD is all uphill from here!\p"
+	.string "There's one man who rides up it every\n"
+	.string "single day. He says that he likes it,\l"
+	.string "because it gives him more time to look\l"
+	.string "at the view!$"
 
 Route18_EastEntrance_1F_Movement_StepRight:
 	walk_right

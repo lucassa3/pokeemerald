@@ -20,16 +20,19 @@ SilphCo_3F_EventScript_FloorSign::
 	end
 
 SilphCo_3F_Text_JoseIntro:
-	.string "Intruder! …Employee? Visitor?\p"
-	.string "There are so many forms now. Let's just\n"
-	.string "battle!$"
+	.string "Intruder! …Or are you an employee? Or\n"
+	.string "maybe a visitor?\p"
+	.string "There are so many forms to fill in now\n"
+	.string "that I can't keep up with them, so\l"
+	.string "let's just battle!$"
 
 SilphCo_3F_Text_JoseDefeat:
 	.string "I'll put you down as “other.”$"
 
 SilphCo_3F_Text_JosePostBattle:
-	.string "They filled in the visitors' form in\n"
-	.string "pencil. In case they'd got it wrong.$"
+	.string "TEAM ROCKET filled in our visitors'\n"
+	.string "form in pencil, just in case they made\l"
+	.string "any mistakes!$"
 
 SilphCo_3F_EventScript_Jose::
 	trainerbattle_single TRAINER_SCIENTIST_JOSE, SilphCo_3F_Text_JoseIntro, SilphCo_3F_Text_JoseDefeat
@@ -37,18 +40,20 @@ SilphCo_3F_EventScript_Jose::
 	end
 
 SilphCo_3F_Text_GruntIntro:
-	.string "This floor's mine. So's the next one.\n"
-	.string "And the one after that, until lunch.\p"
-	.string "After you. Please.$"
+	.string "I'm guarding this floor, and the next\n"
+	.string "one, and the one after that until\l"
+	.string "lunchtime!\p"
+	.string "After you, please!$"
 
 SilphCo_3F_Text_GruntDefeat:
 	.string "After me, then.$"
 
 SilphCo_3F_Text_GruntPostBattle:
-	.string "There used to be four of us on each\n"
-	.string "floor. You couldn't get to the coffee.\p"
-	.string "I've got my own mug here now. The\n"
-	.string "WORKERS gave it to me.$"
+	.string "There used to be four of us on every\n"
+	.string "floor, and you could never get anywhere\l"
+	.string "near the coffee!\p"
+	.string "It's a lot quieter now, and the WORKERS\n"
+	.string "here even gave me my own mug!$"
 
 SilphCo_3F_EventScript_Grunt::
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_25, SilphCo_3F_Text_GruntIntro, SilphCo_3F_Text_GruntDefeat
@@ -63,10 +68,10 @@ SilphCo_3F_Text_WorkerM:
 	.string "best anyone's ever put it.$"
 
 SilphCo_3F_Text_WorkerMLater:
-	.string "His mug's still on the shelf. It says\n"
-	.string "“3F” on it.\p"
-	.string "I'm not going to be the one who moves\n"
-	.string "it.$"
+	.string "The ROCKET who was guarding this floor\n"
+	.string "left his mug behind. It's still on the\l"
+	.string "shelf, in case he ever wants to come\l"
+	.string "back for it!$"
 
 SilphCo_3F_EventScript_WorkerM::
 	lock

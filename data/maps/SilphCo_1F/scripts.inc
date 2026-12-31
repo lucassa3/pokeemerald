@@ -17,19 +17,22 @@ SilphCo_1F_EventScript_FloorSign::
 
 SilphCo_1F_Text_Receptionist:
 	.string "Welcome to SILPH CO.! We've been taken\n"
-	.string "over. Would you sign in, please?\p"
-	.string "They signed in, too. All six of them. One\n"
-	.string "even wrote down what time he'd be\l"
+	.string "over by TEAM ROCKET. Would you please\l"
+	.string "sign in?\p"
+	.string "All six of them signed in, too! One of\n"
+	.string "them even wrote down what time he'd be\l"
 	.string "leaving.\p"
-	.string "If the elevator doesn't come, take the\n"
-	.string "stairs. Somebody upstairs is holding it\l"
-	.string "open. He's afraid of being rude.$"
+	.string "If the elevator doesn't come, please\n"
+	.string "take the stairs. Somebody upstairs\l"
+	.string "keeps holding the doors open, because\l"
+	.string "he doesn't want to be rude!$"
 
 SilphCo_1F_Text_ReceptionistLater:
 	.string "Welcome to SILPH CO.!\p"
-	.string "They all signed out. One of them put\n"
-	.string "down his pen, and picked it up again, and\l"
-	.string "wrote “thank you.”$"
+	.string "TEAM ROCKET all signed out before they\n"
+	.string "left. One of them even came back to\l"
+	.string "write “Thank you” at the bottom of the\l"
+	.string "page!$"
 
 SilphCo_1F_EventScript_Receptionist::
 	lock
@@ -76,8 +79,8 @@ SilphCo_1F_EventScript_Speaker1::
 	end
 
 SilphCo_1F_Text_Speaker2:
-	.string "BOSS. If you can hear this… We've got\n"
-	.string "the building back.$"
+	.string "BOSS, if you can hear this, please come\n"
+	.string "back! We've got the building again!$"
 
 SilphCo_1F_EventScript_Speaker2::
 	msgbox SilphCo_1F_Text_Speaker2, MSGBOX_DEFAULT
@@ -85,8 +88,8 @@ SilphCo_1F_EventScript_Speaker2::
 	end
 
 SilphCo_1F_Text_Speaker3:
-	.string "A guard on every floor. Just the way you\n"
-	.string "taught us.$"
+	.string "We've put a guard on every floor, just\n"
+	.string "the way that you taught us!$"
 
 SilphCo_1F_EventScript_Speaker3::
 	msgbox SilphCo_1F_Text_Speaker3, MSGBOX_DEFAULT

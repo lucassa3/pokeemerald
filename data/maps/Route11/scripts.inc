@@ -179,10 +179,10 @@ Route11_EventScript_Darian::
 	end
 
 Route11_Text_Hiker:
-	.string "Mind your step! The bank is soft back\n"
-	.string "here.\p"
-	.string "A SNORLAX rolled over on it. Just once.\n"
-	.string "That was enough.$"
+	.string "Watch your step! The ground is really\n"
+	.string "soft back here.\p"
+	.string "A SNORLAX rolled over on it once, and it\n"
+	.string "never recovered!$"
 
 Route11_EventScript_Hiker::
 	msgbox Route11_Text_Hiker, MSGBOX_NPC

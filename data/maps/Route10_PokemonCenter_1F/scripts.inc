@@ -40,23 +40,25 @@ Route10_PokemonCenter_1F_Text_NuggetUselessSoldFor5000:
 
 Route10_PokemonCenter_1F_Text_HeardGhostsHauntLavender:
 	.string "I'd heard that ghosts haunt LAVENDER\n"
-	.string "TOWN.\p"
-	.string "Now I hear it's just… quiet there.\p"
-	.string "Isn't that scarier?$"
+	.string "TOWN, but now everybody says that it's\l"
+	.string "just really quiet there.\p"
+	.string "Doesn't that sound even scarier?$"
 
 Route10_PokemonCenter_1F_Text_AideAsk:
 	.string "Oh, {PLAYER}! It's me, one of PROF.\n"
 	.string "OAK's ever-present AIDES!\p"
-	.string "If your POKéDEX has data on\n"
-	.string "{STR_VAR_1} kinds of POKéMON, I have a\l"
-	.string "{STR_VAR_2} for you.\p"
-	.string "Let's see…$"
+	.string "If your POKéDEX has complete data on\n"
+	.string "{STR_VAR_1} kinds of POKéMON, I'm\l"
+	.string "supposed to give you a {STR_VAR_2}.\p"
+	.string "So, let's see how many you've caught!$"
 
 Route10_PokemonCenter_1F_Text_AideFew:
-	.string "You've caught {STR_VAR_3} kinds so\n"
-	.string "far. Come back at {STR_VAR_1}!\p"
-	.string "I'm not going anywhere. I'm afraid of\n"
-	.string "the tunnel.$"
+	.string "You've caught {STR_VAR_3} kinds of\n"
+	.string "POKéMON so far. Please come back when\l"
+	.string "you've caught {STR_VAR_1}!\p"
+	.string "I'm not going anywhere, because I'm\n"
+	.string "much too scared to go through that\l"
+	.string "tunnel!$"
 
 Route10_PokemonCenter_1F_Text_AideThanks:
 	.string "{STR_VAR_3} kinds of POKéMON!\n"
@@ -66,8 +68,9 @@ Route10_PokemonCenter_1F_Text_AideAfter:
 	.string "A SPELL TAG makes GHOST-type moves\n"
 	.string "stronger.\p"
 	.string "A CHANNELER in LAVENDER TOWN gave me a\n"
-	.string "whole box. She said that I'd need them.\p"
-	.string "She wouldn't say what for.$"
+	.string "whole box of them. She said that I was\l"
+	.string "going to need them, but she wouldn't\l"
+	.string "tell me why! I'm scared!$"
 
 Route10_PokemonCenter_1F_EventScript_Aide::
 	lock

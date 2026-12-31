@@ -11,9 +11,9 @@ KantoSafariZone_East_EventScript_RestHouseSign::
 
 KantoSafariZone_East_Text_TrainerTips:
 	.string "TRAINER TIPS\p"
-	.string "The remaining time goes down only while\n"
-	.string "you walk.\p"
-	.string "Standing and looking is free.$"
+	.string "The remaining time only goes down while\n"
+	.string "you walk, so you can stop to look at the\l"
+	.string "view for as long as you like!$"
 
 KantoSafariZone_East_EventScript_TrainerTips::
 	msgbox KantoSafariZone_East_Text_TrainerTips, MSGBOX_SIGN

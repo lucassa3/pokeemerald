@@ -18,10 +18,11 @@ FuchsiaCity_PokemonCenter_1F_EventScript_Nurse::
 
 FuchsiaCity_PokemonCenter_1F_Text_Man:
 	.string "You can't become a good TRAINER with\n"
-	.string "just one strong POKéMON.\p"
-	.string "But raising many evenly is no easy task,\n"
-	.string "either. I've got six. I've had to make\l"
-	.string "a chart for the hugs.$"
+	.string "just one strong POKéMON. But raising\l"
+	.string "many evenly is no easy task, either.\p"
+	.string "I've got six of them, and they all want\n"
+	.string "to be hugged first, so I had to make a\l"
+	.string "schedule!$"
 
 FuchsiaCity_PokemonCenter_1F_EventScript_Man::
 	msgbox FuchsiaCity_PokemonCenter_1F_Text_Man, MSGBOX_NPC
@@ -36,10 +37,11 @@ FuchsiaCity_PokemonCenter_1F_Text_CooltrainerF:
 	.string "sweep.$"
 
 FuchsiaCity_PokemonCenter_1F_Text_CooltrainerFLater:
-	.string "TEAM ROCKET walked out of SILPH CO. on\n"
-	.string "their own feet, I heard.\p"
-	.string "They say VIRIDIAN's GYM had a light on\n"
-	.string "last night. It's been dark for years.$"
+	.string "I heard that TEAM ROCKET just walked\n"
+	.string "out of SILPH CO. all by themselves!\p"
+	.string "And somebody saw a light on in\n"
+	.string "VIRIDIAN's GYM last night, even though\l"
+	.string "it's been closed for ages!$"
 
 FuchsiaCity_PokemonCenter_1F_EventScript_CooltrainerF::
 	lock
@@ -55,10 +57,10 @@ FuchsiaCity_PokemonCenter_1F_EventScript_CooltrainerFLater::
 	end
 
 FuchsiaCity_PokemonCenter_1F_Text_Youngster:
-	.string "If you're working on a POKéDEX, visit\n"
-	.string "the SAFARI ZONE. All sorts of rare\l"
-	.string "POKéMON live there.\p"
-	.string "Bring a {POKEBLOCK}. It's only polite.$"
+	.string "If you're working on a POKéDEX, you\n"
+	.string "should visit the SAFARI ZONE! There are\l"
+	.string "all sorts of rare POKéMON living there.\p"
+	.string "Remember to bring some {POKEBLOCK}S for them, too!$"
 
 FuchsiaCity_PokemonCenter_1F_EventScript_Youngster::
 	msgbox FuchsiaCity_PokemonCenter_1F_Text_Youngster, MSGBOX_NPC

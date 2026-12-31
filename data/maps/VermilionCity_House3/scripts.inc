@@ -27,8 +27,10 @@ VermilionCity_House3_EventScript_Letter::
 VermilionCity_House3_Text_PidgeyFlyLetterToSaffron:
 	.string "I'm getting my PIDGEY to fly a letter\n"
 	.string "to SAFFRON in the north.\p"
-	.string "We write every week! PIDGEY has\n"
-	.string "started reading them.$"
+	.string "We write to each other every week, and\n"
+	.string "I'm starting to think that PIDGEY\l"
+	.string "reads all of the letters on the way\l"
+	.string "there!$"
 
 VermilionCity_House3_Text_SendMyPidgeyToUnionRoom:
 	.string "I want to exchange MAIL with all\n"

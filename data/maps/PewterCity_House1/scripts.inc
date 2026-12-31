@@ -36,9 +36,10 @@ PewterCity_House1_Text_NidoranSit:
 	.string "NIDORAN, sit!$"
 
 PewterCity_House1_Text_TradeMonsAreFinicky:
-	.string "Our NIDORAN came to us in a trade. It\n"
-	.string "was so finicky at first!\p"
-	.string "We never did get any BADGES. We just\n"
-	.string "say “sit” every day.\p"
-	.string "Watch! It sits now!\p"
-	.string "…Sometimes.$"
+	.string "We got our NIDORAN in a trade, so it was\n"
+	.string "really finicky at first!\p"
+	.string "We don't have any BADGES, so we just\n"
+	.string "practiced telling it to sit every single\l"
+	.string "day.\p"
+	.string "Now it sits down whenever we ask it to!\n"
+	.string "…Well, most of the time.$"

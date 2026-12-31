@@ -11,16 +11,20 @@ KantoSafariZone_West_EventScript_RestHouseSign::
 
 KantoSafariZone_West_Text_LostTeethNotice:
 	.string "REQUEST NOTICE\p"
-	.string "Please find the SAFARI WARDEN's lost\n"
-	.string "GOLD TEETH. They're around here\l"
-	.string "somewhere. Again.\p"
-	.string "Reward offered! Contact: WARDEN$"
+	.string "The SAFARI WARDEN has lost his GOLD\n"
+	.string "TEETH again! They must be somewhere\l"
+	.string "around here, so please help us find\l"
+	.string "them!\p"
+	.string "Reward offered!\n"
+	.string "Contact: WARDEN$"
 
 KantoSafariZone_West_Text_LostTeethNoticeLater:
 	.string "THANK YOU NOTICE\p"
 	.string "The WARDEN's GOLD TEETH have been\n"
-	.string "found. He'd like everyone to know.\p"
-	.string "He'd like to say it in person.$"
+	.string "found!\p"
+	.string "He's so happy that he can speak again\n"
+	.string "that he'd like to thank you all in\l"
+	.string "person, so please drop by his house!$"
 
 KantoSafariZone_West_EventScript_LostTeethNotice::
 	lockall

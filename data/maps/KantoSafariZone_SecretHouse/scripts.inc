@@ -4,22 +4,26 @@ KantoSafariZone_SecretHouse_MapScripts::
 
 KantoSafariZone_SecretHouse_Text_AttendantGift:
 	.string "Ah! Finally! You're only the second\n"
-	.string "person ever to reach the SECRET HOUSE!\p"
-	.string "The first one took his prize, and\n"
-	.string "nodded, and stood there for a bit. I\l"
-	.string "think that he liked how quiet it was.\p"
-	.string "I've been keeping this one ready. I've\n"
-	.string "wrapped it four times.\p"
+	.string "person who has ever reached the SECRET\l"
+	.string "HOUSE!\p"
+	.string "The first one just nodded and took his\n"
+	.string "prize, and then he stood here for a\l"
+	.string "while. I think that he liked how quiet it\l"
+	.string "was.\p"
+	.string "I've waited for so long that I've\n"
+	.string "already had to wrap this one up four\l"
+	.string "times!\p"
 	.string "Congratulations! You've won!$"
 
 KantoSafariZone_SecretHouse_Text_AttendantAfter:
-	.string "The CHOICE BAND makes ATTACK much\n"
-	.string "stronger, but it only lets a POKéMON use\l"
-	.string "one move.\p"
-	.string "It's a bit like living out here. You\n"
-	.string "choose one thing, and then you're very\l"
-	.string "good at it.\p"
-	.string "Do stay a moment. It's still quiet.$"
+	.string "The CHOICE BAND makes a POKéMON's\n"
+	.string "ATTACK much stronger, but it can only\l"
+	.string "use one of its moves.\p"
+	.string "It's a lot like living out here. There's\n"
+	.string "only one thing to do, so I've gotten\l"
+	.string "really good at it!\p"
+	.string "Please stay for as long as you like.\n"
+	.string "It's so nice to have a visitor!$"
 
 KantoSafariZone_SecretHouse_EventScript_Attendant::
 	lock

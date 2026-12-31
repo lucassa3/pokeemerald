@@ -3,16 +3,18 @@ SaffronCity_MrPsychicsHouse_MapScripts::
 	.byte 0
 
 SaffronCity_MrPsychicsHouse_Text_MrPsychicGift:
-	.string "…Wait! Don't say a word!\p"
-	.string "You wanted this!\p"
-	.string "…You didn't? Then you're about to.$"
+	.string "…Wait! Don't say a word! You wanted\n"
+	.string "this!\p"
+	.string "…What, you didn't? Then I must have\n"
+	.string "been too early. You're about to want it\l"
+	.string "any second now!$"
 
 SaffronCity_MrPsychicsHouse_Text_MrPsychicAfter:
-	.string "TM29 is PSYCHIC. It can lower the\n"
+	.string "TM29 is PSYCHIC. It can also lower the\n"
 	.string "target's SP. DEF.\p"
-	.string "You were about to ask me what it does.\n"
-	.string "You see? We hardly need you here for\l"
-	.string "this.$"
+	.string "You were just about to ask me that,\n"
+	.string "weren't you? I'm so good at this that\l"
+	.string "you hardly even need to be here!$"
 
 SaffronCity_MrPsychicsHouse_EventScript_MrPsychic::
 	lock

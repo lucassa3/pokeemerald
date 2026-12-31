@@ -3,30 +3,34 @@ Route5_PokemonDayCare_MapScripts::
 	.byte 0
 
 Route5_PokemonDayCare_Text_DaycareMan:
-	.string "I'm the DAY-CARE MAN.\n"
-	.string "I raise POKéMON for people.\p"
-	.string "I've only got room for one, and\n"
-	.string "there's one here already, I'm afraid.\p"
-	.string "A boy from PALLET TOWN left it with me\n"
-	.string "last year. He said he'd be back.\p"
-	.string "Well. He nodded.\p"
-	.string "It's grown a lot since then.\n"
-	.string "It sits by the door in the evenings.\p"
-	.string "I stopped charging him for it a long\n"
-	.string "while ago.$"
+	.string "I'm the DAY-CARE MAN. I raise POKéMON\n"
+	.string "for people.\p"
+	.string "But I've only got room for one, and I'm\n"
+	.string "afraid that somebody has already left\l"
+	.string "theirs here.\p"
+	.string "It belongs to a boy from PALLET TOWN.\n"
+	.string "When I asked him if he'd come back for\l"
+	.string "it, he just nodded.\p"
+	.string "It's grown so much since then, and it\n"
+	.string "waits by the door every evening. I\l"
+	.string "stopped charging him for it a long time\l"
+	.string "ago!$"
 
 Route5_PokemonDayCare_EventScript_DaycareMan::
 	msgbox Route5_PokemonDayCare_Text_DaycareMan, MSGBOX_NPC
 	end
 
 Route5_PokemonDayCare_Text_Lady:
-	.string "Oh, don't mind him. He only takes one\n"
-	.string "because he can only worry about one.\p"
-	.string "I'm the other half. My big sister runs\n"
-	.string "the DAY CARE in HOENN, on ROUTE 117. We\l"
-	.string "share a ranch over the PC.\p"
-	.string "What you leave with me, she can give\n"
-	.string "back to you. And the other way round.$"
+	.string "Oh, don't mind my husband. He worries\n"
+	.string "about the POKéMON so much that he can\l"
+	.string "only look after one at a time!\p"
+	.string "I can take care of yours, though! My big\n"
+	.string "sister runs the DAY CARE on ROUTE 117\l"
+	.string "in HOENN, and we share the same ranch\l"
+	.string "through the PC.\p"
+	.string "So if you leave a POKéMON here with me,\n"
+	.string "you can pick it up from her, too, and the\l"
+	.string "other way around!$"
 
 Route5_PokemonDayCare_EventScript_DaycareLady::
 	lock

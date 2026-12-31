@@ -23,27 +23,32 @@ PokemonTower_1F_Text_ErectedInMemoryOfDeadMons:
 	.string "memory of POKéMON that died.$"
 
 PokemonTower_1F_Text_CameToPrayForDepartedClefairy:
-	.string "I come here on Tuesdays. My CLEFAIRY\n"
-	.string "liked Tuesdays.\p"
-	.string "Sniff! …I don't cry the whole time now.\n"
-	.string "Only on the stairs.$"
+	.string "I come here every Tuesday to visit my\n"
+	.string "CLEFAIRY, because Tuesday was always\l"
+	.string "its favorite day.\p"
+	.string "Sniff! …I don't cry the whole time any\n"
+	.string "more. Now I only cry a little when I climb\l"
+	.string "the stairs.$"
 
 PokemonTower_1F_Text_GrowlitheWhyDidYouDie:
-	.string "My GROWLITHE… I still buy the food.\p"
-	.string "I leave it out for the strays. There are\n"
-	.string "three of them now.\p"
-	.string "One of them follows me home.$"
+	.string "I miss my GROWLITHE so much that I still\n"
+	.string "buy its food by mistake!\p"
+	.string "I started leaving it out for the strays,\n"
+	.string "and now three of them come by every\l"
+	.string "day. One of them even follows me home!$"
 
 PokemonTower_1F_Text_SenseSpiritsUpToMischief:
 	.string "I am a CHANNELER.\p"
-	.string "There were spirits up to mischief here.\n"
-	.string "Now most of them are asleep.\p"
-	.string "So walk softly, please.$"
+	.string "There were spirits up to mischief in\n"
+	.string "this tower, but most of them have\l"
+	.string "fallen asleep now, so please walk\l"
+	.string "softly.$"
 
 PokemonTower_1F_Text_Woman2:
 	.string "Did you come to pay your respects?\p"
-	.string "You don't need to know anybody here.\n"
-	.string "They like the company.$"
+	.string "You're welcome to visit, even if you\n"
+	.string "don't know anybody here. I'm sure\l"
+	.string "that they enjoy the company.$"
 
 PokemonTower_1F_EventScript_Woman2::
 	msgbox PokemonTower_1F_Text_Woman2, MSGBOX_NPC

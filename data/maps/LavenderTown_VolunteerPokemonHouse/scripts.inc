@@ -59,35 +59,39 @@ LavenderTown_VolunteerPokemonHouse_Text_GrandPrizeDrawingClipped:
 
 LavenderTown_VolunteerPokemonHouse_Text_PokemonMagazinesLineShelf:
 	.string "POKéMON magazines line the shelf.\p"
-	.string "Behind them there's a picture frame.\n"
-	.string "It's been turned to face the wall.$"
+	.string "There's a picture frame behind them,\n"
+	.string "but somebody has turned it around to\l"
+	.string "face the wall.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MrFuji:
-	.string "MR. FUJI: Everyone in this house was\n"
-	.string "left by someone.\p"
-	.string "People expect it to be a sad place.\p"
-	.string "Come back at feeding time.$"
+	.string "MR. FUJI: Every POKéMON in this house\n"
+	.string "was left behind by somebody.\p"
+	.string "People always expect it to be a sad\n"
+	.string "place, but you should see how lively it\l"
+	.string "gets at feeding time!$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MrFujiAskRed:
-	.string "…You have a question. Most people your\n"
-	.string "age come to ask about him.\p"
-	.string "Is it about RED?$"
+	.string "…You look like you want to ask me\n"
+	.string "something. Most people your age come\l"
+	.string "here to ask me about RED.\p"
+	.string "Is that why you came?$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MrFujiRed:
-	.string "MR. FUJI: He came to the TOWER before\n"
-	.string "he went away.\p"
-	.string "He stood by CUBONE's mother until the\n"
-	.string "candles burned low.\p"
-	.string "Then he pointed at my old map. I told him\n"
-	.string "where I would go, if my legs were\l"
-	.string "younger.\p"
-	.string "…No, I won't tell you where. That's his\n"
-	.string "to say.$"
+	.string "MR. FUJI: RED came to POKéMON TOWER\n"
+	.string "before he went away. He stood by\l"
+	.string "CUBONE's mother until all of the\l"
+	.string "candles had burned down.\p"
+	.string "Then he pointed at my old map, and I\n"
+	.string "told him about the place where I would\l"
+	.string "go if I were younger.\p"
+	.string "…No, I'm afraid that I can't tell you\n"
+	.string "where that is. I think that he should be\l"
+	.string "the one to tell people.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MrFujiNotRed:
-	.string "MR. FUJI: No? Then you came to see the\n"
-	.string "POKéMON.\p"
-	.string "That's the better reason.$"
+	.string "MR. FUJI: No? Then you must have come\n"
+	.string "to see the POKéMON. I'm very glad to\l"
+	.string "hear that!$"
 
 LavenderTown_VolunteerPokemonHouse_EventScript_MrFuji::
 	lock
@@ -109,17 +113,17 @@ LavenderTown_VolunteerPokemonHouse_EventScript_MrFujiNotRed::
 LavenderTown_VolunteerPokemonHouse_Text_LittleGirl:
 	.string "This is really MR. FUJI's house. He's\n"
 	.string "really kind!\p"
-	.string "He says that when I grow up, it can be\n"
-	.string "mine.\p"
-	.string "But he has to stay in it.$"
+	.string "He says that it can be mine when I grow\n"
+	.string "up, but I told him that he has to stay\l"
+	.string "and live here, too!$"
 
 LavenderTown_VolunteerPokemonHouse_Text_Youngster:
-	.string "MR. FUJI climbs the TOWER every morning\n"
-	.string "to see CUBONE's mother.\p"
-	.string "His knees don't like it. I told him to\n"
-	.string "skip a day.\p"
-	.string "He said he skipped enough days when he\n"
-	.string "was young.$"
+	.string "MR. FUJI climbs up the TOWER every\n"
+	.string "morning to see CUBONE's mother, even\l"
+	.string "though it hurts his knees.\p"
+	.string "I told him that he should take a day\n"
+	.string "off, but he said that he'd already\l"
+	.string "missed too many days when he was young.$"
 
 LavenderTown_VolunteerPokemonHouse_EventScript_Youngster::
 	msgbox LavenderTown_VolunteerPokemonHouse_Text_Youngster, MSGBOX_NPC
@@ -148,19 +152,22 @@ LavenderTown_VolunteerPokemonHouse_EventScript_HideCubone::
 	return
 
 LavenderTown_VolunteerPokemonHouse_Text_MrFujiFlute:
-	.string "MR. FUJI: You've been to CELADON. Then\n"
-	.string "you've seen who's asleep on ROUTE 16.\p"
-	.string "It had gone home to the mountains. I\n"
-	.string "suppose that it missed the noise.\p"
-	.string "RED brought this back to me before he\n"
-	.string "left. He'd polished it.\p"
-	.string "A thing like that shouldn't lie in a\n"
-	.string "drawer. Would you wake somebody up for\l"
-	.string "me?$"
+	.string "MR. FUJI: You've been to CELADON,\n"
+	.string "haven't you? Then you must have seen\l"
+	.string "who's sleeping in the middle of ROUTE\l"
+	.string "16!\p"
+	.string "That SNORLAX had already gone home to\n"
+	.string "the mountains, but it must have missed\l"
+	.string "all of the people.\p"
+	.string "RED gave this flute back to me before\n"
+	.string "he left, and he'd even polished it. It\l"
+	.string "would be a shame to let it lie around in\l"
+	.string "a drawer, so would you use it to wake up\l"
+	.string "SNORLAX?$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MrFujiFluteAfter:
-	.string "MR. FUJI: Play it gently. Nobody likes to\n"
-	.string "be woken by a stranger.$"
+	.string "MR. FUJI: Please play it gently. Nobody\n"
+	.string "likes to be woken up suddenly, after all.$"
 
 LavenderTown_VolunteerPokemonHouse_EventScript_MrFujiFlute::
 	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFujiFlute, MSGBOX_DEFAULT
@@ -181,21 +188,22 @@ LavenderTown_VolunteerPokemonHouse_EventScript_HideMrFuji::
 
 LavenderTown_VolunteerPokemonHouse_Text_MrFujiPhoto:
 	.string "{PLAYER} held out the old photo.\p"
-	.string "MR. FUJI: …\p"
-	.string "He still has it, then.\p"
-	.string "We'd got the door on the wrong way\n"
-	.string "around that morning. We laughed until it\l"
-	.string "was dark.\p"
-	.string "…\p"
-	.string "Did he say anything? No. He'd shout\n"
+	.string "MR. FUJI: …So BLAINE still has this.\p"
+	.string "This was the day that we opened the\n"
+	.string "LAB. We'd put the front door in the\l"
+	.string "wrong way around, and we laughed about\l"
+	.string "it until it got dark!\p"
+	.string "…Did he say anything when he gave it to\n"
+	.string "you? No, of course not. He'd just shout\l"
 	.string "about the weather and the boats.$"
 
 LavenderTown_VolunteerPokemonHouse_Text_MrFujiPhotoAfter:
-	.string "MR. FUJI turned the picture frame\n"
-	.string "around, and put the photo next to it.\l"
-	.string "They're the same.\p"
-	.string "MR. FUJI: Would you excuse me? I'd\n"
-	.string "better buy some tea.$"
+	.string "MR. FUJI turned around the picture\n"
+	.string "frame on the shelf and put the photo\l"
+	.string "next to it. They're the same picture!\p"
+	.string "MR. FUJI: Would you excuse me, {PLAYER}?\n"
+	.string "If BLAINE is coming to visit, I'd\l"
+	.string "better go and buy some tea.$"
 
 LavenderTown_VolunteerPokemonHouse_EventScript_MrFujiPhoto::
 	msgbox LavenderTown_VolunteerPokemonHouse_Text_MrFujiPhoto, MSGBOX_DEFAULT
@@ -207,9 +215,9 @@ LavenderTown_VolunteerPokemonHouse_EventScript_MrFujiPhoto::
 
 LavenderTown_VolunteerPokemonHouse_Text_BookshelfPhotos:
 	.string "POKéMON magazines line the shelf.\p"
-	.string "In front of them are two picture\n"
-	.string "frames, side by side. They hold the same\l"
-	.string "photo.$"
+	.string "There are two picture frames standing\n"
+	.string "side by side in front of them, and they\l"
+	.string "both have the same photo inside!$"
 
 LavenderTown_VolunteerPokemonHouse_EventScript_BookshelfPhotos::
 	msgbox LavenderTown_VolunteerPokemonHouse_Text_BookshelfPhotos, MSGBOX_SIGN

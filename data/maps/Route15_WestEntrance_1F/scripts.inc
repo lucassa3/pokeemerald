@@ -3,16 +3,19 @@ Route15_WestEntrance_1F_MapScripts::
 	.byte 0
 
 Route15_WestEntrance_1F_Text_Guard:
-	.string "Are you the one with the two\n"
-	.string "POKéDEXES?\p"
-	.string "PROF. OAK's AIDE is upstairs. He never\n"
-	.string "comes down. I bring him sandwiches.$"
+	.string "Are you the TRAINER who's filling up\n"
+	.string "two POKéDEXES?\p"
+	.string "One of PROF. OAK's AIDES is waiting\n"
+	.string "upstairs for you. He never comes down\l"
+	.string "here, so I have to bring him his\l"
+	.string "sandwiches!$"
 
 Route15_WestEntrance_1F_Text_GuardLater:
-	.string "He's packing up his things, upstairs. I\n"
-	.string "heard him humming.\p"
-	.string "I'll have a sandwich too many tomorrow.\n"
-	.string "Do you like egg?$"
+	.string "I could hear the AIDE humming while he\n"
+	.string "was packing up his things upstairs.\p"
+	.string "I'll have one sandwich too many\n"
+	.string "tomorrow, so would you like it? It's\l"
+	.string "egg!$"
 
 Route15_WestEntrance_1F_EventScript_Guard::
 	lock

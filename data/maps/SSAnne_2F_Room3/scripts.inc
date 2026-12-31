@@ -31,7 +31,8 @@ SSAnne_2F_Room3_Text_OldMan:
 	.string "wife.$"
 
 SSAnne_2F_Room3_Text_Gentleman:
-	.string "I've seen POKéMON ferry people over\n"
-	.string "the water. No timetable, no buffet, no\l"
-	.string "seasick CAPTAIN.\p"
-	.string "And yet here I am, for the buffet.$"
+	.string "I've seen POKéMON carry people across\n"
+	.string "the water, but they don't have a\l"
+	.string "restaurant on board!\p"
+	.string "I'm really only here for the buffet,\n"
+	.string "you see.$"

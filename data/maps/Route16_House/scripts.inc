@@ -18,18 +18,21 @@ Route16_House_EventScript_Fearow::
 Route16_House_Text_WomanGift:
 	.string "Oh, dear. You've found my secret\n"
 	.string "retreat.\p"
-	.string "I taught a boy's POKéMON how to FLY in\n"
-	.string "here once. He took off right from my\l"
-	.string "doorstep.\p"
-	.string "I think he waved. He was so high up\n"
-	.string "already.\p"
-	.string "You can FLY all by yourself, can't you?\n"
-	.string "Then have this. FEAROW grew a new one.$"
+	.string "I once taught a boy's POKéMON how to\n"
+	.string "FLY in here, and he took off right from\l"
+	.string "my doorstep! I think that he waved to\l"
+	.string "me, but he was already so high up that I\l"
+	.string "couldn't tell.\p"
+	.string "You already know how to FLY, don't\n"
+	.string "you? Then please have this instead. My\l"
+	.string "FEAROW dropped it, and it's already\l"
+	.string "grown a new one.$"
 
 Route16_House_Text_WomanAfter:
-	.string "It isn't a very secret retreat any\n"
-	.string "more.\p"
-	.string "I've put out a second chair.$"
+	.string "I suppose that this isn't much of a\n"
+	.string "secret retreat any more! I've put out\l"
+	.string "a second chair in case somebody else\l"
+	.string "finds it.$"
 
 Route16_House_EventScript_Woman::
 	lock

@@ -305,27 +305,28 @@ VermilionCity_Gym_Text_ReceivedThunderBadge:
 	.string "from LT. SURGE.$"
 
 VermilionCity_Gym_Text_ExplainThunderBadge:
-	.string "The THUNDERBADGE!\p"
-	.string "It says you can take a jolt and\n"
-	.string "stay on your feet!$"
+	.string "That THUNDERBADGE proves that you can\n"
+	.string "take a jolt and stay on your feet, kid!$"
 
 VermilionCity_Gym_Text_SomebodyKnowWhereYouAre:
-	.string "SURGE: Hey, kid! One question!\n"
-	.string "Somebody know where you are?$"
+	.string "SURGE: Hey, kid! Before you go, I've got\n"
+	.string "one question for you! Does somebody\l"
+	.string "back home know where you are?$"
 
 VermilionCity_Gym_Text_SomebodyKnows:
-	.string "Good! Then you're not lost.\n"
-	.string "You're just far away.$"
+	.string "Good! Then you're not lost, kid! You're\n"
+	.string "just a long way from home!$"
 
 VermilionCity_Gym_Text_NobodyKnows:
-	.string "Then call somebody!\n"
+	.string "What? Then call somebody and tell them!\n"
 	.string "That's an order!$"
 
 VermilionCity_Gym_Text_WhoToTell:
-	.string "I ask everyone who comes through.\p"
-	.string "In the war, that's the first thing\n"
-	.string "we wrote down.\p"
-	.string "Not your rank. Who to tell.$"
+	.string "I ask everyone who comes through here!\n"
+	.string "In the war, that was the very first\l"
+	.string "thing they had us write down: who to\l"
+	.string "tell back home if anything happened to\l"
+	.string "us!$"
 
 VermilionCity_Gym_Text_TakeThis:
 	.string "You're special, kid!\n"
@@ -393,19 +394,16 @@ VermilionCity_Gym_Text_DwaynePostBattle:
 	.string "second lock is right next to it.$"
 
 VermilionCity_Gym_Text_GymGuyAdvice:
-	.string "Yo!\n"
-	.string "CHAMPION from HOENN!\p"
-	.string "LT. SURGE has a nickname.\p"
-	.string "People refer to him as the\n"
-	.string "Lightning American!\p"
-	.string "He's an expert on electric\n"
-	.string "POKéMON.\p"
-	.string "BIRD/WATER-type POKéMON match\n"
-	.string "poorly against the ELECTRIC type.\p"
-	.string "Beware of paralysis, too.\p"
-	.string "LT. SURGE is very cautious.\p"
-	.string "He's locked himself in, so it\n"
-	.string "won't be easy getting to him.$"
+	.string "Yo! CHAMPION from HOENN!\p"
+	.string "LT. SURGE has a nickname. People refer\n"
+	.string "to him as the Lightning American! He's\l"
+	.string "an expert on electric POKéMON.\p"
+	.string "FLYING- and WATER-type POKéMON match\n"
+	.string "poorly against the ELECTRIC type.\l"
+	.string "Beware of paralysis, too!\p"
+	.string "LT. SURGE is very cautious, so he's\n"
+	.string "locked himself in. It won't be easy\l"
+	.string "getting to him!$"
 
 VermilionCity_Gym_Text_GymGuyPostVictory:
 	.string "Whew!\n"

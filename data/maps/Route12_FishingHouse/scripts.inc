@@ -5,32 +5,33 @@ Route12_FishingHouse_MapScripts::
 Route12_FishingHouse_Text_FishingGuruBrotherAsk:
 	.string "I'm the FISHING GURU's younger\n"
 	.string "brother. I simply looove fishing!\p"
-	.string "When they took my boardwalk away, I\n"
-	.string "fished out of the window.\p"
+	.string "When that SNORLAX broke the boardwalk,\n"
+	.string "I couldn't go outside any more, so I\l"
+	.string "just fished out of the window!\p"
 	.string "Tell me, do you like to fish?$"
 
 Route12_FishingHouse_Text_FishingGuruBrotherNo:
 	.string "Oh… That's so disappointing…$"
 
 Route12_FishingHouse_Text_FishingGuruBrotherLacks:
-	.string "Grand! And no SUPER ROD? Then take\n"
-	.string "mine! The window's got used to my other\l"
-	.string "one.$"
+	.string "Grand! But you don't have a SUPER ROD?\n"
+	.string "Then please take mine, because I've\l"
+	.string "already got another one!$"
 
 Route12_FishingHouse_Text_FishingGuruBrotherHas:
-	.string "Grand! And you've got a SUPER ROD\n"
-	.string "already! From HOENN? What a bend!\p"
-	.string "Then you'll want these for what comes\n"
-	.string "up.$"
+	.string "Grand! And you already have a SUPER\n"
+	.string "ROD, all the way from HOENN! Just look\l"
+	.string "at how well it bends!\p"
+	.string "Then you'll need these for all the big\n"
+	.string "ones that you're going to catch!$"
 
 Route12_FishingHouse_Text_FishingGuruBrotherThen:
 	.string "Fishing is a way of life! It is like the\n"
 	.string "finest poetry.\p"
 	.string "Now, I have a request. If you ever catch\n"
-	.string "a big MAGIKARP, bring it here. I want to\l"
-	.string "see it!\p"
-	.string "I don't want to keep it. I just want to\n"
-	.string "have been there.$"
+	.string "a really big MAGIKARP, would you please\l"
+	.string "bring it here? I don't want to keep it!\l"
+	.string "I'd just love to see it for myself!$"
 
 Route12_FishingHouse_EventScript_FishingGuruBrother::
 	lock
@@ -84,31 +85,33 @@ Route12_FishingHouse_EventScript_FishingGuruBrotherAfter::
 	end
 
 Route12_FishingHouse_Text_NoMagikarp:
-	.string "Have you been fishing, {PLAYER}?\p"
-	.string "There's one in every pond. That's what\n"
-	.string "people forget about MAGIKARP. It never\l"
-	.string "lets you down. It just jumps.$"
+	.string "Have you been out fishing, {PLAYER}?\p"
+	.string "The great thing about MAGIKARP is that\n"
+	.string "there's one in every single pond, so\l"
+	.string "you'll never go home with nothing!$"
 
 Route12_FishingHouse_Text_ShowMe:
-	.string "{PLAYER}! Have you got a MAGIKARP to\n"
-	.string "show me? Quick, quick!$"
+	.string "{PLAYER}! Have you got a big MAGIKARP\n"
+	.string "to show me? Come on, let me see it!$"
 
 Route12_FishingHouse_Text_NotMagikarp:
 	.string "Uh… That doesn't look much like a\n"
 	.string "MAGIKARP.\p"
-	.string "It's very nice. It's just that I've\n"
-	.string "been standing here with a ruler all day.$"
+	.string "It's a very nice POKéMON, but I've\n"
+	.string "been standing here with my ruler all\l"
+	.string "day, waiting to measure a MAGIKARP!$"
 
 Route12_FishingHouse_Text_SmallMagikarp:
-	.string "Hmm… {STR_VAR_2} inches.\p"
-	.string "It's not the biggest that I've seen.\n"
-	.string "But look at it! It doesn't know that!$"
+	.string "Hmm… It's {STR_VAR_2} inches long.\p"
+	.string "It isn't the biggest one that I've\n"
+	.string "ever seen, but just look at how full of\l"
+	.string "energy it is!$"
 
 Route12_FishingHouse_Text_BigMagikarp:
-	.string "…Whoa! {STR_VAR_2} inches!\p"
+	.string "…Whoa! It's {STR_VAR_2} inches long!\p"
 	.string "You have a rare appreciation for the\n"
-	.string "fine, poetic aspects of fishing! You\l"
-	.string "must take these. I insist!$"
+	.string "fine, poetic aspects of fishing! Please,\l"
+	.string "I insist that you take these!$"
 
 Route12_FishingHouse_Text_NextRecord:
 	.string "I'll write it on the chart. In ink!$"
@@ -135,10 +138,11 @@ Route12_FishingHouse_Text_Record:
 	.string "Caught by {PLAYER}.$"
 
 Route12_FishingHouse_Text_NoRecord:
-	.string "It's a chart for records. The old ones\n"
-	.string "have all been crossed out.\p"
-	.string "“He took it with him,” it says. “Quite\n"
-	.string "right.”$"
+	.string "It's a chart for keeping records, but\n"
+	.string "all of the old ones have been crossed\l"
+	.string "out.\p"
+	.string "It says that the record holder took his\n"
+	.string "MAGIKARP home with him.$"
 
 Route12_FishingHouse_EventScript_MagikarpRecordSign::
 	lockall

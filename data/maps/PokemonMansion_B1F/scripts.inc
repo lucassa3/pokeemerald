@@ -18,17 +18,18 @@ PokemonMansion_B1F_EventScript_Statue::
 	end
 
 PokemonMansion_B1F_Text_LewisIntro:
-	.string "Uh-oh… Where am I now? Do you know?\n"
-	.string "You don't look like you know.$"
+	.string "Uh-oh… Where am I now? I was hoping\n"
+	.string "that you'd know, but you look just as\l"
+	.string "lost as I am!$"
 
 PokemonMansion_B1F_Text_LewisDefeat:
 	.string "Awooh!$"
 
 PokemonMansion_B1F_Text_LewisPostBattle:
-	.string "The people who lived here left\n"
-	.string "everything. Cups, coats, one shoe.\p"
-	.string "You don't leave like that if you've\n"
-	.string "got time.$"
+	.string "The people who lived here left all of\n"
+	.string "their things behind, even their coats\l"
+	.string "and their coffee cups. They must have\l"
+	.string "been in a terrible hurry!$"
 
 PokemonMansion_B1F_EventScript_Lewis::
 	trainerbattle_single TRAINER_BURGLAR_LEWIS, PokemonMansion_B1F_Text_LewisIntro, PokemonMansion_B1F_Text_LewisDefeat
@@ -36,20 +37,23 @@ PokemonMansion_B1F_EventScript_Lewis::
 	end
 
 PokemonMansion_B1F_Text_IvanIntro:
-	.string "Quiet, please! …There was a man in here,\n"
-	.string "only last month.$"
+	.string "Quiet, please! You never know who's\n"
+	.string "going to turn up in here! There was even\l"
+	.string "a man down here last month!$"
 
 PokemonMansion_B1F_Text_IvanDefeat:
 	.string "What was that for?$"
 
 PokemonMansion_B1F_Text_IvanPostBattle:
-	.string "A very good coat. I asked him which room\n"
-	.string "he was looking for. He already knew.\p"
-	.string "He stood in the big empty one, and he\n"
-	.string "straightened his tie. The way you do for\l"
-	.string "a mirror.\p"
-	.string "Then he asked me if it had been cold in\n"
-	.string "there. How should I know?$"
+	.string "That man was wearing a very good coat.\n"
+	.string "I asked him if he was lost, but he knew\l"
+	.string "exactly where he was going!\p"
+	.string "He went and stood in that big empty\n"
+	.string "room, and he straightened his tie, just\l"
+	.string "like you'd do before you meet\l"
+	.string "somebody.\p"
+	.string "Then he asked me if it used to be cold in\n"
+	.string "there. How would I know?$"
 
 PokemonMansion_B1F_EventScript_Ivan::
 	trainerbattle_single TRAINER_SCIENTIST_IVAN, PokemonMansion_B1F_Text_IvanIntro, PokemonMansion_B1F_Text_IvanDefeat

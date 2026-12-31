@@ -8,17 +8,18 @@ Route1_OnTransition::
 	end
 
 Route1_Text_MartClerkGift:
-	.string "Hi! I work at a POKéMON MART.\p"
-	.string "I give out samples here. One POTION\n"
-	.string "each. One of my customers went on to be\l"
-	.string "CHAMPION!\p"
-	.string "So they've given me a bigger budget.\n"
-	.string "Here you go!$"
+	.string "Hi! I work at a POKéMON MART. I'm giving\n"
+	.string "out free samples to TRAINERS!\p"
+	.string "I once gave one to a boy who went on to\n"
+	.string "become the CHAMPION, so now they've\l"
+	.string "given me a bigger budget! Here you go!$"
 
 Route1_Text_MartClerkAfter:
 	.string "Please come and see us in VIRIDIAN\n"
-	.string "CITY! …Once the road's open. He's not\l"
-	.string "a man you can walk around.$"
+	.string "CITY!\p"
+	.string "…You'll have to wait until the road's\n"
+	.string "open again, though. There's no way to\l"
+	.string "get around that old man!$"
 
 Route1_EventScript_MartClerk::
 	lock
@@ -39,12 +40,11 @@ Route1_EventScript_MartClerkAfter::
 
 Route1_Text_Boy:
 	.string "See those ledges along the road? You\n"
-	.string "can jump down them, all the way home.\p"
-	.string "A boy in a red cap used to run up here\n"
-	.string "every morning, and jump down every\l"
-	.string "night.\p"
-	.string "I only ever saw him do the last half\n"
-	.string "once.$"
+	.string "can jump down from them and get home to\l"
+	.string "PALLET TOWN really quickly!\p"
+	.string "There was a boy in a red cap who always\n"
+	.string "used to come running up here, but I only\l"
+	.string "ever saw him jump back down once.$"
 
 Route1_EventScript_Boy::
 	msgbox Route1_Text_Boy, MSGBOX_NPC
@@ -60,12 +60,13 @@ Route1_EventScript_RouteSign::
 
 Route1_Text_WomanStopsPlayer:
 	.string "WOMAN: Excuse me! You haven't seen an\n"
-	.string "old man, have you? He's gone for a walk,\l"
-	.string "and he hasn't had his coffee yet.\p"
-	.string "He's lying down in the road somewhere\n"
-	.string "up ahead. He'd be so upset if you\l"
-	.string "stepped over him.\p"
-	.string "Could you give us a little while?$"
+	.string "old man, have you? He went out for a\l"
+	.string "walk before he'd had his coffee!\p"
+	.string "I think that he's lying down in the\n"
+	.string "road somewhere up ahead. He'd be\l"
+	.string "terribly upset if somebody stepped\l"
+	.string "over him, so could you please give us a\l"
+	.string "little while?$"
 
 Route1_Movement_StepDown:
 	walk_down
@@ -82,10 +83,10 @@ Route1_EventScript_WomanStopsPlayer::
 
 Route1_Text_MartClerkOpen:
 	.string "Please come and see us in VIRIDIAN\n"
-	.string "CITY!\p"
-	.string "The road's open. He got up by himself\n"
-	.string "this morning, asked for a cup, and said,\l"
-	.string "“What's everybody looking at?”$"
+	.string "CITY! The road's open again!\p"
+	.string "The old man got up this morning, asked\n"
+	.string "for a cup of coffee, and wanted to know\l"
+	.string "what everybody was staring at!$"
 
 Route1_EventScript_MartClerkOpen::
 	msgbox Route1_Text_MartClerkOpen, MSGBOX_DEFAULT

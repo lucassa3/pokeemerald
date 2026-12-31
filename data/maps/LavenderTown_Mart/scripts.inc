@@ -63,26 +63,30 @@ LavenderTown_Mart_Text_SearchingForStatRaiseItems:
 	.string "asked him for the time, once.$"
 
 LavenderTown_Mart_Text_XAttackAsk:
-	.string "…Wait. Is that an X ATTACK? In your\n"
-	.string "BAG?\p"
-	.string "You got it in CELADON? So it's a real\n"
-	.string "place.\p"
-	.string "Could I… May I have it?$"
+	.string "…Wait a second! Is that an X ATTACK in\n"
+	.string "your BAG?\p"
+	.string "You bought it in CELADON? So people\n"
+	.string "really do sell them there!\p"
+	.string "Could I… Would you let me have it?$"
 
 LavenderTown_Mart_Text_XAttackNo:
-	.string "No, no. It's yours. You're the one who\n"
-	.string "went.$"
+	.string "No, you're right! You're the one who\n"
+	.string "went all the way to CELADON for it, so\l"
+	.string "you should keep it.$"
 
 LavenderTown_Mart_Text_XAttackThanks:
-	.string "It's lighter than I thought!\p"
-	.string "I was saving this for the day I found\n"
-	.string "one. I won't need it now.$"
+	.string "Wow, a real X ATTACK! It's a lot lighter\n"
+	.string "than I thought it would be!\p"
+	.string "I'd been saving this for the day that I\n"
+	.string "found one, but I won't need it now, so\l"
+	.string "please take it!$"
 
 LavenderTown_Mart_Text_XAttackAfter:
-	.string "I haven't opened it. I just like to know\n"
-	.string "that it's there.\p"
-	.string "…The clerk says that CELADON has X\n"
-	.string "DEFEND, too.$"
+	.string "I haven't opened my X ATTACK yet,\n"
+	.string "because I like it too much to use it!\p"
+	.string "…And the clerk just told me that they\n"
+	.string "sell X DEFEND in CELADON, too! Now I\l"
+	.string "want one of those!$"
 
 LavenderTown_Mart_EventScript_XAttackAsk::
 	msgbox LavenderTown_Mart_Text_XAttackAsk, MSGBOX_YESNO

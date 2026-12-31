@@ -60,7 +60,7 @@ def city(g):
         g.screenshot('city_%s.png' % name)
     g.warp('MAP_SAFFRON_CITY', 34, 32)
     g.face('up')
-    check('Mind the step' in said(g), 'the doorman')
+    check('mind the step' in said(g), 'the doorman')
     g.warp('MAP_SAFFRON_CITY_GYM', 2, 6)
     g.walk('down', 1)
     g.walk('left', 2)

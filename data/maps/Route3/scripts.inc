@@ -30,9 +30,9 @@ Route3_Text_ColtonPostBattle:
 	.string "than the ones you find in forests.$"
 
 Route3_Text_BenIntro:
-	.string "Hi! I still like shorts!\p"
-	.string "They're delightfully comfy and easy to\n"
-	.string "wear!$"
+	.string "Hi! I still like shorts! They're comfy\n"
+	.string "and easy to wear, and I haven't\l"
+	.string "changed my mind about them one bit!$"
 
 Route3_Text_BenDefeat:
 	.string "I don't believe it!$"

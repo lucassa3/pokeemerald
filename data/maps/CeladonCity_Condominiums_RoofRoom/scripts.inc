@@ -4,13 +4,14 @@ CeladonCity_Condominiums_RoofRoom_MapScripts::
 
 CeladonCity_Condominiums_RoofRoom_Text_BlackBelt:
 	.string "There is nothing that I don't know! It\n"
-	.string "says so on the door.\p"
-	.string "…There's one thing. There used to be\n"
-	.string "two BALLS on this table.\p"
-	.string "A boy in a red cap took one. Then he\n"
-	.string "looked at the other one for a long time.\p"
-	.string "I don't know why he left it. I've kept\n"
-	.string "it warm for whoever came next.$"
+	.string "even says so on the door!\p"
+	.string "…Well, there is one thing. There used to\n"
+	.string "be two POKé BALLS on this table, and a\l"
+	.string "boy in a red cap took only one of them.\p"
+	.string "He looked at the other one for a long\n"
+	.string "time, and I still don't know why he left\l"
+	.string "it here. I've been taking good care of\l"
+	.string "it for whoever came next!$"
 
 CeladonCity_Condominiums_RoofRoom_EventScript_BlackBelt::
 	msgbox CeladonCity_Condominiums_RoofRoom_Text_BlackBelt, MSGBOX_NPC

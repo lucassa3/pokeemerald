@@ -31,15 +31,18 @@ RocketHideout_B1F_EventScript_RemoveBarrier::
 
 RocketHideout_B1F_Text_Grunt2Intro:
 	.string "Halt! What's the password?\p"
-	.string "…No, really. What is it? I've forgotten.$"
+	.string "…No, really, what is it? I've been\n"
+	.string "guarding this door for so long that\l"
+	.string "I've forgotten it!$"
 
 RocketHideout_B1F_Text_Grunt2Defeat:
 	.string "It wasn't that!$"
 
 RocketHideout_B1F_Text_Grunt2PostBattle:
-	.string "We changed it so that nobody who knew\n"
-	.string "the old way could get in.\p"
-	.string "Everybody here knew the old way.$"
+	.string "We changed the password so that\n"
+	.string "nobody who knew the old one could get\l"
+	.string "in. But everybody who works here only\l"
+	.string "knew the old one!$"
 
 RocketHideout_B1F_EventScript_Grunt2::
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_9, RocketHideout_B1F_Text_Grunt2Intro, RocketHideout_B1F_Text_Grunt2Defeat
@@ -47,16 +50,20 @@ RocketHideout_B1F_EventScript_Grunt2::
 	end
 
 RocketHideout_B1F_Text_Grunt1Intro:
-	.string "How did you get in? Was it the poster?\p"
-	.string "We've got to move that switch.$"
+	.string "How did you get in here? Did you find\n"
+	.string "the switch behind the poster?\p"
+	.string "I keep telling everybody that we have\n"
+	.string "to hide it somewhere else!$"
 
 RocketHideout_B1F_Text_Grunt1Defeat:
 	.string "Oww! Beaten!$"
 
 RocketHideout_B1F_Text_Grunt1PostBattle:
-	.string "There used to be two hundred of us. You\n"
-	.string "could hear this place from the street.\p"
-	.string "Now I can hear the lights.$"
+	.string "There used to be two hundred of us down\n"
+	.string "here, and you could hear us all the way\l"
+	.string "up on the street!\p"
+	.string "Now it's so quiet that I can even hear\n"
+	.string "the lights buzzing.$"
 
 RocketHideout_B1F_EventScript_Grunt1::
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_8, RocketHideout_B1F_Text_Grunt1Intro, RocketHideout_B1F_Text_Grunt1Defeat
@@ -64,16 +71,17 @@ RocketHideout_B1F_EventScript_Grunt1::
 	end
 
 RocketHideout_B1F_Text_Grunt3Intro:
-	.string "Intruder alert!\p"
-	.string "…Somebody's supposed to shout back.$"
+	.string "Intruder alert! Intruder alert! …Hey,\n"
+	.string "somebody's supposed to shout back\l"
+	.string "when I do that!$"
 
 RocketHideout_B1F_Text_Grunt3Defeat:
 	.string "I can't do it!$"
 
 RocketHideout_B1F_Text_Grunt3PostBattle:
-	.string "He's just around the corner. He heard\n"
-	.string "me.\p"
-	.string "He's always been like this.$"
+	.string "He's just around the corner, and I know\n"
+	.string "that he heard me calling! He's always\l"
+	.string "been like this!$"
 
 RocketHideout_B1F_EventScript_Grunt3::
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_10, RocketHideout_B1F_Text_Grunt3Intro, RocketHideout_B1F_Text_Grunt3Defeat
@@ -81,18 +89,19 @@ RocketHideout_B1F_EventScript_Grunt3::
 	end
 
 RocketHideout_B1F_Text_Grunt4Intro:
-	.string "I heard the alert! I was finishing my\n"
-	.string "sandwich.$"
+	.string "I heard the alert, but I wanted to\n"
+	.string "finish my sandwich first!$"
 
 RocketHideout_B1F_Text_Grunt4Defeat:
 	.string "My sandwich!$"
 
 RocketHideout_B1F_Text_Grunt4PostBattle:
-	.string "We swept this whole place on Sunday.\n"
-	.string "The ADMIN wants it to look the way it\l"
-	.string "did.\p"
-	.string "You'll need the elevator to see him.\n"
-	.string "Wipe your feet.$"
+	.string "We swept this whole place on Sunday,\n"
+	.string "because the ADMIN wants it to look just\l"
+	.string "like it used to!\p"
+	.string "You'll need the elevator if you want to\n"
+	.string "see him. And please wipe your feet\l"
+	.string "first!$"
 
 RocketHideout_B1F_EventScript_Grunt4::
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_11, RocketHideout_B1F_Text_Grunt4Intro, RocketHideout_B1F_Text_Grunt4Defeat
@@ -100,9 +109,10 @@ RocketHideout_B1F_EventScript_Grunt4::
 	end
 
 RocketHideout_B1F_Text_Grunt5Intro:
-	.string "Are you lost, little mouse?\p"
-	.string "The elevator is through that door, and\n"
-	.string "I'm not going to… Oh. I've said it.$"
+	.string "Are you lost, you little mouse?\p"
+	.string "The elevator is right through that\n"
+	.string "door, and I'm never going to tell you\l"
+	.string "about… Oh, no! I just told you!$"
 
 RocketHideout_B1F_Text_Grunt5Defeat:
 	.string "Why…?$"

@@ -15,14 +15,14 @@ Route11_EastEntrance_2F_Text_TradeWrong:
 	.string "If you ever get one, come back up!$"
 
 Route11_EastEntrance_2F_Text_TradeThanks:
-	.string "Hey, thanks!\p"
-	.string "They used to look out of these windows\n"
-	.string "together, my two. Now I've got one of\l"
-	.string "each again!$"
+	.string "Hey, thanks! My two used to look out of\n"
+	.string "these windows together all the time.\l"
+	.string "Now I've got one of each again!$"
 
 Route11_EastEntrance_2F_Text_TradeAfter:
-	.string "Is NIDORINA doing well? Tell her the\n"
-	.string "view hasn't changed!$"
+	.string "Is NIDORINA doing well? Please tell her\n"
+	.string "that we still think about her whenever\l"
+	.string "we look out of these windows!$"
 
 Route11_EastEntrance_2F_EventScript_Turner::
 	lock
@@ -67,30 +67,35 @@ Route11_EastEntrance_2F_EventScript_AlreadyTraded::
 	end
 
 Route11_EastEntrance_2F_Text_AideAsk:
-	.string "Hi! I'm one of PROF. OAK's AIDES.\p"
-	.string "You're {PLAYER}, from HOENN! The\n"
-	.string "PROFESSOR phoned ahead.\p"
-	.string "If your POKéDEX has data on\n"
-	.string "{STR_VAR_1} kinds of POKéMON, I have a\l"
-	.string "{STR_VAR_2} for you.\p"
-	.string "Let's see…$"
+	.string "Hi! I'm one of PROF. OAK's AIDES. You\n"
+	.string "must be {PLAYER}, from HOENN! The\l"
+	.string "PROFESSOR told me all about you over\l"
+	.string "the phone.\p"
+	.string "If your POKéDEX has complete data on\n"
+	.string "{STR_VAR_1} kinds of POKéMON, I'm\l"
+	.string "supposed to give you a {STR_VAR_2}.\p"
+	.string "So, let's see how many you've caught!$"
 
 Route11_EastEntrance_2F_Text_AideFew:
-	.string "You've caught {STR_VAR_3} kinds so\n"
-	.string "far. You'll get to {STR_VAR_1}!\p"
-	.string "I'll be up here. I'm used to waiting,\n"
-	.string "and the view's not bad.$"
+	.string "You've caught {STR_VAR_3} kinds of\n"
+	.string "POKéMON so far. I'm sure that you'll\l"
+	.string "get to {STR_VAR_1} in no time!\p"
+	.string "I'll be waiting for you up here. At\n"
+	.string "least I've got a nice view!$"
 
 Route11_EastEntrance_2F_Text_AideThanks:
-	.string "{STR_VAR_3} kinds! Oh, that's splendid!\p"
-	.string "I'll phone the PROFESSOR. He'll want\n"
-	.string "to hear every single one.$"
+	.string "You've caught {STR_VAR_3} kinds of\n"
+	.string "POKéMON! Oh, that's splendid!\p"
+	.string "I'll have to phone the PROFESSOR about\n"
+	.string "this right away. He'll want to hear\l"
+	.string "about every single one!$"
 
 Route11_EastEntrance_2F_Text_AideAfter:
 	.string "A POKéMON holding the LUCKY EGG earns\n"
-	.string "more EXP. Points.\p"
-	.string "The PROFESSOR made me read him your\n"
-	.string "whole list. Twice!$"
+	.string "more EXP. Points in battle.\p"
+	.string "The PROFESSOR was so excited about\n"
+	.string "your POKéDEX that he made me read him\l"
+	.string "the whole list twice!$"
 
 Route11_EastEntrance_2F_EventScript_Aide::
 	lock
@@ -126,8 +131,8 @@ Route11_EastEntrance_2F_EventScript_AideAfter::
 
 Route11_EastEntrance_2F_Text_LeftBinoculars:
 	.string "A look through the binoculars…\p"
-	.string "There's a big hole in a boardwalk.\p"
-	.string "It's the shape of a SNORLAX.$"
+	.string "There's a big hole in the boardwalk, and\n"
+	.string "it's shaped exactly like a SNORLAX!$"
 
 Route11_EastEntrance_2F_EventScript_LeftBinoculars::
 	msgbox Route11_EastEntrance_2F_Text_LeftBinoculars, MSGBOX_SIGN
@@ -135,8 +140,8 @@ Route11_EastEntrance_2F_EventScript_LeftBinoculars::
 
 Route11_EastEntrance_2F_Text_RightBinoculars:
 	.string "A look through the binoculars…\p"
-	.string "Far off, there's a tall tower. Somebody\n"
-	.string "has lit a candle in a window.$"
+	.string "There's a tall tower far away. Somebody\n"
+	.string "has lit a candle in one of the windows.$"
 
 Route11_EastEntrance_2F_EventScript_RightBinoculars::
 	msgbox Route11_EastEntrance_2F_Text_RightBinoculars, MSGBOX_SIGN

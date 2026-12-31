@@ -55,9 +55,11 @@ RocketHideout_B4F_EventScript_Grunt1Defeated::
 	end
 
 RocketHideout_B4F_Text_GiveLiftKey:
-	.string "Where is it? I had it a second ago! It…\p"
-	.string "It's under your foot.\p"
-	.string "You take it. I'd only lose it again.$"
+	.string "Where is it? I was holding it just a\n"
+	.string "second ago! Did I drop it again?\p"
+	.string "…Oh, it's right under your foot!\p"
+	.string "You might as well take it. I'd only end\n"
+	.string "up losing it again.$"
 
 RocketHideout_B4F_Text_Grunt1After:
 	.string "It's so restful, not having a key.$"
@@ -73,8 +75,8 @@ RocketHideout_B4F_EventScript_GiveLiftKey::
 RocketHideout_B4F_Text_Grunt2Intro:
 	.string "I know you! You ruined our plans at MT.\n"
 	.string "MOON!\p"
-	.string "…No. That was a kid in a red cap. You\n"
-	.string "stand the same way.$"
+	.string "…No, wait, that was a kid in a red cap.\n"
+	.string "You two stand in exactly the same way!$"
 
 RocketHideout_B4F_Text_Grunt2Defeat:
 	.string "Burned again!$"
@@ -102,9 +104,10 @@ RocketHideout_B4F_Text_Grunt3Defeat:
 	.string "Ayaya!$"
 
 RocketHideout_B4F_Text_Grunt3PostBattle:
-	.string "Go on in, then. He'll be glad that\n"
-	.string "somebody came.\p"
-	.string "He put out two cups.$"
+	.string "You can go on in, then. He'll be glad to\n"
+	.string "have a visitor.\p"
+	.string "He made two cups of coffee, but nobody\n"
+	.string "ever came.$"
 
 RocketHideout_B4F_EventScript_Grunt3::
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_17, RocketHideout_B4F_Text_Grunt3Intro, RocketHideout_B4F_Text_Grunt3Defeat, RocketHideout_B4F_EventScript_Grunt3Defeated
@@ -123,38 +126,46 @@ RocketHideout_B4F_EventScript_DoorStaysShut::
 
 RocketHideout_B4F_Text_AdminIntro:
 	.string "ADMIN: BOSS! You ca…\p"
-	.string "…Oh. You're a child.\p"
-	.string "I know what this looks like. The floor,\n"
-	.string "the chair, the coffee.\p"
-	.string "He'll have seen that the lights are on.\n"
-	.string "He's late, that's all. He was always\l"
-	.string "busy.\p"
-	.string "And you won't be here when he walks in!$"
+	.string "…Oh, it's only a kid.\p"
+	.string "I know how all of this must look to you,\n"
+	.string "with the floor all polished and the\l"
+	.string "coffee ready. But the BOSS must have\l"
+	.string "seen that the lights are back on!\p"
+	.string "He's just running late, that's all. He\n"
+	.string "was always a very busy man!\p"
+	.string "And I'm not going to let you be here\n"
+	.string "when he walks in through that door!$"
 
 RocketHideout_B4F_Text_AdminDefeat:
 	.string "…The coffee is getting cold.$"
 
 RocketHideout_B4F_Text_AdminPostBattle:
-	.string "ADMIN: Last year a kid in a red cap\n"
-	.string "stood where you're standing. The BOSS\l"
-	.string "lost.\p"
-	.string "I was out in the corridor. I thought,\n"
-	.string "now he'll come out and tell us what to\l"
-	.string "do.\p"
-	.string "I'm still waiting in that corridor.\p"
-	.string "…One room with the lights on isn't\n"
-	.string "enough. He could be anywhere. He'd\l"
-	.string "have to see it from anywhere.\p"
-	.string "Excuse me. I have to go and ask\n"
-	.string "somebody something. Nicely.$"
+	.string "ADMIN: Last year, a kid in a red cap\n"
+	.string "stood in this very room and beat the\l"
+	.string "BOSS.\p"
+	.string "I was waiting outside in the corridor\n"
+	.string "the whole time. I thought that he'd\l"
+	.string "come out and tell us what to do next,\l"
+	.string "but he never did. I feel like I'm still\l"
+	.string "waiting in that corridor now!\p"
+	.string "…Maybe switching the lights on in one\n"
+	.string "little HIDEOUT isn't enough. He could\l"
+	.string "be anywhere, so it has to be something\l"
+	.string "so big that he'd hear about it no\l"
+	.string "matter where he is!\p"
+	.string "Now, if you'll excuse me, I have to go\n"
+	.string "and ask somebody for something. And\l"
+	.string "I'm going to ask very nicely!$"
 
 RocketHideout_B4F_Text_FloorPlan:
-	.string "Something slid out of his coat.\p"
+	.string "Something slipped out of his coat!\p"
 	.string "It's the floor plan of a tall building in\n"
-	.string "SAFFRON CITY. “SILPH CO.”, it says.\p"
-	.string "The PRESIDENT's room has a circle\n"
-	.string "around it. Next to the circle is a note:\l"
-	.string "“Say please.”$"
+	.string "SAFFRON CITY, and it says “SILPH CO.”\l"
+	.string "at the top.\p"
+	.string "There's a circle around the\n"
+	.string "PRESIDENT's room, and next to it,\l"
+	.string "somebody wrote, “Don't forget to say\l"
+	.string "please!”$"
 
 RocketHideout_B4F_EventScript_Admin::
 	lock
@@ -178,16 +189,15 @@ RocketHideout_B4F_EventScript_Admin::
 	end
 
 RocketHideout_B4F_Text_Desk:
-	.string "There are two cups of coffee. One of\n"
-	.string "them hasn't been touched.\p"
-	.string "Under it lies an old drawing of a suit of\n"
-	.string "armor.\p"
-	.string "The arms are too long. There's a space\n"
-	.string "for a tail.\p"
-	.string "Someone has written in the corner: “So\n"
+	.string "There are two cups of coffee on the\n"
+	.string "desk. Nobody has touched one of them.\p"
+	.string "There's an old drawing underneath it,\n"
+	.string "of a suit of armor with very long arms\l"
+	.string "and room for a tail.\p"
+	.string "Somebody wrote in the corner, “So that\n"
 	.string "it can't hurt itself. G.”\p"
-	.string "“Itself” is crossed out. It says\n"
-	.string "“anyone” now.$"
+	.string "But the word “itself” has been crossed\n"
+	.string "out and changed to “anyone.”$"
 
 RocketHideout_B4F_EventScript_Desk::
 	msgbox RocketHideout_B4F_Text_Desk, MSGBOX_SIGN

@@ -19,17 +19,19 @@ SilphCo_6F_EventScript_FloorSign::
 	end
 
 SilphCo_6F_Text_TaylorIntro:
-	.string "I design the boxes. Everyone forgets\n"
-	.string "there are boxes!$"
+	.string "I design the boxes that our products\n"
+	.string "come in! Everybody always forgets\l"
+	.string "about the boxes!$"
 
 SilphCo_6F_Text_TaylorDefeat:
 	.string "Well, that's been opened!$"
 
 SilphCo_6F_Text_TaylorPostBattle:
-	.string "Do you keep the boxes? No one keeps\n"
-	.string "the boxes.\p"
-	.string "One of the ROCKETS asked if he could\n"
-	.string "have one. For his things, he said.$"
+	.string "Do you keep our boxes after you've\n"
+	.string "opened them? Nobody ever does!\p"
+	.string "One of the ROCKETS asked me if he could\n"
+	.string "have one to keep his things in, though.\l"
+	.string "I was so happy that I gave him three!$"
 
 SilphCo_6F_EventScript_Taylor::
 	trainerbattle_single TRAINER_SCIENTIST_TAYLOR, SilphCo_6F_Text_TaylorIntro, SilphCo_6F_Text_TaylorDefeat
@@ -37,14 +39,15 @@ SilphCo_6F_EventScript_Taylor::
 	end
 
 SilphCo_6F_Text_WorkerM1:
-	.string "They haven't taken anything. I\n"
-	.string "checked. The stapler's still here.\p"
-	.string "It wasn't there last week! They\n"
-	.string "brought back the stapler!$"
+	.string "I checked all of our things, but TEAM\n"
+	.string "ROCKET hasn't taken anything!\p"
+	.string "My stapler had been missing for ages,\n"
+	.string "and they even found that for me!$"
 
 SilphCo_6F_Text_WorkerM1Later:
-	.string "So it was the BALL they wanted. And\n"
-	.string "here I was, happy about a stapler.$"
+	.string "So TEAM ROCKET was after the MASTER\n"
+	.string "BALL the whole time! And I was just\l"
+	.string "happy that they'd found my stapler!$"
 
 SilphCo_6F_EventScript_WorkerM1::
 	lock
@@ -60,11 +63,13 @@ SilphCo_6F_EventScript_WorkerM1Later::
 	end
 
 SilphCo_6F_Text_WorkerF1:
-	.string "I was so scared of them. I used to dream\n"
-	.string "about the boots.\p"
-	.string "Then one walks in here and he's got a\n"
-	.string "thread hanging off his sleeve. I nearly\l"
-	.string "fixed it.$"
+	.string "I was so scared of TEAM ROCKET that I\n"
+	.string "used to have bad dreams about their\l"
+	.string "boots!\p"
+	.string "But then one of them walked in here\n"
+	.string "with a loose thread hanging from his\l"
+	.string "sleeve, and I almost offered to sew it\l"
+	.string "up for him!$"
 
 SilphCo_6F_Text_WorkerF1Later:
 	.string "I should've fixed that sleeve.$"
@@ -83,24 +88,25 @@ SilphCo_6F_EventScript_WorkerF1Later::
 	end
 
 SilphCo_6F_Text_WorkerM2:
-	.string "There's a window on this floor that\n"
-	.string "opens. It's the only one. We take\l"
-	.string "turns.$"
+	.string "This floor has the only window in the\n"
+	.string "whole building that opens, so we all\l"
+	.string "have to take turns at it!$"
 
 SilphCo_6F_EventScript_WorkerM2::
 	msgbox SilphCo_6F_Text_WorkerM2, MSGBOX_NPC
 	end
 
 SilphCo_6F_Text_WorkerM3:
-	.string "The man on the speakers sounds tired,\n"
-	.string "doesn't he?\p"
-	.string "He's not talking to us. You can always\n"
-	.string "tell.$"
+	.string "That voice on the speakers sounds\n"
+	.string "really tired, doesn't it? I don't think\l"
+	.string "that those announcements are meant\l"
+	.string "for any of us.$"
 
 SilphCo_6F_Text_WorkerM3Later:
-	.string "No more announcements. It's quiet.\p"
-	.string "I keep waiting to hear whether he got\n"
-	.string "an answer.$"
+	.string "There aren't any more announcements,\n"
+	.string "so it's nice and quiet in here now.\p"
+	.string "But I still can't help wondering if\n"
+	.string "anybody ever answered!$"
 
 SilphCo_6F_EventScript_WorkerM3::
 	lock
@@ -116,10 +122,12 @@ SilphCo_6F_EventScript_WorkerM3Later::
 	end
 
 SilphCo_6F_Text_WorkerF2:
-	.string "He proposed to me on this floor, when we\n"
-	.string "were hostages! He said there wasn't a\l"
-	.string "better time.\p"
-	.string "There was. It's been every day since.$"
+	.string "My husband proposed to me on this floor\n"
+	.string "while we were hostages! He told me that\l"
+	.string "there would never be a better time for\l"
+	.string "it.\p"
+	.string "He was wrong about that, but I said yes\n"
+	.string "anyway!$"
 
 SilphCo_6F_EventScript_WorkerF2::
 	msgbox SilphCo_6F_Text_WorkerF2, MSGBOX_NPC

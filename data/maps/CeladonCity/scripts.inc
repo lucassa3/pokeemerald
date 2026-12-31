@@ -8,10 +8,11 @@ CeladonCity_OnTransition::
 	end
 
 CeladonCity_Text_LittleGirl:
-	.string "My KOFFING is usually nice. It breathes\n"
-	.string "poison when it's angry.\p"
-	.string "So I count to ten. KOFFING can't\n"
-	.string "count, so I count for both of us.$"
+	.string "My KOFFING is usually nice, but it\n"
+	.string "breathes poison when it's angry!\p"
+	.string "So whenever it gets upset, I count to\n"
+	.string "ten. KOFFING can't count, so I have to\l"
+	.string "do it for both of us!$"
 
 CeladonCity_EventScript_LittleGirl::
 	msgbox CeladonCity_Text_LittleGirl, MSGBOX_NPC
@@ -20,10 +21,11 @@ CeladonCity_EventScript_LittleGirl::
 CeladonCity_Text_OldMan1:
 	.string "Heheh! This GYM is great! It's full of\n"
 	.string "women!\p"
-	.string "…One of them came out and gave me a\n"
-	.string "broom.\p"
-	.string "I've been sweeping the path since\n"
-	.string "spring. It really is a great GYM.$"
+	.string "I was peeking in through the window\n"
+	.string "when one of them came out and handed\l"
+	.string "me a broom, and I've been sweeping the\l"
+	.string "path for them ever since. It really is a\l"
+	.string "great GYM!$"
 
 CeladonCity_EventScript_OldMan1::
 	lock
@@ -32,20 +34,21 @@ CeladonCity_EventScript_OldMan1::
 	end
 
 CeladonCity_Text_Woman:
-	.string "CELADON takes pride in being beautiful.\p"
-	.string "They painted over the first word of the\n"
-	.string "GAME CORNER's sign.\p"
-	.string "At night you can still read it.$"
+	.string "CELADON takes pride in being beautiful,\n"
+	.string "so they painted over the first word on\l"
+	.string "the GAME CORNER's sign.\p"
+	.string "You can still read it at night, though,\n"
+	.string "because the paint is so thin!$"
 
 CeladonCity_EventScript_Woman::
 	msgbox CeladonCity_Text_Woman, MSGBOX_NPC
 	end
 
 CeladonCity_Text_OldMan2:
-	.string "Moan… I blew it all at the slots!\p"
+	.string "Moan… I blew all my money at the slots!\p"
 	.string "I still come and look at the door every\n"
-	.string "day.\p"
-	.string "I haven't gone in again.$"
+	.string "day, but I'm proud to say that I\l"
+	.string "haven't gone back in!$"
 
 CeladonCity_EventScript_OldMan2::
 	msgbox CeladonCity_Text_OldMan2, MSGBOX_NPC
@@ -54,23 +57,23 @@ CeladonCity_EventScript_OldMan2::
 CeladonCity_Text_SoftboiledTutorAsk:
 	.string "Hello, there! I've seen you about in\n"
 	.string "your travels.\p"
-	.string "I've had a wonderful life. When I look\n"
-	.string "at you, I feel that you could use some\l"
-	.string "of it.\p"
+	.string "I've had such a wonderful life that\n"
+	.string "I'd like to share a little of my\l"
+	.string "happiness with you.\p"
 	.string "Would you like one of your POKéMON to\n"
 	.string "learn SOFTBOILED?$"
 
 CeladonCity_Text_SoftboiledTutorNo:
-	.string "Is that so? Well, an egg keeps. For a\n"
-	.string "while.$"
+	.string "Is that so? Well, there's no hurry,\n"
+	.string "because a good egg will keep for a while.$"
 
 CeladonCity_Text_SoftboiledTutorWhich:
 	.string "Which POKéMON is hungry?$"
 
 CeladonCity_Text_SoftboiledTutorThanks:
-	.string "Good. It can share itself with the\n"
-	.string "others now.\p"
-	.string "That's all there is to it, at any age.$"
+	.string "Good, good! Now it can share its own\n"
+	.string "health with the others whenever they\l"
+	.string "need it.$"
 
 CeladonCity_EventScript_SoftboiledTutor::
 	lock
@@ -95,20 +98,21 @@ CeladonCity_EventScript_SoftboiledTutorDeclined::
 CeladonCity_Text_FatMan:
 	.string "This is my trusted pal, POLIWRATH. I\n"
 	.string "used a WATER STONE to evolve it.\p"
-	.string "Then a girl from JOHTO showed me what\n"
-	.string "her POLIWHIRL had turned into. It was\l"
-	.string "green! It clapped!\p"
-	.string "It turns out there was another way.\p"
-	.string "…POLIWRATH and I talked it over. We're\n"
-	.string "happy. It wants you to have its old\l"
-	.string "belt.$"
+	.string "Then a girl from JOHTO showed me that\n"
+	.string "her POLIWHIRL had turned into\l"
+	.string "something completely different! It was\l"
+	.string "green, and it clapped its hands for me!\p"
+	.string "I felt a little jealous, but POLIWRATH\n"
+	.string "and I talked it over, and we're both\l"
+	.string "happy with how it turned out. It wants\l"
+	.string "you to have its old belt!$"
 
 CeladonCity_Text_FatManAfter:
 	.string "A BLACK BELT makes FIGHTING-type\n"
 	.string "moves stronger.\p"
-	.string "POLIWRATH can't get it round its\n"
-	.string "middle anymore. It says that's all\l"
-	.string "muscle.$"
+	.string "POLIWRATH can't get it around its\n"
+	.string "belly any more, but it insists that it's\l"
+	.string "all muscle!$"
 
 CeladonCity_EventScript_FatMan::
 	lock
@@ -146,9 +150,9 @@ CeladonCity_EventScript_Poliwrath::
 	end
 
 CeladonCity_Text_RocketGrunt1:
-	.string "Keep out of TEAM ROCKET's way!\p"
-	.string "…You can go around me. There's plenty\n"
-	.string "of room.$"
+	.string "Hey, keep out of TEAM ROCKET's way!\p"
+	.string "…Well, I suppose you could just walk\n"
+	.string "around me. There's plenty of room.$"
 
 CeladonCity_EventScript_RocketGrunt1::
 	msgbox CeladonCity_Text_RocketGrunt1, MSGBOX_NPC
@@ -157,8 +161,9 @@ CeladonCity_EventScript_RocketGrunt1::
 CeladonCity_Text_RocketGrunt2:
 	.string "What are you staring at? Get lost, or\n"
 	.string "I'll punch you!\p"
-	.string "…You're the first one who stared all\n"
-	.string "week. Stay a minute.$"
+	.string "…Actually, you're the first person\n"
+	.string "who's stared at me all week. Why don't\l"
+	.string "you stay and talk for a minute?$"
 
 CeladonCity_EventScript_RocketGrunt2::
 	msgbox CeladonCity_Text_RocketGrunt2, MSGBOX_NPC
@@ -167,9 +172,8 @@ CeladonCity_EventScript_RocketGrunt2::
 CeladonCity_Text_Boy:
 	.string "Aaaagh, ow… I scalded my tongue!\p"
 	.string "The nice old lady in the MANSION gave me\n"
-	.string "some TEA. It happens every day.\p"
-	.string "I'm not a slow learner. It's just good\n"
-	.string "TEA.$"
+	.string "some TEA, and it's so good that I can\l"
+	.string "never wait for it to cool down!$"
 
 CeladonCity_EventScript_Boy::
 	msgbox CeladonCity_Text_Boy, MSGBOX_NPC
@@ -177,19 +181,20 @@ CeladonCity_EventScript_Boy::
 
 CeladonCity_Text_SilphCoScientist:
 	.string "I work for SILPH CO. in SAFFRON.\p"
-	.string "A man came to the front desk and asked\n"
+	.string "A man came to our front desk and asked\n"
 	.string "for a floor plan of the building. He said\l"
-	.string "please, so they gave him one.\p"
-	.string "I followed him all the way to CELADON,\n"
-	.string "and then I lost him.\p"
-	.string "…He said please. Who says please?$"
+	.string "please, so they just gave it to him!\p"
+	.string "I thought that was suspicious, so I\n"
+	.string "followed him all the way to CELADON, but\l"
+	.string "then I lost him. Whoever heard of a\l"
+	.string "crook who says please?$"
 
 CeladonCity_Text_SilphCoScientistAfter:
-	.string "You've seen our floor plan? With a\n"
-	.string "circle on it?\p"
-	.string "…That's the PRESIDENT's room.\p"
-	.string "I have to go home. As soon as they open\n"
-	.string "that road.$"
+	.string "You found a floor plan of our building,\n"
+	.string "and there was a circle on it? But\l"
+	.string "that's the PRESIDENT's room!\p"
+	.string "I have to get back to SAFFRON as soon\n"
+	.string "as they open that road again!$"
 
 CeladonCity_EventScript_SilphCoScientist::
 	lock
@@ -270,8 +275,8 @@ CeladonCity_EventScript_PrizeExchangeSign::
 CeladonCity_Text_GameCornerSign:
 	.string "GAME CORNER\n"
 	.string "The playground for grown-ups!\p"
-	.string "There's one more word, under the paint.\n"
-	.string "It says ROCKET.$"
+	.string "You can still make out the word ROCKET\n"
+	.string "underneath the new paint.$"
 
 CeladonCity_EventScript_GameCornerSign::
 	msgbox CeladonCity_Text_GameCornerSign, MSGBOX_SIGN

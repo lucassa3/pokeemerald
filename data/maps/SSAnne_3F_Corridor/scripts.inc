@@ -15,5 +15,5 @@ SSAnne_3F_Corridor_Text_CaptainTeachesCutToMons:
 SSAnne_3F_Corridor_Text_Sailor:
 	.string "Our CAPTAIN is a sword master. He's\n"
 	.string "awesome at using CUT!\p"
-	.string "Put him on a boat, though, and he's\n"
-	.string "awesome at using a bucket.$"
+	.string "He gets terribly seasick, though, so he\n"
+	.string "always has to have a bucket with him!$"

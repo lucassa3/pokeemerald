@@ -13,34 +13,39 @@ CeladonCity_House1_EventScript_HideBoys::
 	return
 
 CeladonCity_House1_Text_RocketChief:
-	.string "Hehehe! I used to run the GAME CORNER.\n"
-	.string "The slots reeled in the dough, big-time!\p"
-	.string "I'm retired. I've got a kettle and\n"
-	.string "three chairs.\p"
-	.string "My boys are back down there. They think\n"
-	.string "I don't know.\p"
-	.string "I've written each of them a letter of\n"
-	.string "recommendation. Twelve letters.\l"
-	.string "They've been on the shelf since last\l"
-	.string "spring.$"
+	.string "Hehehe! Back when I was running the\n"
+	.string "GAME CORNER for TEAM ROCKET, the slots\l"
+	.string "reeled in the dough, big-time!\p"
+	.string "I'm retired now, but some of my boys\n"
+	.string "have gone back to work down there. They\l"
+	.string "think that I don't know about it!\p"
+	.string "I wrote every one of them a letter of\n"
+	.string "recommendation so that they could get\l"
+	.string "honest jobs. That's twelve letters,\l"
+	.string "and they've been sitting on my shelf\l"
+	.string "ever since!$"
 
 CeladonCity_House1_Text_RocketChiefGift:
-	.string "They came up the stairs last night, one\n"
-	.string "after the other. They all looked at\l"
-	.string "their shoes.\p"
-	.string "I made noodles. I ran out of bowls.\p"
-	.string "You're the one who sent them up? Then\n"
-	.string "this is for you.\p"
-	.string "It's the last thing I ever stole. I'd\n"
-	.string "like it to be gone before they ask me\l"
-	.string "about it.$"
+	.string "Some of my boys came up the stairs last\n"
+	.string "night, one after the other! None of\l"
+	.string "them dared to look me in the eye, so I\l"
+	.string "just made noodles for everybody until I\l"
+	.string "ran out of bowls!\p"
+	.string "Were you the one who sent them home?\n"
+	.string "Then I want you to have this.\p"
+	.string "It's the very last thing that I ever\n"
+	.string "stole, and I'd like to get rid of it\l"
+	.string "before they start asking me about it!$"
 
 CeladonCity_House1_Text_RocketChiefAfter:
-	.string "One of them is at the DEPT. STORE. One\n"
-	.string "mops the GAME CORNER. One wants to\l"
-	.string "grow tomatoes.\p"
-	.string "The one in charge didn't come. I've\n"
-	.string "set out a bowl.$"
+	.string "My boys finally came by for their\n"
+	.string "letters! One of them works at the DEPT.\l"
+	.string "STORE now, one mops the floor at the\l"
+	.string "GAME CORNER, and one wants to grow\l"
+	.string "tomatoes!\p"
+	.string "The one who was in charge of them\n"
+	.string "didn't come, though. I've put out a\l"
+	.string "bowl of noodles for him, just in case.$"
 
 CeladonCity_House1_EventScript_RocketChief::
 	lock
@@ -66,19 +71,20 @@ CeladonCity_House1_EventScript_RocketChiefAfter::
 	end
 
 CeladonCity_House1_Text_Rocket1:
-	.string "You don't know me without the hat, do\n"
-	.string "you?\p"
-	.string "I'm the one who forgot the password.\n"
-	.string "It was “noodles”.$"
+	.string "You don't recognize me without my hat,\n"
+	.string "do you? I'm the one who forgot the\l"
+	.string "password!\p"
+	.string "I finally remembered it, too! It was\n"
+	.string "“noodles!”$"
 
 CeladonCity_House1_EventScript_Rocket1::
 	msgbox CeladonCity_House1_Text_Rocket1, MSGBOX_NPC
 	end
 
 CeladonCity_House1_Text_Rocket2:
-	.string "My letter says that I'm “loyal, and\n"
-	.string "good with doors”.\p"
-	.string "I've read it nine times.$"
+	.string "My letter says that I'm loyal, and that\n"
+	.string "I'm good with doors! I've already read\l"
+	.string "it nine times!$"
 
 CeladonCity_House1_EventScript_Rocket2::
 	msgbox CeladonCity_House1_Text_Rocket2, MSGBOX_NPC
@@ -89,13 +95,14 @@ CeladonCity_House1_EventScript_HideAdmin::
 	return
 
 CeladonCity_House1_Text_RocketChiefFull:
-	.string "That's all of them. Twelve letters.\n"
-	.string "Twelve bowls. I had to borrow a chair.\p"
-	.string "He sat down without a word, and he ate\n"
-	.string "three helpings.\p"
-	.string "I've started on his letter.\n"
-	.string "“Determined,” I've put. “Very\l"
-	.string "determined.”$"
+	.string "All of my boys are here now, so I had to\n"
+	.string "borrow an extra chair from next door!\p"
+	.string "The last one sat down without saying a\n"
+	.string "word to me, and then he ate three whole\l"
+	.string "helpings of my noodles!\p"
+	.string "I've started writing a letter for him,\n"
+	.string "too. I've put down that he's very,\l"
+	.string "very determined.$"
 
 CeladonCity_House1_EventScript_RocketChiefFull::
 	msgbox CeladonCity_House1_Text_RocketChiefFull, MSGBOX_DEFAULT
@@ -103,11 +110,13 @@ CeladonCity_House1_EventScript_RocketChiefFull::
 	end
 
 CeladonCity_House1_Text_Admin:
-	.string "He's eating noodles. He doesn't look\n"
+	.string "He's too busy eating noodles to look\n"
 	.string "up.\p"
-	.string "ADMIN: …They're good.\p"
-	.string "…There was already a bowl out, you know.\n"
-	.string "The whole time.$"
+	.string "ADMIN: …These are pretty good.\p"
+	.string "There was already a bowl on the table\n"
+	.string "for me when I got here. He says that\l"
+	.string "he's been putting one out every single\l"
+	.string "day.$"
 
 CeladonCity_House1_EventScript_Admin::
 	lock

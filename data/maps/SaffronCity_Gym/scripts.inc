@@ -3,16 +3,17 @@ SaffronCity_Gym_MapScripts::
 	.byte 0
 
 SaffronCity_Gym_Text_JohanIntro:
-	.string "I knew you'd come up those stairs…\n"
-	.string "There aren't any stairs? Then I knew\l"
-	.string "that, too.$"
+	.string "I knew that you'd come up those\n"
+	.string "stairs! …What, there aren't any stairs?\l"
+	.string "Well, I knew that, too!$"
 
 SaffronCity_Gym_Text_JohanDefeat:
 	.string "I knew that.$"
 
 SaffronCity_Gym_Text_JohanPostBattle:
-	.string "I see one second ahead. It's just\n"
-	.string "enough to flinch.$"
+	.string "I can only see one second into the\n"
+	.string "future. That's just long enough to\l"
+	.string "know that it's going to hurt!$"
 
 SaffronCity_Gym_EventScript_Johan::
 	trainerbattle_single TRAINER_PSYCHIC_JOHAN, SaffronCity_Gym_Text_JohanIntro, SaffronCity_Gym_Text_JohanDefeat
@@ -20,16 +21,19 @@ SaffronCity_Gym_EventScript_Johan::
 	end
 
 SaffronCity_Gym_Text_PrestonIntro:
-	.string "SABRINA was a child when I first came\n"
-	.string "here. She's my teacher now.\p"
-	.string "I saw it coming. It was still a surprise.$"
+	.string "SABRINA was only a child when I first\n"
+	.string "came to this GYM, but now she's the one\l"
+	.string "who teaches me.\p"
+	.string "I'd foreseen that it would happen, but\n"
+	.string "it still surprised me!$"
 
 SaffronCity_Gym_Text_PrestonDefeat:
 	.string "Just as I foretold! Mostly!$"
 
 SaffronCity_Gym_Text_PrestonPostBattle:
-	.string "A good teacher is one you lose to a\n"
-	.string "little later each year.$"
+	.string "SABRINA is such a good teacher that it\n"
+	.string "takes her a little longer to beat me\l"
+	.string "every year!$"
 
 SaffronCity_Gym_EventScript_Preston::
 	trainerbattle_single TRAINER_PSYCHIC_PRESTON, SaffronCity_Gym_Text_PrestonIntro, SaffronCity_Gym_Text_PrestonDefeat
@@ -38,16 +42,16 @@ SaffronCity_Gym_EventScript_Preston::
 
 SaffronCity_Gym_Text_CameronIntro:
 	.string "You and I, our POKéMON shall fight!\p"
-	.string "I wrote that down last night. I'm\n"
-	.string "keeping score.$"
+	.string "I wrote that down last night, so that's\n"
+	.string "one more prediction I got right!$"
 
 SaffronCity_Gym_Text_CameronDefeat:
 	.string "Ah. I had written that down, too.$"
 
 SaffronCity_Gym_Text_CameronPostBattle:
 	.string "I've been right about four hundred\n"
-	.string "things this year. I'd trade them all for\l"
-	.string "one good guess.$"
+	.string "things already! It would be so nice to\l"
+	.string "be surprised for once.$"
 
 SaffronCity_Gym_EventScript_Cameron::
 	trainerbattle_single TRAINER_PSYCHIC_CAMERON, SaffronCity_Gym_Text_CameronIntro, SaffronCity_Gym_Text_CameronDefeat
@@ -55,17 +59,20 @@ SaffronCity_Gym_EventScript_Cameron::
 	end
 
 SaffronCity_Gym_Text_TyronIntro:
-	.string "They say that the mind is stronger than\n"
-	.string "the hand. The people next door say\l"
-	.string "otherwise. Every morning. At six.$"
+	.string "We believe that the mind is stronger\n"
+	.string "than the fist, but the KARATE KINGS\l"
+	.string "next door don't agree! They start\l"
+	.string "shouting about it at six o'clock every\l"
+	.string "single morning!$"
 
 SaffronCity_Gym_Text_TyronDefeat:
 	.string "My mind! It was somewhere else!$"
 
 SaffronCity_Gym_Text_TyronPostBattle:
-	.string "They asked us over for noodles, the\n"
-	.string "ones next door.\p"
-	.string "I'd foreseen soup.$"
+	.string "The people next door invited us over to\n"
+	.string "eat noodles with them. I'd foreseen\l"
+	.string "that it would be soup, but the noodles\l"
+	.string "were delicious, too!$"
 
 SaffronCity_Gym_EventScript_Tyron::
 	trainerbattle_single TRAINER_PSYCHIC_TYRON, SaffronCity_Gym_Text_TyronIntro, SaffronCity_Gym_Text_TyronDefeat
@@ -73,17 +80,17 @@ SaffronCity_Gym_EventScript_Tyron::
 	end
 
 SaffronCity_Gym_Text_AmandaIntro:
-	.string "I came here from the TOWER in LAVENDER.\n"
-	.string "It was time to listen to somebody\l"
-	.string "living.$"
+	.string "I used to be a CHANNELER in LAVENDER's\n"
+	.string "POKéMON TOWER, but then I decided to\l"
+	.string "spend some more time with the living!$"
 
 SaffronCity_Gym_Text_AmandaDefeat:
 	.string "…You're loud. In a good way.$"
 
 SaffronCity_Gym_Text_AmandaPostBattle:
-	.string "The dead don't want much. They want\n"
-	.string "you to close the window and have\l"
-	.string "something to eat.$"
+	.string "Spirits aren't as scary as people\n"
+	.string "think! Most of them only wanted to tell\l"
+	.string "me to eat more and wear something warm!$"
 
 SaffronCity_Gym_EventScript_Amanda::
 	trainerbattle_single TRAINER_CHANNELER_AMANDA, SaffronCity_Gym_Text_AmandaIntro, SaffronCity_Gym_Text_AmandaDefeat
@@ -91,16 +98,18 @@ SaffronCity_Gym_EventScript_Amanda::
 	end
 
 SaffronCity_Gym_Text_StacyIntro:
-	.string "I can feel somebody standing beside\n"
-	.string "you. Small. Very proud.\p"
-	.string "…Oh. It's your POKéMON.$"
+	.string "I can feel somebody standing right\n"
+	.string "beside you. They're quite small, and\l"
+	.string "they're very proud of you…\p"
+	.string "…Oh, that's just one of your POKéMON!$"
 
 SaffronCity_Gym_Text_StacyDefeat:
 	.string "…I felt that!$"
 
 SaffronCity_Gym_Text_StacyPostBattle:
-	.string "It's nearly always the POKéMON. People\n"
-	.string "expect something grander.$"
+	.string "It almost always turns out to be their\n"
+	.string "POKéMON, but people still look\l"
+	.string "disappointed when I tell them!$"
 
 SaffronCity_Gym_EventScript_Stacy::
 	trainerbattle_single TRAINER_CHANNELER_STACY, SaffronCity_Gym_Text_StacyIntro, SaffronCity_Gym_Text_StacyDefeat
@@ -108,16 +117,18 @@ SaffronCity_Gym_EventScript_Stacy::
 	end
 
 SaffronCity_Gym_Text_TashaIntro:
-	.string "Hehehe… I don't really laugh like that.\n"
-	.string "It's what people come for.$"
+	.string "Hehehe… I don't really laugh like that,\n"
+	.string "but people come to a PSYCHIC GYM\l"
+	.string "expecting it, so I practiced!$"
 
 SaffronCity_Gym_Text_TashaDefeat:
 	.string "Hehe… ow.$"
 
 SaffronCity_Gym_Text_TashaPostBattle:
-	.string "My real laugh is a sort of snort.\n"
-	.string "SABRINA's heard it. She foresaw it, and\l"
-	.string "did it with me.$"
+	.string "My real laugh sounds more like a snort.\n"
+	.string "SABRINA had already foreseen it, so\l"
+	.string "when I finally let it out, she was\l"
+	.string "snorting right along with me!$"
 
 SaffronCity_Gym_EventScript_Tasha::
 	trainerbattle_single TRAINER_CHANNELER_TASHA, SaffronCity_Gym_Text_TashaIntro, SaffronCity_Gym_Text_TashaDefeat
@@ -125,57 +136,68 @@ SaffronCity_Gym_EventScript_Tasha::
 	end
 
 SaffronCity_Gym_Text_SabrinaIntro:
-	.string "I had a vision of your arrival. You were\n"
-	.string "taller in it.\p"
+	.string "I had a vision of your arrival! …You were\n"
+	.string "a little taller in it, though.\p"
 	.string "I have had psychic powers since I was a\n"
-	.string "child. I started by bending spoons. I\l"
-	.string "dislike battling, but if you wish, I'll\l"
-	.string "show you.\p"
-	.string "You do wish. You've wished it since\n"
-	.string "VERMILION.$"
+	.string "child. I started when a spoon I\l"
+	.string "carelessly tossed bent.\p"
+	.string "I dislike battling, but if you wish, I will\n"
+	.string "show you my powers! And I know that you\l"
+	.string "do, because I've felt it ever since you\l"
+	.string "landed in VERMILION.$"
 
 SaffronCity_Gym_Text_SabrinaDefeat:
-	.string "I'm shocked!\p"
-	.string "…I'm not. But I'd hoped to be.$"
+	.string "I'm shocked! …Well, no, I saw it coming.\n"
+	.string "But I'd really hoped to be!$"
 
 SaffronCity_Gym_Text_SabrinaBadge:
 	.string "{PLAYER} received the MARSHBADGE from\n"
 	.string "SABRINA.$"
 
 SaffronCity_Gym_Text_SabrinaAboutBadge:
-	.string "The MARSHBADGE. I polished it on\n"
-	.string "Monday.\p"
-	.string "I saw SILPH CO., too. I saw that man\n"
-	.string "smile. I could have told the police\l"
-	.string "where he'd be standing.\p"
-	.string "But I can't see what he wants. I look\n"
-	.string "at it, and there's only a door, and\l"
-	.string "somebody who is on neither side of it.\p"
-	.string "People ask me if someone is coming back.\n"
-	.string "I can see it, sometimes. I no longer say.\p"
-	.string "They would stop living until then.$"
+	.string "The MARSHBADGE is yours. I already\n"
+	.string "polished it for you on Monday!\p"
+	.string "I saw what happened at SILPH CO., too,\n"
+	.string "and I saw that man smile. I could even\l"
+	.string "have told the police where he would be\l"
+	.string "standing.\p"
+	.string "But when I try to see what he's looking\n"
+	.string "for, all I ever see is a door, and\l"
+	.string "somebody who isn't standing on either\l"
+	.string "side of it.\p"
+	.string "People often ask me if someone is going\n"
+	.string "to come back to them. Sometimes I can\l"
+	.string "see the answer, but I don't tell them\l"
+	.string "any more, because they'd do nothing\l"
+	.string "but wait until that day.$"
 
 SaffronCity_Gym_Text_SabrinaTakeGift:
-	.string "You're about to ask me what's next.\n"
-	.string "You'll like this better.$"
+	.string "You were about to ask me what you\n"
+	.string "should do next, but I think that you'll\l"
+	.string "like this better.$"
 
 SaffronCity_Gym_Text_SabrinaExplainGift:
-	.string "It's a TWISTEDSPOON. It makes\n"
+	.string "It's a TWISTEDSPOON! It makes\n"
 	.string "PSYCHIC-type moves stronger. It was\l"
-	.string "straight when I was six.\p"
-	.string "Your road goes south now. The guards on\n"
-	.string "ROUTE 12 will let you onto the water,\l"
-	.string "and the hedges are up on CYCLING ROAD.\p"
-	.string "There's a father in FUCHSIA CITY who\n"
-	.string "pretends not to be proud. Pretend that\l"
-	.string "you don't see it.$"
+	.string "perfectly straight until I was six\l"
+	.string "years old.\p"
+	.string "You'll be heading south now. The guards\n"
+	.string "on ROUTE 12 will let you through to the\l"
+	.string "water, and the hedges are up again on\l"
+	.string "CYCLING ROAD.\p"
+	.string "In FUCHSIA CITY, you're going to meet\n"
+	.string "a father who pretends that he isn't\l"
+	.string "proud of his child. Please pretend that\l"
+	.string "you haven't noticed!$"
 
 SaffronCity_Gym_Text_SabrinaLater:
-	.string "Everyone has a little of this power. You\n"
-	.string "feel it when you turn round, and\l"
-	.string "somebody was just about to say your\l"
-	.string "name.\p"
-	.string "Go south. They haven't said it yet.$"
+	.string "Everyone has a little bit of psychic\n"
+	.string "power. Haven't you ever turned around\l"
+	.string "just when somebody was about to call\l"
+	.string "your name?\p"
+	.string "You should head south now. There are\n"
+	.string "people there who are about to call\l"
+	.string "yours!$"
 
 SaffronCity_Gym_EventScript_Sabrina::
 	trainerbattle_single TRAINER_LEADER_SABRINA, SaffronCity_Gym_Text_SabrinaIntro, SaffronCity_Gym_Text_SabrinaDefeat, SaffronCity_Gym_EventScript_SabrinaDefeated, NO_MUSIC
@@ -234,19 +256,21 @@ SaffronCity_Gym_EventScript_GymStatuePlayerWon::
 	end
 
 SaffronCity_Gym_Text_GymGuy:
-	.string "Yo! CHAMP! SABRINA's POKéMON use\n"
-	.string "psychic power. BUG, GHOST and DARK\l"
-	.string "moves are what they fear. FIGHTING\l"
-	.string "POKéMON don't stand a chance. Don't\l"
-	.string "tell them next door.\p"
-	.string "The warp tiles? You'll get lost.\n"
-	.string "Everyone does. She sends somebody\l"
-	.string "when it gets dark.$"
+	.string "Yo! CHAMP in the making! SABRINA's\n"
+	.string "POKéMON use psychic power, so they\l"
+	.string "fear BUG, GHOST and DARK moves!\p"
+	.string "FIGHTING POKéMON don't stand a\n"
+	.string "chance against them, but don't tell\l"
+	.string "that to the people next door!\p"
+	.string "You're going to get lost on the warp\n"
+	.string "tiles, because everybody does. But\l"
+	.string "don't worry! SABRINA sends somebody\l"
+	.string "to find you when it gets dark.$"
 
 SaffronCity_Gym_Text_GymGuyLater:
-	.string "You did it! I'd have bet on you!\p"
-	.string "I did, in fact. She wouldn't take the\n"
-	.string "bet.$"
+	.string "You did it! I even tried to bet SABRINA\n"
+	.string "that you'd win, but she wouldn't take\l"
+	.string "the bet, because she already knew!$"
 
 SaffronCity_Gym_EventScript_GymGuy::
 	lock

@@ -26,17 +26,21 @@ SaffronCity_Mart_Items::
 	pokemartlistend
 
 SaffronCity_Mart_Text_Youngster:
-	.string "A ROCKET bought four sandwiches in\n"
-	.string "here at noon.\p"
-	.string "He paid. He counted it out twice.\p"
-	.string "There are more than four of them. I\n"
-	.string "think they're sharing.$"
+	.string "One of the ROCKETS came in at noon and\n"
+	.string "bought four sandwiches! He even paid\l"
+	.string "for them, and he counted his money\l"
+	.string "twice to make sure that it was right.\p"
+	.string "There are more than four of them in\n"
+	.string "there, though, so I think that they\l"
+	.string "must be sharing!$"
 
 SaffronCity_Mart_Text_YoungsterLater:
-	.string "There's an envelope on the counter\n"
-	.string "with coins in it. “For the sandwich.”\p"
-	.string "The clerk won't open it. He's got it up\n"
-	.string "next to the clock.$"
+	.string "That ROCKET came back and left an\n"
+	.string "envelope full of coins on the counter!\l"
+	.string "It says that it's for one more\l"
+	.string "sandwich that he forgot to pay for!\p"
+	.string "The clerk was so touched that he won't\n"
+	.string "even open it!$"
 
 SaffronCity_Mart_EventScript_Youngster::
 	lock
@@ -52,9 +56,12 @@ SaffronCity_Mart_EventScript_YoungsterLater::
 	end
 
 SaffronCity_Mart_Text_Lass:
-	.string "MAX REPEL is for people in a hurry.\p"
-	.string "I buy it for the walk to work. Then I\n"
-	.string "miss the PIDGEY, and I walk back.$"
+	.string "MAX REPEL keeps weak POKéMON away for\n"
+	.string "a long time, so I always use it when I\l"
+	.string "walk to work.\p"
+	.string "But then I miss all of those cute little\n"
+	.string "PIDGEY, so I never use it on the way\l"
+	.string "back!$"
 
 SaffronCity_Mart_EventScript_Lass::
 	msgbox SaffronCity_Mart_Text_Lass, MSGBOX_NPC

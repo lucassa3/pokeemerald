@@ -3,9 +3,10 @@ CeladonCity_GameCorner_PrizeRoom_MapScripts::
 	.byte 0
 
 CeladonCity_GameCorner_PrizeRoom_Text_BaldingMan:
-	.string "I sure do fancy that PORYGON! I'm\n"
-	.string "nearly there.\p"
-	.string "My wife says I live nearly there.$"
+	.string "I sure do fancy that PORYGON, and I've\n"
+	.string "almost saved up enough COINS for it!\p"
+	.string "My wife says that I spend so much time\n"
+	.string "in here that I might as well move in.$"
 
 CeladonCity_GameCorner_PrizeRoom_EventScript_BaldingMan::
 	msgbox CeladonCity_GameCorner_PrizeRoom_Text_BaldingMan, MSGBOX_NPC
@@ -13,8 +14,9 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_BaldingMan::
 
 CeladonCity_GameCorner_PrizeRoom_Text_OldMan:
 	.string "Gahaha! I raked it in today!\p"
-	.string "If only every day were like this… If\n"
-	.string "only yesterday had been.$"
+	.string "If only every day could be like this\n"
+	.string "one… Then I could win back what I lost\l"
+	.string "yesterday!$"
 
 CeladonCity_GameCorner_PrizeRoom_EventScript_OldMan::
 	msgbox CeladonCity_GameCorner_PrizeRoom_Text_OldMan, MSGBOX_NPC

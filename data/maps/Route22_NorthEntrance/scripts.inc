@@ -9,21 +9,24 @@ Route22_NorthEntrance_Text_NeedBadges:
 	.string "BADGES. Come back when you have them!$"
 
 Route22_NorthEntrance_Text_Dark:
-	.string "I'm sorry. The LEAGUE isn't taking any\n"
-	.string "challengers tonight.\p"
-	.string "CERULEAN CITY has gone dark. LANCE has\n"
-	.string "been standing on the roof for an hour,\l"
-	.string "looking east.\p"
-	.string "He asked me if I could hear it, too.$"
+	.string "I'm sorry, but the LEAGUE isn't taking\n"
+	.string "any challengers tonight. All of the\l"
+	.string "lights in CERULEAN CITY have gone out!\p"
+	.string "LANCE has been standing on the roof\n"
+	.string "for an hour, looking over to the east.\l"
+	.string "He says that he can hear something\l"
+	.string "calling from over there!$"
 
 Route22_NorthEntrance_Text_Boulder:
 	.string "Only truly skilled TRAINERS are allowed\n"
 	.string "through.\p"
-	.string "That's the BOULDER BADGE, isn't it?\n"
-	.string "And all the others… All eight!\p"
-	.string "There's another one of us for each of\n"
-	.string "them, up the road. Please act surprised.\l"
-	.string "They've been practicing.\p"
+	.string "That's the BOULDERBADGE, isn't it?\n"
+	.string "And you've got all of the others, too!\l"
+	.string "That makes eight!\p"
+	.string "There's another guard for each of them\n"
+	.string "farther up the road. They've been\l"
+	.string "practicing what to say to you, so\l"
+	.string "please act surprised!\p"
 	.string "Go right ahead!$"
 
 Route22_NorthEntrance_Text_Ahead:

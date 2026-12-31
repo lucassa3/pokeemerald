@@ -9,21 +9,23 @@ PalletTown_OnTransition::
 
 PalletTown_Text_SignLady:
 	.string "I've copied down every sign in town!\n"
-	.string "There are five. I'm going to do ROUTE 1\l"
-	.string "next.\p"
-	.string "A man in a good coat came up from the\n"
-	.string "shore last week. He read the signs, too.\p"
+	.string "There were only five of them, so I'm\l"
+	.string "going to do ROUTE 1 next.\p"
+	.string "A man in a very good coat came up from\n"
+	.string "the shore last week, and he was reading\l"
+	.string "the signs, too!\p"
 	.string "He stood in front of that house on the\n"
-	.string "left for a long time. He said that he'd\l"
-	.string "lost to the boy who lived there.\p"
-	.string "He didn't knock. He took the road to\n"
-	.string "VIRIDIAN.$"
+	.string "left for a long time, and he told me that\l"
+	.string "he'd once lost to the boy who lived\l"
+	.string "there. But he never knocked. He just\l"
+	.string "took the road to VIRIDIAN.$"
 
 PalletTown_Text_SignLadyLater:
-	.string "You're carrying a letter. I can always\n"
-	.string "tell. People walk more carefully.\p"
-	.string "No, don't show me! I'd only copy it\n"
-	.string "down.$"
+	.string "You're carrying a letter, aren't you? I\n"
+	.string "can always tell, because people walk so\l"
+	.string "much more carefully when they have one.\p"
+	.string "No, please don't show it to me! I'd\n"
+	.string "only end up copying it onto a sign!$"
 
 PalletTown_EventScript_SignLady::
 	lock
@@ -39,16 +41,18 @@ PalletTown_EventScript_SignLadyLater::
 	end
 
 PalletTown_Text_FatMan:
-	.string "Technology is incredible!\p"
-	.string "You can call anybody, anywhere, at any\n"
-	.string "time! I told the lady next door.\p"
-	.string "She said, “Yes. I know. I've got it right\n"
-	.string "by the bed.”$"
+	.string "Technology is incredible! You can call\n"
+	.string "anybody, anywhere, at any time!\p"
+	.string "I was telling the lady next door all\n"
+	.string "about it, and she said that she already\l"
+	.string "knew, because she keeps her phone\l"
+	.string "right next to her bed.$"
 
 PalletTown_Text_FatManLater:
-	.string "Technology is incredible! …A letter,\n"
-	.string "though. You can put one under your\l"
-	.string "pillow.$"
+	.string "Technology is incredible! …But you\n"
+	.string "can't put a phone call under your\l"
+	.string "pillow the way that you can with a\l"
+	.string "letter!$"
 
 PalletTown_EventScript_FatMan::
 	lock
@@ -93,8 +97,9 @@ PalletTown_EventScript_TownSign::
 	end
 
 PalletTown_Text_TrainerTips:
-	.string "TRAINER TIPS!\p"
-	.string "Every road out of here is a road back,\n"
+	.string "TRAINER TIPS\p"
+	.string "No matter which road you take out of\n"
+	.string "town, it will always lead you back home,\l"
 	.string "too!$"
 
 PalletTown_EventScript_TrainerTips::

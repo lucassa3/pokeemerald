@@ -68,10 +68,12 @@ RockTunnel_1F_Text_OliverDefeat:
 	.string "Which way is out?$"
 
 RockTunnel_1F_Text_OliverPostBattle:
-	.string "A SNORLAX broke the road on ROUTE 12,\n"
-	.string "so I had to take this detour.\p"
-	.string "Before that, it was ASLEEP on ROUTE 12,\n"
-	.string "so I had to take this detour.$"
+	.string "That SNORLAX broke the road on ROUTE\n"
+	.string "12, so I had to take this detour!\p"
+	.string "And before that, it was asleep in the\n"
+	.string "middle of ROUTE 12, so I had to take\l"
+	.string "this detour then, too! I still get lost\l"
+	.string "every time!$"
 
 RockTunnel_1F_Text_LucasIntro:
 	.string "Outsiders like you need to show me\n"

@@ -11,16 +11,20 @@ SilphCo_2F_EventScript_FloorSign::
 	end
 
 SilphCo_2F_Text_ConnorIntro:
-	.string "I'm a hostage! I think. Nobody's said I\n"
-	.string "can't leave.\p"
-	.string "Would you battle me? It'd look better.$"
+	.string "I'm a hostage! …At least, I think I am.\n"
+	.string "Nobody's actually told me that I can't\l"
+	.string "leave.\p"
+	.string "Would you battle me? It would make me\n"
+	.string "look a lot braver!$"
 
 SilphCo_2F_Text_ConnorDefeat:
 	.string "That looked very good!$"
 
 SilphCo_2F_Text_ConnorPostBattle:
-	.string "I told them where the fuse box was.\n"
-	.string "They'd never have found it.$"
+	.string "TEAM ROCKET couldn't find the fuse\n"
+	.string "box, so I showed them where it was.\l"
+	.string "They'd still be sitting in the dark if it\l"
+	.string "weren't for me!$"
 
 SilphCo_2F_EventScript_Connor::
 	trainerbattle_single TRAINER_SCIENTIST_CONNOR, SilphCo_2F_Text_ConnorIntro, SilphCo_2F_Text_ConnorDefeat
@@ -36,9 +40,9 @@ SilphCo_2F_Text_JerryDefeat:
 	.string "Spilled!$"
 
 SilphCo_2F_Text_JerryPostBattle:
-	.string "It tastes of pears. We don't know why.\p"
-	.string "It's supposed to. We just don't know\n"
-	.string "why.$"
+	.string "Our new POTION tastes just like pears!\n"
+	.string "That's exactly what we wanted, but we\l"
+	.string "have no idea how we did it!$"
 
 SilphCo_2F_EventScript_Jerry::
 	trainerbattle_single TRAINER_SCIENTIST_JERRY, SilphCo_2F_Text_JerryIntro, SilphCo_2F_Text_JerryDefeat
@@ -46,26 +50,30 @@ SilphCo_2F_EventScript_Jerry::
 	end
 
 SilphCo_2F_Text_ThunderWaveTutorAsk:
-	.string "…I hid under this desk the first time\n"
-	.string "they came. All day.\p"
-	.string "This time one of them knocked, and\n"
-	.string "asked if I'd like the light left on.\p"
-	.string "Oh! I can teach one of your POKéMON\n"
-	.string "THUNDER WAVE. It's what I'd have used.\l"
-	.string "If I'd come out.$"
+	.string "…The first time that TEAM ROCKET came\n"
+	.string "here, I hid under this desk all day long!\p"
+	.string "But this time, one of them knocked on it\n"
+	.string "and asked me if I'd like him to leave\l"
+	.string "the light on!\p"
+	.string "Oh! I can teach THUNDER WAVE to one of\n"
+	.string "your POKéMON! That's what I would have\l"
+	.string "used on them, if I'd been brave enough\l"
+	.string "to come out!$"
 
 SilphCo_2F_Text_ThunderWaveTutorNo:
-	.string "No? That's all right.\p"
-	.string "It's a very good desk.$"
+	.string "No? That's all right. I'll just go back\n"
+	.string "under my desk, then. It's a very good\l"
+	.string "desk!$"
 
 SilphCo_2F_Text_ThunderWaveTutorWhich:
 	.string "Which one? I'll be gentle.$"
 
 SilphCo_2F_Text_ThunderWaveTutorThanks:
-	.string "There. It stops people in their tracks,\n"
-	.string "and nobody gets hurt.\p"
-	.string "I wish I'd had it. I wish I hadn't\n"
-	.string "needed it.$"
+	.string "There! It'll stop people right in their\n"
+	.string "tracks without hurting anybody.\p"
+	.string "I wish that I'd known how to do that\n"
+	.string "when TEAM ROCKET came here the first\l"
+	.string "time!$"
 
 SilphCo_2F_EventScript_ThunderWaveTutor::
 	lock

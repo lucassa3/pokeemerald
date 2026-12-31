@@ -5,18 +5,20 @@ CeladonCity_DepartmentStore_2F_MapScripts::
 CeladonCity_DepartmentStore_2F_Text_Lass:
 	.string "For long outings, you should buy\n"
 	.string "REVIVE.\p"
-	.string "My mother says you should also phone.$"
+	.string "And my mother says that you should call\n"
+	.string "home every now and then, too!$"
 
 CeladonCity_DepartmentStore_2F_EventScript_Lass::
 	msgbox CeladonCity_DepartmentStore_2F_Text_Lass, MSGBOX_NPC
 	end
 
 CeladonCity_DepartmentStore_2F_Text_Woman:
-	.string "LANCE was in for a cape again. That\n"
-	.string "makes nine this year.\p"
-	.string "He asked for a smaller size this time. It\n"
-	.string "was for his cousin.\p"
-	.string "She said no. He bought it anyway.$"
+	.string "LANCE was in here to buy a cape again!\n"
+	.string "That makes nine of them so far!\p"
+	.string "This time he wanted a smaller one for\n"
+	.string "his cousin. She told him that she'd\l"
+	.string "never wear it, but he bought it for her\l"
+	.string "anyway!$"
 
 CeladonCity_DepartmentStore_2F_EventScript_Woman::
 	msgbox CeladonCity_DepartmentStore_2F_Text_Woman, MSGBOX_NPC

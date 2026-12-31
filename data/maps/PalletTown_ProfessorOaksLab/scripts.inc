@@ -3,36 +3,43 @@ PalletTown_ProfessorOaksLab_MapScripts::
 	.byte 0
 
 PalletTown_ProfessorOaksLab_Text_OakHello:
-	.string "OAK: {PLAYER}! You've come all the way\n"
-	.string "around!\p"
-	.string "This is where it starts, for most people.\n"
-	.string "You've gone and done it backward. I\l"
-	.string "like that.\p"
-	.string "Now, how is that POKéDEX of yours?$"
+	.string "OAK: {PLAYER}! So you've come all the\n"
+	.string "way to PALLET TOWN!\p"
+	.string "Most people start their journey here,\n"
+	.string "but you've gone around KANTO the\l"
+	.string "other way and saved it for last! I like\l"
+	.string "that!\p"
+	.string "Now, how is that POKéDEX of yours\n"
+	.string "coming along?$"
 
 PalletTown_ProfessorOaksLab_Text_OakNoDex:
-	.string "OAK: PROF. BIRCH hasn't given you the\n"
-	.string "National Mode? Go and see him! He's\l"
-	.string "forgetful. We all are.$"
+	.string "OAK: Hm? PROF. BIRCH hasn't given you\n"
+	.string "the National Mode yet? Then you should\l"
+	.string "go and see him about it! He can be a\l"
+	.string "little forgetful, but then, so can I!$"
 
 PalletTown_ProfessorOaksLab_Text_OakCount:
 	.string "OAK: You've seen {STR_VAR_1} kinds of\n"
 	.string "POKéMON, and caught {STR_VAR_2}!$"
 
 PalletTown_ProfessorOaksLab_Text_OakFew:
-	.string "There's plenty to be getting on with!\n"
-	.string "Look in the grass. Then look again, when\l"
-	.string "you've stopped looking.$"
+	.string "There are still plenty of POKéMON for\n"
+	.string "you to find! Keep looking in the tall\l"
+	.string "grass, and don't forget to go fishing,\l"
+	.string "too.$"
 
 PalletTown_ProfessorOaksLab_Text_OakHalf:
-	.string "I was your age when I had that many. I\n"
-	.string "wasn't, really. I was forty.$"
+	.string "That's very good! When I was your age,\n"
+	.string "I hadn't seen anywhere near that many!\l"
+	.string "To tell the truth, I was forty before\l"
+	.string "I'd caught up with you!$"
 
 PalletTown_ProfessorOaksLab_Text_OakMany:
-	.string "My word! I'd have to clean my glasses\n"
-	.string "to read all that.\p"
-	.string "When it's full, bring it here. Will you?\n"
-	.string "I'd like to turn the pages myself.$"
+	.string "My word! I'll have to clean my glasses\n"
+	.string "if I'm going to read all of that!\p"
+	.string "When it's complete, would you bring it\n"
+	.string "here to me? I'd love to turn the pages\l"
+	.string "myself.$"
 
 PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	lock
@@ -69,9 +76,9 @@ PalletTown_ProfessorOaksLab_EventScript_OakHalf::
 	end
 
 PalletTown_ProfessorOaksLab_Text_Table:
-	.string "It's an empty table.\p"
-	.string "There are three round marks in the\n"
-	.string "wood, side by side.$"
+	.string "It's an empty table. There are three\n"
+	.string "round marks side by side in the wood,\l"
+	.string "where some POKé BALLS used to be.$"
 
 PalletTown_ProfessorOaksLab_EventScript_Table::
 	msgbox PalletTown_ProfessorOaksLab_Text_Table, MSGBOX_SIGN
@@ -79,22 +86,25 @@ PalletTown_ProfessorOaksLab_EventScript_Table::
 
 PalletTown_ProfessorOaksLab_Text_Aide1:
 	.string "I study POKéMON as PROF. OAK's AIDE.\p"
-	.string "He still sets out three POKé BALLS\n"
-	.string "every spring. Then he remembers, and he\l"
-	.string "takes them next door to DAISY.$"
+	.string "Every spring, he puts three POKé BALLS\n"
+	.string "on that table for new TRAINERS. But\l"
+	.string "nobody's come for them lately, so he\l"
+	.string "took them next door to DAISY.$"
 
 PalletTown_ProfessorOaksLab_EventScript_Aide1::
 	msgbox PalletTown_ProfessorOaksLab_Text_Aide1, MSGBOX_NPC
 	end
 
 PalletTown_ProfessorOaksLab_Text_Aide3:
-	.string "DAISY has two POKéMON over there that\n"
-	.string "want to travel. She'll give you tea\l"
-	.string "first. You can't hurry it.$"
+	.string "DAISY's looking after two POKéMON\n"
+	.string "next door that want to go traveling!\p"
+	.string "She'll make you have some tea with her\n"
+	.string "first, though, and there's no way to\l"
+	.string "hurry her!$"
 
 PalletTown_ProfessorOaksLab_Text_Aide3Later:
-	.string "DAISY gave you one of hers? She turns\n"
-	.string "everybody down!$"
+	.string "DAISY gave you one of those POKéMON?\n"
+	.string "She usually turns everybody down!$"
 
 PalletTown_ProfessorOaksLab_EventScript_Aide3::
 	lock
@@ -111,24 +121,23 @@ PalletTown_ProfessorOaksLab_EventScript_Aide3Later::
 
 PalletTown_ProfessorOaksLab_Text_Aide2:
 	.string "I study POKéMON as PROF. OAK's AIDE.\p"
-	.string "Mostly, I study where he left his\n"
-	.string "glasses.$"
+	.string "But most of the time, I'm just looking\n"
+	.string "for the glasses that he's lost!$"
 
 PalletTown_ProfessorOaksLab_EventScript_Aide2::
 	msgbox PalletTown_ProfessorOaksLab_Text_Aide2, MSGBOX_NPC
 	end
 
 PalletTown_ProfessorOaksLab_Text_Computer:
-	.string "There's an e-mail message here.\p"
+	.string "There's an e-mail message here…\p"
 	.string "…\p"
 	.string "PROF. OAK, there's been a light on in\n"
-	.string "the VIRIDIAN GYM these past few\l"
-	.string "nights.\p"
-	.string "You didn't lend anybody the key, did\n"
+	.string "VIRIDIAN GYM these past few nights!\l"
+	.string "You didn't lend anybody the key, did\l"
 	.string "you?\p"
-	.string "There isn't even a LEADER in there, and\n"
-	.string "people are starting to talk.\p"
-	.string "From: VIRIDIAN CITY…$"
+	.string "The GYM doesn't even have a LEADER, so\n"
+	.string "people are starting to talk!\p"
+	.string "From: VIRIDIAN CITY$"
 
 PalletTown_ProfessorOaksLab_EventScript_Computer::
 	msgbox PalletTown_ProfessorOaksLab_Text_Computer, MSGBOX_SIGN
@@ -144,33 +153,36 @@ PalletTown_ProfessorOaksLab_EventScript_LeftSign::
 PalletTown_ProfessorOaksLab_Text_RightSign:
 	.string "The SAVE option is on the MENU. Use it\n"
 	.string "regularly!\p"
-	.string "Someone has added: “He never forgot.\n"
-	.string "Not once. MOM”$"
+	.string "Somebody has added, “RED never forgot\n"
+	.string "to, not even once! MOM”$"
 
 PalletTown_ProfessorOaksLab_EventScript_RightSign::
 	msgbox PalletTown_ProfessorOaksLab_Text_RightSign, MSGBOX_SIGN
 	end
 
 PalletTown_ProfessorOaksLab_Text_OakEveryPage:
-	.string "OAK: Let me find my glasses…\p"
+	.string "OAK: Let me just find my glasses…\p"
 	.string "…\p"
-	.string "Every page.\p"
-	.string "The first one I ever drew was a PIDGEY.\n"
-	.string "I got the feet wrong.\p"
-	.string "{PLAYER}. When a dream comes true, do\n"
-	.string "you know what you do next?\p"
-	.string "You put the kettle on. And you tell\n"
-	.string "someone.$"
+	.string "You've filled in every single page!\p"
+	.string "The very first page that I ever drew\n"
+	.string "was for PIDGEY, and I got its feet all\l"
+	.string "wrong. I've dreamed of seeing this\l"
+	.string "finished ever since then.\p"
+	.string "{PLAYER}, do you know what the best\n"
+	.string "thing is about a dream coming true? You\l"
+	.string "get to tell somebody about it!$"
 
 PalletTown_ProfessorOaksLab_Text_OakPhone:
-	.string "OAK: BLUE? It's your grandfather.\p"
-	.string "No, nothing's wrong…$"
+	.string "OAK: Hello, BLUE? It's your\n"
+	.string "grandfather.\p"
+	.string "No, no, nothing's wrong…$"
 
 PalletTown_ProfessorOaksLab_Text_OakAfterwards:
 	.string "OAK: BLUE asked me what I'm going to do\n"
-	.string "now.\p"
-	.string "I said, “PIDGEY. I'm going to do the\n"
-	.string "feet again.”$"
+	.string "now that the POKéDEX is finished.\p"
+	.string "I told him that I'm going to start all\n"
+	.string "over again with PIDGEY, and that this\l"
+	.string "time, I'll get its feet right!$"
 
 PalletTown_ProfessorOaksLab_EventScript_OakEveryPage::
 	fadeoutbgm 1

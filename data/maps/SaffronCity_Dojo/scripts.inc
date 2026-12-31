@@ -3,16 +3,16 @@ SaffronCity_Dojo_MapScripts::
 	.byte 0
 
 SaffronCity_Dojo_Text_HitoshiIntro:
-	.string "Hwa! A CHAMPION! In our DOJO!\p"
-	.string "Everybody stand up straight!$"
+	.string "Hwa! A CHAMPION has come to our DOJO!\n"
+	.string "Everybody, stand up straight!$"
 
 SaffronCity_Dojo_Text_HitoshiDefeat:
 	.string "Hwa! …Well struck!$"
 
 SaffronCity_Dojo_Text_HitoshiPostBattle:
-	.string "The MASTER has us practice losing on\n"
-	.string "Wednesdays.\p"
-	.string "I'm the best in the class.$"
+	.string "Our MASTER makes us practice losing\n"
+	.string "every Wednesday, and I'm the best in\l"
+	.string "the whole class!$"
 
 SaffronCity_Dojo_EventScript_Hitoshi::
 	trainerbattle_single TRAINER_BLACK_BELT_HITOSHI, SaffronCity_Dojo_Text_HitoshiIntro, SaffronCity_Dojo_Text_HitoshiDefeat
@@ -20,18 +20,18 @@ SaffronCity_Dojo_EventScript_Hitoshi::
 	end
 
 SaffronCity_Dojo_Text_HidekiIntro:
-	.string "Yah! I kick a hundred times each\n"
-	.string "morning!\p"
-	.string "This is the hundred and first!$"
+	.string "Yah! I practice a hundred kicks every\n"
+	.string "single morning, and you're going to be\l"
+	.string "number one hundred and one!$"
 
 SaffronCity_Dojo_Text_HidekiDefeat:
 	.string "Yaaah… a hundred and two!$"
 
 SaffronCity_Dojo_Text_HidekiPostBattle:
-	.string "A hundred kicks a day. I counted them\n"
-	.string "for the first week.\p"
-	.string "After that they stopped being kicks. It\n"
-	.string "was only morning.$"
+	.string "I used to count every one of my hundred\n"
+	.string "kicks, but now I don't even notice that\l"
+	.string "I'm doing them until it's time for\l"
+	.string "breakfast!$"
 
 SaffronCity_Dojo_EventScript_Hideki::
 	trainerbattle_single TRAINER_BLACK_BELT_HIDEKI, SaffronCity_Dojo_Text_HidekiIntro, SaffronCity_Dojo_Text_HidekiDefeat
@@ -39,18 +39,17 @@ SaffronCity_Dojo_EventScript_Hideki::
 	end
 
 SaffronCity_Dojo_Text_AaronIntro:
-	.string "Hiyah! I have no fear for anything\n"
-	.string "tough!\p"
-	.string "I bow to boulders before I shatter\n"
-	.string "them! Deeply!$"
+	.string "Hiyah! I'm not scared of anything\n"
+	.string "tough! I shatter boulders with my bare\l"
+	.string "hands, but I always bow to them first!$"
 
 SaffronCity_Dojo_Text_AaronDefeat:
 	.string "I bow! Deeply!$"
 
 SaffronCity_Dojo_Text_AaronPostBattle:
-	.string "I've been working on my bow ever since.\p"
-	.string "It's all in letting the other person\n"
-	.string "come up first.$"
+	.string "I've been working hard on my bow. The\n"
+	.string "secret is to stay down until the other\l"
+	.string "person comes up first!$"
 
 SaffronCity_Dojo_EventScript_Aaron::
 	trainerbattle_single TRAINER_BLACK_BELT_AARON, SaffronCity_Dojo_Text_AaronIntro, SaffronCity_Dojo_Text_AaronDefeat
@@ -65,9 +64,10 @@ SaffronCity_Dojo_Text_MikeDefeat:
 	.string "Ow! Splendid!$"
 
 SaffronCity_Dojo_Text_MikePostBattle:
-	.string "People ask why we didn't leave when\n"
-	.string "the GYM moved next door.\p"
-	.string "Who'd sweep the floor?$"
+	.string "People ask us why we didn't leave when\n"
+	.string "the new GYM moved in next door. But this\l"
+	.string "is our home, and somebody has to sweep\l"
+	.string "the floor!$"
 
 SaffronCity_Dojo_EventScript_Mike::
 	trainerbattle_single TRAINER_BLACK_BELT_MIKE, SaffronCity_Dojo_Text_MikeIntro, SaffronCity_Dojo_Text_MikeDefeat
@@ -76,27 +76,32 @@ SaffronCity_Dojo_EventScript_Mike::
 
 SaffronCity_Dojo_Text_MasterKoichiIntro:
 	.string "Grunt!\p"
-	.string "I am the KARATE MASTER! I lead this\n"
-	.string "DOJO!\p"
-	.string "We lost our GYM badge years ago. I\n"
-	.string "don't mind losing. I mind it when nobody\l"
-	.string "comes.\p"
-	.string "You came! Fwahaha! Face me!$"
+	.string "I am the KARATE MASTER! I am the LEADER\n"
+	.string "here!\p"
+	.string "We lost our GYM status a long time ago,\n"
+	.string "but I never minded losing. What I do\l"
+	.string "mind is that nobody ever comes to\l"
+	.string "challenge us any more!\p"
+	.string "But now you're here! Fwahaha! Come on,\n"
+	.string "show me what you can do!$"
 
 SaffronCity_Dojo_Text_MasterKoichiDefeat:
-	.string "Hwa! Arrgh! Beaten! Finally, somebody\n"
-	.string "came and did it properly!$"
+	.string "Hwa! Arrgh! Beaten! It feels good to\n"
+	.string "lose to somebody strong!$"
 
 SaffronCity_Dojo_Text_MasterKoichiPostBattle:
-	.string "Behind me are two fighters. HITMONLEE.\n"
-	.string "HITMONCHAN.\p"
-	.string "A boy in a cap could have taken one. He\n"
-	.string "looked at them for a long time, and then\l"
-	.string "he only bowed.\p"
-	.string "I think that he knew he was going\n"
-	.string "somewhere they couldn't follow.\p"
-	.string "You're going home some day. Take one\n"
-	.string "with you.$"
+	.string "Behind me are two prized fighting\n"
+	.string "POKéMON, HITMONLEE and HITMONCHAN.\p"
+	.string "A boy in a red cap once beat me and\n"
+	.string "earned one of them, but he just looked\l"
+	.string "at them for a long time, and then he\l"
+	.string "bowed and left.\p"
+	.string "I think that he was going somewhere\n"
+	.string "much too cold for them, and that he\l"
+	.string "already knew it back then.\p"
+	.string "But you'll be going home to HOENN\n"
+	.string "someday, so please choose one and take\l"
+	.string "it with you!$"
 
 SaffronCity_Dojo_EventScript_MasterKoichi::
 	trainerbattle_single TRAINER_BLACK_BELT_KOICHI, SaffronCity_Dojo_Text_MasterKoichiIntro, SaffronCity_Dojo_Text_MasterKoichiDefeat
@@ -104,13 +109,14 @@ SaffronCity_Dojo_EventScript_MasterKoichi::
 	end
 
 SaffronCity_Dojo_Text_NotYet:
-	.string "The MASTER is watching.\p"
-	.string "It'd be rude to touch anything before\n"
-	.string "greeting him.$"
+	.string "The KARATE MASTER is watching! It would\n"
+	.string "be rude to touch anything before\l"
+	.string "you've battled him.$"
 
 SaffronCity_Dojo_Text_Stays:
-	.string "It gives you a small, firm nod.\p"
-	.string "Somebody has to look after the MASTER.$"
+	.string "It gave you a firm nod, but it stayed\n"
+	.string "where it was. It wants to look after the\l"
+	.string "KARATE MASTER!$"
 
 SaffronCity_Dojo_Text_HitmonleeAsk:
 	.string "You want the hard-kicking HITMONLEE?$"
@@ -249,8 +255,7 @@ SaffronCity_Dojo_EventScript_Statue::
 
 SaffronCity_Dojo_Text_LeftScroll:
 	.string "Enemies on every side!\p"
-	.string "Below, in smaller letters: friends, too,\n"
-	.string "if you count properly.$"
+	.string "Somebody has added, “And friends, too!”$"
 
 SaffronCity_Dojo_EventScript_LeftScroll::
 	msgbox SaffronCity_Dojo_Text_LeftScroll, MSGBOX_SIGN
@@ -258,8 +263,7 @@ SaffronCity_Dojo_EventScript_LeftScroll::
 
 SaffronCity_Dojo_Text_RightScroll:
 	.string "What goes around comes around!\p"
-	.string "It has been hung a little crooked, for\n"
-	.string "years.$"
+	.string "The scroll is hanging a little crooked.$"
 
 SaffronCity_Dojo_EventScript_RightScroll::
 	msgbox SaffronCity_Dojo_Text_RightScroll, MSGBOX_SIGN

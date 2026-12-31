@@ -19,8 +19,7 @@ KantoSafariZone_Center_EventScript_AreaSign::
 KantoSafariZone_Center_Text_TrainerTips:
 	.string "TRAINER TIPS\p"
 	.string "Press START to see how many steps and\n"
-	.string "SAFARI BALLS you've got left.\p"
-	.string "Or don't. You can tell by the light.$"
+	.string "SAFARI BALLS you've got left!$"
 
 KantoSafariZone_Center_EventScript_TrainerTips::
 	msgbox KantoSafariZone_Center_Text_TrainerTips, MSGBOX_SIGN

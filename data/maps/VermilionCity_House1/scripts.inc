@@ -30,7 +30,6 @@ VermilionCity_House1_Text_FishingIsAWayOfLife:
 	.string "and land the big one, my friend.$"
 
 VermilionCity_House1_Text_OhThatsSoDisappointing:
-	.string "Oh…\n"
-	.string "That's so disappointing…\p"
-	.string "But you said it out loud.\n"
-	.string "I appreciate that.$"
+	.string "Oh… That's so disappointing…\p"
+	.string "But at least you were honest with me,\n"
+	.string "and I appreciate that!$"

@@ -60,13 +60,16 @@ SSAnne_Deck_Text_TrevorPostBattle:
 	.string "POKéMON. I think there are more.$"
 
 SSAnne_Deck_Text_Youngster:
-	.string "HOENN is that way! And KANTO is that\n"
+	.string "HOENN is that way, and KANTO is that\n"
 	.string "way!\p"
-	.string "I've been to both, and I've only ever\n"
-	.string "seen the deck.$"
+	.string "I've been to both of them, but my mom\n"
+	.string "never lets me get off the ship, so I've\l"
+	.string "only ever seen the deck!$"
 
 SSAnne_Deck_Text_BaldingMan:
-	.string "Urf… I feel ill… I came out for some air.\p"
-	.string "I met the CAPTAIN here. We had a long\n"
-	.string "talk, leaning over the rail. Mostly we\l"
-	.string "leaned.$"
+	.string "Urf… I feel ill… I came out here to get\n"
+	.string "some fresh air.\p"
+	.string "I met the CAPTAIN out here, and he was\n"
+	.string "just as seasick as me! We had a nice\l"
+	.string "long talk while we were hanging over the\l"
+	.string "rail.$"

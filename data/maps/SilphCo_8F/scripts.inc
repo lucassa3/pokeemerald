@@ -15,17 +15,19 @@ SilphCo_8F_EventScript_FloorSign::
 	end
 
 SilphCo_8F_Text_ParkerIntro:
-	.string "I'm paid to find out what goes wrong.\n"
-	.string "Show me!$"
+	.string "It's my job to find out how our\n"
+	.string "products can go wrong, so please do\l"
+	.string "your worst!$"
 
 SilphCo_8F_Text_ParkerDefeat:
 	.string "Several things, it seems!$"
 
 SilphCo_8F_Text_ParkerPostBattle:
-	.string "Every BALL we've ever sold, something\n"
-	.string "once got out of. We've got a list. It's\l"
-	.string "a lovely list.\p"
-	.string "There's only one with nothing on it.$"
+	.string "I keep a list of everything that's ever\n"
+	.string "broken out of one of our BALLS, and\l"
+	.string "it's really long!\p"
+	.string "The only one that nothing has ever\n"
+	.string "broken out of is the MASTER BALL.$"
 
 SilphCo_8F_EventScript_Parker::
 	trainerbattle_single TRAINER_SCIENTIST_PARKER, SilphCo_8F_Text_ParkerIntro, SilphCo_8F_Text_ParkerDefeat
@@ -33,12 +35,13 @@ SilphCo_8F_EventScript_Parker::
 	end
 
 SilphCo_8F_Text_WorkerM:
-	.string "I wonder if SILPH is finished.\p"
-	.string "I say it every Friday.$"
+	.string "I wonder if SILPH is finished… I say\n"
+	.string "that every Friday, though, so please\l"
+	.string "don't tell anybody!$"
 
 SilphCo_8F_Text_WorkerMLater:
-	.string "SILPH's not finished! We're only\n"
-	.string "embarrassed.$"
+	.string "SILPH isn't finished after all! We're\n"
+	.string "just a little embarrassed!$"
 
 SilphCo_8F_EventScript_WorkerM::
 	lock
@@ -54,18 +57,20 @@ SilphCo_8F_EventScript_WorkerMLater::
 	end
 
 SilphCo_8F_Text_Scientist:
-	.string "The second one's in the safe, upstairs.\n"
-	.string "The MASTER BALL.\p"
+	.string "There's a second MASTER BALL in the\n"
+	.string "safe upstairs.\p"
 	.string "We weren't supposed to make another\n"
-	.string "one. But we'd forgotten how we did it,\l"
-	.string "and it bothered us.$"
+	.string "one, but we'd forgotten how we made\l"
+	.string "the first one, and that really bothered\l"
+	.string "us!$"
 
 SilphCo_8F_Text_ScientistLater:
-	.string "So it's gone. We made it to see if we\n"
-	.string "could.\p"
-	.string "That's never been a good enough\n"
-	.string "reason, has it? We always think that it\l"
-	.string "is.$"
+	.string "So the second MASTER BALL is gone… We\n"
+	.string "only made it to see if we could do it\l"
+	.string "again.\p"
+	.string "I suppose that we should have stopped\n"
+	.string "to think about what somebody might do\l"
+	.string "with it.$"
 
 SilphCo_8F_EventScript_Scientist::
 	lock
