@@ -2524,6 +2524,16 @@ void ShowScrollableMultichoice(void)
         task->tKeepOpenAfterSelect = FALSE;
         task->tTaskId = taskId;
         break;
+    case SCROLL_MULTI_SEVII_FERRY:
+        task->tMaxItemsOnScreen = MAX_SCROLL_MULTI_ON_SCREEN;
+        task->tNumItems = 10;
+        task->tLeft = 16;
+        task->tTop = 1;
+        task->tWidth = 13;
+        task->tHeight = 12;
+        task->tKeepOpenAfterSelect = FALSE;
+        task->tTaskId = taskId;
+        break;
     case SCROLL_MULTI_KANTO_SILPH_FLOORS:
     {
         // The list opens on the floor the player is on
@@ -2711,6 +2721,19 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
         gText_WhenInDanger,
         gText_Exit
     },
+    [SCROLL_MULTI_SEVII_FERRY] =
+    {
+        gText_FerrySlateport,
+        gText_FerryVermilion,
+        gText_FerryOne,
+        gText_FerryTwo,
+        gText_FerryThree,
+        gText_FerryFour,
+        gText_FerryFive,
+        gText_FerrySix,
+        gText_FerrySeven,
+        gText_Exit
+    },
     [SCROLL_MULTI_KANTO_SILPH_FLOORS] =
     {
         gText_11F,
@@ -2728,10 +2751,18 @@ static const u8 *const sScrollableMultichoiceOptions[][MAX_SCROLL_MULTI_LENGTH] 
     }
 };
 
+// VAR_0x800A is the port the player is in, by its place in the list. Only Vermilion's ship goes on to Slateport
+static bool8 IsFerryDestination(u8 option)
+{
+    if (option == 0)
+        return gSpecialVar_0x800A == 1;
+    return option != gSpecialVar_0x800A;
+}
+
 static void Task_ShowScrollableMultichoice(u8 taskId)
 {
     u32 width;
-    u8 i, windowId;
+    u8 i, option, windowId;
     struct WindowTemplate template;
     struct Task *task = &gTasks[taskId];
 
@@ -2744,11 +2775,17 @@ static void Task_ShowScrollableMultichoice(u8 taskId)
     sFrontierExchangeCorner_NeverRead = 0;
     InitScrollableMultichoice();
 
-    for (width = 0, i = 0; i < task->tNumItems; i++)
+    for (width = 0, i = 0, option = 0; i < task->tNumItems; option++)
     {
-        const u8 *text = sScrollableMultichoiceOptions[gSpecialVar_0x8004][i];
+        const u8 *text = sScrollableMultichoiceOptions[gSpecialVar_0x8004][option];
+        if (task->tScrollMultiId == SCROLL_MULTI_SEVII_FERRY && !IsFerryDestination(option))
+        {
+            task->tNumItems--;
+            continue;
+        }
         sScrollableMultichoice_ListMenuItem[i].name = text;
-        sScrollableMultichoice_ListMenuItem[i].id = i;
+        sScrollableMultichoice_ListMenuItem[i].id = option;
+        i++;
         width = DisplayTextAndGetWidth(text, width);
     }
 
@@ -4681,4 +4718,22 @@ void SetVermilionTrashCans(void)
 void DaisyMassageServices(void)
 {
     AdjustFriendship(&gPlayerParty[gSpecialVar_0x8004], FRIENDSHIP_EVENT_MASSAGE);
+}
+
+// Whether the Pokémon in VAR_0x8004 is in the party. Eggs don't count
+bool8 DoesPartyHaveSpecies(void)
+{
+    u32 i;
+
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        if (GetMonData(&gPlayerParty[i], MON_DATA_SPECIES_OR_EGG) == gSpecialVar_0x8004)
+            return TRUE;
+    }
+    return FALSE;
+}
+
+u16 GetLeadMonSpecies(void)
+{
+    return GetMonData(&gPlayerParty[GetLeadMonIndex()], MON_DATA_SPECIES_OR_EGG);
 }

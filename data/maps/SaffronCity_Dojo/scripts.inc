@@ -28,8 +28,8 @@ SaffronCity_Dojo_Text_HidekiDefeat:
 	.string "Yaaah… a hundred and two!$"
 
 SaffronCity_Dojo_Text_HidekiPostBattle:
-	.string "A hundred kicks a day for a year. I\n"
-	.string "counted them for the first week.\p"
+	.string "A hundred kicks a day. I counted them\n"
+	.string "for the first week.\p"
 	.string "After that they stopped being kicks. It\n"
 	.string "was only morning.$"
 
@@ -39,9 +39,10 @@ SaffronCity_Dojo_EventScript_Hideki::
 	end
 
 SaffronCity_Dojo_Text_AaronIntro:
-	.string "Last year a boy walked in and beat all\n"
-	.string "of us. He didn't say a word.\p"
-	.string "He bowed, though! Deeply!$"
+	.string "Hiyah! I have no fear for anything\n"
+	.string "tough!\p"
+	.string "I bow to boulders before I shatter\n"
+	.string "them! Deeply!$"
 
 SaffronCity_Dojo_Text_AaronDefeat:
 	.string "I bow! Deeply!$"
@@ -77,9 +78,9 @@ SaffronCity_Dojo_Text_MasterKoichiIntro:
 	.string "Grunt!\p"
 	.string "I am the KARATE MASTER! I lead this\n"
 	.string "DOJO!\p"
-	.string "We lost our GYM badge years ago. We lost\n"
-	.string "to a boy in a cap last year. I don't mind\l"
-	.string "losing. I mind it when nobody comes.\p"
+	.string "We lost our GYM badge years ago. I\n"
+	.string "don't mind losing. I mind it when nobody\l"
+	.string "comes.\p"
 	.string "You came! Fwahaha! Face me!$"
 
 SaffronCity_Dojo_Text_MasterKoichiDefeat:
@@ -89,9 +90,9 @@ SaffronCity_Dojo_Text_MasterKoichiDefeat:
 SaffronCity_Dojo_Text_MasterKoichiPostBattle:
 	.string "Behind me are two fighters. HITMONLEE.\n"
 	.string "HITMONCHAN.\p"
-	.string "The boy could have taken one, last year.\n"
-	.string "He looked at them for a long time, and\l"
-	.string "then he only bowed.\p"
+	.string "A boy in a cap could have taken one. He\n"
+	.string "looked at them for a long time, and then\l"
+	.string "he only bowed.\p"
 	.string "I think that he knew he was going\n"
 	.string "somewhere they couldn't follow.\p"
 	.string "You're going home some day. Take one\n"

@@ -10,8 +10,8 @@ RocketHideout_B2F_Text_GruntDefeat:
 	.string "There's nothing in it!$"
 
 RocketHideout_B2F_Text_GruntPostBattle:
-	.string "There was a machine here last year.\n"
-	.string "They took it away.\p"
+	.string "There used to be a machine here. They\n"
+	.string "took it away.\p"
 	.string "Nobody told me to stop guarding it.\p"
 	.string "It's all right. It's a good spot.$"
 

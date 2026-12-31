@@ -12,8 +12,8 @@ KantoSafariZone_East_RestHouse_EventScript_Scientist::
 	end
 
 KantoSafariZone_East_RestHouse_Text_Rocker:
-	.string "I caught a CHANSEY last year! So I came\n"
-	.string "back to show it where it's from.\p"
+	.string "I caught a CHANSEY here! So I came back\n"
+	.string "to show it where it's from.\p"
 	.string "It waved at everyone. It knew everyone.$"
 
 KantoSafariZone_East_RestHouse_EventScript_Rocker::
@@ -22,7 +22,7 @@ KantoSafariZone_East_RestHouse_EventScript_Rocker::
 
 KantoSafariZone_East_RestHouse_Text_BaldingMan:
 	.string "Whew! I'm tired from all the fun!\p"
-	.string "Last year I was only tired.$"
+	.string "At home I'm only tired.$"
 
 KantoSafariZone_East_RestHouse_EventScript_BaldingMan::
 	msgbox KantoSafariZone_East_RestHouse_Text_BaldingMan, MSGBOX_NPC

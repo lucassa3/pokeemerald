@@ -22,8 +22,7 @@ Route24_Text_ShaneDefeat:
 Route24_Text_ShanePostBattle:
 	.string "I hid because the people on the bridge\n"
 	.string "frightened me.\p"
-	.string "They've been gone for a year. I got\n"
-	.string "used to it here.$"
+	.string "They left. I'd gotten used to it here.$"
 
 Route24_EventScript_Shane::
 	trainerbattle_single TRAINER_CAMPER_SHANE, Route24_Text_ShaneIntro, Route24_Text_ShaneDefeat
@@ -132,8 +131,7 @@ Route24_EventScript_Ethan::
 	end
 
 Route24_Text_ReliIntro:
-	.string "Number four! I was here last year. I was\n"
-	.string "number four then, too!$"
+	.string "I'm No. 4! I'm always No. 4!$"
 
 Route24_Text_ReliDefeat:
 	.string "Four is a good number.$"

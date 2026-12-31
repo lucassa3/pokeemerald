@@ -1375,3 +1375,91 @@ const struct Tileset gTileset_FrlgCeruleanCave =
     .metatileAttributes = gMetatileAttributes_FrlgCeruleanCave,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_FrlgMtEmber =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgMtEmber,
+    .palettes = gTilesetPalettes_FrlgMtEmber,
+    .metatiles = gMetatiles_FrlgMtEmber,
+    .metatileAttributes = gMetatileAttributes_FrlgMtEmber,
+    .callback = InitTilesetAnim_FrlgMtEmber,
+};
+
+const struct Tileset gTileset_FrlgSeviiIslands123 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgSeviiIslands123,
+    .palettes = gTilesetPalettes_FrlgSeviiIslands123,
+    .metatiles = gMetatiles_FrlgSeviiIslands123,
+    .metatileAttributes = gMetatileAttributes_FrlgSeviiIslands123,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgIslandHarbor =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgIslandHarbor,
+    .palettes = gTilesetPalettes_FrlgIslandHarbor,
+    .metatiles = gMetatiles_FrlgIslandHarbor,
+    .metatileAttributes = gMetatileAttributes_FrlgIslandHarbor,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgBerryForest =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgBerryForest,
+    .palettes = gTilesetPalettes_FrlgBerryForest,
+    .metatiles = gMetatiles_FrlgBerryForest,
+    .metatileAttributes = gMetatileAttributes_FrlgBerryForest,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgSeviiIslands45 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgSeviiIslands45,
+    .palettes = gTilesetPalettes_FrlgSeviiIslands45,
+    .metatiles = gMetatiles_FrlgSeviiIslands45,
+    .metatileAttributes = gMetatileAttributes_FrlgSeviiIslands45,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgNavelRock =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgNavelRock,
+    .palettes = gTilesetPalettes_FrlgNavelRock,
+    .metatiles = gMetatiles_FrlgNavelRock,
+    .metatileAttributes = gMetatileAttributes_FrlgNavelRock,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgSeviiIslands67 =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgSeviiIslands67,
+    .palettes = gTilesetPalettes_FrlgSeviiIslands67,
+    .metatiles = gMetatiles_FrlgSeviiIslands67,
+    .metatileAttributes = gMetatileAttributes_FrlgSeviiIslands67,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_FrlgTanobyRuins =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_FrlgTanobyRuins,
+    .palettes = gTilesetPalettes_FrlgTanobyRuins,
+    .metatiles = gMetatiles_FrlgTanobyRuins,
+    .metatileAttributes = gMetatileAttributes_FrlgTanobyRuins,
+    .callback = NULL,
+};

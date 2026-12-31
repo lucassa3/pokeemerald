@@ -14,6 +14,8 @@ static const u32 sPokedexAreaMap_Gfx[] = INCGFX_U32("graphics/pokedex/region_map
 static const u32 sPokedexAreaMap_Tilemap[] = INCGFX_U32("graphics/pokedex/region_map.bin", ".lz");
 static const u32 sPokedexAreaMapKanto_Gfx[] = INCGFX_U32("graphics/pokedex/kanto_region_map.png", ".8bpp.lz", "-num_tiles 168 -Wnum_tiles");
 static const u32 sPokedexAreaMapKanto_Tilemap[] = INCGFX_U32("graphics/pokedex/kanto_region_map.bin", ".lz");
+static const u32 sPokedexAreaMapSevii_Gfx[] = INCGFX_U32("graphics/pokedex/sevii_region_map.png", ".8bpp.lz", "-num_tiles 95 -Wnum_tiles");
+static const u32 sPokedexAreaMapSevii_Tilemap[] = INCGFX_U32("graphics/pokedex/sevii_region_map.bin", ".lz");
 static const u32 sPokedexAreaMapAffine_Gfx[] = INCGFX_U32("graphics/pokedex/region_map_affine.png", ".8bpp.lz", "-num_tiles 233 -Wnum_tiles");
 static const u32 sPokedexAreaMapAffine_Tilemap[] = INCGFX_U32("graphics/pokedex/region_map_affine.bin", ".lz");
 
@@ -24,7 +26,8 @@ static const struct
 } sPokedexAreaMaps[REGION_COUNT] =
 {
     [REGION_HOENN] = {sPokedexAreaMap_Gfx, sPokedexAreaMap_Tilemap},
-    [REGION_KANTO] = {sPokedexAreaMapKanto_Gfx, sPokedexAreaMapKanto_Tilemap}
+    [REGION_KANTO] = {sPokedexAreaMapKanto_Gfx, sPokedexAreaMapKanto_Tilemap},
+    [REGION_SEVII] = {sPokedexAreaMapSevii_Gfx, sPokedexAreaMapSevii_Tilemap}
 };
 
 void LoadPokedexAreaMapGfx(const struct PokedexAreaMapTemplate *template, u8 region)

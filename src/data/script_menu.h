@@ -314,6 +314,21 @@ static const struct MenuAction MultichoiceList_SSTidalSlateportNoBF[] =
     {gText_Exit},
 };
 
+static const struct MenuAction MultichoiceList_SlateportKantoWithBF[] =
+{
+    {gText_LilycoveCity},
+    {gText_BattleFrontier},
+    {gText_FerryVermilion},
+    {gText_Exit},
+};
+
+static const struct MenuAction MultichoiceList_SlateportKantoNoBF[] =
+{
+    {gText_LilycoveCity},
+    {gText_FerryVermilion},
+    {gText_Exit},
+};
+
 static const struct MenuAction MultichoiceList_Floors[] =
 {
     {gText_5F},
@@ -807,7 +822,7 @@ static const u8 sText_KantoPrizeItems_SmokeBall[] = _("SMOKE BALL{CLEAR_TO 84}80
 static const u8 sText_KantoPrizeItems_MiracleSeed[] = _("MIRACLE SEED{CLEAR_TO 84}1,000");
 static const u8 sText_KantoPrizeItems_Charcoal[] = _("CHARCOAL{CLEAR_TO 84}1,000");
 static const u8 sText_KantoPrizeItems_MysticWater[] = _("MYSTIC WATER{CLEAR_TO 84}1,000");
-static const u8 sText_KantoPrizeItems_LightBall[] = _("LIGHT BALL{CLEAR_TO 84}1,500");
+static const u8 sText_KantoPrizeItems_YellowFlute[] = _("YELLOW FLUTE{CLEAR_TO 84}1,600");
 
 static const struct MenuAction MultichoiceList_KantoPrizeItems[] =
 {
@@ -815,7 +830,7 @@ static const struct MenuAction MultichoiceList_KantoPrizeItems[] =
     {sText_KantoPrizeItems_MiracleSeed},
     {sText_KantoPrizeItems_Charcoal},
     {sText_KantoPrizeItems_MysticWater},
-    {sText_KantoPrizeItems_LightBall},
+    {sText_KantoPrizeItems_YellowFlute},
     {gText_Exit},
 };
 
@@ -987,6 +1002,8 @@ static const struct MultichoiceListStruct sMultichoiceLists[] =
     [MULTI_KANTO_STARTER_NOT_BULBASAUR] = MULTICHOICE(MultichoiceList_KantoStarterNotBulbasaur),
     [MULTI_KANTO_STARTER_NOT_CHARMANDER] = MULTICHOICE(MultichoiceList_KantoStarterNotCharmander),
     [MULTI_KANTO_STARTER_NOT_SQUIRTLE] = MULTICHOICE(MultichoiceList_KantoStarterNotSquirtle),
+    [MULTI_SLATEPORT_KANTO_WITH_BF]    = MULTICHOICE(MultichoiceList_SlateportKantoWithBF),
+    [MULTI_SLATEPORT_KANTO_NO_BF]      = MULTICHOICE(MultichoiceList_SlateportKantoNoBF),
 };
 
 const u8 *const gStdStrings[] =

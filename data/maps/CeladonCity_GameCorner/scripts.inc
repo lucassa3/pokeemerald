@@ -29,8 +29,7 @@ CeladonCity_GameCorner_EventScript_OpenRocketHideout::
 CeladonCity_GameCorner_Text_Poster:
 	.string "Hey! There's a switch behind the\n"
 	.string "poster!\p"
-	.string "It's the same poster as last year.\n"
-	.string "It's the same switch.\p"
+	.string "Still!\p"
 	.string "Let's push it!$"
 
 CeladonCity_GameCorner_Text_PosterAfter:
@@ -53,11 +52,11 @@ CeladonCity_GameCorner_EventScript_PosterAfter::
 CeladonCity_GameCorner_Text_GruntIntro:
 	.string "I'm guarding this poster! There's\n"
 	.string "nothing behind it!\p"
-	.string "There was nothing behind it last year,\n"
-	.string "either! Go away!$"
+	.string "There has never been anything behind\n"
+	.string "it! Go away!$"
 
 CeladonCity_GameCorner_Text_GruntDefeat:
-	.string "Dang! Same as last year!$"
+	.string "Dang!$"
 
 CeladonCity_GameCorner_Text_GruntPostBattle:
 	.string "I'd better tell the BOSS!\p"
@@ -230,8 +229,8 @@ CeladonCity_GameCorner_EventScript_BaldingMan::
 CeladonCity_GameCorner_Text_Woman1:
 	.string "I think these machines have different\n"
 	.string "odds.\p"
-	.string "I've been testing this one since last\n"
-	.string "year.$"
+	.string "I'm testing every one of them. It's\n"
+	.string "going badly.$"
 
 CeladonCity_GameCorner_EventScript_Woman1::
 	lock

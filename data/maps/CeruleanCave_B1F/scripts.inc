@@ -5,6 +5,7 @@ CeruleanCave_B1F_MapScripts::
 	.byte 0
 
 CeruleanCave_B1F_OnTransition::
+	call_if_set FLAG_CAUGHT_MEWTWO, CeruleanCave_B1F_EventScript_HideMewtwo
 	setflag FLAG_TEMP_10
 	call_if_ge VAR_CERULEAN_CAVE_STATE, 3, CeruleanCave_B1F_EventScript_MewtwoAwake
 	end
@@ -24,6 +25,10 @@ CeruleanCave_B1F_EventScript_ItemUltraBall::
 CeruleanCave_B1F_EventScript_ItemMasterBall::
 	finditem ITEM_MASTER_BALL
 	end
+
+CeruleanCave_B1F_EventScript_HideMewtwo::
+	setflag FLAG_TEMP_1A
+	return
 
 CeruleanCave_B1F_EventScript_MewtwoAwake::
 	setflag FLAG_TEMP_11
@@ -198,11 +203,6 @@ CeruleanCave_B1F_Text_MewtwoNo:
 CeruleanCave_B1F_Text_MewtwoYes:
 	.string "MEWTWO: …!$"
 
-CeruleanCave_B1F_Text_MewtwoStays:
-	.string "MEWTWO is still here.\p"
-	.string "It looks as though it might be smiling.\n"
-	.string "It's hard to tell.$"
-
 CeruleanCave_B1F_EventScript_Mewtwo::
 	lock
 	msgbox CeruleanCave_B1F_Text_Mewtwo, MSGBOX_YESNO
@@ -219,7 +219,7 @@ CeruleanCave_B1F_EventScript_Mewtwo::
 	special BattleSetup_StartLegendaryBattle
 	clearflag FLAG_SYS_CTRL_OBJ_DELETE
 	specialvar VAR_RESULT, GetBattleOutcome
-	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, CeruleanCave_B1F_EventScript_MewtwoStays
+	goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, CeruleanCave_B1F_EventScript_MewtwoLeaves
 	setflag FLAG_CAUGHT_MEWTWO
 	release
 	end
@@ -229,7 +229,14 @@ CeruleanCave_B1F_EventScript_MewtwoNo::
 	release
 	end
 
-CeruleanCave_B1F_EventScript_MewtwoStays::
-	msgbox CeruleanCave_B1F_Text_MewtwoStays, MSGBOX_DEFAULT
+CeruleanCave_B1F_EventScript_MewtwoLeaves::
+	call Sevii_EventScript_LegendaryLeaves
+	msgbox CeruleanCave_B1F_Text_MewtwoLeaves, MSGBOX_DEFAULT
 	release
 	end
+
+CeruleanCave_B1F_Text_MewtwoLeaves:
+	.string "MEWTWO rose into the dark, and was\n"
+	.string "gone.\p"
+	.string "It looked as though it might be smiling.\n"
+	.string "It's hard to tell. It will be back.$"

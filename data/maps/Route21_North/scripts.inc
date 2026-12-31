@@ -44,9 +44,10 @@ Route21_North_Text_SpencerDefeat:
 	.string "Ayah!$"
 
 Route21_North_Text_SpencerPostBattle:
-	.string "The sea's all right. Really, I'm on my\n"
-	.string "way to the mountains. I've been on my\l"
-	.string "way for a year.$"
+	.string "The sea is great and all, but I like the\n"
+	.string "mountains, too.\p"
+	.string "I was on my way to the mountains,\n"
+	.string "actually.$"
 
 Route21_North_EventScript_Spencer::
 	trainerbattle_single TRAINER_SWIMMER_MALE_SPENCER, Route21_North_Text_SpencerIntro, Route21_North_Text_SpencerDefeat
@@ -65,9 +66,8 @@ Route21_North_Text_LilDefeat:
 	.string "LIL: Oh, see? We lost. …Again?$"
 
 Route21_North_Text_LilPostBattle:
-	.string "LIL: He dragged me out here all last\n"
-	.string "summer. This year I packed the bag.\l"
-	.string "Don't tell him.$"
+	.string "LIL: He always drags me out here. This\n"
+	.string "time I packed the bag. Don't tell him.$"
 
 Route21_North_EventScript_Lil::
 	trainerbattle_double TRAINER_SIS_AND_BRO_LIL_IAN, Route21_North_Text_LilIntro, Route21_North_Text_LilDefeat, Route21_North_Text_LilNotEnough

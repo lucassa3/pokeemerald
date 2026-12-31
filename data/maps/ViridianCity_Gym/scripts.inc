@@ -59,7 +59,7 @@ ViridianCity_Gym_Text_GiovanniStay:
 	.string "GIOVANNI: To lose, and stay in the room.\p"
 	.string "…\p"
 	.string "Here. It was made to be given away.\n"
-	.string "I've carried it for a year.$"
+	.string "I've carried it long enough.$"
 
 ViridianCity_Gym_Text_GiovanniBadge:
 	.string "{PLAYER} received the EARTH BADGE from\n"
@@ -100,7 +100,7 @@ ViridianCity_Gym_Text_WellWait:
 ViridianCity_Gym_Text_GruntHome:
 	.string "GRUNT: …Home?\p"
 	.string "GRUNT: My mom kept my room. I've got a\n"
-	.string "bus timetable. I've had it for a year.$"
+	.string "bus timetable. I know it by heart.$"
 
 ViridianCity_Gym_Text_AdminBall:
 	.string "ADMIN: Then what about this? I got it\n"
@@ -169,6 +169,10 @@ ViridianCity_Gym_EventScript_GiovanniBattle::
 	giveitem ITEM_TM26
 	setflag FLAG_RECEIVED_TM26_FROM_GIOVANNI
 	msgbox ViridianCity_Gym_Text_GiovanniExplainTM, MSGBOX_DEFAULT
+	msgbox ViridianCity_Gym_Text_GiovanniBone, MSGBOX_DEFAULT
+	giveitem ITEM_THICK_CLUB
+	call_if_eq VAR_RESULT, FALSE, ViridianCity_Gym_EventScript_BoneToPC
+	msgbox ViridianCity_Gym_Text_GiovanniExplainBone, MSGBOX_DEFAULT
 	closemessage
 	delay 30
 	playse SE_DOOR
@@ -344,3 +348,21 @@ ViridianCity_Gym_EventScript_DadAgain::
 	msgbox ViridianCity_Gym_Text_DadAgain, MSGBOX_DEFAULT
 	release
 	end
+
+ViridianCity_Gym_EventScript_BoneToPC::
+	addpcitem ITEM_THICK_CLUB
+	msgbox ViridianCity_Gym_Text_BoneToPC, MSGBOX_DEFAULT
+	return
+
+ViridianCity_Gym_Text_BoneToPC:
+	.string "The BAG is full. The THICK CLUB was sent\n"
+	.string "to the PC.$"
+
+ViridianCity_Gym_Text_GiovanniBone:
+	.string "GIOVANNI: …And a bone. TEAM ROCKET sold\n"
+	.string "hundreds. I kept this one on my desk.$"
+
+ViridianCity_Gym_Text_GiovanniExplainBone:
+	.string "GIOVANNI: It was never mine. A CUBONE\n"
+	.string "should have it.\p"
+	.string "They don't let me come near.$"

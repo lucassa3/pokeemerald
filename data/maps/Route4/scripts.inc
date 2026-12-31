@@ -77,7 +77,7 @@ Route4_Text_MegaPunchTutorThanks:
 	.string "Now, we are comrades in the way of\n"
 	.string "punching!\p"
 	.string "Don't tell the kicking fool over there.\n"
-	.string "We haven't spoken in a year.\p"
+	.string "We aren't speaking.\p"
 	.string "…How is he, by the way?$"
 
 Route4_EventScript_MegaPunchTutor::

@@ -45,7 +45,7 @@ SilphCo_3F_Text_GruntDefeat:
 	.string "After me, then.$"
 
 SilphCo_3F_Text_GruntPostBattle:
-	.string "Last year there were four of us on each\n"
+	.string "There used to be four of us on each\n"
 	.string "floor. You couldn't get to the coffee.\p"
 	.string "I've got my own mug here now. The\n"
 	.string "WORKERS gave it to me.$"

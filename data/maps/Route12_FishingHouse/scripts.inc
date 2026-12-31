@@ -5,8 +5,8 @@ Route12_FishingHouse_MapScripts::
 Route12_FishingHouse_Text_FishingGuruBrotherAsk:
 	.string "I'm the FISHING GURU's younger\n"
 	.string "brother. I simply looove fishing!\p"
-	.string "They took my boardwalk away for a year.\n"
-	.string "I fished out of the window.\p"
+	.string "When they took my boardwalk away, I\n"
+	.string "fished out of the window.\p"
 	.string "Tell me, do you like to fish?$"
 
 Route12_FishingHouse_Text_FishingGuruBrotherNo:
@@ -135,8 +135,8 @@ Route12_FishingHouse_Text_Record:
 	.string "Caught by {PLAYER}.$"
 
 Route12_FishingHouse_Text_NoRecord:
-	.string "It's a chart for records. All of last\n"
-	.string "year's have been crossed out.\p"
+	.string "It's a chart for records. The old ones\n"
+	.string "have all been crossed out.\p"
 	.string "“He took it with him,” it says. “Quite\n"
 	.string "right.”$"
 

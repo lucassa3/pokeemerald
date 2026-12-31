@@ -12,9 +12,6 @@ Route2_EastBuilding_Text_CanGetThroughRockTunnel:
 
 Route2_EastBuilding_Text_AideAsk:
 	.string "Hi! I'm one of PROF. OAK's AIDES.\p"
-	.string "Last year, I gave a trainer something\n"
-	.string "for his POKéDEX right here. He nodded\l"
-	.string "at me!\p"
 	.string "If your POKéDEX has data on\n"
 	.string "{STR_VAR_1} kinds of POKéMON, I have\l"
 	.string "{STR_VAR_2} for you.\p"
@@ -32,10 +29,10 @@ Route2_EastBuilding_Text_AideThanks:
 	.string "to that!$"
 
 Route2_EastBuilding_Text_AideAfter:
-	.string "A POKéMON holding LEFTOVERS gets some\n"
-	.string "HP back every turn.\p"
-	.string "They're not from my sandwiches. I\n"
-	.string "promise.$"
+	.string "SILVERPOWDER makes BUG-type moves\n"
+	.string "stronger.\p"
+	.string "It comes off the BUTTERFREE in the\n"
+	.string "forest. It won't come off my coat.$"
 
 Route2_EastBuilding_EventScript_Aide::
 	lock
@@ -45,7 +42,7 @@ Route2_EastBuilding_EventScript_Aide::
 	msgbox Route2_EastBuilding_Text_AideAsk, MSGBOX_DEFAULT
 	goto_if_lt VAR_0x8006, 80, Route2_EastBuilding_EventScript_AideFew
 	msgbox Route2_EastBuilding_Text_AideThanks, MSGBOX_DEFAULT
-	giveitem ITEM_LEFTOVERS
+	giveitem ITEM_SILVER_POWDER
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_RECEIVED_ROUTE2_AIDE_GIFT
 	release
@@ -55,7 +52,7 @@ Route2_EastBuilding_EventScript_AideNumbers::
 	setvar VAR_0x8004, 1  @ The National Pokédex
 	specialvar VAR_RESULT, ScriptGetPokedexInfo
 	buffernumberstring STR_VAR_1, 80
-	bufferitemname STR_VAR_2, ITEM_LEFTOVERS
+	bufferitemname STR_VAR_2, ITEM_SILVER_POWDER
 	buffernumberstring STR_VAR_3, VAR_0x8006
 	return
 

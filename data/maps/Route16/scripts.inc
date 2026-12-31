@@ -109,8 +109,8 @@ Route16_EventScript_RouteSign::
 	end
 
 Route16_Text_LeaIntro:
-	.string "LEA: We've been in love for a whole\n"
-	.string "year. It only gets worse!$"
+	.string "LEA: Sometimes, the intensity of our\n"
+	.string "love scares me.$"
 
 Route16_Text_LeaDefeat:
 	.string "LEA: Ohh! But JED looks cool even in a\n"
@@ -140,8 +140,8 @@ Route16_Text_JedDefeat:
 	.string "loser! Again!$"
 
 Route16_Text_JedPostBattle:
-	.string "JED: Last year I thought she would mind\n"
-	.string "it when I lost.$"
+	.string "JED: I used to think she would mind it\n"
+	.string "when I lost.$"
 
 Route16_Text_JedNotEnough:
 	.string "JED: You have just one POKéMON? Is\n"
@@ -166,8 +166,8 @@ Route16_EventScript_GetOnBike::
 
 Route16_Text_LaoIntro:
 	.string "The road's open! The road's OPEN!\p"
-	.string "I've been revving in my mother's\n"
-	.string "garage for a year!$"
+	.string "I've been stuck revving in my mother's\n"
+	.string "garage!$"
 
 Route16_Text_LaoDefeat:
 	.string "Out of gas!$"
@@ -230,9 +230,9 @@ Route16_EventScript_Hideo::
 	end
 
 Route16_Text_RubenIntro:
-	.string "Last year we picked on anybody who\n"
-	.string "came by. Then a kid went through all of\l"
-	.string "us without a word.\p"
+	.string "We used to pick on anybody who came by.\n"
+	.string "Then a kid went through all of us\l"
+	.string "without a word.\p"
 	.string "Now we only do it by appointment.$"
 
 Route16_Text_RubenDefeat:

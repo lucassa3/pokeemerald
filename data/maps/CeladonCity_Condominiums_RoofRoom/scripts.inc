@@ -5,8 +5,8 @@ CeladonCity_Condominiums_RoofRoom_MapScripts::
 CeladonCity_Condominiums_RoofRoom_Text_BlackBelt:
 	.string "There is nothing that I don't know! It\n"
 	.string "says so on the door.\p"
-	.string "…There's one thing. There were two\n"
-	.string "BALLS on the table last year.\p"
+	.string "…There's one thing. There used to be\n"
+	.string "two BALLS on this table.\p"
 	.string "A boy in a red cap took one. Then he\n"
 	.string "looked at the other one for a long time.\p"
 	.string "I don't know why he left it. I've kept\n"

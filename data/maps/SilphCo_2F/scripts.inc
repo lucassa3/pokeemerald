@@ -46,10 +46,10 @@ SilphCo_2F_EventScript_Jerry::
 	end
 
 SilphCo_2F_Text_ThunderWaveTutorAsk:
-	.string "…I hid under this desk last year, when\n"
+	.string "…I hid under this desk the first time\n"
 	.string "they came. All day.\p"
-	.string "This year one of them knocked first,\n"
-	.string "and asked if I'd like the light left on.\p"
+	.string "This time one of them knocked, and\n"
+	.string "asked if I'd like the light left on.\p"
 	.string "Oh! I can teach one of your POKéMON\n"
 	.string "THUNDER WAVE. It's what I'd have used.\l"
 	.string "If I'd come out.$"

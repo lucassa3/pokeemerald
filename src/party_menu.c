@@ -2060,11 +2060,29 @@ static u8 CanMonLearnTMTutor(struct Pokemon *mon, u16 item, u8 tutor)
 
 static u16 GetTutorMove(u8 tutor)
 {
+    switch (tutor)
+    {
+    case TUTOR_MOVE_FRENZY_PLANT:
+        return MOVE_FRENZY_PLANT;
+    case TUTOR_MOVE_BLAST_BURN:
+        return MOVE_BLAST_BURN;
+    case TUTOR_MOVE_HYDRO_CANNON:
+        return MOVE_HYDRO_CANNON;
+    }
     return gTutorMoves[tutor];
 }
 
 static bool8 CanLearnTutorMove(u16 species, u8 tutor)
 {
+    switch (tutor)
+    {
+    case TUTOR_MOVE_FRENZY_PLANT:
+        return species == SPECIES_VENUSAUR || species == SPECIES_MEGANIUM || species == SPECIES_SCEPTILE;
+    case TUTOR_MOVE_BLAST_BURN:
+        return species == SPECIES_CHARIZARD || species == SPECIES_TYPHLOSION || species == SPECIES_BLAZIKEN;
+    case TUTOR_MOVE_HYDRO_CANNON:
+        return species == SPECIES_BLASTOISE || species == SPECIES_FERALIGATR || species == SPECIES_SWAMPERT;
+    }
     if (sTutorLearnsets[species] & (1 << tutor))
         return TRUE;
     else

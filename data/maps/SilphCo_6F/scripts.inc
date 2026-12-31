@@ -60,8 +60,8 @@ SilphCo_6F_EventScript_WorkerM1Later::
 	end
 
 SilphCo_6F_Text_WorkerF1:
-	.string "I was scared of them for a year. I used\n"
-	.string "to dream about the boots.\p"
+	.string "I was so scared of them. I used to dream\n"
+	.string "about the boots.\p"
 	.string "Then one walks in here and he's got a\n"
 	.string "thread hanging off his sleeve. I nearly\l"
 	.string "fixed it.$"
@@ -116,9 +116,9 @@ SilphCo_6F_EventScript_WorkerM3Later::
 	end
 
 SilphCo_6F_Text_WorkerF2:
-	.string "He proposed to me on this floor last\n"
-	.string "year, when we were hostages! He said\l"
-	.string "there wasn't a better time.\p"
+	.string "He proposed to me on this floor, when we\n"
+	.string "were hostages! He said there wasn't a\l"
+	.string "better time.\p"
 	.string "There was. It's been every day since.$"
 
 SilphCo_6F_EventScript_WorkerF2::

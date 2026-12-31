@@ -37,8 +37,8 @@ Route19_EventScript_Reece::
 	end
 
 Route19_Text_MatthewIntro:
-	.string "I raced a DEWGONG last summer! It let me\n"
-	.string "win!$"
+	.string "I love swimming! I raced a DEWGONG once!\n"
+	.string "It let me win!$"
 
 Route19_Text_MatthewDefeat:
 	.string "You didn't let me!$"
@@ -112,8 +112,10 @@ Route19_Text_AnyaDefeat:
 	.string "Splash!$"
 
 Route19_Text_AnyaPostBattle:
-	.string "I meant to turn back last year. Then I\n"
-	.string "got the hang of floating.$"
+	.string "It's still a long way to the SEAFOAM\n"
+	.string "ISLANDS…\p"
+	.string "I meant to turn back. Then I got the\n"
+	.string "hang of floating.$"
 
 Route19_EventScript_Anya::
 	trainerbattle_single TRAINER_SWIMMER_FEMALE_ANYA, Route19_Text_AnyaIntro, Route19_Text_AnyaDefeat
@@ -146,9 +148,9 @@ Route19_Text_AxleDefeat:
 	.string "Treachery!$"
 
 Route19_Text_AxlePostBattle:
-	.string "My leg cramped up last year. A LAPRAS\n"
-	.string "put me on its back and took me to the\l"
-	.string "beach.\p"
+	.string "My leg cramped up out here once. A\n"
+	.string "LAPRAS put me on its back and took me\l"
+	.string "to the beach.\p"
 	.string "It wouldn't take any money.$"
 
 Route19_EventScript_Axle::

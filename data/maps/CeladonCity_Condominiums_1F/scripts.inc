@@ -58,9 +58,9 @@ CeladonCity_Condominiums_1F_Text_TeaWoman:
 CeladonCity_Condominiums_1F_Text_TeaWomanAfter:
 	.string "There. Nothing beats thirst like some\n"
 	.string "hot TEA.\p"
-	.string "I gave some to a boy in a red cap last\n"
-	.string "year. He carried it all the way to\l"
-	.string "SAFFRON and gave it to the guards.\p"
+	.string "I gave some to a boy in a red cap once.\n"
+	.string "He carried it all the way to SAFFRON and\l"
+	.string "gave it to the guards.\p"
 	.string "He never told me. The guards did.$"
 
 CeladonCity_Condominiums_1F_EventScript_TeaWoman::

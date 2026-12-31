@@ -1,0 +1,8 @@
+@ SevenIsland_TanobyRuins_LiptooChamber, ported from FireRed (porting/)
+SevenIsland_TanobyRuins_LiptooChamber_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SevenIsland_TanobyRuins_LiptooChamber_OnTransition
+	.byte 0
+
+SevenIsland_TanobyRuins_LiptooChamber_OnTransition::
+	call Sevii_EventScript_TryDarkenRuins
+	end

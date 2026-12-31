@@ -83,10 +83,10 @@ SaffronCity_EventScript_WorkerMLater::
 	end
 
 SaffronCity_Text_Man:
-	.string "Last year they stood on every corner.\n"
-	.string "You couldn't buy bread.\p"
-	.string "This year there's one, at the door. I\n"
-	.string "asked him where the others were.\p"
+	.string "They used to stand on every corner. You\n"
+	.string "couldn't buy bread.\p"
+	.string "Now there's one, at the door. I asked\n"
+	.string "him where the others were.\p"
 	.string "He said that he was hoping I knew.$"
 
 SaffronCity_Text_ManLater:
@@ -178,9 +178,10 @@ SaffronCity_EventScript_GymSign::
 	end
 
 SaffronCity_Text_SilphProductSign:
-	.string "SILPH CO.'s latest product!\n"
-	.string "Release to be determined…\p"
-	.string "It's said that since last year.$"
+	.string "SILPH CO.'s latest product! Release to\n"
+	.string "be determined…\p"
+	.string "“To be determined” has had a fresh\n"
+	.string "coat of paint.$"
 
 SaffronCity_EventScript_SilphProductSign::
 	msgbox SaffronCity_Text_SilphProductSign, MSGBOX_SIGN

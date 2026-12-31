@@ -56,9 +56,8 @@ Route18_EventScript_Ramiro::
 	end
 
 Route18_Text_JacobIntro:
-	.string "This is my turf! I've been telling\n"
-	.string "people so for a year, and it's never\l"
-	.string "once been true!$"
+	.string "This is my turf! Get out of here!\p"
+	.string "…That has never once worked!$"
 
 Route18_Text_JacobDefeat:
 	.string "It's yours, then!$"

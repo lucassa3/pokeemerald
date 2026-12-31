@@ -16,9 +16,8 @@ PalletTown_RivalsHouse_Text_DaisyHello:
 PalletTown_RivalsHouse_Text_DaisyOffer:
 	.string "DAISY: Grandpa gave you a POKéMON when\n"
 	.string "you arrived, didn't he?\p"
-	.string "There were three on his table last year.\n"
-	.string "There are always three. He can't help\l"
-	.string "it.\p"
+	.string "There are always three on his table. He\n"
+	.string "can't help it.\p"
 	.string "These two have been living with me. One\n"
 	.string "of them would like to see the world.\l"
 	.string "Which one? You tell me!$"

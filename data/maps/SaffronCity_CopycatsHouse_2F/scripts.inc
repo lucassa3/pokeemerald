@@ -16,9 +16,9 @@ SaffronCity_CopycatsHouse_2F_Text_Hi:
 	.string "how he goes.$"
 
 SaffronCity_CopycatsHouse_2F_Text_WantDoll:
-	.string "COPYCAT: He gave me a POKé DOLL last\n"
-	.string "year. CLEFAIRY! I hugged it until its\l"
-	.string "ear came off.\p"
+	.string "COPYCAT: He gave me a POKé DOLL once.\n"
+	.string "CLEFAIRY! I hugged it until its ear came\l"
+	.string "off.\p"
 	.string "I wish I had another one. Then I'd have\n"
 	.string "somebody to show it to.$"
 

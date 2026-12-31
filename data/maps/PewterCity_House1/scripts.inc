@@ -39,6 +39,6 @@ PewterCity_House1_Text_TradeMonsAreFinicky:
 	.string "Our NIDORAN came to us in a trade. It\n"
 	.string "was so finicky at first!\p"
 	.string "We never did get any BADGES. We just\n"
-	.string "said “sit” every day for a year.\p"
+	.string "say “sit” every day.\p"
 	.string "Watch! It sits now!\p"
 	.string "…Sometimes.$"

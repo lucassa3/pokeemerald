@@ -5,7 +5,7 @@ CeladonCity_GameCorner_PrizeRoom_MapScripts::
 CeladonCity_GameCorner_PrizeRoom_Text_BaldingMan:
 	.string "I sure do fancy that PORYGON! I'm\n"
 	.string "nearly there.\p"
-	.string "I was nearly there last year, too.$"
+	.string "My wife says I live nearly there.$"
 
 CeladonCity_GameCorner_PrizeRoom_EventScript_BaldingMan::
 	msgbox CeladonCity_GameCorner_PrizeRoom_Text_BaldingMan, MSGBOX_NPC
@@ -92,7 +92,7 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_PrizeClerkItems::
 	case 1, CeladonCity_GameCorner_PrizeRoom_EventScript_MiracleSeed
 	case 2, CeladonCity_GameCorner_PrizeRoom_EventScript_Charcoal
 	case 3, CeladonCity_GameCorner_PrizeRoom_EventScript_MysticWater
-	case 4, CeladonCity_GameCorner_PrizeRoom_EventScript_LightBall
+	case 4, CeladonCity_GameCorner_PrizeRoom_EventScript_YellowFlute
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
 	end
 
@@ -386,19 +386,19 @@ CeladonCity_GameCorner_PrizeRoom_EventScript_MysticWater::
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
 	end
 
-CeladonCity_GameCorner_PrizeRoom_EventScript_LightBall::
-	bufferitemname STR_VAR_1, ITEM_LIGHT_BALL
+CeladonCity_GameCorner_PrizeRoom_EventScript_YellowFlute::
+	bufferitemname STR_VAR_1, ITEM_YELLOW_FLUTE
 	msgbox CeladonCity_GameCorner_PrizeRoom_Text_YouWant, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
 	checkcoins VAR_RESULT
-	goto_if_lt VAR_RESULT, 1500, CeladonCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoins
-	checkitemspace ITEM_LIGHT_BALL
+	goto_if_lt VAR_RESULT, 1600, CeladonCity_GameCorner_PrizeRoom_EventScript_NotEnoughCoins
+	checkitemspace ITEM_YELLOW_FLUTE
 	goto_if_eq VAR_RESULT, FALSE, CeladonCity_GameCorner_PrizeRoom_EventScript_NoRoom
-	removecoins 1500
+	removecoins 1600
 	updatecoinsbox 1, 1
 	playse SE_SHOP
 	msgbox CeladonCity_GameCorner_PrizeRoom_Text_HereYouGo, MSGBOX_DEFAULT
-	giveitem ITEM_LIGHT_BALL
+	giveitem ITEM_YELLOW_FLUTE
 	goto CeladonCity_GameCorner_PrizeRoom_EventScript_EndPrizeExchange
 	end
 

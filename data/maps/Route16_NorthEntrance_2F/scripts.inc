@@ -45,7 +45,7 @@ Route16_NorthEntrance_2F_Text_AideAsk:
 	.string "OAK's AIDES. There are more of us than\l"
 	.string "you'd think.\p"
 	.string "If your POKéDEX has data on\n"
-	.string "{STR_VAR_1} kinds of POKéMON, I have an\l"
+	.string "{STR_VAR_1} kinds of POKéMON, I have a\l"
 	.string "{STR_VAR_2} for you.\p"
 	.string "Let's see…$"
 
@@ -60,10 +60,11 @@ Route16_NorthEntrance_2F_Text_AideThanks:
 	.string "Congratulations! Here you go!$"
 
 Route16_NorthEntrance_2F_Text_AideAfter:
-	.string "If a POKéMON holds the AMULET COIN in\n"
-	.string "battle, you earn more money.\p"
-	.string "The PROFESSOR says that money isn't\n"
-	.string "everything. He gives these away.$"
+	.string "A POKéMON in a pinch eats its LIECHI\n"
+	.string "BERRY, and its ATTACK goes up.\p"
+	.string "The PROFESSOR says that it comes from\n"
+	.string "an island that isn't always there. I've\l"
+	.string "stopped asking.$"
 
 Route16_NorthEntrance_2F_EventScript_Aide::
 	lock
@@ -73,7 +74,7 @@ Route16_NorthEntrance_2F_EventScript_Aide::
 	msgbox Route16_NorthEntrance_2F_Text_AideAsk, MSGBOX_DEFAULT
 	goto_if_lt VAR_0x8006, 100, Route16_NorthEntrance_2F_EventScript_AideFew
 	msgbox Route16_NorthEntrance_2F_Text_AideThanks, MSGBOX_DEFAULT
-	giveitem ITEM_AMULET_COIN
+	giveitem ITEM_LIECHI_BERRY
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_RECEIVED_ROUTE16_AIDE_GIFT
 	release
@@ -83,7 +84,7 @@ Route16_NorthEntrance_2F_EventScript_AideNumbers::
 	setvar VAR_0x8004, 1  @ The National Pokédex
 	specialvar VAR_RESULT, ScriptGetPokedexInfo
 	buffernumberstring STR_VAR_1, 100
-	bufferitemname STR_VAR_2, ITEM_AMULET_COIN
+	bufferitemname STR_VAR_2, ITEM_LIECHI_BERRY
 	buffernumberstring STR_VAR_3, VAR_0x8006
 	return
 

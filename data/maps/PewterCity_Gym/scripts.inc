@@ -17,13 +17,13 @@ PewterCity_Gym_Text_LiamDefeat:
 	.string "Darn! Only nine thousand…$"
 
 PewterCity_Gym_Text_LiamPostBattle:
-	.string "A whole year, and I'm still the one\n"
-	.string "everybody beats before BROCK.\p"
+	.string "I'm still the one everybody beats\n"
+	.string "before BROCK.\p"
 	.string "He says a wall needs a doorstep.$"
 
 PewterCity_Gym_EventScript_Brock::
 	trainerbattle_single TRAINER_LEADER_BROCK, PewterCity_Gym_Text_BrockIntro, PewterCity_Gym_Text_BrockDefeat, PewterCity_Gym_EventScript_BrockDefeated, NO_MUSIC
-	goto_if_unset FLAG_RECEIVED_TM39_FROM_BROCK, PewterCity_Gym_EventScript_GiveTM39
+	goto_if_unset FLAG_RECEIVED_GIFT_FROM_BROCK, PewterCity_Gym_EventScript_GiveGift
 	msgbox PewterCity_Gym_Text_BrockPostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -35,15 +35,15 @@ PewterCity_Gym_EventScript_BrockDefeated::
 	setflag FLAG_KANTO_BADGE01_GET
 	settrainerflag TRAINER_CAMPER_LIAM
 	msgbox PewterCity_Gym_Text_FirstWall, MSGBOX_DEFAULT
-	goto PewterCity_Gym_EventScript_GiveTM39
+	goto PewterCity_Gym_EventScript_GiveGift
 	end
 
-PewterCity_Gym_EventScript_GiveTM39::
+PewterCity_Gym_EventScript_GiveGift::
 	msgbox PewterCity_Gym_Text_TakeThisWithYou, MSGBOX_DEFAULT
-	giveitem ITEM_TM39
+	giveitem ITEM_METAL_COAT
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_RECEIVED_TM39_FROM_BROCK
-	msgbox PewterCity_Gym_Text_ExplainTM39, MSGBOX_DEFAULT
+	setflag FLAG_RECEIVED_GIFT_FROM_BROCK
+	msgbox PewterCity_Gym_Text_ExplainGift, MSGBOX_DEFAULT
 	release
 	end
 
@@ -83,14 +83,14 @@ PewterCity_Gym_Text_FirstWall:
 PewterCity_Gym_Text_TakeThisWithYou:
 	.string "BROCK: Heheh… Sorry. I don't usually…\n"
 	.string "Fuhaha!\p"
-	.string "Fuhahahaha! Here! T-take this TM!\n"
-	.string "Quick! Before I… FUHAHAHAHA!$"
+	.string "Fuhahahaha! Here! T-take this! Quick!\n"
+	.string "Before I… FUHAHAHAHA!$"
 
-PewterCity_Gym_Text_ExplainTM39:
-	.string "BROCK: It's… hee hee… TM39. ROCK TOMB.\p"
-	.string "It h-hurls boulders and lowers the\n"
-	.string "foe's SPEED…\p"
-	.string "Behind the BUG CATCHERS! FUHAHAHAHA!$"
+PewterCity_Gym_Text_ExplainGift:
+	.string "BROCK: It's… hee hee… a METAL COAT.\p"
+	.string "It m-makes STEEL-type moves stronger.\n"
+	.string "My ONIX never would put it on…\p"
+	.string "It's t-ticklish! FUHAHAHAHA!$"
 
 PewterCity_Gym_Text_BrockPostBattle:
 	.string "BROCK: …Whew. All right. I'm fine now.\p"
@@ -120,8 +120,8 @@ PewterCity_Gym_Text_GymGuyAdvice:
 	.string "BROCK uses ROCK-type POKéMON. They're\n"
 	.string "tough, but they can't stand WATER or\l"
 	.string "GRASS.\p"
-	.string "A FIRE-type starter had an awful time\n"
-	.string "in here last year. The rest is history!$"
+	.string "FIRE types have an awful time in here.\n"
+	.string "Some of them come back for more!$"
 
 PewterCity_Gym_Text_GymGuyPostVictory:
 	.string "You beat BROCK! Just as I thought!\p"

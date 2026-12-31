@@ -189,6 +189,6 @@ Route25_EventScript_Beauty::
 	msgbox Route25_Text_Beauty, MSGBOX_NPC
 	end
 
-Route25_EventScript_ItemTM43::
-	finditem ITEM_TM_SECRET_POWER
+Route25_EventScript_ItemTM19::
+	finditem ITEM_TM19
 	end

@@ -49,7 +49,7 @@ CinnabarIsland_Gym_OnLoadOpenDoor6::
 
 CinnabarIsland_Gym_EventScript_Blaine::
 	trainerbattle_single TRAINER_LEADER_BLAINE, CinnabarIsland_Gym_Text_BlaineIntro, CinnabarIsland_Gym_Text_BlaineDefeat, CinnabarIsland_Gym_EventScript_BlaineDefeated, NO_MUSIC
-	goto_if_unset FLAG_RECEIVED_TM38_FROM_BLAINE, CinnabarIsland_Gym_EventScript_GiveTM
+	goto_if_unset FLAG_RECEIVED_GIFT_FROM_BLAINE, CinnabarIsland_Gym_EventScript_GiveGift
 	goto_if_eq VAR_LAB_PHOTO_STATE, 0, CinnabarIsland_Gym_EventScript_BlainePhoto
 	goto_if_ge VAR_LAB_PHOTO_STATE, 2, CinnabarIsland_Gym_EventScript_BlaineDelivered
 	msgbox CinnabarIsland_Gym_Text_BlaineLater, MSGBOX_DEFAULT
@@ -665,7 +665,7 @@ CinnabarIsland_Gym_Text_ErikPostBattle:
 
 CinnabarIsland_Gym_Text_QuinnIntro:
 	.string "I was a thief, but I went straight as a\n"
-	.string "TRAINER. A whole year now!$"
+	.string "TRAINER.$"
 
 CinnabarIsland_Gym_Text_QuinnDefeat:
 	.string "I surrender!$"
@@ -824,13 +824,17 @@ CinnabarIsland_Gym_Text_BlaineAboutBadge:
 	.string "know the right answer? Hah! It has\l"
 	.string "none! Nor do I!$"
 
-CinnabarIsland_Gym_Text_BlaineTakeTM:
-	.string "Here! You can have this, too!$"
+CinnabarIsland_Gym_Text_BlaineTakeGift:
+	.string "Hah! I said that not even ashes\n"
+	.string "remained. I lied! Here!$"
 
-CinnabarIsland_Gym_Text_BlaineExplainTM:
-	.string "TM38 contains FIRE BLAST, the ultimate\n"
-	.string "fire technique. Don't waste it on WATER\l"
-	.string "POKéMON.$"
+CinnabarIsland_Gym_Text_BlaineExplainGift:
+	.string "SACRED ASH! It wakes up every POKéMON\n"
+	.string "in your party that has fainted. But only\l"
+	.string "once!\p"
+	.string "I found it after the volcano blew. It\n"
+	.string "was the only thing on the whole island\l"
+	.string "that wasn't burning.$"
 
 CinnabarIsland_Gym_EventScript_BlaineDefeated::
 	message CinnabarIsland_Gym_Text_BlaineBadge
@@ -845,15 +849,15 @@ CinnabarIsland_Gym_EventScript_BlaineDefeated::
 	settrainerflag TRAINER_BURGLAR_RAMON
 	settrainerflag TRAINER_BURGLAR_DUSTY
 	msgbox CinnabarIsland_Gym_Text_BlaineAboutBadge, MSGBOX_DEFAULT
-	goto CinnabarIsland_Gym_EventScript_GiveTM
+	goto CinnabarIsland_Gym_EventScript_GiveGift
 	end
 
-CinnabarIsland_Gym_EventScript_GiveTM::
-	msgbox CinnabarIsland_Gym_Text_BlaineTakeTM, MSGBOX_DEFAULT
-	giveitem ITEM_TM38
+CinnabarIsland_Gym_EventScript_GiveGift::
+	msgbox CinnabarIsland_Gym_Text_BlaineTakeGift, MSGBOX_DEFAULT
+	giveitem ITEM_SACRED_ASH
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_RECEIVED_TM38_FROM_BLAINE
-	msgbox CinnabarIsland_Gym_Text_BlaineExplainTM, MSGBOX_DEFAULT
+	setflag FLAG_RECEIVED_GIFT_FROM_BLAINE
+	msgbox CinnabarIsland_Gym_Text_BlaineExplainGift, MSGBOX_DEFAULT
 	goto CinnabarIsland_Gym_EventScript_BlainePhoto
 	end
 

@@ -47,8 +47,7 @@ Route2_EventScript_OldMan::
 	end
 
 Route2_Text_OldMansGranddaughter:
-	.string "He gets like this. It was worse last\n"
-	.string "year.\p"
+	.string "He gets like this without his coffee.\p"
 	.string "It's a long walk to the shop and back,\n"
 	.string "and he won't be hurried.\p"
 	.string "Once he's had a cup, he'll show you how\n"

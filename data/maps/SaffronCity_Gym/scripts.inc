@@ -155,14 +155,14 @@ SaffronCity_Gym_Text_SabrinaAboutBadge:
 	.string "I can see it, sometimes. I no longer say.\p"
 	.string "They would stop living until then.$"
 
-SaffronCity_Gym_Text_SabrinaTakeTM:
+SaffronCity_Gym_Text_SabrinaTakeGift:
 	.string "You're about to ask me what's next.\n"
 	.string "You'll like this better.$"
 
-SaffronCity_Gym_Text_SabrinaExplainTM:
-	.string "TM04 is CALM MIND. It raises SP. ATK and\n"
-	.string "SP. DEF. It's what I do instead of\l"
-	.string "answering the telephone.\p"
+SaffronCity_Gym_Text_SabrinaExplainGift:
+	.string "It's a TWISTEDSPOON. It makes\n"
+	.string "PSYCHIC-type moves stronger. It was\l"
+	.string "straight when I was six.\p"
 	.string "Your road goes south now. The guards on\n"
 	.string "ROUTE 12 will let you onto the water,\l"
 	.string "and the hedges are up on CYCLING ROAD.\p"
@@ -179,7 +179,7 @@ SaffronCity_Gym_Text_SabrinaLater:
 
 SaffronCity_Gym_EventScript_Sabrina::
 	trainerbattle_single TRAINER_LEADER_SABRINA, SaffronCity_Gym_Text_SabrinaIntro, SaffronCity_Gym_Text_SabrinaDefeat, SaffronCity_Gym_EventScript_SabrinaDefeated, NO_MUSIC
-	goto_if_unset FLAG_RECEIVED_TM04_FROM_SABRINA, SaffronCity_Gym_EventScript_GiveTM
+	goto_if_unset FLAG_RECEIVED_GIFT_FROM_SABRINA, SaffronCity_Gym_EventScript_GiveGift
 	msgbox SaffronCity_Gym_Text_SabrinaLater, MSGBOX_DEFAULT
 	release
 	end
@@ -197,15 +197,15 @@ SaffronCity_Gym_EventScript_SabrinaDefeated::
 	settrainerflag TRAINER_CHANNELER_STACY
 	settrainerflag TRAINER_CHANNELER_TASHA
 	msgbox SaffronCity_Gym_Text_SabrinaAboutBadge, MSGBOX_DEFAULT
-	goto SaffronCity_Gym_EventScript_GiveTM
+	goto SaffronCity_Gym_EventScript_GiveGift
 	end
 
-SaffronCity_Gym_EventScript_GiveTM::
-	msgbox SaffronCity_Gym_Text_SabrinaTakeTM, MSGBOX_DEFAULT
-	giveitem ITEM_TM04
+SaffronCity_Gym_EventScript_GiveGift::
+	msgbox SaffronCity_Gym_Text_SabrinaTakeGift, MSGBOX_DEFAULT
+	giveitem ITEM_TWISTED_SPOON
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_RECEIVED_TM04_FROM_SABRINA
-	msgbox SaffronCity_Gym_Text_SabrinaExplainTM, MSGBOX_DEFAULT
+	setflag FLAG_RECEIVED_GIFT_FROM_SABRINA
+	msgbox SaffronCity_Gym_Text_SabrinaExplainGift, MSGBOX_DEFAULT
 	release
 	end
 

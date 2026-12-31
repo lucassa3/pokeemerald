@@ -25,8 +25,8 @@ Route15_WestEntrance_2F_Text_AideThanks:
 Route15_WestEntrance_2F_Text_AideAfter:
 	.string "A POKéMON that holds an EXP. SHARE\n"
 	.string "learns from battles it only watched.\p"
-	.string "I've watched this road for a year. I\n"
-	.string "feel that I could take a GYM.$"
+	.string "I watch this road all day. I feel that I\n"
+	.string "could take a GYM.$"
 
 Route15_WestEntrance_2F_EventScript_Aide::
 	lock

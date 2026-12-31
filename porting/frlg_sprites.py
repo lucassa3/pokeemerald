@@ -13,6 +13,9 @@ Usage:  frlg_sprites.py <pokefirered_dir>
 
 Writes graphics/object_events/pics/kanto/, src/data/object_events/kanto_object_events.h and the block of
 OBJ_EVENT_GFX_FRLG_* IDs in include/constants/event_objects.h.
+
+Don't run it again as it is: six IDs it gave to sprites that no map uses were handed to Team Aqua, Team Magma, Archie
+and Maxie since (the end of kanto_object_events.h), and saves keep the IDs of the people on screen.
 """
 
 import os

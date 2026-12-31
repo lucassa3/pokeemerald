@@ -122,8 +122,8 @@ CeladonCity_DepartmentStore_3F_EventScript_CounterTutorDeclined::
 	end
 
 CeladonCity_DepartmentStore_3F_Text_GBAKid3:
-	.string "Last year my HAUNTER turned into a\n"
-	.string "GENGAR while I was trading it!\p"
+	.string "My HAUNTER turned into a GENGAR while I\n"
+	.string "was trading it!\p"
 	.string "I wanted a HAUNTER! I was so angry with\n"
 	.string "it.\p"
 	.string "…It's my best friend. Don't tell it I\n"
@@ -132,6 +132,5 @@ CeladonCity_DepartmentStore_3F_Text_GBAKid3:
 CeladonCity_DepartmentStore_3F_Text_GBAKid2:
 	.string "My buddy traded me his KANGASKHAN for\n"
 	.string "my HAUNTER.\p"
-	.string "He's been trying to trade it back for a\n"
-	.string "year. The KANGASKHAN won't get in the\l"
-	.string "BALL.$"
+	.string "He wants to trade it back now. The\n"
+	.string "KANGASKHAN won't get in the BALL.$"

@@ -18,12 +18,8 @@ VermilionCity_House1_EventScript_LikesToFish::
 
 VermilionCity_House1_Text_DoYouLikeToFish:
 	.string "I'm the FISHING GURU!\p"
-	.string "I simply looove fishing!\n"
-	.string "I can't bear to go without.\p"
-	.string "Last year I gave a boy my OLD ROD.\n"
-	.string "He looked at it a long, long time.\p"
-	.string "I never did find out if he liked\n"
-	.string "fishing.\p"
+	.string "I simply looove fishing! I can't bear to\n"
+	.string "go without.\p"
 	.string "Tell me, do you like to fish?$"
 
 VermilionCity_House1_Text_FishingIsAWayOfLife:

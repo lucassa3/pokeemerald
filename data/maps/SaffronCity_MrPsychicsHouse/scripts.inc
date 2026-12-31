@@ -10,10 +10,9 @@ SaffronCity_MrPsychicsHouse_Text_MrPsychicGift:
 SaffronCity_MrPsychicsHouse_Text_MrPsychicAfter:
 	.string "TM29 is PSYCHIC. It can lower the\n"
 	.string "target's SP. DEF.\p"
-	.string "A boy came in here last year. I said,\n"
-	.string "don't say a word! And he didn't! Not\l"
-	.string "one!\p"
-	.string "The best conversation I ever had.$"
+	.string "You were about to ask me what it does.\n"
+	.string "You see? We hardly need you here for\l"
+	.string "this.$"
 
 SaffronCity_MrPsychicsHouse_EventScript_MrPsychic::
 	lock

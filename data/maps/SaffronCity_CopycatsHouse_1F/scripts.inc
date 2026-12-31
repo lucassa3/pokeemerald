@@ -5,9 +5,9 @@ SaffronCity_CopycatsHouse_1F_MapScripts::
 SaffronCity_CopycatsHouse_1F_Text_CopycatsMom:
 	.string "My daughter likes to mimic people. It's\n"
 	.string "how she says hello.\p"
-	.string "She's been doing somebody new for a\n"
-	.string "year now. We can't tell who it is. It's\l"
-	.string "very quiet up there.$"
+	.string "She's doing somebody new these days.\n"
+	.string "We can't tell who it is. It's very quiet\l"
+	.string "up there.$"
 
 SaffronCity_CopycatsHouse_1F_EventScript_CopycatsMom::
 	msgbox SaffronCity_CopycatsHouse_1F_Text_CopycatsMom, MSGBOX_NPC

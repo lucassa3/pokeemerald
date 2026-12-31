@@ -9,7 +9,7 @@ Route12_NorthEntrance_1F_OnTransition::
 
 Route12_NorthEntrance_1F_Text_Shut:
 	.string "The boardwalk is closed! A SNORLAX\n"
-	.string "stood up on it last year.\p"
+	.string "stood up on it.\p"
 	.string "I measured the hole. It's bigger than\n"
 	.string "my house.\p"
 	.string "You can still go upstairs. The view is\n"

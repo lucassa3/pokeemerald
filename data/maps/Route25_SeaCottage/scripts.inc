@@ -14,6 +14,8 @@ Route25_SeaCottage_EventScript_Bill::
 	end
 
 Route25_SeaCottage_EventScript_BillAgain::
+	goto_if_set FLAG_RECEIVED_RAINBOW_PASS, Route25_SeaCottage_EventScript_BillAfterPass
+	goto_if_ge VAR_CERULEAN_CAVE_STATE, 4, Route25_SeaCottage_EventScript_BillPass
 	msgbox Route25_SeaCottage_Text_BillAgain, MSGBOX_DEFAULT
 	release
 	end
@@ -75,4 +77,49 @@ Route25_SeaCottage_Text_Teleporter:
 
 Route25_SeaCottage_EventScript_Teleporter::
 	msgbox Route25_SeaCottage_Text_Teleporter, MSGBOX_SIGN
+	end
+
+Route25_SeaCottage_Text_BillPass:
+	.string "{PLAYER}! I'm so glad that you're here!\n"
+	.string "I need somebody with strong POKéMON\l"
+	.string "and a little free time.\p"
+	.string "My friend CELIO runs the network from\n"
+	.string "the SEVII ISLANDS, and he was just\l"
+	.string "about to connect us to JOHTO. That\l"
+	.string "would make three regions!\p"
+	.string "It should have been working a week ago,\n"
+	.string "but all he wrote to me was “There is a\l"
+	.string "noise.” CELIO never writes short\l"
+	.string "letters, so I'm worried about him!\p"
+	.string "Please take this. I had it made for a\n"
+	.string "boy once, and he never came back to ask\l"
+	.string "for it.$"
+
+Route25_SeaCottage_Text_GotRainbowPass:
+	.string "{PLAYER} received the RAINBOW PASS\n"
+	.string "from BILL!$"
+
+Route25_SeaCottage_Text_BillAfterPass:
+	.string "The SEAGALLOP leaves from VERMILION\n"
+	.string "CITY, so talk to the sailor by the S.S.\l"
+	.string "ANNE.\p"
+	.string "You'll find CELIO in the POKéMON\n"
+	.string "CENTER on ONE ISLAND. He never goes\l"
+	.string "anywhere else, so please make sure that\l"
+	.string "he eats something!$"
+
+Route25_SeaCottage_EventScript_BillPass::
+	msgbox Route25_SeaCottage_Text_BillPass, MSGBOX_DEFAULT
+	setflag FLAG_RECEIVED_RAINBOW_PASS
+	playfanfare MUS_OBTAIN_ITEM
+	message Route25_SeaCottage_Text_GotRainbowPass
+	waitmessage
+	waitfanfare
+	msgbox Route25_SeaCottage_Text_BillAfterPass, MSGBOX_DEFAULT
+	release
+	end
+
+Route25_SeaCottage_EventScript_BillAfterPass::
+	msgbox Route25_SeaCottage_Text_BillAfterPass, MSGBOX_DEFAULT
+	release
 	end

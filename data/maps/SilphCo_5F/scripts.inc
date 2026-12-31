@@ -36,9 +36,9 @@ SilphCo_5F_Text_Grunt1Defeat:
 SilphCo_5F_Text_Grunt1Key:
 	.string "Here. It's the CARD KEY. It opens the\n"
 	.string "boardroom, on the eleventh floor.\p"
-	.string "I found it last year on this very spot. I\n"
-	.string "should have handed it in. I kept\l"
-	.string "thinking the BOSS would ask me for it.$"
+	.string "I found it on this very spot. I should\n"
+	.string "have handed it in. I kept thinking the\l"
+	.string "BOSS would ask me for it.$"
 
 SilphCo_5F_Text_Grunt1KeyAfter:
 	.string "He's up there, the one on the speakers.\n"
@@ -51,8 +51,8 @@ SilphCo_5F_Text_Grunt1KeyAfter:
 SilphCo_5F_Text_Grunt1PostBattle:
 	.string "Doors are easy. You hold them, and then\n"
 	.string "somebody thanks you.\p"
-	.string "I didn't know that. Last year I only\n"
-	.string "ever kicked them.$"
+	.string "I didn't know that. I only ever used to\n"
+	.string "kick them.$"
 
 SilphCo_5F_EventScript_Grunt1::
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_28, SilphCo_5F_Text_Grunt1Intro, SilphCo_5F_Text_Grunt1Defeat, SilphCo_5F_EventScript_Grunt1Defeated
@@ -91,10 +91,9 @@ SilphCo_5F_EventScript_Beau::
 	end
 
 SilphCo_5F_Text_DaltonIntro:
-	.string "TEAM ROCKET hired me last year to keep\n"
-	.string "the hostages calm. I juggled for nine\l"
-	.string "hours.\p"
-	.string "This year nobody hired me. I just came!\n"
+	.string "TEAM ROCKET hired me once to keep the\n"
+	.string "hostages calm. I juggled for nine hours.\p"
+	.string "This time nobody hired me. I just came!\n"
 	.string "Hup!$"
 
 SilphCo_5F_Text_DaltonDefeat:

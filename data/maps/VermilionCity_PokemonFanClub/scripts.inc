@@ -22,10 +22,10 @@ VermilionCity_PokemonFanClub_EventScript_AlreadyHeardStory::
 
 VermilionCity_PokemonFanClub_EventScript_ChairmanStory::
 	msgbox VermilionCity_PokemonFanClub_Text_ChairmansStory, MSGBOX_DEFAULT
-	giveitem ITEM_SOOTHE_BELL
+	giveitem ITEM_STICK
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_RECEIVED_FAN_CLUB_GIFT
-	msgbox VermilionCity_PokemonFanClub_Text_ExplainSootheBell, MSGBOX_DEFAULT
+	msgbox VermilionCity_PokemonFanClub_Text_ExplainStick, MSGBOX_DEFAULT
 	release
 	end
 
@@ -129,12 +129,14 @@ VermilionCity_PokemonFanClub_Text_ChairmansStory:
 	.string "Thanks for hearing me out!\n"
 	.string "I want you to have this!$"
 
-VermilionCity_PokemonFanClub_Text_ExplainSootheBell:
-	.string "RAPIDASH wore that as a PONYTA.\p"
-	.string "It doesn't need it anymore. It\n"
-	.string "knows I'm coming home.\p"
-	.string "Let one of yours hold it, and it\n"
-	.string "will grow fond of you quickly!$"
+VermilionCity_PokemonFanClub_Text_ExplainStick:
+	.string "RAPIDASH fetched that STICK for me! It\n"
+	.string "brings me one every single day!\p"
+	.string "A FARFETCH'D that holds it lands\n"
+	.string "critical hits all the time. Somebody in\l"
+	.string "town has one to trade.\p"
+	.string "I've got a whole shed of them, if you\n"
+	.string "need another. The sticks, I mean.$"
 
 VermilionCity_PokemonFanClub_Text_ComeBackToHearStory:
 	.string "Oh. Come back when you want to\n"

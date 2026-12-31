@@ -21,9 +21,9 @@ Route13_EventScript_Sebastian::
 	end
 
 Route13_Text_SusieIntro:
-	.string "They used to say that I was good for a\n"
-	.string "kid. This year they just say, “Oh no,\l"
-	.string "it's SUSIE.”$"
+	.string "I'm told I'm good for a kid.\p"
+	.string "Lately they just say, “Oh no, it's\n"
+	.string "SUSIE.”$"
 
 Route13_Text_SusieDefeat:
 	.string "Oh no.$"
@@ -124,10 +124,9 @@ Route13_EventScript_Lola::
 	end
 
 Route13_Text_SheilaIntro:
-	.string "Last year I told people that I picked\n"
-	.string "mine for their looks.\p"
-	.string "I'd only been a TRAINER for a week. I\n"
-	.string "didn't want to say that I was nervous.$"
+	.string "I tell people that I picked my POKéMON\n"
+	.string "for their looks!\p"
+	.string "It sounds more confident!$"
 
 Route13_Text_SheilaDefeat:
 	.string "I'm not nervous!$"
@@ -179,7 +178,7 @@ Route13_Text_TrainerTips1:
 	.string "TRAINER TIPS\p"
 	.string "Look, look! Look to the left of that\n"
 	.string "post!\p"
-	.string "…It's worth it every year.$"
+	.string "…It's worth it every time.$"
 
 Route13_EventScript_TrainerTips1::
 	msgbox Route13_Text_TrainerTips1, MSGBOX_SIGN

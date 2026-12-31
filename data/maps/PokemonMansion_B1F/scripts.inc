@@ -86,8 +86,8 @@ PokemonMansion_B1F_EventScript_ItemTM22::
 	finditem ITEM_TM22
 	end
 
-PokemonMansion_B1F_EventScript_ItemTM14::
-	finditem ITEM_TM14
+PokemonMansion_B1F_EventScript_ItemTM04::
+	finditem ITEM_TM04
 	end
 
 PokemonMansion_B1F_EventScript_ItemFullRestore::

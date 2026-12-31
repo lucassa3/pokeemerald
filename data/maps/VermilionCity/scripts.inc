@@ -140,19 +140,24 @@ VermilionCity_Movement_OakWalksOff:
 VermilionCity_EventScript_FerrySailor::
 	lock
 	faceplayer
+	setvar VAR_0x800A, 1
+	goto Sevii_EventScript_Ferry
+
+VermilionCity_EventScript_SailToSlateport::
 	msgbox VermilionCity_Text_SailToSlateport, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, VermilionCity_EventScript_StayInVermilion
 	msgbox VermilionCity_Text_WelcomeAboard, MSGBOX_DEFAULT
 	closemessage
 	playse SE_RG_SS_ANNE_HORN
 	delay 60
-	warpsilent MAP_SLATEPORT_CITY_HARBOR, 12, 12
+	warpsilent MAP_SLATEPORT_CITY_HARBOR, 8, 11
 	waitstate
 	release
 	end
 
 VermilionCity_EventScript_StayInVermilion::
 	msgbox VermilionCity_Text_EnjoyYourStay, MSGBOX_DEFAULT
+	msgbox Sevii_Text_NoPass, MSGBOX_DEFAULT
 	release
 	end
 
@@ -169,8 +174,10 @@ VermilionCity_EventScript_OldMan1::
 	end
 
 VermilionCity_EventScript_Sailor::
-	msgbox VermilionCity_Text_SSAnneNowSailsToHoenn, MSGBOX_NPC
-	end
+	lock
+	faceplayer
+	setvar VAR_0x800A, 0
+	goto Sevii_EventScript_Ferry
 
 VermilionCity_EventScript_OldMan2::
 	msgbox VermilionCity_Text_BuildingOnThisLand, MSGBOX_NPC
@@ -301,18 +308,12 @@ VermilionCity_Text_SSAnneIsBack:
 	.string "It's nice when something comes\n"
 	.string "back the way it said it would.$"
 
-VermilionCity_Text_SSAnneNowSailsToHoenn:
-	.string "The S.S. ANNE is a famous luxury\n"
-	.string "cruise ship.\p"
-	.string "She used to visit us once a year.\n"
-	.string "Now she sails to HOENN and back!$"
-
 VermilionCity_Text_BuildingOnThisLand:
-	.string "I'm putting up a building on this\n"
-	.string "plot of land. I own it all.\p"
-	.string "My POKéMON has been tamping the\n"
-	.string "land for a whole year now.\p"
-	.string "It's coming along beautifully!$"
+	.string "I'm putting up a building on this plot\n"
+	.string "of land. I own it all.\p"
+	.string "My POKéMON is tamping the land to lay\n"
+	.string "the foundation.\p"
+	.string "It's very thorough.$"
 
 VermilionCity_Text_Machop:
 	.string "MACHOP: Guoh! Gogogoh!$"
@@ -343,13 +344,26 @@ VermilionCity_Text_GymSign:
 	.string "The Lightning American!$"
 
 VermilionCity_Text_VermilionHarbor:
-	.string "VERMILION HARBOR$"
+	.string "VERMILION HARBOR\p"
+	.string "S.S. ANNE: SLATEPORT CITY\n"
+	.string "SEAGALLOP: SEVII ISLANDS$"
 
 VermilionCity_Text_NorthGuard:
-	.string "ROUTE 6 is open again, kid!\p"
-	.string "They finished repaving it. It only took\n"
-	.string "a year.\p"
+	.string "ROUTE 6 is open again, kid! They\n"
+	.string "finished repaving it.\p"
 	.string "SAFFRON CITY's gate is still shut,\n"
 	.string "though.\p"
 	.string "Take the UNDERGROUND PATH if you're\n"
 	.string "headed for CERULEAN.$"
+
+VermilionCity_Text_Angler:
+	.string "I've fished off this pier for thirty\n"
+	.string "years. Nothing yet.\p"
+	.string "If it's a ship you want, talk to the\n"
+	.string "sailor by the S.S. ANNE. He sells every\l"
+	.string "trip there is, and he never stops\l"
+	.string "talking about it.$"
+
+VermilionCity_EventScript_Angler::
+	msgbox VermilionCity_Text_Angler, MSGBOX_NPC
+	end

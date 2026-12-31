@@ -13,8 +13,8 @@ DiglettsCave_NorthEntrance_RockTunnelPitchBlack::
 	.string "FLASH and light it up…$"
 
 DiglettsCave_NorthEntrance_Text_Hiker:
-	.string "Last year, I was too scared to go into\n"
-	.string "ROCK TUNNEL without a light.\p"
+	.string "I was too scared to go into ROCK TUNNEL\n"
+	.string "without a light.\p"
 	.string "Then I thought of something. I went\n"
 	.string "through with my eyes shut!\p"
 	.string "It's just as dark, but it's MY dark.$"

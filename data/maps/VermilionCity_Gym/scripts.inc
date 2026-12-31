@@ -206,7 +206,7 @@ VermilionCity_Gym_EventScript_SetBeamsOn::
 
 VermilionCity_Gym_EventScript_LtSurge::
 	trainerbattle_single TRAINER_LEADER_LT_SURGE, VermilionCity_Gym_Text_LtSurgeIntro, VermilionCity_Gym_Text_LtSurgeDefeat, VermilionCity_Gym_EventScript_DefeatedLtSurge, NO_MUSIC
-	goto_if_unset FLAG_RECEIVED_TM34_FROM_LT_SURGE, VermilionCity_Gym_EventScript_GiveTM34
+	goto_if_unset FLAG_RECEIVED_GIFT_FROM_LT_SURGE, VermilionCity_Gym_EventScript_GiveGift
 	msgbox VermilionCity_Gym_Text_LtSurgePostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -224,7 +224,7 @@ VermilionCity_Gym_EventScript_DefeatedLtSurge::
 	call_if_eq VAR_RESULT, YES, VermilionCity_Gym_EventScript_SomebodyKnows
 	call_if_eq VAR_RESULT, NO, VermilionCity_Gym_EventScript_NobodyKnows
 	msgbox VermilionCity_Gym_Text_WhoToTell, MSGBOX_DEFAULT
-	goto VermilionCity_Gym_EventScript_GiveTM34
+	goto VermilionCity_Gym_EventScript_GiveGift
 	end
 
 VermilionCity_Gym_EventScript_SomebodyKnows::
@@ -235,12 +235,12 @@ VermilionCity_Gym_EventScript_NobodyKnows::
 	msgbox VermilionCity_Gym_Text_NobodyKnows, MSGBOX_DEFAULT
 	return
 
-VermilionCity_Gym_EventScript_GiveTM34::
+VermilionCity_Gym_EventScript_GiveGift::
 	msgbox VermilionCity_Gym_Text_TakeThis, MSGBOX_DEFAULT
-	giveitem ITEM_TM_SHOCK_WAVE
+	giveitem ITEM_LIGHT_BALL
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_RECEIVED_TM34_FROM_LT_SURGE
-	msgbox VermilionCity_Gym_Text_ExplainTM34, MSGBOX_DEFAULT
+	setflag FLAG_RECEIVED_GIFT_FROM_LT_SURGE
+	msgbox VermilionCity_Gym_Text_ExplainGift, MSGBOX_DEFAULT
 	release
 	end
 
@@ -331,9 +331,13 @@ VermilionCity_Gym_Text_TakeThis:
 	.string "You're special, kid!\n"
 	.string "Take this!$"
 
-VermilionCity_Gym_Text_ExplainTM34:
-	.string "TM34 contains SHOCK WAVE!\p"
-	.string "Teach it to an ELECTRIC POKéMON!$"
+VermilionCity_Gym_Text_ExplainGift:
+	.string "That's a LIGHT BALL, kid! It belonged\n"
+	.string "to a PIKACHU in my old unit. The little\l"
+	.string "guy outranked me!\p"
+	.string "Let a PIKACHU hold it, and its SP. ATK\n"
+	.string "doubles! It won't do a thing for\l"
+	.string "anybody else!$"
 
 VermilionCity_Gym_Text_LtSurgePostBattle:
 	.string "A little word of advice, kid!\p"
@@ -368,9 +372,9 @@ VermilionCity_Gym_Text_BailyDefeat:
 
 VermilionCity_Gym_Text_BailyPostBattle:
 	.string "Okay, I'll talk!\p"
-	.string "LT. SURGE said he hid door\n"
-	.string "switches inside something.\p"
-	.string "…Same place as last year.$"
+	.string "LT. SURGE said he hid door switches\n"
+	.string "inside something.\p"
+	.string "…Something smelly.$"
 
 VermilionCity_Gym_Text_DwayneIntro:
 	.string "This is no place for kids!\n"

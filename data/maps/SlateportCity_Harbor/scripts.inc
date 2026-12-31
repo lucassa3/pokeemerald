@@ -7,13 +7,8 @@ SlateportCity_Harbor_OnTransition:
 	setvar VAR_TEMP_1, 0
 	call_if_eq VAR_SLATEPORT_HARBOR_STATE, 1, SlateportCity_Harbor_EventScript_ReadyAquaEscapeScene
 	call_if_set FLAG_SYS_GAME_CLEAR, SlateportCity_Harbor_EventScript_ShowSSTidal
-	setflag FLAG_HIDE_SLATEPORT_HARBOR_SS_ANNE_SAILOR
-	call_if_set FLAG_RECEIVED_ANNE_TICKET, SlateportCity_Harbor_EventScript_ShowSSAnneSailor
+	setflag FLAG_HIDE_SLATEPORT_HARBOR_SS_ANNE_SAILOR  @ The attendant sells his trips now. He is only left for games saved next to him
 	end
-
-SlateportCity_Harbor_EventScript_ShowSSAnneSailor::
-	clearflag FLAG_HIDE_SLATEPORT_HARBOR_SS_ANNE_SAILOR
-	return
 
 SlateportCity_Harbor_EventScript_ShowSSTidal::
 	clearflag FLAG_HIDE_SLATEPORT_CITY_HARBOR_SS_TIDAL
@@ -168,6 +163,7 @@ SlateportCity_Harbor_EventScript_AskForTicket::
 	end
 
 SlateportCity_Harbor_EventScript_ChooseDestination::
+	goto_if_set FLAG_RECEIVED_ANNE_TICKET, SlateportCity_Harbor_EventScript_ChooseDestinationWithKanto
 	goto_if_set FLAG_MET_SCOTT_ON_SS_TIDAL, SlateportCity_Harbor_EventScript_ChooseDestinationWithBattleFrontier
 	multichoicedefault 18, 8, MULTI_SSTIDAL_SLATEPORT_NO_BF, 2, FALSE
 	switch VAR_RESULT
@@ -182,6 +178,26 @@ SlateportCity_Harbor_EventScript_ChooseDestinationWithBattleFrontier::
 	case 0, SlateportCity_Harbor_EventScript_Lilycove
 	case 1, SlateportCity_Harbor_EventScript_BattleFrontier
 	case 2, SlateportCity_Harbor_EventScript_CancelDestinationSelect
+	case MULTI_B_PRESSED, SlateportCity_Harbor_EventScript_CancelDestinationSelect
+	end
+
+SlateportCity_Harbor_EventScript_ChooseDestinationWithKanto::
+	goto_if_set FLAG_MET_SCOTT_ON_SS_TIDAL, SlateportCity_Harbor_EventScript_ChooseDestinationWithKantoAndBattleFrontier
+	multichoicedefault 17, 6, MULTI_SLATEPORT_KANTO_NO_BF, 2, FALSE
+	switch VAR_RESULT
+	case 0, SlateportCity_Harbor_EventScript_Lilycove
+	case 1, SlateportCity_Harbor_EventScript_Vermilion
+	case 2, SlateportCity_Harbor_EventScript_CancelDestinationSelect
+	case MULTI_B_PRESSED, SlateportCity_Harbor_EventScript_CancelDestinationSelect
+	end
+
+SlateportCity_Harbor_EventScript_ChooseDestinationWithKantoAndBattleFrontier::
+	multichoicedefault 17, 4, MULTI_SLATEPORT_KANTO_WITH_BF, 3, FALSE
+	switch VAR_RESULT
+	case 0, SlateportCity_Harbor_EventScript_Lilycove
+	case 1, SlateportCity_Harbor_EventScript_BattleFrontier
+	case 2, SlateportCity_Harbor_EventScript_Vermilion
+	case 3, SlateportCity_Harbor_EventScript_CancelDestinationSelect
 	case MULTI_B_PRESSED, SlateportCity_Harbor_EventScript_CancelDestinationSelect
 	end
 
@@ -537,9 +553,13 @@ SlateportCity_Harbor_Text_ThisWillHelpResearch:
 SlateportCity_Harbor_EventScript_SSAnneSailor::
 	lock
 	faceplayer
+	goto SlateportCity_Harbor_EventScript_AskForTicket
+	end
+
+SlateportCity_Harbor_EventScript_Vermilion::
 	goto_if_eq VAR_SS_ANNE_STATE, SS_ANNE_IN_VERMILION, SlateportCity_Harbor_EventScript_SSAnneSailAgain
 	msgbox SlateportCity_Harbor_Text_SSAnneFirstVoyage, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, SlateportCity_Harbor_EventScript_SSAnneNotNow
+	goto_if_eq VAR_RESULT, NO, SlateportCity_Harbor_EventScript_ChooseNewDestination
 	msgbox SlateportCity_Harbor_Text_SSAnneWelcomeAboard, MSGBOX_DEFAULT
 	closemessage
 	setvar VAR_SS_ANNE_STATE, SS_ANNE_AT_SEA
@@ -552,7 +572,7 @@ SlateportCity_Harbor_EventScript_SSAnneSailor::
 
 SlateportCity_Harbor_EventScript_SSAnneSailAgain::
 	msgbox SlateportCity_Harbor_Text_SSAnneSailAgain, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, SlateportCity_Harbor_EventScript_SSAnneNotNow
+	goto_if_eq VAR_RESULT, NO, SlateportCity_Harbor_EventScript_ChooseNewDestination
 	msgbox SlateportCity_Harbor_Text_SSAnneWelcomeAboard, MSGBOX_DEFAULT
 	closemessage
 	playse SE_RG_SS_ANNE_HORN
@@ -562,27 +582,16 @@ SlateportCity_Harbor_EventScript_SSAnneSailAgain::
 	release
 	end
 
-SlateportCity_Harbor_EventScript_SSAnneNotNow::
-	msgbox SlateportCity_Harbor_Text_SSAnneNotNow, MSGBOX_DEFAULT
-	release
-	end
-
 SlateportCity_Harbor_Text_SSAnneFirstVoyage:
-	.string "The S.S. ANNE sails for VERMILION\n"
-	.string "CITY, in the KANTO region!\p"
-	.string "Oh! {PLAYER}, is it?\n"
-	.string "PROF. OAK's guest! We've a cabin\l"
-	.string "ready for you.\p"
+	.string "The S.S. ANNE sails for VERMILION CITY,\n"
+	.string "in the KANTO region!\p"
+	.string "Oh! {PLAYER}, is it? PROF. OAK's guest!\n"
+	.string "They have a cabin ready for you.\p"
 	.string "Would you like to board?$"
 
 SlateportCity_Harbor_Text_SSAnneSailAgain:
-	.string "Good to see you, {PLAYER}!\p"
-	.string "Shall we sail to VERMILION CITY,\n"
-	.string "in the KANTO region?$"
+	.string "VERMILION CITY it is, then!$"
 
 SlateportCity_Harbor_Text_SSAnneWelcomeAboard:
-	.string "Welcome to the S.S. ANNE!\p"
-	.string "We're casting off right away!$"
-
-SlateportCity_Harbor_Text_SSAnneNotNow:
-	.string "No hurry! She'll wait for you.$"
+	.string "The S.S. ANNE is ready for you. Please go\n"
+	.string "on board, she's casting off!$"

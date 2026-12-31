@@ -22,8 +22,8 @@ PewterCity_Mart_EventScript_Clerk::
 	.align 2
 
 PewterCity_Mart_Text_BoughtWeirdFishFromShadyGuy:
-	.string "Last year, a shady old guy sold me a\n"
-	.string "weird fish POKéMON for ¥500!\p"
+	.string "A shady old guy sold me a weird fish\n"
+	.string "POKéMON for ¥500!\p"
 	.string "It was totally weak! Everyone laughed\n"
 	.string "at me!\p"
 	.string "…It's a GYARADOS now. Nobody's\n"

@@ -37,9 +37,9 @@ RocketHideout_B1F_Text_Grunt2Defeat:
 	.string "It wasn't that!$"
 
 RocketHideout_B1F_Text_Grunt2PostBattle:
-	.string "We changed it so that nobody from last\n"
-	.string "year could get in.\p"
-	.string "Everybody here is from last year.$"
+	.string "We changed it so that nobody who knew\n"
+	.string "the old way could get in.\p"
+	.string "Everybody here knew the old way.$"
 
 RocketHideout_B1F_EventScript_Grunt2::
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_9, RocketHideout_B1F_Text_Grunt2Intro, RocketHideout_B1F_Text_Grunt2Defeat

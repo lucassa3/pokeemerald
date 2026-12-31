@@ -152,6 +152,8 @@ static const u32 sRegionMapBg_GfxLZ[] = INCGFX_U32("graphics/pokenav/region_map/
 static const u32 sRegionMapBg_TilemapLZ[] = INCGFX_U32("graphics/pokenav/region_map/map.bin", ".lz");
 static const u32 sRegionMapBgKanto_GfxLZ[] = INCGFX_U32("graphics/pokenav/region_map/kanto_map.png", ".8bpp.lz", "-num_tiles 179 -Wnum_tiles");
 static const u32 sRegionMapBgKanto_TilemapLZ[] = INCGFX_U32("graphics/pokenav/region_map/kanto_map.bin", ".lz");
+static const u32 sRegionMapBgSevii_GfxLZ[] = INCGFX_U32("graphics/pokenav/region_map/sevii_map.png", ".8bpp.lz", "-num_tiles 95 -Wnum_tiles");
+static const u32 sRegionMapBgSevii_TilemapLZ[] = INCGFX_U32("graphics/pokenav/region_map/sevii_map.bin", ".lz");
 static const u16 sRegionMapPlayerIcon_BrendanPal[] = INCGFX_U16("graphics/pokenav/region_map/brendan_icon.png", ".gbapal");
 static const u8 sRegionMapPlayerIcon_BrendanGfx[] = INCGFX_U8("graphics/pokenav/region_map/brendan_icon.png", ".4bpp");
 static const u16 sRegionMapPlayerIcon_MayPal[] = INCGFX_U16("graphics/pokenav/region_map/may_icon.png", ".gbapal");
@@ -159,6 +161,7 @@ static const u8 sRegionMapPlayerIcon_MayGfx[] = INCGFX_U8("graphics/pokenav/regi
 
 #include "data/region_map/region_map_layout.h"
 #include "data/region_map/region_map_layout_kanto.h"
+#include "data/region_map/region_map_layout_sevii.h"
 #include "data/region_map/region_map_entries.h"
 
 static const mapsec_u16_t sRegionMap_SpecialPlaceLocations[][2] =
@@ -207,6 +210,26 @@ static const mapsec_u16_t sRegionMap_SpecialPlaceLocations[][2] =
     {MAPSEC_POKEMON_TOWER,              MAPSEC_LAVENDER_TOWN},
     {MAPSEC_CERULEAN_CAVE,              MAPSEC_CERULEAN_CITY},
     {MAPSEC_POWER_PLANT,                MAPSEC_ROUTE_10},
+    {MAPSEC_MT_EMBER,                   MAPSEC_KINDLE_ROAD},
+    {MAPSEC_BERRY_FOREST,               MAPSEC_BOND_BRIDGE},
+    {MAPSEC_ICEFALL_CAVE,               MAPSEC_FOUR_ISLAND},
+    {MAPSEC_LOST_CAVE,                  MAPSEC_RESORT_GORGEOUS},
+    {MAPSEC_ALTERING_CAVE_FRLG,         MAPSEC_OUTCAST_ISLAND},
+    {MAPSEC_PATTERN_BUSH,               MAPSEC_GREEN_PATH},
+    {MAPSEC_DOTTED_HOLE,                MAPSEC_RUIN_VALLEY},
+    {MAPSEC_TANOBY_CHAMBERS,            MAPSEC_TANOBY_RUINS},
+    {MAPSEC_ROCKET_WAREHOUSE,           MAPSEC_FIVE_ISLE_MEADOW},
+    {MAPSEC_TANOBY_KEY,                 MAPSEC_SEVAULT_CANYON},
+    {MAPSEC_THREE_ISLE_PATH,            MAPSEC_THREE_ISLE_PORT},
+    {MAPSEC_EMBER_SPA,                  MAPSEC_KINDLE_ROAD},
+    {MAPSEC_TRAINER_TOWER_2,            MAPSEC_TRAINER_TOWER},
+    {MAPSEC_MONEAN_CHAMBER,             MAPSEC_TANOBY_RUINS},
+    {MAPSEC_LIPTOO_CHAMBER,             MAPSEC_TANOBY_RUINS},
+    {MAPSEC_WEEPTH_CHAMBER,             MAPSEC_TANOBY_RUINS},
+    {MAPSEC_DILFORD_CHAMBER,            MAPSEC_TANOBY_RUINS},
+    {MAPSEC_SCUFIB_CHAMBER,             MAPSEC_TANOBY_RUINS},
+    {MAPSEC_RIXY_CHAMBER,               MAPSEC_TANOBY_RUINS},
+    {MAPSEC_VIAPOIS_CHAMBER,            MAPSEC_TANOBY_RUINS},
     {MAPSEC_NONE,                       MAPSEC_NONE}
 };
 
@@ -371,6 +394,17 @@ static const struct FlyDestination sFlyDestinations_Kanto[] =
     {MAPSEC_ROUTE_10_POKECENTER, FLAG_VISITED_ROUTE10_POKEMON_CENTER, HEAL_LOCATION_ROUTE10, .onRoute = TRUE},
 };
 
+static const struct FlyDestination sFlyDestinations_Sevii[] =
+{
+    {MAPSEC_ONE_ISLAND, FLAG_VISITED_ONE_ISLAND, HEAL_LOCATION_ONE_ISLAND},
+    {MAPSEC_TWO_ISLAND, FLAG_VISITED_TWO_ISLAND, HEAL_LOCATION_TWO_ISLAND},
+    {MAPSEC_THREE_ISLAND, FLAG_VISITED_THREE_ISLAND, HEAL_LOCATION_THREE_ISLAND},
+    {MAPSEC_FOUR_ISLAND, FLAG_VISITED_FOUR_ISLAND, HEAL_LOCATION_FOUR_ISLAND},
+    {MAPSEC_FIVE_ISLAND, FLAG_VISITED_FIVE_ISLAND, HEAL_LOCATION_FIVE_ISLAND},
+    {MAPSEC_SIX_ISLAND, FLAG_VISITED_SIX_ISLAND, HEAL_LOCATION_SIX_ISLAND},
+    {MAPSEC_SEVEN_ISLAND, FLAG_VISITED_SEVEN_ISLAND, HEAL_LOCATION_SEVEN_ISLAND},
+};
+
 static const struct RegionMapInfo sRegionMapInfos[REGION_COUNT] =
 {
     [REGION_HOENN] = {
@@ -390,6 +424,15 @@ static const struct RegionMapInfo sRegionMapInfos[REGION_COUNT] =
         .flyDestinations = sFlyDestinations_Kanto,
         .numFlyDestinations = ARRAY_COUNT(sFlyDestinations_Kanto),
         .portMapSecId = MAPSEC_VERMILION_CITY
+    },
+    [REGION_SEVII] = {
+        .name = gText_Sevii,
+        .tiles = sRegionMapBgSevii_GfxLZ,
+        .tilemap = sRegionMapBgSevii_TilemapLZ,
+        .layout = sRegionMap_MapSectionLayout_Sevii,
+        .flyDestinations = sFlyDestinations_Sevii,
+        .numFlyDestinations = ARRAY_COUNT(sFlyDestinations_Sevii),
+        .portMapSecId = MAPSEC_ONE_ISLAND
     }
 };
 
@@ -722,6 +765,8 @@ static void SetCursorToRegionStart(void)
 
 u8 GetMapSecRegion(mapsec_u16_t mapSecId)
 {
+    if (mapSecId >= MAPSEC_ONE_ISLAND && mapSecId <= MAPSEC_EMBER_SPA)
+        return REGION_SEVII;
     if (mapSecId >= KANTO_MAPSEC_START && mapSecId <= KANTO_MAPSEC_END)
         return REGION_KANTO;
     return REGION_HOENN;

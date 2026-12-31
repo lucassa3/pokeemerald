@@ -357,3 +357,27 @@ const u16 gMetatileAttributes_FrlgViridianGym[] = INCBIN_U16("data/tilesets/seco
 
 const u16 gMetatiles_FrlgCeruleanCave[] = INCBIN_U16("data/tilesets/secondary/frlg_cerulean_cave/metatiles.bin");
 const u16 gMetatileAttributes_FrlgCeruleanCave[] = INCBIN_U16("data/tilesets/secondary/frlg_cerulean_cave/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgMtEmber[] = INCBIN_U16("data/tilesets/secondary/frlg_mt_ember/metatiles.bin");
+const u16 gMetatileAttributes_FrlgMtEmber[] = INCBIN_U16("data/tilesets/secondary/frlg_mt_ember/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgSeviiIslands123[] = INCBIN_U16("data/tilesets/secondary/frlg_sevii_islands_123/metatiles.bin");
+const u16 gMetatileAttributes_FrlgSeviiIslands123[] = INCBIN_U16("data/tilesets/secondary/frlg_sevii_islands_123/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgIslandHarbor[] = INCBIN_U16("data/tilesets/secondary/frlg_island_harbor/metatiles.bin");
+const u16 gMetatileAttributes_FrlgIslandHarbor[] = INCBIN_U16("data/tilesets/secondary/frlg_island_harbor/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgBerryForest[] = INCBIN_U16("data/tilesets/secondary/frlg_berry_forest/metatiles.bin");
+const u16 gMetatileAttributes_FrlgBerryForest[] = INCBIN_U16("data/tilesets/secondary/frlg_berry_forest/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgSeviiIslands45[] = INCBIN_U16("data/tilesets/secondary/frlg_sevii_islands_45/metatiles.bin");
+const u16 gMetatileAttributes_FrlgSeviiIslands45[] = INCBIN_U16("data/tilesets/secondary/frlg_sevii_islands_45/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgNavelRock[] = INCBIN_U16("data/tilesets/secondary/frlg_navel_rock/metatiles.bin");
+const u16 gMetatileAttributes_FrlgNavelRock[] = INCBIN_U16("data/tilesets/secondary/frlg_navel_rock/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgSeviiIslands67[] = INCBIN_U16("data/tilesets/secondary/frlg_sevii_islands_67/metatiles.bin");
+const u16 gMetatileAttributes_FrlgSeviiIslands67[] = INCBIN_U16("data/tilesets/secondary/frlg_sevii_islands_67/metatile_attributes.bin");
+
+const u16 gMetatiles_FrlgTanobyRuins[] = INCBIN_U16("data/tilesets/secondary/frlg_tanoby_ruins/metatiles.bin");
+const u16 gMetatileAttributes_FrlgTanobyRuins[] = INCBIN_U16("data/tilesets/secondary/frlg_tanoby_ruins/metatile_attributes.bin");

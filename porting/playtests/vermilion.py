@@ -21,12 +21,15 @@ def guards(g):
 
 def reset(g):
     for f in ('FLAG_RECEIVED_ANNE_TICKET', 'FLAG_RECEIVED_OAKS_KANTO_STARTER', 'FLAG_HIDE_VERMILION_CITY_OAK', 'FLAG_KANTO_BADGE03_GET',
-              'FLAG_RECEIVED_TM34_FROM_LT_SURGE', 'FLAG_FOUND_BOTH_VERMILION_GYM_SWITCHES'):
+              'FLAG_RECEIVED_GIFT_FROM_LT_SURGE', 'FLAG_FOUND_BOTH_VERMILION_GYM_SWITCHES'):
         g.set_flag(f, False)
     for v in ('VAR_SS_ANNE_STATE', 'VAR_VERMILION_CITY_STATE', 'VAR_OAKS_KANTO_STARTER'):
         g.set_var(v, 0)
     for t in ('TRAINER_LEADER_LT_SURGE', 'TRAINER_SAILOR_DWAYNE', 'TRAINER_ENGINEER_BAILY', 'TRAINER_GENTLEMAN_TUCKER'):
         g.call('ClearTrainerFlag', g.const(t))
+
+
+from sevii import attendant  # noqa: E402
 
 
 def voyage(g):
@@ -36,11 +39,7 @@ def voyage(g):
     g.face('up')
     said = g.talk()
     check(g.flag('FLAG_RECEIVED_ANNE_TICKET'), "Dad's letter, %d boxes" % len(said))
-    g.warp('MAP_SLATEPORT_CITY_HARBOR', 12, 12)
-    g.face('right')
-    g.screenshot('harbor.png')
-    g.press('a', 4)
-    g.wait(lambda: g.pos()[0] == 'MAP_SSANNE_1F_CORRIDOR', 4000, 'a', 'boarding')
+    attendant(g, 'SSANNE_1F_CORRIDOR')
     check('SE_RG_SS_ANNE_HORN' in g.sounds(), 'the horn when boarding')
     g.settle()
     g.screenshot('aboard.png')
@@ -79,10 +78,7 @@ def voyage(g):
     g.press('a', 4)
     g.wait(lambda: g.pos()[0] == 'MAP_SLATEPORT_CITY_HARBOR', 3000, 'a', 'sailing back')
     g.settle()
-    g.face('right')
-    g.press('a', 4)
-    g.wait(lambda: g.pos()[0] == 'MAP_VERMILION_CITY', 3000, 'a', 'sailing out again')
-    g.settle()
+    attendant(g, 'VERMILION_CITY')
     check(g.pos()[1:] == (23, 34), 'sailed to Slateport and back, now at %s' % (g.pos()[1:],))
 
 
@@ -128,7 +124,7 @@ def gym(g):
     g.call('SetTrainerFlag', g.const('TRAINER_LEADER_LT_SURGE'))  # The battle itself is not played
     g.face('up')
     said = g.talk()
-    check(g.flag('FLAG_RECEIVED_TM34_FROM_LT_SURGE'), "Surge's TM: %r" % said[-1:])
+    check(g.flag('FLAG_RECEIVED_GIFT_FROM_LT_SURGE'), "Surge's TM: %r" % said[-1:])
 
 
 if __name__ == '__main__':

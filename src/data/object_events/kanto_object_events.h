@@ -6,6 +6,7 @@ static const u16 gObjectEventPal_FrlgNpcPinkReflection[] = INCGFX_U16("graphics/
 static const u16 gObjectEventPal_FrlgNpcGreenReflection[] = INCGFX_U16("graphics/object_events/palettes/frlg_npc_green_reflection.pal", ".gbapal");
 static const u16 gObjectEventPal_FrlgNpcWhiteReflection[] = INCGFX_U16("graphics/object_events/palettes/frlg_npc_white_reflection.pal", ".gbapal");
 static const u16 gObjectEventPal_FrlgMeteorite[] = INCGFX_U16("graphics/object_events/palettes/frlg_meteorite.pal", ".gbapal");
+static const u16 gObjectEventPal_Jirachi[] = INCGFX_U16("graphics/pokemon/icon_palettes/icon_palette_0.pal", ".gbapal");
 static const u16 gObjectEventPal_FrlgSeagallop[] = INCGFX_U16("graphics/object_events/palettes/frlg_seagallop.pal", ".gbapal");
 static const u16 gObjectEventPal_FrlgSsAnne[] = INCGFX_U16("graphics/object_events/palettes/frlg_ss_anne.pal", ".gbapal");
 
@@ -14,7 +15,6 @@ static const u32 sPic_FrlgLittleGirl[] = INCGFX_U32("graphics/object_events/pics
 static const u32 sPic_FrlgYoungster[] = INCGFX_U32("graphics/object_events/pics/kanto/youngster.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgBoy[] = INCGFX_U32("graphics/object_events/pics/kanto/boy.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgBugCatcher[] = INCGFX_U32("graphics/object_events/pics/kanto/bug_catcher.png", ".4bpp", "-mwidth 2 -mheight 4");
-static const u32 sPic_FrlgSittingBoy[] = INCGFX_U32("graphics/object_events/pics/kanto/sitting_boy.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgLass[] = INCGFX_U32("graphics/object_events/pics/kanto/lass.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgWoman1[] = INCGFX_U32("graphics/object_events/pics/kanto/woman_1.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgCrushGirl[] = INCGFX_U32("graphics/object_events/pics/kanto/crush_girl.png", ".4bpp", "-mwidth 2 -mheight 4");
@@ -59,8 +59,6 @@ static const u32 sPic_FrlgSailor[] = INCGFX_U32("graphics/object_events/pics/kan
 static const u32 sPic_FrlgCaptain[] = INCGFX_U32("graphics/object_events/pics/kanto/captain.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgNurse[] = INCGFX_U32("graphics/object_events/pics/kanto/nurse.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgCableClubReceptionist[] = INCGFX_U32("graphics/object_events/pics/kanto/cable_club_receptionist.png", ".4bpp", "-mwidth 2 -mheight 4");
-static const u32 sPic_FrlgUnionRoomReceptionist[] = INCGFX_U32("graphics/object_events/pics/kanto/union_room_receptionist.png", ".4bpp", "-mwidth 2 -mheight 4");
-static const u32 sPic_FrlgUnusedMaleReceptionist[] = INCGFX_U32("graphics/object_events/pics/kanto/unused_male_receptionist.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgClerk[] = INCGFX_U32("graphics/object_events/pics/kanto/clerk.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgMGDeliveryman[] = INCGFX_U32("graphics/object_events/pics/kanto/mg_deliveryman.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgTrainerTowerDude[] = INCGFX_U32("graphics/object_events/pics/kanto/trainer_tower_dude.png", ".4bpp", "-mwidth 2 -mheight 4");
@@ -68,11 +66,9 @@ static const u32 sPic_FrlgProfOak[] = INCGFX_U32("graphics/object_events/pics/ka
 static const u32 sPic_FrlgBlue[] = INCGFX_U32("graphics/object_events/pics/kanto/blue.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgBill[] = INCGFX_U32("graphics/object_events/pics/kanto/bill.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgLance[] = INCGFX_U32("graphics/object_events/pics/kanto/lance.png", ".4bpp", "-mwidth 2 -mheight 4");
-static const u32 sPic_FrlgAgatha[] = INCGFX_U32("graphics/object_events/pics/kanto/agatha.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgDaisy[] = INCGFX_U32("graphics/object_events/pics/kanto/daisy.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgLorelei[] = INCGFX_U32("graphics/object_events/pics/kanto/lorelei.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgMrFuji[] = INCGFX_U32("graphics/object_events/pics/kanto/mr_fuji.png", ".4bpp", "-mwidth 2 -mheight 4");
-static const u32 sPic_FrlgBruno[] = INCGFX_U32("graphics/object_events/pics/kanto/bruno.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgBrock[] = INCGFX_U32("graphics/object_events/pics/kanto/brock.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgMisty[] = INCGFX_U32("graphics/object_events/pics/kanto/misty.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgLtSurge[] = INCGFX_U32("graphics/object_events/pics/kanto/lt_surge.png", ".4bpp", "-mwidth 2 -mheight 4");
@@ -83,7 +79,6 @@ static const u32 sPic_FrlgBlaine[] = INCGFX_U32("graphics/object_events/pics/kan
 static const u32 sPic_FrlgGiovanni[] = INCGFX_U32("graphics/object_events/pics/kanto/giovanni.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgMom[] = INCGFX_U32("graphics/object_events/pics/kanto/mom.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgCelio[] = INCGFX_U32("graphics/object_events/pics/kanto/celio.png", ".4bpp", "-mwidth 2 -mheight 4");
-static const u32 sPic_FrlgTeachyTVHost[] = INCGFX_U32("graphics/object_events/pics/kanto/teachy_tv_host.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgGymGuy[] = INCGFX_U32("graphics/object_events/pics/kanto/gym_guy.png", ".4bpp", "-mwidth 2 -mheight 4");
 static const u32 sPic_FrlgItemBall[] = INCGFX_U32("graphics/object_events/pics/kanto/item_ball.png", ".4bpp");
 static const u32 sPic_FrlgTownMap[] = INCGFX_U32("graphics/object_events/pics/kanto/town_map.png", ".4bpp", "-mwidth 2 -mheight 2");
@@ -139,6 +134,7 @@ static const u32 sPic_FrlgSuicune[] = INCGFX_U32("graphics/object_events/pics/ka
 static const u32 sPic_FrlgRaikou[] = INCGFX_U32("graphics/object_events/pics/kanto/raikou.png", ".4bpp");
 static const u32 sPic_FrlgLugia[] = INCGFX_U32("graphics/object_events/pics/kanto/lugia.png", ".4bpp", "-mwidth 4 -mheight 4");
 static const u32 sPic_FrlgHoOh[] = INCGFX_U32("graphics/object_events/pics/kanto/ho_oh.png", ".4bpp", "-mwidth 4 -mheight 4");
+static const u32 sPic_Jirachi[] = INCGFX_U32("graphics/object_events/pics/kanto/jirachi.png", ".4bpp", "-mwidth 4 -mheight 4");
 static const u32 sPic_FrlgCelebi[] = INCGFX_U32("graphics/object_events/pics/kanto/celebi.png", ".4bpp");
 static const u32 sPic_FrlgKabuto[] = INCGFX_U32("graphics/object_events/pics/kanto/kabuto.png", ".4bpp", "-mwidth 2 -mheight 2");
 static const u32 sPic_FrlgDeoxysD[] = INCGFX_U32("graphics/object_events/pics/kanto/deoxys_d.png", ".4bpp", "-mwidth 4 -mheight 4");
@@ -209,18 +205,6 @@ static const struct SpriteFrameImage sPicTable_FrlgBugCatcher[] = {
     overworld_frame(sPic_FrlgBugCatcher, 2, 4, 7),
     overworld_frame(sPic_FrlgBugCatcher, 2, 4, 8),
     overworld_frame(sPic_FrlgBugCatcher, 2, 4, 9),
-};
-
-static const struct SpriteFrameImage sPicTable_FrlgSittingBoy[] = {
-    overworld_frame(sPic_FrlgSittingBoy, 2, 4, 0),
-    overworld_frame(sPic_FrlgSittingBoy, 2, 4, 2),
-    overworld_frame(sPic_FrlgSittingBoy, 2, 4, 1),
-    overworld_frame(sPic_FrlgSittingBoy, 2, 4, 0),
-    overworld_frame(sPic_FrlgSittingBoy, 2, 4, 0),
-    overworld_frame(sPic_FrlgSittingBoy, 2, 4, 2),
-    overworld_frame(sPic_FrlgSittingBoy, 2, 4, 2),
-    overworld_frame(sPic_FrlgSittingBoy, 2, 4, 1),
-    overworld_frame(sPic_FrlgSittingBoy, 2, 4, 1),
 };
 
 static const struct SpriteFrameImage sPicTable_FrlgLass[] = {
@@ -782,30 +766,6 @@ static const struct SpriteFrameImage sPicTable_FrlgCableClubReceptionist[] = {
     overworld_frame(sPic_FrlgCableClubReceptionist, 2, 4, 2),
 };
 
-static const struct SpriteFrameImage sPicTable_FrlgUnionRoomReceptionist[] = {
-    overworld_frame(sPic_FrlgUnionRoomReceptionist, 2, 4, 0),
-    overworld_frame(sPic_FrlgUnionRoomReceptionist, 2, 4, 1),
-    overworld_frame(sPic_FrlgUnionRoomReceptionist, 2, 4, 2),
-    overworld_frame(sPic_FrlgUnionRoomReceptionist, 2, 4, 0),
-    overworld_frame(sPic_FrlgUnionRoomReceptionist, 2, 4, 0),
-    overworld_frame(sPic_FrlgUnionRoomReceptionist, 2, 4, 1),
-    overworld_frame(sPic_FrlgUnionRoomReceptionist, 2, 4, 1),
-    overworld_frame(sPic_FrlgUnionRoomReceptionist, 2, 4, 2),
-    overworld_frame(sPic_FrlgUnionRoomReceptionist, 2, 4, 2),
-};
-
-static const struct SpriteFrameImage sPicTable_FrlgUnusedMaleReceptionist[] = {
-    overworld_frame(sPic_FrlgUnusedMaleReceptionist, 2, 4, 0),
-    overworld_frame(sPic_FrlgUnusedMaleReceptionist, 2, 4, 1),
-    overworld_frame(sPic_FrlgUnusedMaleReceptionist, 2, 4, 2),
-    overworld_frame(sPic_FrlgUnusedMaleReceptionist, 2, 4, 0),
-    overworld_frame(sPic_FrlgUnusedMaleReceptionist, 2, 4, 0),
-    overworld_frame(sPic_FrlgUnusedMaleReceptionist, 2, 4, 1),
-    overworld_frame(sPic_FrlgUnusedMaleReceptionist, 2, 4, 1),
-    overworld_frame(sPic_FrlgUnusedMaleReceptionist, 2, 4, 2),
-    overworld_frame(sPic_FrlgUnusedMaleReceptionist, 2, 4, 2),
-};
-
 static const struct SpriteFrameImage sPicTable_FrlgClerk[] = {
     overworld_frame(sPic_FrlgClerk, 2, 4, 0),
     overworld_frame(sPic_FrlgClerk, 2, 4, 1),
@@ -890,18 +850,6 @@ static const struct SpriteFrameImage sPicTable_FrlgLance[] = {
     overworld_frame(sPic_FrlgLance, 2, 4, 2),
 };
 
-static const struct SpriteFrameImage sPicTable_FrlgAgatha[] = {
-    overworld_frame(sPic_FrlgAgatha, 2, 4, 0),
-    overworld_frame(sPic_FrlgAgatha, 2, 4, 1),
-    overworld_frame(sPic_FrlgAgatha, 2, 4, 2),
-    overworld_frame(sPic_FrlgAgatha, 2, 4, 0),
-    overworld_frame(sPic_FrlgAgatha, 2, 4, 0),
-    overworld_frame(sPic_FrlgAgatha, 2, 4, 1),
-    overworld_frame(sPic_FrlgAgatha, 2, 4, 1),
-    overworld_frame(sPic_FrlgAgatha, 2, 4, 2),
-    overworld_frame(sPic_FrlgAgatha, 2, 4, 2),
-};
-
 static const struct SpriteFrameImage sPicTable_FrlgDaisy[] = {
     overworld_frame(sPic_FrlgDaisy, 2, 4, 0),
     overworld_frame(sPic_FrlgDaisy, 2, 4, 1),
@@ -936,18 +884,6 @@ static const struct SpriteFrameImage sPicTable_FrlgMrFuji[] = {
     overworld_frame(sPic_FrlgMrFuji, 2, 4, 6),
     overworld_frame(sPic_FrlgMrFuji, 2, 4, 7),
     overworld_frame(sPic_FrlgMrFuji, 2, 4, 8),
-};
-
-static const struct SpriteFrameImage sPicTable_FrlgBruno[] = {
-    overworld_frame(sPic_FrlgBruno, 2, 4, 0),
-    overworld_frame(sPic_FrlgBruno, 2, 4, 1),
-    overworld_frame(sPic_FrlgBruno, 2, 4, 2),
-    overworld_frame(sPic_FrlgBruno, 2, 4, 0),
-    overworld_frame(sPic_FrlgBruno, 2, 4, 0),
-    overworld_frame(sPic_FrlgBruno, 2, 4, 1),
-    overworld_frame(sPic_FrlgBruno, 2, 4, 1),
-    overworld_frame(sPic_FrlgBruno, 2, 4, 2),
-    overworld_frame(sPic_FrlgBruno, 2, 4, 2),
 };
 
 static const struct SpriteFrameImage sPicTable_FrlgBrock[] = {
@@ -1068,18 +1004,6 @@ static const struct SpriteFrameImage sPicTable_FrlgCelio[] = {
     overworld_frame(sPic_FrlgCelio, 2, 4, 6),
     overworld_frame(sPic_FrlgCelio, 2, 4, 7),
     overworld_frame(sPic_FrlgCelio, 2, 4, 8),
-};
-
-static const struct SpriteFrameImage sPicTable_FrlgTeachyTVHost[] = {
-    overworld_frame(sPic_FrlgTeachyTVHost, 2, 4, 0),
-    overworld_frame(sPic_FrlgTeachyTVHost, 2, 4, 1),
-    overworld_frame(sPic_FrlgTeachyTVHost, 2, 4, 2),
-    overworld_frame(sPic_FrlgTeachyTVHost, 2, 4, 3),
-    overworld_frame(sPic_FrlgTeachyTVHost, 2, 4, 4),
-    overworld_frame(sPic_FrlgTeachyTVHost, 2, 4, 5),
-    overworld_frame(sPic_FrlgTeachyTVHost, 2, 4, 6),
-    overworld_frame(sPic_FrlgTeachyTVHost, 2, 4, 7),
-    overworld_frame(sPic_FrlgTeachyTVHost, 2, 4, 8),
 };
 
 static const struct SpriteFrameImage sPicTable_FrlgGymGuy[] = {
@@ -1620,6 +1544,18 @@ static const struct SpriteFrameImage sPicTable_FrlgHoOh[] = {
     overworld_frame(sPic_FrlgHoOh, 4, 4, 1),
 };
 
+static const struct SpriteFrameImage sPicTable_Jirachi[] = {
+    overworld_frame(sPic_Jirachi, 4, 4, 0),
+    overworld_frame(sPic_Jirachi, 4, 4, 0),
+    overworld_frame(sPic_Jirachi, 4, 4, 0),
+    overworld_frame(sPic_Jirachi, 4, 4, 0),
+    overworld_frame(sPic_Jirachi, 4, 4, 1),
+    overworld_frame(sPic_Jirachi, 4, 4, 0),
+    overworld_frame(sPic_Jirachi, 4, 4, 1),
+    overworld_frame(sPic_Jirachi, 4, 4, 0),
+    overworld_frame(sPic_Jirachi, 4, 4, 1),
+};
+
 static const struct SpriteFrameImage sPicTable_FrlgCelebi[] = {
     overworld_frame(sPic_FrlgCelebi, 2, 2, 0),
     overworld_frame(sPic_FrlgCelebi, 2, 2, 0),
@@ -1904,25 +1840,6 @@ static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FrlgBugCatc
     .subspriteTables = sOamTables_16x32,
     .anims = sAnimTable_Standard,
     .images = sPicTable_FrlgBugCatcher,
-    .affineAnims = gDummySpriteAffineAnimTable,
-};
-
-static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FrlgSittingBoy = {
-    .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_FRLG_NPC_WHITE,
-    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
-    .size = 256,
-    .width = 16,
-    .height = 32,
-    .paletteSlot = PALSLOT_NPC_4,
-    .shadowSize = SHADOW_SIZE_M,
-    .inanimate = FALSE,
-    .disableReflectionPaletteLoad = FALSE,
-    .tracks = TRACKS_FOOT,
-    .oam = &gObjectEventBaseOam_16x32,
-    .subspriteTables = sOamTables_16x32,
-    .anims = sAnimTable_Standard,
-    .images = sPicTable_FrlgSittingBoy,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
@@ -2762,44 +2679,6 @@ static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FrlgCableCl
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
-static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FrlgUnionRoomReceptionist = {
-    .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_FRLG_NPC_WHITE,
-    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
-    .size = 256,
-    .width = 16,
-    .height = 32,
-    .paletteSlot = PALSLOT_NPC_4,
-    .shadowSize = SHADOW_SIZE_M,
-    .inanimate = FALSE,
-    .disableReflectionPaletteLoad = FALSE,
-    .tracks = TRACKS_FOOT,
-    .oam = &gObjectEventBaseOam_16x32,
-    .subspriteTables = sOamTables_16x32,
-    .anims = sAnimTable_Standard,
-    .images = sPicTable_FrlgUnionRoomReceptionist,
-    .affineAnims = gDummySpriteAffineAnimTable,
-};
-
-static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FrlgUnusedMaleReceptionist = {
-    .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_FRLG_NPC_WHITE,
-    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
-    .size = 256,
-    .width = 16,
-    .height = 32,
-    .paletteSlot = PALSLOT_NPC_4,
-    .shadowSize = SHADOW_SIZE_M,
-    .inanimate = FALSE,
-    .disableReflectionPaletteLoad = FALSE,
-    .tracks = TRACKS_FOOT,
-    .oam = &gObjectEventBaseOam_16x32,
-    .subspriteTables = sOamTables_16x32,
-    .anims = sAnimTable_Standard,
-    .images = sPicTable_FrlgUnusedMaleReceptionist,
-    .affineAnims = gDummySpriteAffineAnimTable,
-};
-
 static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FrlgClerk = {
     .tileTag = TAG_NONE,
     .paletteTag = OBJ_EVENT_PAL_TAG_FRLG_NPC_WHITE,
@@ -2933,25 +2812,6 @@ static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FrlgLance =
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
-static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FrlgAgatha = {
-    .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_FRLG_NPC_PINK,
-    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
-    .size = 256,
-    .width = 16,
-    .height = 32,
-    .paletteSlot = PALSLOT_NPC_2,
-    .shadowSize = SHADOW_SIZE_M,
-    .inanimate = FALSE,
-    .disableReflectionPaletteLoad = FALSE,
-    .tracks = TRACKS_FOOT,
-    .oam = &gObjectEventBaseOam_16x32,
-    .subspriteTables = sOamTables_16x32,
-    .anims = sAnimTable_Standard,
-    .images = sPicTable_FrlgAgatha,
-    .affineAnims = gDummySpriteAffineAnimTable,
-};
-
 static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FrlgDaisy = {
     .tileTag = TAG_NONE,
     .paletteTag = OBJ_EVENT_PAL_TAG_FRLG_NPC_GREEN,
@@ -3006,25 +2866,6 @@ static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FrlgMrFuji 
     .subspriteTables = sOamTables_16x32,
     .anims = sAnimTable_Standard,
     .images = sPicTable_FrlgMrFuji,
-    .affineAnims = gDummySpriteAffineAnimTable,
-};
-
-static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FrlgBruno = {
-    .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_FRLG_NPC_WHITE,
-    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
-    .size = 256,
-    .width = 16,
-    .height = 32,
-    .paletteSlot = PALSLOT_NPC_4,
-    .shadowSize = SHADOW_SIZE_M,
-    .inanimate = FALSE,
-    .disableReflectionPaletteLoad = FALSE,
-    .tracks = TRACKS_FOOT,
-    .oam = &gObjectEventBaseOam_16x32,
-    .subspriteTables = sOamTables_16x32,
-    .anims = sAnimTable_Standard,
-    .images = sPicTable_FrlgBruno,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
@@ -3215,25 +3056,6 @@ static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FrlgCelio =
     .subspriteTables = sOamTables_16x32,
     .anims = sAnimTable_Standard,
     .images = sPicTable_FrlgCelio,
-    .affineAnims = gDummySpriteAffineAnimTable,
-};
-
-static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FrlgTeachyTVHost = {
-    .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_FRLG_NPC_WHITE,
-    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
-    .size = 256,
-    .width = 16,
-    .height = 32,
-    .paletteSlot = PALSLOT_NPC_4,
-    .shadowSize = SHADOW_SIZE_M,
-    .inanimate = FALSE,
-    .disableReflectionPaletteLoad = FALSE,
-    .tracks = TRACKS_FOOT,
-    .oam = &gObjectEventBaseOam_16x32,
-    .subspriteTables = sOamTables_16x32,
-    .anims = sAnimTable_Standard,
-    .images = sPicTable_FrlgTeachyTVHost,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
@@ -4130,6 +3952,25 @@ static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FrlgMoltres
     .affineAnims = gDummySpriteAffineAnimTable,
 };
 
+static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Jirachi = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_JIRACHI,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 512,
+    .width = 32,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_SPECIAL,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_32x32,
+    .subspriteTables = sOamTables_32x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_Jirachi,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
 static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FrlgArticuno = {
     .tileTag = TAG_NONE,
     .paletteTag = OBJ_EVENT_PAL_TAG_FRLG_NPC_PINK,
@@ -4437,13 +4278,171 @@ static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoSteven
 };
 
 // NULL: the sprite is the same as in Hoenn
+// Team Aqua and Team Magma visit the Sevii Islands: Emerald's sprites, on the IDs of six of FireRed's that Kanto's maps
+// don't use. Aqua's are redrawn in FireRed's pink palette. Magma's keep Emerald's own, in the second special slot
+static const u32 sPic_KantoAquaMemberM[] = INCGFX_U32("graphics/object_events/pics/kanto/aqua_member_m.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+static const struct SpriteFrameImage sPicTable_KantoAquaMemberM[] = {
+    overworld_frame(sPic_KantoAquaMemberM, 2, 4, 0),
+    overworld_frame(sPic_KantoAquaMemberM, 2, 4, 1),
+    overworld_frame(sPic_KantoAquaMemberM, 2, 4, 2),
+    overworld_frame(sPic_KantoAquaMemberM, 2, 4, 3),
+    overworld_frame(sPic_KantoAquaMemberM, 2, 4, 4),
+    overworld_frame(sPic_KantoAquaMemberM, 2, 4, 5),
+    overworld_frame(sPic_KantoAquaMemberM, 2, 4, 6),
+    overworld_frame(sPic_KantoAquaMemberM, 2, 4, 7),
+    overworld_frame(sPic_KantoAquaMemberM, 2, 4, 8),
+};
+
+static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoAquaMemberM = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_FRLG_NPC_PINK,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_2,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_KantoAquaMemberM,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
+static const u32 sPic_KantoAquaMemberF[] = INCGFX_U32("graphics/object_events/pics/kanto/aqua_member_f.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+static const struct SpriteFrameImage sPicTable_KantoAquaMemberF[] = {
+    overworld_frame(sPic_KantoAquaMemberF, 2, 4, 0),
+    overworld_frame(sPic_KantoAquaMemberF, 2, 4, 1),
+    overworld_frame(sPic_KantoAquaMemberF, 2, 4, 2),
+    overworld_frame(sPic_KantoAquaMemberF, 2, 4, 3),
+    overworld_frame(sPic_KantoAquaMemberF, 2, 4, 4),
+    overworld_frame(sPic_KantoAquaMemberF, 2, 4, 5),
+    overworld_frame(sPic_KantoAquaMemberF, 2, 4, 6),
+    overworld_frame(sPic_KantoAquaMemberF, 2, 4, 7),
+    overworld_frame(sPic_KantoAquaMemberF, 2, 4, 8),
+};
+
+static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoAquaMemberF = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_FRLG_NPC_PINK,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_2,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_KantoAquaMemberF,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
+static const u32 sPic_KantoArchie[] = INCGFX_U32("graphics/object_events/pics/kanto/archie.png", ".4bpp", "-mwidth 2 -mheight 4");
+
+static const struct SpriteFrameImage sPicTable_KantoArchie[] = {
+    overworld_frame(sPic_KantoArchie, 2, 4, 0),
+    overworld_frame(sPic_KantoArchie, 2, 4, 1),
+    overworld_frame(sPic_KantoArchie, 2, 4, 2),
+    overworld_frame(sPic_KantoArchie, 2, 4, 3),
+    overworld_frame(sPic_KantoArchie, 2, 4, 4),
+    overworld_frame(sPic_KantoArchie, 2, 4, 5),
+    overworld_frame(sPic_KantoArchie, 2, 4, 6),
+    overworld_frame(sPic_KantoArchie, 2, 4, 7),
+    overworld_frame(sPic_KantoArchie, 2, 4, 8),
+};
+
+static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoArchie = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_FRLG_NPC_PINK,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_2,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_KantoArchie,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
+static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoMagmaMemberM = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_2,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_SPECIAL_2,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_MagmaMemberM,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
+static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoMagmaMemberF = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_2,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_SPECIAL_2,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_MagmaMemberF,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
+static const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KantoMaxie = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_2,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_SPECIAL_2,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = FALSE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = sOamTables_16x32,
+    .anims = sAnimTable_Standard,
+    .images = sPicTable_Maxie,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
+
 static const struct ObjectEventGraphicsInfo *const gKantoObjectEventGraphicsInfoPointers[NUM_OBJ_EVENT_GFX] = {
     [OBJ_EVENT_GFX_FRLG_LITTLE_BOY] = &gObjectEventGraphicsInfo_FrlgLittleBoy,
     [OBJ_EVENT_GFX_FRLG_LITTLE_GIRL] = &gObjectEventGraphicsInfo_FrlgLittleGirl,
     [OBJ_EVENT_GFX_FRLG_YOUNGSTER] = &gObjectEventGraphicsInfo_FrlgYoungster,
     [OBJ_EVENT_GFX_FRLG_BOY] = &gObjectEventGraphicsInfo_FrlgBoy,
     [OBJ_EVENT_GFX_FRLG_BUG_CATCHER] = &gObjectEventGraphicsInfo_FrlgBugCatcher,
-    [OBJ_EVENT_GFX_FRLG_SITTING_BOY] = &gObjectEventGraphicsInfo_FrlgSittingBoy,
+    [OBJ_EVENT_GFX_FRLG_ARCHIE] = &gObjectEventGraphicsInfo_KantoArchie,
     [OBJ_EVENT_GFX_FRLG_LASS] = &gObjectEventGraphicsInfo_FrlgLass,
     [OBJ_EVENT_GFX_FRLG_WOMAN_1] = &gObjectEventGraphicsInfo_FrlgWoman1,
     [OBJ_EVENT_GFX_FRLG_CRUSH_GIRL] = &gObjectEventGraphicsInfo_FrlgCrushGirl,
@@ -4488,8 +4487,8 @@ static const struct ObjectEventGraphicsInfo *const gKantoObjectEventGraphicsInfo
     [OBJ_EVENT_GFX_FRLG_CAPTAIN] = &gObjectEventGraphicsInfo_FrlgCaptain,
     [OBJ_EVENT_GFX_FRLG_NURSE] = &gObjectEventGraphicsInfo_FrlgNurse,
     [OBJ_EVENT_GFX_FRLG_CABLE_CLUB_RECEPTIONIST] = &gObjectEventGraphicsInfo_FrlgCableClubReceptionist,
-    [OBJ_EVENT_GFX_FRLG_UNION_ROOM_RECEPTIONIST] = &gObjectEventGraphicsInfo_FrlgUnionRoomReceptionist,
-    [OBJ_EVENT_GFX_FRLG_UNUSED_MALE_RECEPTIONIST] = &gObjectEventGraphicsInfo_FrlgUnusedMaleReceptionist,
+    [OBJ_EVENT_GFX_FRLG_AQUA_MEMBER_M] = &gObjectEventGraphicsInfo_KantoAquaMemberM,
+    [OBJ_EVENT_GFX_FRLG_AQUA_MEMBER_F] = &gObjectEventGraphicsInfo_KantoAquaMemberF,
     [OBJ_EVENT_GFX_FRLG_CLERK] = &gObjectEventGraphicsInfo_FrlgClerk,
     [OBJ_EVENT_GFX_FRLG_MG_DELIVERYMAN] = &gObjectEventGraphicsInfo_FrlgMGDeliveryman,
     [OBJ_EVENT_GFX_FRLG_TRAINER_TOWER_DUDE] = &gObjectEventGraphicsInfo_FrlgTrainerTowerDude,
@@ -4497,11 +4496,11 @@ static const struct ObjectEventGraphicsInfo *const gKantoObjectEventGraphicsInfo
     [OBJ_EVENT_GFX_FRLG_BLUE] = &gObjectEventGraphicsInfo_FrlgBlue,
     [OBJ_EVENT_GFX_FRLG_BILL] = &gObjectEventGraphicsInfo_FrlgBill,
     [OBJ_EVENT_GFX_FRLG_LANCE] = &gObjectEventGraphicsInfo_FrlgLance,
-    [OBJ_EVENT_GFX_FRLG_AGATHA] = &gObjectEventGraphicsInfo_FrlgAgatha,
+    [OBJ_EVENT_GFX_FRLG_MAGMA_MEMBER_F] = &gObjectEventGraphicsInfo_KantoMagmaMemberF,
     [OBJ_EVENT_GFX_FRLG_DAISY] = &gObjectEventGraphicsInfo_FrlgDaisy,
     [OBJ_EVENT_GFX_FRLG_LORELEI] = &gObjectEventGraphicsInfo_FrlgLorelei,
     [OBJ_EVENT_GFX_FRLG_MR_FUJI] = &gObjectEventGraphicsInfo_FrlgMrFuji,
-    [OBJ_EVENT_GFX_FRLG_BRUNO] = &gObjectEventGraphicsInfo_FrlgBruno,
+    [OBJ_EVENT_GFX_FRLG_MAXIE] = &gObjectEventGraphicsInfo_KantoMaxie,
     [OBJ_EVENT_GFX_FRLG_BROCK] = &gObjectEventGraphicsInfo_FrlgBrock,
     [OBJ_EVENT_GFX_FRLG_MISTY] = &gObjectEventGraphicsInfo_FrlgMisty,
     [OBJ_EVENT_GFX_FRLG_LT_SURGE] = &gObjectEventGraphicsInfo_FrlgLtSurge,
@@ -4512,7 +4511,7 @@ static const struct ObjectEventGraphicsInfo *const gKantoObjectEventGraphicsInfo
     [OBJ_EVENT_GFX_FRLG_GIOVANNI] = &gObjectEventGraphicsInfo_FrlgGiovanni,
     [OBJ_EVENT_GFX_FRLG_MOM] = &gObjectEventGraphicsInfo_FrlgMom,
     [OBJ_EVENT_GFX_FRLG_CELIO] = &gObjectEventGraphicsInfo_FrlgCelio,
-    [OBJ_EVENT_GFX_FRLG_TEACHY_TV_HOST] = &gObjectEventGraphicsInfo_FrlgTeachyTVHost,
+    [OBJ_EVENT_GFX_FRLG_MAGMA_MEMBER_M] = &gObjectEventGraphicsInfo_KantoMagmaMemberM,
     [OBJ_EVENT_GFX_FRLG_GYM_GUY] = &gObjectEventGraphicsInfo_FrlgGymGuy,
     [OBJ_EVENT_GFX_ITEM_BALL] = &gObjectEventGraphicsInfo_FrlgItemBall,
     [OBJ_EVENT_GFX_FRLG_TOWN_MAP] = &gObjectEventGraphicsInfo_FrlgTownMap,
@@ -4568,6 +4567,7 @@ static const struct ObjectEventGraphicsInfo *const gKantoObjectEventGraphicsInfo
     [OBJ_EVENT_GFX_FRLG_RAIKOU] = &gObjectEventGraphicsInfo_FrlgRaikou,
     [OBJ_EVENT_GFX_FRLG_LUGIA] = &gObjectEventGraphicsInfo_FrlgLugia,
     [OBJ_EVENT_GFX_FRLG_HO_OH] = &gObjectEventGraphicsInfo_FrlgHoOh,
+    [OBJ_EVENT_GFX_JIRACHI] = &gObjectEventGraphicsInfo_Jirachi,
     [OBJ_EVENT_GFX_FRLG_CELEBI] = &gObjectEventGraphicsInfo_FrlgCelebi,
     [OBJ_EVENT_GFX_FRLG_KABUTO] = &gObjectEventGraphicsInfo_FrlgKabuto,
     [OBJ_EVENT_GFX_FRLG_DEOXYS_D] = &gObjectEventGraphicsInfo_FrlgDeoxysD,

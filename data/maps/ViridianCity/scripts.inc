@@ -186,8 +186,8 @@ ViridianCity_Text_Granddaughter:
 	.string "Grandpa's a different man before his\n"
 	.string "coffee.\p"
 	.string "I used to walk to PEWTER CITY for it.\n"
-	.string "Last year I bought a bigger pot. I\l"
-	.string "should've bought two.$"
+	.string "Then I bought a bigger pot. I should've\l"
+	.string "bought two.$"
 
 ViridianCity_Text_GranddaughterLater:
 	.string "Grandpa walked all the way over to the\n"
@@ -264,8 +264,8 @@ ViridianCity_EventScript_LassLater::
 	end
 
 ViridianCity_Text_CooltrainerM:
-	.string "I've got seven BADGES. I've come here\n"
-	.string "every day for a year.\p"
+	.string "I've got seven BADGES. I come here\n"
+	.string "every day.\p"
 	.string "I know every brick of this wall. That\n"
 	.string "one's my favorite.\p"
 	.string "The door? It's locked. It's always\n"
@@ -343,7 +343,7 @@ ViridianCity_EventScript_Youngster::
 
 ViridianCity_Text_DreamEaterTutorAsk:
 	.string "Yawn!\p"
-	.string "I dozed off in the sun a year ago. I\n"
+	.string "I must have dozed off in the sun. I\n"
 	.string "dreamed that a DROWZEE was eating my\l"
 	.string "dream.\p"
 	.string "When I woke up, I knew how to teach\n"

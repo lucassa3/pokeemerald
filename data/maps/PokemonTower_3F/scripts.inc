@@ -46,7 +46,7 @@ PokemonTower_3F_Text_PatriciaDefeat:
 	.string "Whew! False alarm!$"
 
 PokemonTower_3F_Text_PatriciaPostBattle:
-	.string "After last year, one gets a little jumpy.$"
+	.string "One gets a little jumpy up here.$"
 
 PokemonTower_3F_EventScript_ItemEscapeRope::
 	finditem ITEM_ESCAPE_ROPE

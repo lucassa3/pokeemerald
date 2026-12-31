@@ -13,7 +13,7 @@ KantoSafariZone_West_RestHouse_EventScript_Scientist::
 	end
 
 KantoSafariZone_West_RestHouse_Text_Man:
-	.string "Last year I threw a rock at a TAUROS. It\n"
+	.string "I threw a rock at a TAUROS once. It\n"
 	.string "looked at me.\p"
 	.string "I still think about it.$"
 

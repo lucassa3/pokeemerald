@@ -10,6 +10,7 @@ void InitTilesetAnim_General(void);
 void InitTilesetAnim_FrlgGeneral(void);
 void InitTilesetAnim_FrlgVermilionGym(void);
 void InitTilesetAnim_FrlgCeladonCity(void);
+void InitTilesetAnim_FrlgMtEmber(void);
 void InitTilesetAnim_FrlgSilphCo(void);
 void InitTilesetAnim_FrlgCeladonGym(void);
 void InitTilesetAnim_Petalburg(void);

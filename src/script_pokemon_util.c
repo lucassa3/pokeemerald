@@ -58,6 +58,23 @@ void HealPlayerParty(void)
     }
 }
 
+// Maxie and Archie's puppy: always shiny, and as strong as a Poochyena can be. Sets VAR_RESULT like givemon does
+void GiveGoldenPoochyena(void)
+{
+    struct Pokemon mon;
+    u32 otId = GetPlayerIDAsU32();
+    u16 low = Random();
+    u32 personality = ((u32)(HIHALF(otId) ^ LOHALF(otId) ^ low) << 16) | low;
+
+    CreateMon(&mon, SPECIES_POOCHYENA, 5, MAX_PER_STAT_IVS, TRUE, personality, OT_ID_PLAYER_ID, 0);
+    gSpecialVar_Result = GiveMonToPlayer(&mon);
+    if (gSpecialVar_Result != MON_CANT_GIVE)
+    {
+        GetSetPokedexFlag(SpeciesToNationalPokedexNum(SPECIES_POOCHYENA), FLAG_SET_SEEN);
+        GetSetPokedexFlag(SpeciesToNationalPokedexNum(SPECIES_POOCHYENA), FLAG_SET_CAUGHT);
+    }
+}
+
 u8 ScriptGiveMon(u16 species, u8 level, u16 item, u32 unused1, u32 unused2, u8 unused3)
 {
     u16 nationalDexNum;

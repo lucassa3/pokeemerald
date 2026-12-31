@@ -101,20 +101,20 @@ class Game:
             self.songs.setdefault(struct.unpack_from('<I', rom, self.sym['gSongTable'] - 0x8000000 + 8 * int(n))[0], name)
         self.heard, self._started = [], 0
         if win:
-            self._skip_battles(rom)
+            self._skip_battles(rom, 1 if win == 'beat' else 7)
         open(path, 'wb').write(rom)
         self.bp = CAVE + 16
 
-    def _skip_battles(self, rom):
-        """CreateBattleStartTask: sets the outcome and goes to what follows the battle."""
+    def _skip_battles(self, rom, wild):
+        """CreateBattleStartTask: sets the outcome (wild: the one of wild battles) and goes to what follows the battle."""
         at, src = CAVE + 0x200, os.path.join(self.dir, 'win.s')
         s = {n: self.sym[n] for n in ('gBattleTypeFlags', 'gBattleOutcome', 'gMain', 'CleanupOverworldWindowsAndTilemaps', 'SetMainCallback2')}
         open(src, 'w').write('''.syntax unified\n.thumb
             push {{lr}}\n ldr r0, ={gBattleTypeFlags}\n ldr r0, [r0]\n movs r1, #8  @ BATTLE_TYPE_TRAINER
-            movs r2, #7  @ B_OUTCOME_CAUGHT\n tst r0, r1\n beq 1f\n movs r2, #1  @ B_OUTCOME_WON
+            movs r2, #{wild}  @ B_OUTCOME_CAUGHT\n tst r0, r1\n beq 1f\n movs r2, #1  @ B_OUTCOME_WON
             1: ldr r0, ={gBattleOutcome}\n strb r2, [r0]\n ldr r0, ={won}\n strb r2, [r0]\n ldr r3, ={CleanupOverworldWindowsAndTilemaps} + 1\n bl 2f
             ldr r0, ={gMain}\n ldr r0, [r0, #8]  @ savedCallback\n ldr r3, ={SetMainCallback2} + 1\n bl 2f
-            pop {{r0}}\n bx r0\n 2: bx r3\n .align 2\n .pool\n'''.format(won=WON, **s))
+            pop {{r0}}\n bx r0\n 2: bx r3\n .align 2\n .pool\n'''.format(won=WON, wild=wild, **s))
         subprocess.run(['arm-none-eabi-as', '-mcpu=arm7tdmi', '-o', src + '.o', src], check=True)
         subprocess.run(['arm-none-eabi-objcopy', '-O', 'binary', src + '.o', src + '.bin'], check=True)
         code, a = open(src + '.bin', 'rb').read(), self.sym['CreateBattleStartTask'] - 0x8000000
@@ -528,15 +528,15 @@ def check(ok, what):
         fails.append(what)
 
 
-def data(m):
-    """map.json, and the tiles without collision or people."""
+def data(m, people=True):
+    """map.json, and the tiles without collision or people (people=False: only without collision)."""
     j = json.load(open(os.path.join(ROOT, 'data/maps', m, 'map.json')))
     layouts = json.load(open(os.path.join(ROOT, 'data/layouts/layouts.json')))['layouts']
     l = next(x for x in layouts if x.get('id') == j['layout'])
     b = open(os.path.join(ROOT, l['blockdata_filepath']), 'rb').read()
     w, h = l['width'], l['height']
     free = {(x, y) for y in range(h) for x in range(w) if not (b[2 * (y * w + x) + 1] >> 2) & 3}
-    return j, free - {(o['x'], o['y']) for o in j['object_events']}
+    return j, free - {(o['x'], o['y']) for o in j['object_events'] if people}
 
 
 def route(free, a, b):
@@ -554,7 +554,7 @@ def route(free, a, b):
 
 def go(g, m, x, y):
     """Walks there, around whoever is in the way."""
-    _, free = data(m)
+    _, free = data(m, people=False)  # Who is there now comes from the game
     for _ in range(300):
         at = g.pos()
         if at[1:] == (x, y):
@@ -562,9 +562,10 @@ def go(g, m, x, y):
         path = route(free - {n[1:3] for n in g.npcs().values()} | {(x, y)}, at[1:], (x, y))
         n = next((i for i, d in enumerate(path) if d != path[0]), len(path))
         g.walk(path[0], n)
+        if g.pos()[0] == at[0]:
+            g.settle('a')
         if g.pos()[0] != at[0]:
             return
-        g.settle('a')
     raise Stuck('did not get to %s,%s in %s' % (x, y, m))
 
 
@@ -695,7 +696,7 @@ def tour(g, m):
 
 
 def run(parts, win=False):
-    """Runs [(name, function of Game)], then prints the result. Pictures go to $PLAYTEST_OUT."""
+    """Runs [(name, function of Game)], then prints the result. Pictures go to $PLAYTEST_OUT. win='beat' faints wild Pokémon instead of catching them."""
     with Game(out=os.environ.get('PLAYTEST_OUT'), win=win) as g:
         g.load_save()
         for name, f in parts:
