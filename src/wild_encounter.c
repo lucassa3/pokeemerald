@@ -16,6 +16,7 @@
 #include "script.h"
 #include "tv.h"
 #include "wild_encounter.h"
+#include "constants/region_map_sections.h"
 #include "constants/abilities.h"
 #include "constants/game_stat.h"
 #include "constants/items.h"
@@ -632,6 +633,10 @@ bool8 StandardWildEncounter(u16 curMetatileBehavior, u16 prevMetatileBehavior)
     struct Roamer *roamer;
 
     if (sWildEncountersDisabled == TRUE)
+        return FALSE;
+
+    // Unown stay away until the seven boulders of Sevault Canyon are in place
+    if (gMapHeader.regionMapSectionId == MAPSEC_TANOBY_CHAMBERS && !FlagGet(FLAG_UNLOCKED_TANOBY_RUINS))
         return FALSE;
 
     headerId = GetCurrentMapWildMonHeaderId();

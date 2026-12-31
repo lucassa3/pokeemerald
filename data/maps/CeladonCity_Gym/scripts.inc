@@ -30,8 +30,8 @@ CeladonCity_Gym_Text_LisaDefeat:
 	.string "Oh! You!$"
 
 CeladonCity_Gym_Text_LisaPostBattle:
-	.string "Last year a FIRE POKéMON sneezed.\p"
-	.string "We replanted. It grew back thicker.$"
+	.string "Our LEADER ERIKA might be quiet, but\n"
+	.string "she's famous around here.$"
 
 CeladonCity_Gym_EventScript_Lisa::
 	trainerbattle_single TRAINER_LASS_LISA, CeladonCity_Gym_Text_LisaIntro, CeladonCity_Gym_Text_LisaDefeat
@@ -96,10 +96,9 @@ CeladonCity_Gym_Text_LoriDefeat:
 	.string "Oh! Splendid!$"
 
 CeladonCity_Gym_Text_LoriPostBattle:
-	.string "I had a blind date last year. I was very\n"
-	.string "polite, and so was he.\p"
-	.string "We were so polite that nobody asked for\n"
-	.string "a second one.$"
+	.string "I have a blind date coming up. I have to\n"
+	.string "learn to be polite, especially if I have\l"
+	.string "to battle.$"
 
 CeladonCity_Gym_EventScript_Lori::
 	trainerbattle_single TRAINER_BEAUTY_LORI, CeladonCity_Gym_Text_LoriIntro, CeladonCity_Gym_Text_LoriDefeat
@@ -107,9 +106,9 @@ CeladonCity_Gym_EventScript_Lori::
 	end
 
 CeladonCity_Gym_Text_MaryIntro:
-	.string "Welcome to CELADON GYM! Last year I\n"
-	.string "didn't bring my best POKéMON.\p"
-	.string "This time I did!$"
+	.string "Welcome to CELADON GYM!\p"
+	.string "You'd better not underestimate the\n"
+	.string "nice ladies here.$"
 
 CeladonCity_Gym_Text_MaryDefeat:
 	.string "Oh! Beaten!$"
@@ -154,14 +153,19 @@ CeladonCity_Gym_Text_AboutRainbows:
 	.string "I think about that when I'm feeling\n"
 	.string "sad.$"
 
-CeladonCity_Gym_Text_TakeTM19:
-	.string "Please take this with you as well.$"
+CeladonCity_Gym_Text_TakeGift:
+	.string "Please take these with you as well.\n"
+	.string "They're from my own garden.$"
 
-CeladonCity_Gym_Text_ExplainTM19:
-	.string "TM19 contains GIGA DRAIN. Half of what\n"
-	.string "it takes, it gives back to your POKéMON.\p"
-	.string "Wouldn't you agree that it's a\n"
-	.string "wonderful move?$"
+CeladonCity_Gym_Text_ExplainGift:
+	.string "I have never seen those BERRIES grow\n"
+	.string "anywhere else.\p"
+	.string "A POKéMON in trouble will eat one, and\n"
+	.string "find a strength that it didn't have\l"
+	.string "before.\p"
+	.string "Do plant them first. HOENN has such\n"
+	.string "lovely soft soil, and then there will\l"
+	.string "always be more.$"
 
 CeladonCity_Gym_Text_FlowersAsk:
 	.string "ERIKA: May I ask you for something?\p"
@@ -212,7 +216,7 @@ CeladonCity_Gym_Text_LightsOff:
 
 CeladonCity_Gym_EventScript_Erika::
 	trainerbattle_single TRAINER_LEADER_ERIKA, CeladonCity_Gym_Text_ErikaIntro, CeladonCity_Gym_Text_ErikaDefeat, CeladonCity_Gym_EventScript_ErikaDefeated, NO_MUSIC
-	goto_if_unset FLAG_RECEIVED_TM19_FROM_ERIKA, CeladonCity_Gym_EventScript_GiveTM19
+	goto_if_unset FLAG_RECEIVED_GIFT_FROM_ERIKA, CeladonCity_Gym_EventScript_GiveGift
 	goto_if_eq VAR_WHITE_FLOWERS_STATE, 0, CeladonCity_Gym_EventScript_AskFlowers
 	goto_if_eq VAR_WHITE_FLOWERS_STATE, 1, CeladonCity_Gym_EventScript_FlowersWhere
 	goto_if_eq VAR_WHITE_FLOWERS_STATE, 2, CeladonCity_Gym_EventScript_FlowersThanks
@@ -239,15 +243,19 @@ CeladonCity_Gym_EventScript_ErikaDefeated::
 	settrainerflag TRAINER_BEAUTY_LORI
 	settrainerflag TRAINER_COOLTRAINER_MARY
 	msgbox CeladonCity_Gym_Text_AboutRainbows, MSGBOX_DEFAULT
-	goto CeladonCity_Gym_EventScript_GiveTM19
+	goto CeladonCity_Gym_EventScript_GiveGift
 	end
 
-CeladonCity_Gym_EventScript_GiveTM19::
-	msgbox CeladonCity_Gym_Text_TakeTM19, MSGBOX_DEFAULT
-	giveitem ITEM_TM19
+CeladonCity_Gym_EventScript_GiveGift::
+	msgbox CeladonCity_Gym_Text_TakeGift, MSGBOX_DEFAULT
+	giveitem ITEM_GANLON_BERRY
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_RECEIVED_TM19_FROM_ERIKA
-	msgbox CeladonCity_Gym_Text_ExplainTM19, MSGBOX_DEFAULT
+	giveitem ITEM_SALAC_BERRY
+	giveitem ITEM_PETAYA_BERRY
+	giveitem ITEM_APICOT_BERRY
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
+	setflag FLAG_RECEIVED_GIFT_FROM_ERIKA
+	msgbox CeladonCity_Gym_Text_ExplainGift, MSGBOX_DEFAULT
 	goto_if_eq VAR_WHITE_FLOWERS_STATE, 0, CeladonCity_Gym_EventScript_AskFlowers
 	release
 	end

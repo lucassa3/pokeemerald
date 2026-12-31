@@ -93,8 +93,8 @@ PalletTown_ProfessorOaksLab_Text_Aide3:
 	.string "first. You can't hurry it.$"
 
 PalletTown_ProfessorOaksLab_Text_Aide3Later:
-	.string "DAISY gave you one of hers? She's been\n"
-	.string "turning people down all year!$"
+	.string "DAISY gave you one of hers? She turns\n"
+	.string "everybody down!$"
 
 PalletTown_ProfessorOaksLab_EventScript_Aide3::
 	lock
@@ -110,10 +110,9 @@ PalletTown_ProfessorOaksLab_EventScript_Aide3Later::
 	end
 
 PalletTown_ProfessorOaksLab_Text_Aide2:
-	.string "The PROF. had two children in here last\n"
-	.string "year, both talking over each other.\p"
-	.string "One of them never said a word. It was\n"
-	.string "still very loud.$"
+	.string "I study POKéMON as PROF. OAK's AIDE.\p"
+	.string "Mostly, I study where he left his\n"
+	.string "glasses.$"
 
 PalletTown_ProfessorOaksLab_EventScript_Aide2::
 	msgbox PalletTown_ProfessorOaksLab_Text_Aide2, MSGBOX_NPC
@@ -127,9 +126,8 @@ PalletTown_ProfessorOaksLab_Text_Computer:
 	.string "nights.\p"
 	.string "You didn't lend anybody the key, did\n"
 	.string "you?\p"
-	.string "There hasn't been a LEADER in there\n"
-	.string "since last year, and people are starting\l"
-	.string "to talk.\p"
+	.string "There isn't even a LEADER in there, and\n"
+	.string "people are starting to talk.\p"
 	.string "From: VIRIDIAN CITY…$"
 
 PalletTown_ProfessorOaksLab_EventScript_Computer::

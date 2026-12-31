@@ -78,7 +78,7 @@ def office(g):
 
 def flowers(g):
     beat(g, 'LEADER_ERIKA')
-    g.set_flag('FLAG_RECEIVED_TM19_FROM_ERIKA', True)
+    g.set_flag('FLAG_RECEIVED_GIFT_FROM_ERIKA', True)
     g.set_flag('FLAG_KANTO_BADGE04_GET', True)
     g.set_var('VAR_WHITE_FLOWERS_STATE', 0)
     g.warp('MAP_CELADON_CITY_GYM', 6, 5)

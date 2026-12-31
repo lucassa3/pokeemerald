@@ -9,8 +9,8 @@ Route1_OnTransition::
 
 Route1_Text_MartClerkGift:
 	.string "Hi! I work at a POKéMON MART.\p"
-	.string "I gave out samples here last year. One\n"
-	.string "POTION each. One of them went on to be\l"
+	.string "I give out samples here. One POTION\n"
+	.string "each. One of my customers went on to be\l"
 	.string "CHAMPION!\p"
 	.string "So they've given me a bigger budget.\n"
 	.string "Here you go!$"

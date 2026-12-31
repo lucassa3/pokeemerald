@@ -72,8 +72,7 @@ PewterCity_Text_DoYouKnowWhatImDoing:
 	.string "Do you know what I'm doing?$"
 
 PewterCity_Text_ThatsRightItsHardWork:
-	.string "That's right! It's hard work! I've\n"
-	.string "been at it for a year!$"
+	.string "That's right! It's hard work!$"
 
 PewterCity_Text_SprayingRepelToKeepWildMonsOut:
 	.string "I'm spraying REPEL to keep wild\n"

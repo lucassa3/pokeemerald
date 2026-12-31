@@ -314,6 +314,13 @@ static const struct DoorGraphics sDoorAnimGraphicsTable[] =
 #define METATILE_Frlg_CinnabarIsland_LabDoor       0x2AD
 #define METATILE_Frlg_PalletTown_Door              0x2A3
 #define METATILE_Frlg_PalletTown_OaksLabDoor       0x2AC
+#define METATILE_Frlg_SeviiIslands123_Door         0x297
+#define METATILE_Frlg_SeviiIslands123_GameCornerDoor 0x29B
+#define METATILE_Frlg_SeviiIslands123_PokeCenterDoor 0x2EB
+#define METATILE_Frlg_SeviiIslands45_Door          0x29A
+#define METATILE_Frlg_SeviiIslands45_DayCareDoor   0x2B9
+#define METATILE_Frlg_SeviiIslands45_RocketWarehouseDoor_Unlocked 0x2AF
+#define METATILE_Frlg_SeviiIslands67_Door          0x30C
 
 static const u8 sDoorAnimTiles_FrlgSlidingDouble[] = INCGFX_U8("graphics/door_anims/frlg_sliding_double.png", ".4bpp");
 static const u16 sDoorNullPaletteFrlg1[16] = {};
@@ -375,6 +382,27 @@ static const u16 sDoorNullPaletteFrlg21[16] = {};
 static const u8 sDoorAnimTiles_FrlgPalletTownOaksLabDoor[] = INCGFX_U8("graphics/door_anims/frlg_oaks_lab.png", ".4bpp");
 static const u16 sDoorNullPaletteFrlg22[16] = {};
 
+static const u8 sDoorAnimTiles_FrlgSeviiIslands123Door[] = INCGFX_U8("graphics/door_anims/frlg_sevii_123.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg23[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgSeviiIslands123GameCornerDoor[] = INCGFX_U8("graphics/door_anims/frlg_joyful_game_corner.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg24[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgSeviiIslands123PokeCenterDoor[] = INCGFX_U8("graphics/door_anims/frlg_one_island_poke_center.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg25[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgSeviiIslands45Door[] = INCGFX_U8("graphics/door_anims/frlg_sevii_45.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg26[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgSeviiIslands45DayCareDoor[] = INCGFX_U8("graphics/door_anims/frlg_four_island_day_care.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg27[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgSeviiIslands45RocketWarehouseDoorUnlocked[] = INCGFX_U8("graphics/door_anims/frlg_rocket_warehouse.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg28[16] = {};
+
+static const u8 sDoorAnimTiles_FrlgSeviiIslands67Door[] = INCGFX_U8("graphics/door_anims/frlg_sevii_67.png", ".4bpp");
+static const u16 sDoorNullPaletteFrlg29[16] = {};
+
 static const struct DoorAnimFrame sFrlgSmallDoorOpenAnimFrames[] =
 {
     {4, -1},
@@ -426,6 +454,20 @@ static const u8 sDoorAnimPalettes_FrlgPalletTownDoor[] = {8, 8, 8, 8, 8, 8, 8, 8
 
 static const u8 sDoorAnimPalettes_FrlgPalletTownOaksLabDoor[] = {10, 10, 10, 10, 10, 10, 10, 10};
 
+static const u8 sDoorAnimPalettes_FrlgSeviiIslands123Door[] = {5, 5, 5, 5, 5, 5, 5, 5};
+
+static const u8 sDoorAnimPalettes_FrlgSeviiIslands123GameCornerDoor[] = {3, 3, 3, 3, 3, 3, 3, 3};
+
+static const u8 sDoorAnimPalettes_FrlgSeviiIslands123PokeCenterDoor[] = {3, 3, 3, 3, 3, 3, 3, 3};
+
+static const u8 sDoorAnimPalettes_FrlgSeviiIslands45Door[] = {5, 5, 5, 5, 5, 5, 5, 5};
+
+static const u8 sDoorAnimPalettes_FrlgSeviiIslands45DayCareDoor[] = {3, 3, 3, 3, 3, 3, 3, 3};
+
+static const u8 sDoorAnimPalettes_FrlgSeviiIslands45RocketWarehouseDoorUnlocked[] = {10, 10, 10, 10, 10, 10, 10, 10};
+
+static const u8 sDoorAnimPalettes_FrlgSeviiIslands67Door[] = {5, 5, 5, 5, 5, 5, 5, 5};
+
 static const struct DoorGraphics sFrlgDoorAnimGraphicsTable[] =
 {
     {METATILE_Frlg_General_SlidingDoubleDoor,   DOOR_SOUND_SLIDING, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgSlidingDouble, sDoorAnimPalettes_FrlgSlidingDouble},
@@ -450,6 +492,13 @@ static const struct DoorGraphics sFrlgDoorAnimGraphicsTable[] =
     {METATILE_Frlg_CinnabarIsland_LabDoor, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgCinnabarIslandLabDoor, sDoorAnimPalettes_FrlgCinnabarIslandLabDoor},
     {METATILE_Frlg_PalletTown_Door, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgPalletTownDoor, sDoorAnimPalettes_FrlgPalletTownDoor},
     {METATILE_Frlg_PalletTown_OaksLabDoor, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgPalletTownOaksLabDoor, sDoorAnimPalettes_FrlgPalletTownOaksLabDoor},
+    {METATILE_Frlg_SeviiIslands123_Door, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgSeviiIslands123Door, sDoorAnimPalettes_FrlgSeviiIslands123Door},
+    {METATILE_Frlg_SeviiIslands123_GameCornerDoor, DOOR_SOUND_SLIDING, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgSeviiIslands123GameCornerDoor, sDoorAnimPalettes_FrlgSeviiIslands123GameCornerDoor},
+    {METATILE_Frlg_SeviiIslands123_PokeCenterDoor, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgSeviiIslands123PokeCenterDoor, sDoorAnimPalettes_FrlgSeviiIslands123PokeCenterDoor},
+    {METATILE_Frlg_SeviiIslands45_Door, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgSeviiIslands45Door, sDoorAnimPalettes_FrlgSeviiIslands45Door},
+    {METATILE_Frlg_SeviiIslands45_DayCareDoor, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgSeviiIslands45DayCareDoor, sDoorAnimPalettes_FrlgSeviiIslands45DayCareDoor},
+    {METATILE_Frlg_SeviiIslands45_RocketWarehouseDoor_Unlocked, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgSeviiIslands45RocketWarehouseDoorUnlocked, sDoorAnimPalettes_FrlgSeviiIslands45RocketWarehouseDoorUnlocked},
+    {METATILE_Frlg_SeviiIslands67_Door, DOOR_SOUND_NORMAL, DOOR_SIZE_FRLG_1x1, sDoorAnimTiles_FrlgSeviiIslands67Door, sDoorAnimPalettes_FrlgSeviiIslands67Door},
     {},
 };
 

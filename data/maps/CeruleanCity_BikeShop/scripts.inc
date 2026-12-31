@@ -38,8 +38,8 @@ CeruleanCity_BikeShop_EventScript_Woman::
 CeruleanCity_BikeShop_Text_Youngster:
 	.string "These bikes are cool, but they're way\n"
 	.string "expensive!\p"
-	.string "I've come here every day for a year,\n"
-	.string "just to look.$"
+	.string "I come here every day, just to look. He\n"
+	.string "lets me ring the bells.$"
 
 CeruleanCity_BikeShop_EventScript_Youngster::
 	msgbox CeruleanCity_BikeShop_Text_Youngster, MSGBOX_NPC

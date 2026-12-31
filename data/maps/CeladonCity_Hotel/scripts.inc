@@ -5,8 +5,8 @@ CeladonCity_Hotel_MapScripts::
 CeladonCity_Hotel_Text_Receptionist:
 	.string "POKéMON? No, this is a hotel for people.\n"
 	.string "We're full up, unfortunately.\p"
-	.string "It's been the same three people for a\n"
-	.string "year. They're very happy.$"
+	.string "It's always the same three people.\n"
+	.string "They're very happy.$"
 
 CeladonCity_Hotel_EventScript_Receptionist::
 	msgbox CeladonCity_Hotel_Text_Receptionist, MSGBOX_NPC

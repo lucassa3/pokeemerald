@@ -70,8 +70,8 @@ RockTunnel_1F_Text_OliverDefeat:
 RockTunnel_1F_Text_OliverPostBattle:
 	.string "A SNORLAX broke the road on ROUTE 12,\n"
 	.string "so I had to take this detour.\p"
-	.string "Last year, it was ASLEEP on ROUTE 12, so\n"
-	.string "I had to take this detour.$"
+	.string "Before that, it was ASLEEP on ROUTE 12,\n"
+	.string "so I had to take this detour.$"
 
 RockTunnel_1F_Text_LucasIntro:
 	.string "Outsiders like you need to show me\n"

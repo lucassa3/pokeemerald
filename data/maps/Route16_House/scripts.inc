@@ -17,10 +17,10 @@ Route16_House_EventScript_Fearow::
 
 Route16_House_Text_WomanGift:
 	.string "Oh, dear. You've found my secret\n"
-	.string "retreat, too.\p"
-	.string "A boy came in here last year. I taught\n"
-	.string "his POKéMON how to FLY. He took off\l"
-	.string "right from my doorstep.\p"
+	.string "retreat.\p"
+	.string "I taught a boy's POKéMON how to FLY in\n"
+	.string "here once. He took off right from my\l"
+	.string "doorstep.\p"
 	.string "I think he waved. He was so high up\n"
 	.string "already.\p"
 	.string "You can FLY all by yourself, can't you?\n"

@@ -43,15 +43,16 @@ PewterCity_Museum_1F_Text_BoughtColorTVForMoonLanding:
 	.string "could watch that news.$"
 
 PewterCity_Museum_1F_Text_RunningSpaceExhibitThisMonth:
-	.string "We ran a space exhibit last year. For\n"
-	.string "one month.\p"
-	.string "Nobody wanted to be the one to take\n"
-	.string "down the shuttle.$"
+	.string "This month, we're running a space\n"
+	.string "exhibit.\p"
+	.string "We say that every month. Nobody wants\n"
+	.string "to be the one to take down the shuttle.$"
 
 PewterCity_Museum_1F_Text_AskedDaddyToCatchPikachu:
 	.string "I want a PIKACHU! It's so cute!\p"
-	.string "Daddy promised me one! That was last\n"
-	.string "year…$"
+	.string "I asked my daddy to catch me one!\p"
+	.string "He says he's still looking. He came home\n"
+	.string "with twigs in his hair.$"
 
 PewterCity_Museum_1F_Text_PikachuSoonIPromise:
 	.string "Yeah, a PIKACHU, soon!\p"

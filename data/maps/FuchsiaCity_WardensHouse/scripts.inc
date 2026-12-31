@@ -22,14 +22,13 @@ FuchsiaCity_WardensHouse_Text_PoppedIn:
 	.string "The WARDEN popped in his teeth!$"
 
 FuchsiaCity_WardensHouse_Text_Leftovers:
-	.string "WARDEN: Ahh! Thank you! That's twice in\n"
-	.string "two years!\p"
+	.string "WARDEN: Ahh! Thank you!\p"
 	.string "I'd said, “I've lost them again! A\n"
 	.string "sneeze! By the grass!” Nobody\l"
 	.string "understood a word.\p"
-	.string "Last year, a boy brought them back to\n"
-	.string "me. He didn't say anything, either. We\l"
-	.string "had a lovely afternoon.\p"
+	.string "The first time, a boy brought them back\n"
+	.string "to me. He didn't say anything, either.\l"
+	.string "We had a lovely afternoon.\p"
 	.string "I haven't been able to chew for a week.\n"
 	.string "You'd better have what's left.$"
 

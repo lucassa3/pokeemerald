@@ -68,7 +68,7 @@ def quiz(g):
 
 def photo(g):
     g.set_flag('FLAG_KANTO_BADGE07_GET', True)
-    g.set_flag('FLAG_RECEIVED_TM38_FROM_BLAINE', True)
+    g.set_flag('FLAG_RECEIVED_GIFT_FROM_BLAINE', True)
     g.set_flag('FLAG_HEARD_WHO_PAID', False)
     beat(g, 'LEADER_BLAINE')
     g.set_var('VAR_LAB_PHOTO_STATE', 0)

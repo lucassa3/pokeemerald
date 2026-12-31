@@ -87,8 +87,8 @@ Route17_EventScript_Nikolas::
 	end
 
 Route17_Text_ZeekIntro:
-	.string "Last year I couldn't work out why my\n"
-	.string "POKéMON wouldn't evolve!$"
+	.string "I can't work out why my POKéMON won't\n"
+	.string "evolve!$"
 
 Route17_Text_ZeekDefeat:
 	.string "And I still can't!$"

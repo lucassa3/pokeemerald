@@ -113,11 +113,10 @@ SaffronCity_PokemonTrainerFanClub_EventScript_WomanEarly::
 	end
 
 SaffronCity_PokemonTrainerFanClub_Text_PokemonJournalBruno:
-	.string "POKéMON JOURNAL\n"
-	.string "Special feature on BRUNO of the ELITE\l"
-	.string "FOUR.\p"
-	.string "BRUNO lived in the mountains for a year.\n"
-	.string "He came down for the hot springs.\p"
+	.string "POKéMON JOURNAL Special feature on\n"
+	.string "BRUNO of the ELITE FOUR.\p"
+	.string "BRUNO trains in the mountains. He only\n"
+	.string "comes down for the hot springs.\p"
 	.string "He says he once passed a boy on the way\n"
 	.string "up. They nodded.$"
 

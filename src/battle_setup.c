@@ -542,6 +542,11 @@ void BattleSetup_StartLegendaryBattle(void)
     case SPECIES_ARTICUNO:
     case SPECIES_ZAPDOS:
     case SPECIES_MOLTRES:
+    case SPECIES_RAIKOU:
+    case SPECIES_ENTEI:
+    case SPECIES_SUICUNE:
+    case SPECIES_CELEBI:
+    case SPECIES_JIRACHI:
         CreateBattleStartTask(B_TRANSITION_BLUR, MUS_RG_VS_LEGEND);
         break;
     case SPECIES_MEW:
@@ -1363,6 +1368,21 @@ void BattleSetup_StartTrainerBattle(void)
         DoTrainerBattle();
 
     ScriptContext_Stop();
+}
+
+extern const u8 OneIsland_Harbor_EventScript_MaxieTrainer[];
+extern const u8 OneIsland_Harbor_EventScript_ArchieTrainer[];
+
+// Maxie and Archie at once, at One Island's harbor. A script waits for it with waitstate
+void StartMaxieAndArchieBattle(void)
+{
+    gApproachingTrainerId = 0;
+    BattleSetup_ConfigureTrainerBattle(OneIsland_Harbor_EventScript_MaxieTrainer + 1);
+    gApproachingTrainerId = 1;
+    BattleSetup_ConfigureTrainerBattle(OneIsland_Harbor_EventScript_ArchieTrainer + 1);
+    gApproachingTrainerId = 0;
+    gNoOfApproachingTrainers = 2;
+    BattleSetup_StartTrainerBattle();
 }
 
 static void CB2_EndTrainerBattle(void)

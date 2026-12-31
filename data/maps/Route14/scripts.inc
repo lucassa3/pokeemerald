@@ -181,8 +181,8 @@ Route14_Text_KiriNotEnough:
 	.string "do everything two at a time.$"
 
 Route14_Text_KiriIntro:
-	.string "KIRI: JAN, a whole year! We tried really,\n"
-	.string "really hard, together!$"
+	.string "KIRI: JAN, let's try really, really hard\n"
+	.string "together.$"
 
 Route14_Text_KiriDefeat:
 	.string "KIRI: But we tried!$"

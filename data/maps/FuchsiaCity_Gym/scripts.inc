@@ -235,13 +235,13 @@ FuchsiaCity_Gym_Text_KogaAboutBadge:
 	.string "Then it can be learned. Fwahaha… it can\n"
 	.string "be learned!$"
 
-FuchsiaCity_Gym_Text_KogaTakeTM:
-	.string "Take this scroll, too!$"
+FuchsiaCity_Gym_Text_KogaTakeGift:
+	.string "Take this, too! Hold it by the blunt end!$"
 
-FuchsiaCity_Gym_Text_KogaExplainTM:
-	.string "Sealed within TM06 lies TOXIC! It gets\n"
-	.string "worse with every turn. It is a secret\l"
-	.string "technique, four hundred years old.\p"
+FuchsiaCity_Gym_Text_KogaExplainGift:
+	.string "A POISON BARB! It makes POISON-type\n"
+	.string "moves stronger. It has been in my family\l"
+	.string "for four hundred years.\p"
 	.string "My father handed it to me, and turned\n"
 	.string "away, and said that there was smoke in\l"
 	.string "his eyes.\p"
@@ -258,7 +258,7 @@ FuchsiaCity_Gym_Text_KogaLater:
 
 FuchsiaCity_Gym_EventScript_Koga::
 	trainerbattle_single TRAINER_LEADER_KOGA, FuchsiaCity_Gym_Text_KogaIntro, FuchsiaCity_Gym_Text_KogaDefeat, FuchsiaCity_Gym_EventScript_KogaDefeated, NO_MUSIC
-	goto_if_unset FLAG_RECEIVED_TM06_FROM_KOGA, FuchsiaCity_Gym_EventScript_GiveTM
+	goto_if_unset FLAG_RECEIVED_GIFT_FROM_KOGA, FuchsiaCity_Gym_EventScript_GiveGift
 	msgbox FuchsiaCity_Gym_Text_KogaLater, MSGBOX_DEFAULT
 	release
 	end
@@ -275,15 +275,15 @@ FuchsiaCity_Gym_EventScript_KogaDefeated::
 	settrainerflag TRAINER_TAMER_PHIL
 	settrainerflag TRAINER_TAMER_EDGAR
 	msgbox FuchsiaCity_Gym_Text_KogaAboutBadge, MSGBOX_DEFAULT
-	goto FuchsiaCity_Gym_EventScript_GiveTM
+	goto FuchsiaCity_Gym_EventScript_GiveGift
 	end
 
-FuchsiaCity_Gym_EventScript_GiveTM::
-	msgbox FuchsiaCity_Gym_Text_KogaTakeTM, MSGBOX_DEFAULT
-	giveitem ITEM_TM06
+FuchsiaCity_Gym_EventScript_GiveGift::
+	msgbox FuchsiaCity_Gym_Text_KogaTakeGift, MSGBOX_DEFAULT
+	giveitem ITEM_POISON_BARB
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_RECEIVED_TM06_FROM_KOGA
-	msgbox FuchsiaCity_Gym_Text_KogaExplainTM, MSGBOX_DEFAULT
+	setflag FLAG_RECEIVED_GIFT_FROM_KOGA
+	msgbox FuchsiaCity_Gym_Text_KogaExplainGift, MSGBOX_DEFAULT
 	release
 	end
 

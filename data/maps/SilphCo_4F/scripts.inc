@@ -27,8 +27,8 @@ SilphCo_4F_EventScript_FloorSign::
 	end
 
 SilphCo_4F_Text_RodneyIntro:
-	.string "TEAM ROCKET offered me a job last year.\n"
-	.string "I said yes. I was frightened.\p"
+	.string "TEAM ROCKET offered me a job once. I\n"
+	.string "said yes. I was frightened.\p"
 	.string "SILPH took me back. Nobody's ever\n"
 	.string "mentioned it. I wish that somebody\l"
 	.string "would!$"

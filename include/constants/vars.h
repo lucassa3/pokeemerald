@@ -313,6 +313,15 @@
 #define VAR_KANTO_VICTORY_ROAD_2F_SWITCH_1               (KANTO_VARS_START + 0x1C)
 #define VAR_KANTO_VICTORY_ROAD_2F_SWITCH_2               (KANTO_VARS_START + 0x1D)
 #define VAR_KANTO_VICTORY_ROAD_3F_SWITCH                 (KANTO_VARS_START + 0x1E)
+#define VAR_SEVII_STORY                                  (KANTO_VARS_START + 0x1F) // 1: Celio's line is noisy, 2: Lorelei told the passwords, 3: the warehouse is silent, 4: the line is open
+#define VAR_ENTEI_STOP                                   (KANTO_VARS_START + 0x20) // Where it is: 1 Kindle Road, 2 Mt. Ember, 3 Sevault Canyon, 4 caught
+#define VAR_SUICUNE_STOP                                 (KANTO_VARS_START + 0x21) // 1 Cape Brink, 2 Water Path, 3 Water Labyrinth, 4 caught
+#define VAR_RAIKOU_STOP                                  (KANTO_VARS_START + 0x22) // 1 the Meadow, 2 Memorial Pillar, 3 Trainer Tower, 4 caught
+#define VAR_CELEBI_STATE                                 (KANTO_VARS_START + 0x23) // 1: in Berry Forest, 2: caught
+#define VAR_WISH_STATE                                   (KANTO_VARS_START + 0x24) // 1: carrying wishes to Seven Island, 2: Jirachi is there, 3: caught
+#define VAR_WISHES                                       (KANTO_VARS_START + 0x25) // How many, of six
+#define VAR_SELPHY_REQUEST                               (KANTO_VARS_START + 0x26) // The Pokemon she wants to see, from 0
+#define VAR_EMBER_SPA                                    (KANTO_VARS_START + 0x27)
 
 // Values for VAR_SS_ANNE_STATE
 #define SS_ANNE_NOT_BOARDED  0

@@ -689,6 +689,8 @@ static void LoadLeftHeaderGfxForMenu(u32 menuGfxId)
     gfx = sMenuLeftHeaderSpriteSheets[menuGfxId].data;
     if (gfx == gPokenavLeftHeaderHoennMap_Gfx && GetRegionOnMap() == REGION_KANTO)
         gfx = gPokenavLeftHeaderKantoMap_Gfx;
+    else if (gfx == gPokenavLeftHeaderHoennMap_Gfx && GetRegionOnMap() == REGION_SEVII)
+        gfx = gPokenavLeftHeaderSeviiMap_Gfx;
     size = GetDecompressedDataSize(gfx);
     LoadPalette(&gPokenavLeftHeader_Pal[tag * 16], OBJ_PLTT_ID(IndexOfSpritePaletteTag(1)), PLTT_SIZE_4BPP);
     LZ77UnCompWram(gfx, gDecompressionBuffer);

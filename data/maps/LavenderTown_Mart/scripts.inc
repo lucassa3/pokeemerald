@@ -59,8 +59,8 @@ LavenderTown_Mart_Text_SearchingForStatRaiseItems:
 	.string "stats of POKéMON in battle.\p"
 	.string "The clerk says to try the DEPARTMENT\n"
 	.string "STORE in CELADON CITY.\p"
-	.string "It's been a year of “try CELADON\n"
-	.string "CITY”.$"
+	.string "He always says “try CELADON CITY.” I\n"
+	.string "asked him for the time, once.$"
 
 LavenderTown_Mart_Text_XAttackAsk:
 	.string "…Wait. Is that an X ATTACK? In your\n"

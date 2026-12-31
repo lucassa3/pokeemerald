@@ -5,9 +5,8 @@ Route15_WestEntrance_1F_MapScripts::
 Route15_WestEntrance_1F_Text_Guard:
 	.string "Are you the one with the two\n"
 	.string "POKéDEXES?\p"
-	.string "PROF. OAK's AIDE is upstairs. He's\n"
-	.string "been up there since last year. I bring\l"
-	.string "him sandwiches.$"
+	.string "PROF. OAK's AIDE is upstairs. He never\n"
+	.string "comes down. I bring him sandwiches.$"
 
 Route15_WestEntrance_1F_Text_GuardLater:
 	.string "He's packing up his things, upstairs. I\n"

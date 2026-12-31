@@ -5,18 +5,18 @@ The story is in [KANTO_STORY.md](KANTO_STORY.md), the League in [KANTO_LEAGUE_PO
 ## Built: prologue and Vermilion City
 
 1. After the player becomes Champion, Dad gives Prof. Oak's invitation in Petalburg Gym (`FLAG_RECEIVED_ANNE_TICKET`).
-2. A sailor in Slateport's harbor boards the S.S. Anne (`VAR_SS_ANNE_STATE`). At sea, another sailor blocks the gangway.
+2. The ferry attendant in Slateport's harbor sells the S.S. Anne's trip (`VAR_SS_ANNE_STATE`). At sea, another sailor blocks the gangway.
 3. Rubbing the Captain's back brings her into Vermilion. From then on she sails both ways on request.
 4. Prof. Oak meets the player on the pier and gives a Kanto starter (`VAR_OAKS_KANTO_STARTER`).
-5. Vermilion's buildings, and the Gym with its trash can puzzle. Lt. Surge gives `FLAG_KANTO_BADGE03_GET` and TM34.
+5. Vermilion's buildings, and the Gym with its trash can puzzle. Lt. Surge gives `FLAG_KANTO_BADGE03_GET` and a Light Ball.
 
 Changed from FireRed on purpose: people talk as if a year has passed, the Mart's stock suits a Champion, the Fan Club
-gives a Soothe Bell instead of the Bike Voucher, and the S.S. Anne stays.
+gives a Stick instead of the Bike Voucher, and the S.S. Anne stays.
 
 ## Built: Cerulean City, Routes 5, 6, 24 and 25
 
 1. Route 6 is open. The Underground Path leads under Saffron City to Route 5; the guards at Saffron's gates turn the player back.
-2. Cerulean's buildings and Gym. Misty (ace level 63) gives `FLAG_KANTO_BADGE02_GET` and TM03.
+2. Cerulean's buildings and Gym. Misty (ace level 63) gives `FLAG_KANTO_BADGE02_GET` and a Deep Sea Tooth or Scale.
 3. On Nugget Bridge only the Rocket recruiter is left. He gives a Nugget (`VAR_ROUTE_24_STATE`); there is no battle.
 4. Bill, in the Sea Cottage, tells what Red's two gems did (`FLAG_MET_BILL_IN_SEA_COTTAGE`).
 
@@ -28,14 +28,14 @@ Day Care man has no room (the lady does, since Saffron), and House 4's man trade
 As in FireRed, Route 4's ledges only lead towards Cerulean. So the way to Pewter is Route 11, Diglett's Cave and Route 2
 (with Cut), and the way back is Route 3, Mt. Moon and Route 4. Viridian Forest is open too.
 
-1. Pewter's buildings and Gym. Brock (ace level 64) gives `FLAG_KANTO_BADGE01_GET` and TM39, and can't stop laughing.
+1. Pewter's buildings and Gym. Brock (ace level 64) gives `FLAG_KANTO_BADGE01_GET` and a Metal Coat, and can't stop laughing.
 2. Steven is in the Museum (Moon Stone). A scientist there gives the Old Amber.
 3. In Mt. Moon, Miguel gives both fossils (`VAR_MT_MOON_FOSSILS_STATE`), and one Rocket is still digging. He and a newspaper
    in Route 4's Pokémon Center point to Celadon's Game Corner, for Act 2.
 4. The old man lies on Route 2, south of the forest, and closes the way to Viridian until Act 4.
 
 Changed from FireRed on purpose: no guides who drag the player along, no ticket at the Museum, no battle with Miguel, one
-Rocket instead of four. Prof. Oak's aides give Leftovers (80 species caught) and a Lucky Egg (120). Move tutors teach as often as one likes.
+Rocket instead of four. Prof. Oak's aides give SilverPowder (80 species caught) and a Lucky Egg (120). Move tutors teach as often as one likes.
 The fossils and the amber can't be revived before Cinnabar is ported.
 
 ## Built: Lavender Town and the way there
@@ -43,7 +43,7 @@ The fossils and the amber can't be revived before Cinnabar is ported.
 Cerulean's guard opens Route 9 once the player has the Boulder, Cascade and Thunder Badges (`VAR_ROUTE_9_STATE`). That is the
 step from Act 1 to Act 2. Misty points to Pewter until Brock is beaten.
 
-1. Routes 9, 10 and 8, Rock Tunnel (dark, as in FireRed) and the top of Route 12. The Route 10 aide gives an Everstone (60 species).
+1. Routes 9, 10 and 8, Rock Tunnel (dark, as in FireRed) and the top of Route 12. The Route 10 aide gives a Spell Tag (60 species).
 2. The Power Plant: Zapdos (level 60) comes back until it is caught (`FLAG_CAUGHT_ZAPDOS`). An engineer hints at Johto's train.
 3. Lavender: Mr. Fuji on Red, with a picture frame turned to the wall (for Act 3). Cubone lives with him.
 4. Pokémon Tower: Channelers who got over last year, the healing zone (`VAR_PURIFIED_ZONE_STATE`), and on 7F the grave of
@@ -57,7 +57,7 @@ The Underground Path from Route 8 is open once the player gets to Lavender. Rout
 
 1. Rocket Hideout, behind the Game Corner's poster: twelve grunts, the Lift Key, and on B4F the last Admin, who polishes
    Giovanni's desk. He leaves Silph Co.'s floor plan behind (`FLAG_CLEARED_ROCKET_HIDEOUT`), which leads to Saffron.
-2. Erika (ace level 67) gives `FLAG_KANTO_BADGE04_GET` and TM19, and asks for white flowers to be taken to Cubone's mother in
+2. Erika (ace level 67) gives `FLAG_KANTO_BADGE04_GET` and four Berries, and asks for white flowers to be taken to Cubone's mother in
    Pokémon Tower (`VAR_WHITE_FLOWERS_STATE`: 1 carrying, 2 Cubone stays there, 3 thanked).
 3. Snorlax on Route 16 (level 50) comes back until it is caught (`FLAG_CAUGHT_ROUTE16_SNORLAX`). Mr. Fuji lends the flute.
 4. The side quests and what they give are in the table in KANTO_STORY.md.
@@ -73,7 +73,7 @@ The four gates open once the Rocket Hideout is cleared (`VAR_SAFFRON_GATES_STATE
 1. Silph Co. has eleven floors. The Admin talks over the speakers (`VAR_SILPH_SPEAKER_STATE`). A Rocket on 5F gives the Card Key, and the
    elevator is held until the one on 9F lets go. In the boardroom are the President and the Admin (ace level 68).
    `FLAG_CLEARED_SILPH_CO` ends it: he leaves with the Master Ball, which is needed in Act 4.
-2. Sabrina (ace level 69) lets people in after that. She gives `FLAG_KANTO_BADGE06_GET` and TM04, and opens the ways south.
+2. Sabrina (ace level 69) lets people in after that. She gives `FLAG_KANTO_BADGE06_GET` and a TwistedSpoon, and opens the ways south.
 3. Celadon's tea lady sends a flask to the four guards. The Dojo gives a Hitmonlee or Hitmonchan (level 50), Silph Co. a Lapras (level 50).
 4. A lady at Route 5's Day Care shares Hoenn's Day Care. Cerulean's Bike Shop swaps the Mach and Acro Bikes.
 
@@ -85,7 +85,7 @@ Sabrina's badge opens Route 12's boardwalk from both gates (`VAR_SOUTH_ROADS_STA
 needs a bike (`VAR_CYCLING_ROAD_GATES_STATE`). Routes 12 to 15 and 16 to 18 both lead to Fuchsia.
 
 1. Koga's daughter Janine meets the player in the Gym, disguised as him (`VAR_FUCHSIA_GYM_STATE`), and is at the zoo afterwards.
-   Koga (ace level 70) gives `FLAG_KANTO_BADGE05_GET` and TM06, and asks about the player's father.
+   Koga (ace level 70) gives `FLAG_KANTO_BADGE05_GET` and a Poison Barb, and asks about the player's father.
 2. The Warden lost his teeth again (Safari Zone West). He tells of a man in a good coat and a boy with red hair.
 3. The Safari Zone uses Hoenn's rules: Pokéblocks, no bait or rocks. `VAR_SAFARI_ZONE_STATE` is 3 inside and 4 on the way out,
    which `data/scripts/safari_zone.inc` uses to go back to the right entrance. It lasts 600 steps; Hoenn's lasts 500.
@@ -99,7 +99,7 @@ tiles. `VAR_CYCLING_ROAD_STATE` is 1 while riding; Fly, Teleport and fainting cl
 1. The Gym is locked (`VAR_CINNABAR_ISLAND_STATE`) until the Secret Key is found in the Mansion's basement (`FLAG_FOUND_SECRET_KEY`).
    The Mansion's diaries are FireRed's, word for word. Its switches share `data/scripts/pokemon_mansion.inc`.
 2. The Gym's six quizzes open doors; a wrong answer means a battle. The last one opens whatever one answers.
-3. Blaine (ace level 71) gives `FLAG_KANTO_BADGE07_GET`, TM38 and the lab's photo. `VAR_LAB_PHOTO_STATE`: 1 in the bag, 2 with Mr. Fuji
+3. Blaine (ace level 71) gives `FLAG_KANTO_BADGE07_GET`, Sacred Ash and the lab's photo. `VAR_LAB_PHOTO_STATE`: 1 in the bag, 2 with Mr. Fuji
    in Lavender Town, 3 once the player has left his house, 4 on the next visit: Blaine and Mr. Fuji sit outside, and Blaine's
    Gym is empty. They tell who paid for Mewtwo (`FLAG_HEARD_WHO_PAID`).
 4. The lab revives fossils at level 50 (`VAR_FOSSIL_STATE`, `VAR_FOSSIL_SPECIES`), one at a time: it is ready when the player comes back in.
@@ -120,7 +120,7 @@ tiles. `VAR_CYCLING_ROAD_STATE` is 1 while riding; Fly, Teleport and fainting cl
 
 The old man on Route 2 and the woman on Route 1 let the player into Viridian with the first seven badges.
 
-1. Viridian (`VAR_VIRIDIAN_CITY_STATE`): the Gym is open. Giovanni (ace level 73) gives `FLAG_KANTO_BADGE08_GET` and TM26. The
+1. Viridian (`VAR_VIRIDIAN_CITY_STATE`): the Gym is open. Giovanni (ace level 73) gives `FLAG_KANTO_BADGE08_GET`, TM26 and a Thick Club. The
    Admin offers him the Master Ball, is turned down, and runs to Cerulean Cave with it.
 2. Cerulean (`VAR_CERULEAN_CAVE_STATE`): 1 and 2, dark streets with only Pokémon in them, and Misty on the bridge. 3, Mewtwo is
    awake. 4, Giovanni has said goodbye outside the cave.
@@ -145,8 +145,8 @@ Kanto's map from FireRed's, and the PokéNav's close-ups of towns.
 
 ## Not there yet
 
-The S.S. Anne's cabins, kitchen and decks, Kanto badges on the Trainer Card, and what the story leaves for later: the Sevii
-Islands, Moltres, the roaming beasts, Celebi and Jirachi.
+FireRed's Trainer Tower (closed for repairs), Navel Rock and Birth Island (Emerald has its own), and the e-Reader cellar on
+Seven Island.
 
 ## Adding an area
 
@@ -159,7 +159,7 @@ Islands, Moltres, the roaming beasts, Celebi and Jirachi.
 3. Close roads to maps that aren't ported with triggers on `VAR_CLOSED_ROADS`, in scripts with `Closed` in their name.
    When the map behind is ported, remove the triggers. `check.py` takes `Closed` for a wall that never opens: a gate that can open
    needs another name (`GuardStopsPlayer`) and a saved var of its own.
-   For a new town, add a heal location and put it in `sFlyDestinations_Kanto`, and draw its close-up in `CITIES` of
+   For a new town, add a heal location and put it in `sFlyDestinations_Kanto` (or `_Sevii`), and draw its close-up in `CITIES` of
    `region_map.py`. `check.py` says what is missing. Places worth naming on a route go in `src/landmark.c`.
 4. `make` runs `check.py` first (`make check-port` alone takes under a second): saves stay compatible with vanilla,
    warps lead somewhere, no unfinished edge shows, text fits its box. `left_out.json` is written by `port_area.py`.
@@ -170,7 +170,7 @@ Islands, Moltres, the roaming beasts, Celebi and Jirachi.
 ## Rules for Kanto maps
 
 - They belong in `gMapGroup_Kanto` and the groups after it, always the last ones. Saves keep a map's number in its group in a
-  signed byte, so a group holds 127 at most: `frlg_port_map.py` starts another in time. Never move a merged map. There, NPCs use FireRed's sprites: `OBJ_EVENT_GFX_FRLG_*` (`frlg_sprites.py`). Other
+  signed byte, so a group holds 127 at most: `frlg_port_map.py` starts another in time. Never move a merged map. There, NPCs use FireRed's sprites: `OBJ_EVENT_GFX_FRLG_*` (`frlg_sprites.py`; Team Aqua, Team Magma and their leaders took six of its unused IDs, so don't run it again as it is). Other
   Emerald sprites show up wrong, except the League's characters, Prof. Oak, Scott, item balls, trees, rocks and boulders.
 - Flags, vars and trainers start at `KANTO_FLAGS_START`, `KANTO_VARS_START` and `KANTO_TRAINERS_START`. They are saved in
   `SaveBlock1.kanto`, which was unused space, so older saves keep working.

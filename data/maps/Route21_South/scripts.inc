@@ -20,7 +20,8 @@ Route21_South_EventScript_Jack::
 	end
 
 Route21_South_Text_JeromeIntro:
-	.string "I'm in a triathlon! I started last year!$"
+	.string "Right now, I'm in a triathlon meet!\p"
+	.string "I haven't seen the others in a while!$"
 
 Route21_South_Text_JeromeDefeat:
 	.string "Pant… Pant… Pant…$"

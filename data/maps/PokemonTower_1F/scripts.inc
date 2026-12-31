@@ -36,8 +36,8 @@ PokemonTower_1F_Text_GrowlitheWhyDidYouDie:
 
 PokemonTower_1F_Text_SenseSpiritsUpToMischief:
 	.string "I am a CHANNELER.\p"
-	.string "Last year, the spirits here were up to\n"
-	.string "mischief. Now most of them are asleep.\p"
+	.string "There were spirits up to mischief here.\n"
+	.string "Now most of them are asleep.\p"
 	.string "So walk softly, please.$"
 
 PokemonTower_1F_Text_Woman2:

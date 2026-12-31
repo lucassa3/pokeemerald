@@ -62,8 +62,8 @@ PewterCity_Museum_1F_EventScript_AlreadyGotOldAmber::
 
 PewterCity_Museum_1F_Text_AmberWokeUp:
 	.string "Ssh! Listen!\p"
-	.string "Last year, I gave a boy a chunk of\n"
-	.string "AMBER. My colleagues all laughed at me.\p"
+	.string "I gave a boy a chunk of AMBER once. My\n"
+	.string "colleagues all laughed at me.\p"
 	.string "Then a letter came from the LAB on\n"
 	.string "CINNABAR. Something in that AMBER had\l"
 	.string "woken up!\p"

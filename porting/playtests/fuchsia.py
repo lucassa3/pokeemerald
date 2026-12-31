@@ -99,7 +99,7 @@ def gym(g):
 
 def koga(g):
     g.set_flag('FLAG_KANTO_BADGE05_GET', True)
-    g.set_flag('FLAG_RECEIVED_TM06_FROM_KOGA', True)
+    g.set_flag('FLAG_RECEIVED_GIFT_FROM_KOGA', True)
     beat(g, 'LEADER_KOGA')
     g.warp('MAP_FUCHSIA_CITY_GYM', 7, 14)
     g.face('up')

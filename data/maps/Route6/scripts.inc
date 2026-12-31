@@ -14,9 +14,7 @@ Route6_Text_RickyDefeat:
 	.string "I just can't win!$"
 
 Route6_Text_RickyPostBattle:
-	.string "Whisper…\n"
-	.string "Whisper…\p"
-	.string "We've been at this for a year.\n"
+	.string "Whisper… Whisper…\p"
 	.string "We're almost out of secrets.$"
 
 Route6_Text_NancyIntro:

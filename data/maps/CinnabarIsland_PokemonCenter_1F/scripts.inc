@@ -101,7 +101,7 @@ CinnabarIsland_PokemonCenter_1F_EventScript_Gentleman::
 	msgbox CinnabarIsland_PokemonCenter_1F_Text_Quiz3, MSGBOX_YESNO
 	goto_if_ne VAR_RESULT, NO, CinnabarIsland_PokemonCenter_1F_EventScript_QuizWrong
 	msgbox CinnabarIsland_PokemonCenter_1F_Text_QuizWon, MSGBOX_DEFAULT
-	giveitem ITEM_CHARCOAL
+	giveitem ITEM_FIRE_STONE
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_RECEIVED_QUIZ_PRIZE
 	goto CinnabarIsland_PokemonCenter_1F_EventScript_QuizLater

@@ -5,8 +5,7 @@ Route8_WestEntrance_MapScripts::
 Route8_WestEntrance_Text_SaffronClosed:
 	.string "Oh, wait there. The road's closed.\n"
 	.string "They're still repaving SAFFRON CITY.\p"
-	.string "TEA? No, thank you. I had a cup last\n"
-	.string "year.\p"
+	.string "TEA? No, thank you. I had a cup once.\p"
 	.string "It was so good, I don't want to spoil\n"
 	.string "it.$"
 
@@ -38,8 +37,7 @@ Route8_WestEntrance_EventScript_Guard::
 
 Route8_WestEntrance_Text_Open:
 	.string "The road's open. Mind the wet paint.\p"
-	.string "TEA? No, thank you. I had a cup last\n"
-	.string "year.\p"
+	.string "TEA? No, thank you. I had a cup once.\p"
 	.string "It was so good, I don't want to spoil\n"
 	.string "it.$"
 

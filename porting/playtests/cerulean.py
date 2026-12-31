@@ -59,7 +59,7 @@ def bill(g):
 
 def gym(g):
     """Misty after her battle: the gift, and what she says later. The battle itself is not played."""
-    g.set_flag('FLAG_RECEIVED_TM03_FROM_MISTY', False)
+    g.set_flag('FLAG_RECEIVED_GIFT_FROM_MISTY', False)
     for t in ('TRAINER_LEADER_MISTY', 'TRAINER_SWIMMER_MALE_LUIS', 'TRAINER_PICNICKER_DIANA'):
         g.call('SetTrainerFlag', g.const(t))
     g.warp('MAP_CERULEAN_CITY_GYM', 8, 7)
@@ -67,7 +67,7 @@ def gym(g):
     g.face('up')
     g.screenshot('misty.png')
     said = g.talk()
-    check(g.flag('FLAG_RECEIVED_TM03_FROM_MISTY'), "Misty's TM: %r" % said[-1:])
+    check(g.flag('FLAG_RECEIVED_GIFT_FROM_MISTY'), "Misty's TM: %r" % said[-1:])
     check('cape' in ' '.join(g.talk()), 'Misty later')
 
 

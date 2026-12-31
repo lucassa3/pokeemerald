@@ -139,6 +139,9 @@
 #define TRAINER_PIC_LEADER_BLAINE          118
 #define TRAINER_PIC_LEADER_GIOVANNI        119
 #define TRAINER_PIC_COOL_COUPLE            120
+#define TRAINER_PIC_CRUSH_GIRL             121
+#define TRAINER_PIC_PAINTER                122
+#define TRAINER_PIC_POKEMON_BREEDER        123
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_BRENDAN                0
@@ -395,6 +398,9 @@
 #define TRAINER_CLASS_CRUSH_KIN      0x4d
 #define TRAINER_CLASS_BURGLAR        0x4e
 #define TRAINER_CLASS_COOL_COUPLE    0x4f
+#define TRAINER_CLASS_PAINTER        0x52
+#define TRAINER_CLASS_TUBER          0x51
+#define TRAINER_CLASS_CRUSH_GIRL     0x50
 
 #define TRAINER_ENCOUNTER_MUSIC_MALE         0 // standard male encounter music
 #define TRAINER_ENCOUNTER_MUSIC_FEMALE       1 // standard female encounter music

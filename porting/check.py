@@ -36,8 +36,8 @@ WARP_TILES = re.compile(r'_ARROW_WARP$|ANIMATED_DOOR$|LADDER$|ESCALATOR$')
 CLOSED = re.compile('Closed')  # Triggers with this in their script's name turn the player back
 # Sprites that keep their Emerald number on Kanto's maps; anything else there must be OBJ_EVENT_GFX_FRLG_*
 SPRITES = {'OBJ_EVENT_GFX_' + n for n in ('ITEM_BALL', 'CUTTABLE_TREE', 'BREAKABLE_ROCK', 'PUSHABLE_BOULDER', 'LORELEI', 'BRUNO', 'AGATHA',
-                                          'LANCE', 'BLUE', 'PROF_OAK', 'RED', 'LEAF', 'SCOTT', 'STEVEN', 'NORMAN')}
-ARRIVALS = re.compile('VermilionCity$|SSAnne|IndigoPlateau_Exterior|PokemonLeague')  # Where ships and scripts bring the player
+                                          'LANCE', 'BLUE', 'PROF_OAK', 'RED', 'LEAF', 'SCOTT', 'STEVEN', 'NORMAN', 'JIRACHI')}
+ARRIVALS = re.compile(r'VermilionCity$|SSAnne|FourIsland_IcefallCave_B1F|\w+Island_Harbor|IndigoPlateau_Exterior|PokemonLeague')  # Where ships, scripts and holes bring the player
 problems = []
 
 
@@ -161,7 +161,8 @@ class Map:
 
     def reach(self, seeds):
         """Tiles one can get to from these, on foot or surfing; elevation is ignored."""
-        still = {(o['x'], o['y']) for o in self.j['object_events'] if o['flag'] == '0' and re.search('FACE|LOOK', o['movement_type'])}
+        still = {(o['x'], o['y']) for o in self.j['object_events'] if o['flag'] == '0' and re.search('FACE|LOOK', o['movement_type'])
+                 and not re.search('BOULDER|ROCK|TREE', o['graphics_id'])}  # HMs move these
         closed = self.closed()
         free = lambda x, y: 0 <= x < self.w and 0 <= y < self.h and (not self.blocks[y * self.w + x] >> 10 & 3 or (x, y) in self.warps or (x, y) in self.opened) and (x, y) not in still
         ledges = {(0, 1): 'MB_JUMP_SOUTH', (0, -1): 'MB_JUMP_NORTH', (1, 0): 'MB_JUMP_EAST', (-1, 0): 'MB_JUMP_WEST'}
@@ -253,7 +254,7 @@ def check_maps():
             elif w['dest_warp_id'].isdigit() and int(w['dest_warp_id']) >= len(json.loads(read(ids[w['dest_map']]))['warp_events']):
                 bad(name, 'the warp at %d,%d goes to warp %s of %s, which has fewer' % (w['x'], w['y'], w['dest_warp_id'], w['dest_map']))
         for c in m.j['coord_events']:
-            if c.get('var', '').startswith('VAR_TEMP_'):
+            if c.get('var', '').startswith('VAR_TEMP_') and c['var_value'] != '99':  # BOULDER_SWITCH
                 bad(name, 'the trigger at %d,%d depends on %s, which other scripts overwrite: give it a var of its own' % (c['x'], c['y'], c['var']))
         for o in m.j['object_events']:
             g = o['graphics_id']
@@ -264,7 +265,7 @@ def check_maps():
 def check_towns(maps):
     """A town of Kanto needs its place on the region map, its Fly landing spot, its flag and its close-up in the PokéNav."""
     sections = {s['id']: s for s in json.loads(read(ROOT, 'src/data/region_map/region_map_sections.json'))['map_sections']}
-    layout = read(ROOT, 'src/data/region_map/region_map_layout_kanto.h')
+    layout = read(ROOT, 'src/data/region_map/region_map_layout_kanto.h') + read(ROOT, 'src/data/region_map/region_map_layout_sevii.h')
     destinations = dict(re.findall(r'\{(MAPSEC_\w+), \w+, (\w+)\}', read(ROOT, 'src/region_map.c')))
     closeups = read(ROOT, 'src/data/region_map/city_map_entries.h')
     for m in maps:
@@ -274,7 +275,7 @@ def check_towns(maps):
         if m.j['map_type'] not in ('MAP_TYPE_TOWN', 'MAP_TYPE_CITY'):
             continue
         if section + ',' not in layout:
-            bad(m.name, '%s is not in region_map_layout_kanto.h' % section)
+            bad(m.name, '%s is not in region_map_layout_kanto.h or _sevii.h' % section)
         if destinations.get(section, 'HEAL_LOCATION_NONE') == 'HEAL_LOCATION_NONE':
             bad(m.name, 'Fly has nowhere to land: give %s a heal location in sFlyDestinations_Kanto' % section)
         if 'setflag FLAG_VISITED_' + section[7:] not in read(ROOT, 'data/maps', m.name, 'scripts.inc'):

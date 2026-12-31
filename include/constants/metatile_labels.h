@@ -787,6 +787,17 @@
 #define METATILE_RSMossdeepGym_Switch_Down     0x239
 #define METATILE_RSMossdeepGym_Switch_Up       0x238
 
+// The Sevii Islands (FireRed's metatile IDs, unchanged by porting/frlg_tilesets.py)
+#define METATILE_FrlgSeafoamIslands_CrackedIce               0x35A
+#define METATILE_FrlgSeafoamIslands_IceHole                  0x35B
+#define METATILE_FrlgSeviiIslands45_RocketWarehouseDoor_Unlocked 0x2AF
+#define METATILE_FrlgSeviiIslands67_DottedHoleDoor_Open      0x358
+#define METATILE_FrlgPokemonCenter_NetworkMachine_Ruby       0x35D
+#define METATILE_FrlgPokemonCenter_NetworkMachine_Sapphire   0x35F
+#define METATILE_FrlgPokemonCenter_NetworkMachine_ScreenLeft_On  0x35A
+#define METATILE_FrlgPokemonCenter_NetworkMachine_ScreenRight_On 0x35B
+#define METATILE_FrlgMtEmber_CaveEntrance                    0x346
+
 // gTileset_FrlgPokemonLeague (FireRed's metatile IDs, unchanged by porting/frlg_tilesets.py)
 #define METATILE_FrlgPokemonLeague_Door_Top_Open             0x28E
 #define METATILE_FrlgPokemonLeague_Door_Mid_Open             0x296
@@ -845,6 +856,7 @@
 #define METATILE_FrlgGameCorner_StairsTop                    0x29E
 
 // gTileset_FrlgSilphCo (FireRed's metatile IDs)
+#define METATILE_FrlgSilphCo_Arrow_Up                        0x2A0
 #define METATILE_FrlgSilphCo_ElevatorWindow_Bottom0          0x2F8
 #define METATILE_FrlgSilphCo_ElevatorWindow_Bottom1          0x2F9
 #define METATILE_FrlgSilphCo_ElevatorWindow_Bottom2          0x2FA

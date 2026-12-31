@@ -33,9 +33,8 @@ SilphCo_8F_EventScript_Parker::
 	end
 
 SilphCo_8F_Text_WorkerM:
-	.string "I wonder if SILPH is finished. I said the\n"
-	.string "same last year.\p"
-	.string "I say it on Fridays, too.$"
+	.string "I wonder if SILPH is finished.\p"
+	.string "I say it every Friday.$"
 
 SilphCo_8F_Text_WorkerMLater:
 	.string "SILPH's not finished! We're only\n"

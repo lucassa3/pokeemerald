@@ -42,10 +42,10 @@ CeladonCity_EventScript_Woman::
 	end
 
 CeladonCity_Text_OldMan2:
-	.string "Moan… I blew it all at the slots! That\n"
-	.string "was a year ago.\p"
-	.string "I come and look at the door every day.\p"
-	.string "I haven't gone in once.$"
+	.string "Moan… I blew it all at the slots!\p"
+	.string "I still come and look at the door every\n"
+	.string "day.\p"
+	.string "I haven't gone in again.$"
 
 CeladonCity_EventScript_OldMan2::
 	msgbox CeladonCity_Text_OldMan2, MSGBOX_NPC
@@ -100,20 +100,22 @@ CeladonCity_Text_FatMan:
 	.string "green! It clapped!\p"
 	.string "It turns out there was another way.\p"
 	.string "…POLIWRATH and I talked it over. We're\n"
-	.string "happy. You have this.$"
+	.string "happy. It wants you to have its old\l"
+	.string "belt.$"
 
 CeladonCity_Text_FatManAfter:
-	.string "A POLIWHIRL that holds the KING'S\n"
-	.string "ROCK becomes a POLITOED.\p"
-	.string "Or it can just wear it. It looks good on\n"
-	.string "anybody.$"
+	.string "A BLACK BELT makes FIGHTING-type\n"
+	.string "moves stronger.\p"
+	.string "POLIWRATH can't get it round its\n"
+	.string "middle anymore. It says that's all\l"
+	.string "muscle.$"
 
 CeladonCity_EventScript_FatMan::
 	lock
 	faceplayer
 	goto_if_set FLAG_RECEIVED_KINGS_ROCK_IN_CELADON, CeladonCity_EventScript_FatManAfter
 	msgbox CeladonCity_Text_FatMan, MSGBOX_DEFAULT
-	giveitem ITEM_KINGS_ROCK
+	giveitem ITEM_BLACK_BELT
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_RECEIVED_KINGS_ROCK_IN_CELADON
 	goto CeladonCity_EventScript_FatManAfter

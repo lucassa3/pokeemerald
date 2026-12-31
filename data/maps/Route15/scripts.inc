@@ -39,8 +39,9 @@ Route15_EventScript_Becky::
 	end
 
 Route15_Text_EdwinIntro:
-	.string "When I whistle, birds come! It took me a\n"
-	.string "year to work out how to make them\l"
+	.string "When I whistle, I can summon bird\n"
+	.string "POKéMON!\p"
+	.string "I'm still working on how to make them\n"
 	.string "leave.$"
 
 Route15_Text_EdwinDefeat:
@@ -56,9 +57,8 @@ Route15_EventScript_Edwin::
 	end
 
 Route15_Text_ChesterIntro:
-	.string "My birds are shivering! They did that\n"
-	.string "last year, too, when the boy with the\l"
-	.string "PIKACHU came by.$"
+	.string "Hmm? My birds are shivering! You're\n"
+	.string "good, aren't you?$"
 
 Route15_Text_ChesterDefeat:
 	.string "Brrr!$"
@@ -107,8 +107,8 @@ Route15_EventScript_Olivia::
 	end
 
 Route15_Text_ErnestIntro:
-	.string "I sewed a red R on this jacket last\n"
-	.string "year. TEAM ROCKET rules!$"
+	.string "I sewed a red R on this jacket myself.\n"
+	.string "TEAM ROCKET rules!$"
 
 Route15_Text_ErnestDefeat:
 	.string "Rrrip!$"
@@ -125,7 +125,7 @@ Route15_EventScript_Ernest::
 
 Route15_Text_AlexIntro:
 	.string "Fork over all your cash! …I'm kidding. I\n"
-	.string "say it every year. Nobody ever laughs.$"
+	.string "always say that. Nobody ever laughs.$"
 
 Route15_Text_AlexDefeat:
 	.string "You laughed! A bit!$"
@@ -204,8 +204,8 @@ Route15_Text_RonDefeat:
 	.string "RON: Uh-oh!$"
 
 Route15_Text_RonPostBattle:
-	.string "RON: Last year I said that I wished I\n"
-	.string "had a nice sister.\p"
+	.string "RON: I told her that I wished I had a\n"
+	.string "nice sister.\p"
 	.string "RON: She made me soup, and asked if it\n"
 	.string "was nice enough. It was GOOD soup.$"
 

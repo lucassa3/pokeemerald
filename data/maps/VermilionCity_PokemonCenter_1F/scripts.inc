@@ -56,14 +56,13 @@ VermilionCity_PokemonCenter_1F_Text_AllMonWeakToSpecificTypes:
 	.string "universally strong POKéMON.$"
 
 VermilionCity_PokemonCenter_1F_Text_UrgeToBattleSomeoneAgain:
-	.string "The urge to battle with someone\n"
-	.string "you've tangled with before…\p"
-	.string "Have you ever had that urge?\n"
-	.string "I'm sure you have.\p"
-	.string "I gave away all my VS SEEKERS\n"
-	.string "last year.\p"
-	.string "Now I just wait here.\n"
-	.string "Somebody always turns up.$"
+	.string "The urge to battle with someone you've\n"
+	.string "tangled with before…\p"
+	.string "Have you ever had that urge? I'm sure\n"
+	.string "you have.\p"
+	.string "I gave away all my VS SEEKERS. Now I\n"
+	.string "just wait here. Somebody always turns\l"
+	.string "up.$"
 
 VermilionCity_PokemonCenter_1F_Text_PokemonJournalLtSurge:
 	.string "POKéMON JOURNAL\p"

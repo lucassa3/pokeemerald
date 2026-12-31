@@ -48,8 +48,7 @@ PewterCity_PokemonCenter_1F_EventScript_GBAKid2::
 
 PewterCity_PokemonCenter_1F_Text_TeamRocketMtMoonImOnPhone:
 	.string "What!? TEAM ROCKET is at MT. MOON?\p"
-	.string "…That was LAST year? Then why are you\n"
-	.string "only calling me now?\p"
+	.string "…AGAIN?\p"
 	.string "Huh? I'm on the phone! Scram!$"
 
 PewterCity_PokemonCenter_1F_Text_Jigglypuff:
@@ -63,8 +62,8 @@ PewterCity_PokemonCenter_1F_Text_WhenJiggylypuffSingsMonsGetDrowsy:
 	.string "Snore…$"
 
 PewterCity_PokemonCenter_1F_Text_TradingMyClefairyForPikachu:
-	.string "We traded last year. I got his PIKACHU,\n"
-	.string "and he got my CLEFAIRY.\p"
+	.string "I really wanted a PIKACHU, so I traded\n"
+	.string "my CLEFAIRY for one.\p"
 	.string "PIKACHU is great! …I wonder if CLEFAIRY\n"
 	.string "still sleeps with one eye open.$"
 

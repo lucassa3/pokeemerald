@@ -18,8 +18,9 @@ PokemonMansion_2F_EventScript_Statue::
 	end
 
 PokemonMansion_2F_Text_ArnieIntro:
-	.string "I came in here last year to rob the\n"
-	.string "place! I'm nearly at the door!$"
+	.string "I came in here to rob the place! I'm\n"
+	.string "nearly at the door! I've been nearly at\l"
+	.string "the door for ages!$"
 
 PokemonMansion_2F_Text_ArnieDefeat:
 	.string "Oh, no! My bag of loot!$"

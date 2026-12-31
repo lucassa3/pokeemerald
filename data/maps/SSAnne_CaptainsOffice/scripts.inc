@@ -79,5 +79,4 @@ SSAnne_CaptainsOffice_Text_YuckShouldntHaveLooked:
 
 SSAnne_CaptainsOffice_Text_HowToConquerSeasickness:
 	.string "How to Conquer Seasickness…\p"
-	.string "The bookmark hasn't moved since\n"
-	.string "last year.$"
+	.string "The bookmark is on page one.$"

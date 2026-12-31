@@ -77,9 +77,8 @@ FuchsiaCity_EventScript_OldMan::
 	end
 
 FuchsiaCity_Text_Youngster:
-	.string "That item ball in there has been there\n"
-	.string "for a year. I've been keeping an eye on\l"
-	.string "it.\p"
+	.string "That item ball in there hasn't moved\n"
+	.string "once. I've been keeping an eye on it.\p"
 	.string "It's been keeping an eye on me.$"
 
 FuchsiaCity_Text_YoungsterLater:
@@ -101,8 +100,7 @@ FuchsiaCity_EventScript_YoungsterLater::
 FuchsiaCity_Text_WheresSara:
 	.string "ERIK: Where's SARA? I said I'd meet\n"
 	.string "her here at noon.\p"
-	.string "We do this every year. I mean, we met\n"
-	.string "here last year. It took all day.\p"
+	.string "We've done this before. It took all day.\p"
 	.string "I thought this time I'd just stand\n"
 	.string "still.$"
 

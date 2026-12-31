@@ -26,6 +26,7 @@
 #include "pokemon_icon.h"
 #include "trainer_pokemon_sprites.h"
 #include "contest_util.h"
+#include "region_map.h"
 #include "constants/songs.h"
 #include "constants/game_stat.h"
 #include "constants/battle_frontier.h"
@@ -58,6 +59,7 @@ struct TrainerCardData
     bool8 unused_E;
     bool8 unused_F;
     bool8 hasTrades;
+    bool8 kantoBadges;
     u8 badgeCount[NUM_BADGES];
     u8 easyChatProfile[TRAINER_CARD_PROFILE_LENGTH][13];
     u8 textPlayersCard[70];
@@ -107,6 +109,8 @@ static void CreateTrainerCardTrainerPic(void);
 static void DrawCardScreenBackground(u16 *);
 static void DrawCardFrontOrBack(u16 *);
 static void DrawStarsAndBadgesOnCard(void);
+static bool8 HasKantoBadge(void);
+static void CountBadges(void);
 static void PrintTimeOnCard(void);
 static void FlipTrainerCard(void);
 static bool8 IsCardFlipTaskActive(void);
@@ -152,6 +156,7 @@ static void BufferNumTrades(void);
 static void BufferBerryCrushPoints(void);
 static void BufferUnionRoomStats(void);
 static void BufferLinkPokeblocksNum(void);
+static void SwitchBadges(void);
 static void BufferLinkContestNum(void);
 static void BufferBattleFacilityStats(void);
 static void PrintStatOnBackOfCard(u8 top, const u8 *str1, u8 *str2, const u8 *color);
@@ -449,6 +454,11 @@ static void Task_TrainerCard(u8 taskId)
             PlaySE(SE_RG_CARD_FLIP);
             sData->mainState = STATE_WAIT_FLIP_TO_BACK;
         }
+        else if (JOY_NEW(SELECT_BUTTON) && !sData->isLink && HasKantoBadge())
+        {
+            PlaySE(SE_SELECT);
+            SwitchBadges();
+        }
         else if (JOY_NEW(B_BUTTON))
         {
             if (gReceivedRemoteLinkPlayers && sData->isLink && InUnionRoom() == TRUE)
@@ -562,7 +572,7 @@ static bool8 LoadCardGfx(void)
         }
         break;
     case 3:
-        if (sData->cardType != CARD_TYPE_FRLG)
+        if (sData->cardType != CARD_TYPE_FRLG && !sData->kantoBadges)
             LZ77UnCompWram(sHoennTrainerCardBadges_Gfx, sData->badgeTiles);
         else
             LZ77UnCompWram(sKantoTrainerCardBadges_Gfx, sData->badgeTiles);
@@ -816,9 +826,6 @@ void CopyTrainerCardData(struct TrainerCard *dst, struct TrainerCard *src, u8 ga
 
 static void SetDataFromTrainerCard(void)
 {
-    u8 i;
-    u32 badgeFlag;
-
     sData->hasPokedex = FALSE;
     sData->hasHofResult = FALSE;
     sData->hasLinkResults = FALSE;
@@ -842,11 +849,40 @@ static void SetDataFromTrainerCard(void)
     if (sData->trainerCard.battleTowerWins || sData->trainerCard.battleTowerStraightWins)
         sData->hasBattleTowerWins++;
 
-    for (i = 0, badgeFlag = FLAG_BADGE01_GET; badgeFlag < FLAG_BADGE01_GET + NUM_BADGES; badgeFlag++, i++)
+    // In Kanto and on the Sevii Islands the card opens on Kanto's Badges. SELECT shows the others
+    sData->kantoBadges = !sData->isLink && HasKantoBadge() && GetPlayerRegion() != REGION_HOENN;
+    CountBadges();
+}
+
+static bool8 HasKantoBadge(void)
+{
+    u32 i;
+
+    for (i = 0; i < NUM_BADGES; i++)
     {
-        if (FlagGet(badgeFlag))
-            sData->badgeCount[i]++;
+        if (FlagGet(FLAG_KANTO_BADGE01_GET + i))
+            return TRUE;
     }
+    return FALSE;
+}
+
+static void CountBadges(void)
+{
+    u32 i, first = sData->kantoBadges ? FLAG_KANTO_BADGE01_GET : FLAG_BADGE01_GET;
+
+    for (i = 0; i < NUM_BADGES; i++)
+        sData->badgeCount[i] = FlagGet(first + i) != 0;
+}
+
+static void SwitchBadges(void)
+{
+    sData->kantoBadges ^= 1;
+    CountBadges();
+    LZ77UnCompWram(sData->kantoBadges ? sKantoTrainerCardBadges_Gfx : sHoennTrainerCardBadges_Gfx, sData->badgeTiles);
+    LoadBgTiles(3, sData->badgeTiles, ARRAY_COUNT(sData->badgeTiles), 0);
+    LoadPalette(sData->kantoBadges ? sKantoTrainerCardBadges_Pal : sHoennTrainerCardBadges_Pal, BG_PLTT_ID(3), PLTT_SIZE_4BPP);
+    FillBgTilemapBufferRect_Palette0(3, 0, 4, 15, 23, 2);
+    DrawStarsAndBadgesOnCard();
 }
 
 static void InitGpuRegs(void)
@@ -1435,7 +1471,7 @@ static u8 SetCardBgsAndPals(void)
         if (sData->cardType != CARD_TYPE_FRLG)
         {
             LoadPalette(sHoennTrainerCardPals[min(sData->trainerCard.stars, ARRAY_COUNT(sHoennTrainerCardPals) - 1)], BG_PLTT_ID(0), 3 * PLTT_SIZE_4BPP);
-            LoadPalette(sHoennTrainerCardBadges_Pal, BG_PLTT_ID(3), PLTT_SIZE_4BPP);
+            LoadPalette(sData->kantoBadges ? sKantoTrainerCardBadges_Pal : sHoennTrainerCardBadges_Pal, BG_PLTT_ID(3), PLTT_SIZE_4BPP);
             if (sData->trainerCard.gender != MALE)
                 LoadPalette(sHoennTrainerCardFemaleBg_Pal, BG_PLTT_ID(1), PLTT_SIZE_4BPP);
         }

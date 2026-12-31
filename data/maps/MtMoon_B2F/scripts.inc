@@ -13,7 +13,7 @@ MtMoon_B2F_Text_Grunt1Intro:
 	.string "to stop.$"
 
 MtMoon_B2F_Text_Grunt1Defeat:
-	.string "A year of digging, for this?!$"
+	.string "All that digging, for this?!$"
 
 MtMoon_B2F_Text_Grunt1PostBattle:
 	.string "There were four of us. The others went\n"

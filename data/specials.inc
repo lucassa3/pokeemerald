@@ -551,3 +551,8 @@ gSpecials::
 	def_special SeafoamIslandsB4F_CurrentDumpsPlayerOnLand
 	def_special DaisyMassageServices
 	def_special HasAllMons
+	def_special SetIcefallCaveCrackedIceMetatiles
+	def_special DoesPartyHaveSpecies
+	def_special GetLeadMonSpecies
+	def_special StartMaxieAndArchieBattle
+	def_special GiveGoldenPoochyena

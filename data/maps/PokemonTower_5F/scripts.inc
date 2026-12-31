@@ -78,7 +78,8 @@ PokemonTower_5F_Text_KarinaDefeat:
 	.string "Ha?$"
 
 PokemonTower_5F_Text_KarinaPostBattle:
-	.string "I haven't slept well since last year.$"
+	.string "I regained my senses a while ago.\p"
+	.string "I still count them every morning.$"
 
 PokemonTower_5F_Text_JanaeIntro:
 	.string "Urgah… Urff…\p"

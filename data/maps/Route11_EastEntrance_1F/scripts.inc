@@ -11,8 +11,8 @@ Route11_EastEntrance_1F_Text_Shut:
 	.string "Hold it! ROUTE 12 is closed.\p"
 	.string "There was a SNORLAX asleep on the\n"
 	.string "boardwalk for years.\p"
-	.string "Last year, somebody woke it up.\n"
-	.string "Everybody cheered.\p"
+	.string "Then somebody woke it up. Everybody\n"
+	.string "cheered.\p"
 	.string "Then it stood up.\p"
 	.string "…We're still building the new boardwalk.$"
 

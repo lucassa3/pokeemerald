@@ -63,10 +63,8 @@ LavenderTown_Text_JustImaginingWhiteHand:
 LavenderTown_Text_TownKnownAsMonGraveSite:
 	.string "This town is known as the grave site of\n"
 	.string "POKéMON.\p"
-	.string "Last year, people came because of the\n"
-	.string "ghosts.\p"
-	.string "Now they come because they miss\n"
-	.string "somebody. I like it better this way.$"
+	.string "Memorial services are held in POKéMON\n"
+	.string "TOWER.$"
 
 LavenderTown_Text_GhostsAppearedInTower:
 	.string "The ghosts are gone from POKéMON\n"

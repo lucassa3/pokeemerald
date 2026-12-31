@@ -35,8 +35,8 @@ CeladonCity_Restaurant_EventScript_FatMan::
 CeladonCity_Restaurant_Text_WorkerM:
 	.string "Psst! There's a basement under the\n"
 	.string "GAME CORNER.\p"
-	.string "I said it as a joke last year, and then\n"
-	.string "it was in the paper.\p"
+	.string "I said it as a joke once, and then it was\n"
+	.string "in the paper.\p"
 	.string "Now the lights are on down there again.\n"
 	.string "I'm not joking. I wasn't the first\l"
 	.string "time, either.$"
@@ -47,14 +47,14 @@ CeladonCity_Restaurant_EventScript_WorkerM::
 
 CeladonCity_Restaurant_Text_CoinCaseMan:
 	.string "Go ahead! Laugh! I'm flat-out busted!\p"
-	.string "…I quit for good last year. But I kept\n"
+	.string "…I've quit for good before. But I kept\n"
 	.string "my COIN CASE. That's how you know that\l"
 	.string "somebody hasn't quit.\p"
 	.string "Here! That's how you'll know this time.$"
 
 CeladonCity_Restaurant_Text_CoinCaseManCoins:
-	.string "Go ahead! Laugh! I quit for good last\n"
-	.string "year, but I kept these.\p"
+	.string "Go ahead! Laugh! I said I'd quit for\n"
+	.string "good, but I kept these.\p"
 	.string "You've got a COIN CASE? Then do me a\n"
 	.string "favor, and take them where I can't see.$"
 

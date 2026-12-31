@@ -3,7 +3,8 @@
 
     graphics/pokenav/region_map/kanto_map.png, .bin    8bpp tiles and an affine tilemap, with map.pal
     graphics/pokedex/kanto_region_map.png, .bin        the same picture with region_map.pal
-    src/data/region_map/region_map_layout_kanto.h      which map section is at each square
+    graphics/.../sevii_map.*, sevii_region_map.*       the Sevii Islands, FireRed's three maps put on one
+    src/data/region_map/region_map_layout_kanto.h      (and _sevii.h) which map section is at each square
     graphics/pokenav/region_map/city_maps/*.bin        the PokéNav's close-ups of the towns in CITIES
 
 Usage: region_map.py <pokefirered_dir>
@@ -156,6 +157,83 @@ WWWWWWWWWW""",
 ....#.....
 ....#.....
 .... .....""",
+    'one_island': """
+.....WW WW
+.....WW WW
+..  PWW WW
+..  ##W WW
+.  #### WW
+.H ##H  WW
+..  #  WWW
+..  #  WWW
+WW  BWWWWW
+WWW WWWWWW""",
+    'two_island': """
+WWWWW ....
+WW... ....
+W.. .  ...
+W.    #...
+WH  P # H.
+WB#######.
+WW   M   .
+WWWWWWWWWW
+WWWWWWWWWW
+WWWWWWWWWW""",
+    'three_island': """
+..........
+..H   H ..
+. ##### ..
+.  #  # ..
+.. #H #M .
+ ###  ### 
+.. #H #  .
+.. #### ..
+.H####P...
+....# ....""",
+    'four_island': """
+......WWWW
+.H  ...SSW
+.#H   .SSW
+.#####  .W
+.  M #H .W
+..   #  WW
+.HP###H WW
+.. #W# WWW
+WWWBWWWWWW
+WWWWWWWWWW""",
+    'five_island': """
+WWWW WWWWW
+WWWW WWWWW
+WW..   ..W
+WW H P  .W
+WW ##### .
+WW #  H .W
+WW B   ..W
+WWWWWWWWWW
+WWWWWWWWWW
+WWWWWWWWWW""",
+    'six_island': """
+WW........
+WW. H  ..W
+WW  ##P  W
+WW ####M W
+WWB## #  W
+WW  # #H W
+WW. #### W
+WWW.  # .W
+WWW.. # .W
+WWWWW WWWW""",
+    'seven_island': """
+.... .....
+WW.. .....
+WW.  #   .
+WW H #  M.
+WW ##### .
+WWB###   .
+WW  # P  .
+WW. ###  .
+WWW   # ..
+WWW.. ....""",
 }
 
 
@@ -236,6 +314,53 @@ def picture(frlg):
     return px
 
 
+# Where the Sevii Islands go: FireRed's map, its squares (left, top, right, bottom) and the place of their corner on ours
+SEVII = [('123', (0, 3, 3, 11), (0, 1)), ('123', (8, 7, 11, 11), (5, 3)), ('123', (13, 11, 19, 14), (1, 11)),
+         ('45', (2, 3, 4, 5), (11, 1)), ('45', (14, 9, 18, 14), (10, 6)),
+         ('67', (14, 0, 19, 8), (21, 1)), ('67', (3, 6, 9, 13), (15, 7))]
+#        One, Two and Three; Four and Five; Six and Seven Island
+
+
+def sevii_picture(frlg):
+    g = os.path.join(frlg, 'graphics/region_map')
+    tiles, pal = read_tiles(g + '/region_map.png'), read_pal(g + '/region_map.pal')
+    px = {(x, y): SEA[y % 2] for y in range(SIZE * 8) for x in range(SIZE * 8)}
+    for name, (left, top, right, bottom), (dx, dy) in SEVII:
+        tilemap = struct.unpack('<600H', open(g + '/sevii_%s.bin' % name, 'rb').read())
+        for y in range((bottom - top + 1) * 8):
+            for x in range((right - left + 1) * 8):
+                fx, fy = (left + 4) * 8 + x, (top + 4) * 8 + y
+                e = tilemap[fy // 8 * 30 + fx // 8]
+                c = tiles[e & 0x3FF][(7 - fy % 8 if e & 0x800 else fy % 8) * 8 + (7 - fx % 8 if e & 0x400 else fx % 8)]
+                c = pal[(e >> 12) * 16 + (c & 15)]
+                if c not in SEA:
+                    px[(dx + 1) * 8 + x, (dy + 2) * 8 + y] = COLORS.get(c, c)
+    return px
+
+
+def sevii_squares(frlg):
+    """{(x, y): section} on our map, and the same for the caves and forests, which FireRed keeps on a layer of their own"""
+    out = {}, {}
+    for name, (left, top, right, bottom), (dx, dy) in SEVII:
+        t = open(os.path.join(frlg, 'src/data/region_map/region_map_layout_sevii_%s.h' % name)).read()
+        for squares, part in zip(out, t.split('[LAYER_DUNGEON]')):
+            rows = re.findall(r'\{(\s*MAPSEC[^{}]+)\}', part)
+            assert len(rows) == HEIGHT
+            for y in range(top, bottom + 1):
+                for x, n in enumerate(c.strip() for c in rows[y].split(',') if c.strip()):
+                    if left <= x <= right and n != 'MAPSEC_NONE':
+                        squares[x - left + dx, y - top + dy] = n
+    return out
+
+
+def sevii_layout(frlg):
+    squares = sevii_squares(frlg)[0]
+    out = '// Written by porting/region_map.py\n\nstatic const mapsec_u8_t sRegionMap_MapSectionLayout_Sevii[MAP_HEIGHT][MAP_WIDTH] =\n{\n'
+    for y in range(HEIGHT):
+        out += '    {' + ', '.join(squares.get((x, y), 'MAPSEC_NONE') for x in range(WIDTH)) + '},\n'
+    return out + '};\n'
+
+
 def layout(frlg):
     t = open(os.path.join(frlg, 'src/data/region_map/region_map_layout_kanto.h')).read()
     rows = re.findall(r'\{([^{}]+)\}', t[t.index('[LAYER_MAP]'):t.index('[LAYER_DUNGEON]')])
@@ -262,9 +387,16 @@ def cities():
 
 def main(frlg):
     cities()
-    px = picture(frlg)
     nav, dex = os.path.join(ROOT, 'graphics/pokenav/region_map/'), os.path.join(ROOT, 'graphics/pokedex/')
-    for path, palette, dims in ((nav + 'kanto_map', nav + 'map.pal', SIZE), (dex + 'kanto_region_map', dex + 'region_map.pal', 32)):
+    for region, px in (('kanto', picture(frlg)), ('sevii', sevii_picture(frlg))):
+        draw(px, ((nav + region + '_map', nav + 'map.pal', SIZE), (dex + region + '_region_map', dex + 'region_map.pal', 32)))
+    data = os.path.join(ROOT, 'src/data/region_map/region_map_layout_%s.h')
+    open(data % 'kanto', 'w').write(layout(frlg))
+    open(data % 'sevii', 'w').write(sevii_layout(frlg))
+
+
+def draw(px, maps):
+    for path, palette, dims in maps:
         pal, tiles, tilemap = read_pal(palette), [[0] * 64], []
         index = {c: 112 + i for i, c in reversed(list(enumerate(pal))) if i}
         for ty in range(dims):
@@ -277,7 +409,6 @@ def main(frlg):
         print(path, len(tiles), 'tiles')
         write_tiles(path + '.png', tiles, pal, 112)
         open(path + '.bin', 'wb').write(bytes(tilemap) if dims == SIZE else struct.pack('<%dH' % len(tilemap), *tilemap))
-    open(os.path.join(ROOT, 'src/data/region_map/region_map_layout_kanto.h'), 'w').write(layout(frlg))
 
 
 if __name__ == '__main__':

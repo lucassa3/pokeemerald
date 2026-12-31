@@ -1374,3 +1374,29 @@ void InitTilesetAnim_FrlgCeladonGym(void)
     sSecondaryTilesetAnimCounterMax = 256;
     sSecondaryTilesetAnimCallback = TilesetAnim_FrlgCeladonGym;
 }
+
+// FireRed's Mt. Ember: steam
+const u16 gTilesetAnims_FrlgMtEmber_Steam_Frame0[] = INCGFX_U16("data/tilesets/secondary/frlg_mt_ember/anim/steam/0.png", ".4bpp");
+const u16 gTilesetAnims_FrlgMtEmber_Steam_Frame1[] = INCGFX_U16("data/tilesets/secondary/frlg_mt_ember/anim/steam/1.png", ".4bpp");
+const u16 gTilesetAnims_FrlgMtEmber_Steam_Frame2[] = INCGFX_U16("data/tilesets/secondary/frlg_mt_ember/anim/steam/2.png", ".4bpp");
+const u16 gTilesetAnims_FrlgMtEmber_Steam_Frame3[] = INCGFX_U16("data/tilesets/secondary/frlg_mt_ember/anim/steam/3.png", ".4bpp");
+
+const u16 *const gTilesetAnims_FrlgMtEmber_Steam[] = {
+    gTilesetAnims_FrlgMtEmber_Steam_Frame0,
+    gTilesetAnims_FrlgMtEmber_Steam_Frame1,
+    gTilesetAnims_FrlgMtEmber_Steam_Frame2,
+    gTilesetAnims_FrlgMtEmber_Steam_Frame3
+};
+
+static void TilesetAnim_FrlgMtEmber(u16 timer)
+{
+    if (timer % 16 == 0)
+        AppendTilesetAnimToBuffer(gTilesetAnims_FrlgMtEmber_Steam[(timer / 16) % ARRAY_COUNT(gTilesetAnims_FrlgMtEmber_Steam)], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(896)), 8 * TILE_SIZE_4BPP);
+}
+
+void InitTilesetAnim_FrlgMtEmber(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 256;
+    sSecondaryTilesetAnimCallback = TilesetAnim_FrlgMtEmber;
+}

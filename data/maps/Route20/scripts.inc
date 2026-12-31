@@ -37,8 +37,8 @@ Route20_Text_BarryDefeat:
 	.string "Splash!$"
 
 Route20_Text_BarryPostBattle:
-	.string "The cold comes from SEAFOAM. It was\n"
-	.string "gone for a year. It's back, and it's in\l"
+	.string "The cold comes from SEAFOAM.\n"
+	.string "Something's back in there, and it's in\l"
 	.string "a mood.$"
 
 Route20_EventScript_Barry::
@@ -81,8 +81,8 @@ Route20_EventScript_Tiffany::
 	end
 
 Route20_Text_IreneIntro:
-	.string "Are you on vacation, too? I've been on\n"
-	.string "mine since last year!$"
+	.string "Are you on vacation, too?\p"
+	.string "Mine was only meant to be a weekend!$"
 
 Route20_Text_IreneDefeat:
 	.string "No mercy at all!$"
@@ -97,8 +97,8 @@ Route20_EventScript_Irene::
 	end
 
 Route20_Text_DeanIntro:
-	.string "Last year I only trained my muscles.\n"
-	.string "Look at me now! I read books!$"
+	.string "Check out my buff physique!\p"
+	.string "I also read books!$"
 
 Route20_Text_DeanDefeat:
 	.string "Wimpy! Still!$"
@@ -129,8 +129,9 @@ Route20_EventScript_Darrin::
 	end
 
 Route20_Text_RogerIntro:
-	.string "My birds were too tired to fly me home\n"
-	.string "last year. We've sort of settled in.$"
+	.string "I rode my bird POKéMON here. They were\n"
+	.string "too tired to fly me home. We've sort of\l"
+	.string "settled in.$"
 
 Route20_Text_RogerDefeat:
 	.string "Oh, no! Now what am I to do?$"

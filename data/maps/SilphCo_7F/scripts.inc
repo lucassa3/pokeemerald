@@ -32,9 +32,9 @@ SilphCo_7F_Text_JoshuaDefeat:
 	.string "I meant the kind with a photo!$"
 
 SilphCo_7F_Text_JoshuaPostBattle:
-	.string "My photo's from before last year. I\n"
-	.string "look like somebody who's never been\l"
-	.string "shut in a cupboard.$"
+	.string "My photo's an old one. I look like\n"
+	.string "somebody who's never been shut in a\l"
+	.string "cupboard.$"
 
 SilphCo_7F_EventScript_Joshua::
 	trainerbattle_single TRAINER_SCIENTIST_JOSHUA, SilphCo_7F_Text_JoshuaIntro, SilphCo_7F_Text_JoshuaDefeat
@@ -109,7 +109,8 @@ SilphCo_7F_EventScript_WorkerM1Later::
 	end
 
 SilphCo_7F_Text_WorkerM2:
-	.string "I walk up and down. It worked last year.$"
+	.string "I walk up and down. It helps. I think it\n"
+	.string "helps.$"
 
 SilphCo_7F_Text_WorkerM2Later:
 	.string "It's over? Then I can stop.\p"
@@ -135,9 +136,9 @@ SilphCo_7F_Text_LaprasAsk:
 	.string "lab. It's never seen the sea. It's got\l"
 	.string "a tank, and a picture of the sea.\p"
 	.string "There was another one. A boy took it\n"
-	.string "along, last year, and he sent a photo.\l"
-	.string "You can't see the boy. Only LAPRAS, and\l"
-	.string "so much water.\p"
+	.string "along, and he sent a photo. You can't\l"
+	.string "see the boy. Only LAPRAS, and so much\l"
+	.string "water.\p"
 	.string "I put the photo up next to the tank.\n"
 	.string "That was a mistake. It's stopped\l"
 	.string "singing.\p"

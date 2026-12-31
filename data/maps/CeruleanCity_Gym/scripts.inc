@@ -119,7 +119,7 @@ CeruleanCity_Gym_Text_GymStatuePlayerWon:
 
 CeruleanCity_Gym_EventScript_Misty::
 	trainerbattle_single TRAINER_LEADER_MISTY, CeruleanCity_Gym_Text_MistyIntro, CeruleanCity_Gym_Text_MistyDefeat, CeruleanCity_Gym_EventScript_MistyDefeated, NO_MUSIC
-	goto_if_unset FLAG_RECEIVED_TM03_FROM_MISTY, CeruleanCity_Gym_EventScript_GiveTM03
+	goto_if_unset FLAG_RECEIVED_GIFT_FROM_MISTY, CeruleanCity_Gym_EventScript_GiveGift
 	goto_if_unset FLAG_KANTO_BADGE01_GET, CeruleanCity_Gym_EventScript_MistyToPewter
 	goto_if_ge VAR_CERULEAN_CAVE_STATE, 3, CeruleanCity_Gym_EventScript_MistyLights
 	msgbox CeruleanCity_Gym_Text_MistyPostBattle, MSGBOX_DEFAULT
@@ -134,15 +134,20 @@ CeruleanCity_Gym_EventScript_MistyDefeated::
 	settrainerflag TRAINER_SWIMMER_MALE_LUIS
 	settrainerflag TRAINER_PICNICKER_DIANA
 	msgbox CeruleanCity_Gym_Text_IAskedRedThatToo, MSGBOX_DEFAULT
-	goto CeruleanCity_Gym_EventScript_GiveTM03
+	goto CeruleanCity_Gym_EventScript_GiveGift
 	end
 
-CeruleanCity_Gym_EventScript_GiveTM03::
-	msgbox CeruleanCity_Gym_Text_TakeMyFavoriteTM, MSGBOX_DEFAULT
-	giveitem ITEM_TM_WATER_PULSE
+CeruleanCity_Gym_EventScript_GiveGift::
+	message CeruleanCity_Gym_Text_WhichOne
+	waitmessage
+	multichoice 0, 0, MULTI_STERN_DEEPSEA, FALSE
+	goto_if_ge VAR_RESULT, 2, CeruleanCity_Gym_EventScript_GiftLater
+	setvar VAR_0x8009, ITEM_DEEP_SEA_TOOTH
+	call_if_eq VAR_RESULT, 1, CeruleanCity_Gym_EventScript_ChooseScale
+	giveitem VAR_0x8009
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
-	setflag FLAG_RECEIVED_TM03_FROM_MISTY
-	msgbox CeruleanCity_Gym_Text_ExplainTM03, MSGBOX_DEFAULT
+	setflag FLAG_RECEIVED_GIFT_FROM_MISTY
+	msgbox CeruleanCity_Gym_Text_ExplainGift, MSGBOX_DEFAULT
 	release
 	end
 
@@ -163,12 +168,20 @@ CeruleanCity_Gym_Text_IAskedRedThatToo:
 	.string "POKéMON, and there it is.\p"
 	.string "Yours was pretty good, by the way.$"
 
-CeruleanCity_Gym_Text_TakeMyFavoriteTM:
-	.string "You can also have my favorite TM.$"
+CeruleanCity_Gym_Text_WhichOne:
+	.string "And one more thing! I dived for these\n"
+	.string "myself, off the SEAFOAM ISLANDS.\p"
+	.string "CAPT. STERN collects them, too. He only\n"
+	.string "ever lets people have one, so I'm being\l"
+	.string "just as mean.\p"
+	.string "Which one do you want?$"
 
-CeruleanCity_Gym_Text_ExplainTM03:
-	.string "TM03 teaches WATER PULSE.\p"
-	.string "Use it on an aquatic POKéMON!$"
+CeruleanCity_Gym_Text_ExplainGift:
+	.string "That's for a CLAMPERL! With the TOOTH,\n"
+	.string "its SP. ATK doubles. With the SCALE,\l"
+	.string "it's the SP. DEF.\p"
+	.string "I'm keeping the other one. I'm not\n"
+	.string "THAT nice.$"
 
 CeruleanCity_Gym_Text_MistyPostBattle:
 	.string "I walk out to the cape sometimes, up\n"
@@ -204,5 +217,19 @@ CeruleanCity_Gym_Text_MistyLights:
 
 CeruleanCity_Gym_EventScript_MistyLights::
 	msgbox CeruleanCity_Gym_Text_MistyLights, MSGBOX_DEFAULT
+	release
+	end
+
+CeruleanCity_Gym_Text_GiftLater:
+	.string "Take your time. They've been on the\n"
+	.string "bottom of the sea for ages. They can\l"
+	.string "wait.$"
+
+CeruleanCity_Gym_EventScript_ChooseScale::
+	setvar VAR_0x8009, ITEM_DEEP_SEA_SCALE
+	return
+
+CeruleanCity_Gym_EventScript_GiftLater::
+	msgbox CeruleanCity_Gym_Text_GiftLater, MSGBOX_DEFAULT
 	release
 	end

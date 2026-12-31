@@ -240,9 +240,9 @@ CeruleanCity_Text_SlowbroIgnoredOrders:
 	.string "SLOWBRO ignored orders…$"
 
 CeruleanCity_Text_WantBrightRedBicycle:
-	.string "I'm saving up for a bright red bicycle.\p"
-	.string "One whole year of saving!\p"
-	.string "Only ¥996,500 to go.$"
+	.string "I want a bright red bicycle.\p"
+	.string "I'll keep it at home, so it won't get\n"
+	.string "dirty.$"
 
 CeruleanCity_Text_ThisIsCeruleanCave:
 	.string "This is CERULEAN CAVE.\p"

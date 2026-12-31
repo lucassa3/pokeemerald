@@ -131,8 +131,8 @@ CinnabarIsland_PokemonLab_Lounge_Text_Scientist:
 	.string "share his fossils with anyone. Then he\l"
 	.string "gave them away.\p"
 	.string "It happens to the best of us. You sit\n"
-	.string "with a stone for a year, and in the end,\l"
-	.string "you want to know its name.$"
+	.string "with a stone long enough, and in the\l"
+	.string "end, you want to know its name.$"
 
 CinnabarIsland_PokemonLab_Lounge_EventScript_Scientist::
 	msgbox CinnabarIsland_PokemonLab_Lounge_Text_Scientist, MSGBOX_NPC

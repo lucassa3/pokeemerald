@@ -43,8 +43,7 @@ CinnabarIsland_PokemonLab_ResearchRoom_EventScript_MetronomeTutorDeclined::
 
 CinnabarIsland_PokemonLab_ResearchRoom_Text_Scientist:
 	.string "EEVEE can turn into three kinds of\n"
-	.string "POKéMON. That's what I wrote, last\l"
-	.string "year.\p"
+	.string "POKéMON. I wrote a whole paper about it.\p"
 	.string "HOENN wrote back. “Have you tried being\n"
 	.string "nice to it at night?” I've had to start\l"
 	.string "again.$"
@@ -66,7 +65,7 @@ CinnabarIsland_PokemonLab_ResearchRoom_Text_Computer:
 	.string "There's an e-mail message.\p"
 	.string "…\p"
 	.string "We have found the cavern near CERULEAN\n"
-	.string "CITY that was reported last year.\p"
+	.string "CITY.\p"
 	.string "A man was already standing at the\n"
 	.string "entrance. He asked us, very politely, to\l"
 	.string "go home.\p"

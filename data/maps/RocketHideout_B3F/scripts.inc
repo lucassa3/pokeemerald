@@ -46,8 +46,8 @@ RocketHideout_B3F_EventScript_ItemRareCandy::
 	finditem ITEM_RARE_CANDY
 	end
 
-RocketHideout_B3F_EventScript_ItemTM21::
-	finditem ITEM_TM21
+RocketHideout_B3F_EventScript_ItemTM06::
+	finditem ITEM_TM06
 	end
 
 RocketHideout_B3F_EventScript_ItemBlackGlasses::

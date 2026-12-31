@@ -78,9 +78,8 @@ Route11_EastEntrance_2F_Text_AideAsk:
 Route11_EastEntrance_2F_Text_AideFew:
 	.string "You've caught {STR_VAR_3} kinds so\n"
 	.string "far. You'll get to {STR_VAR_1}!\p"
-	.string "Last year, I waited up here for a boy\n"
-	.string "who never said if he was coming.\p"
-	.string "He came. I'm used to waiting.$"
+	.string "I'll be up here. I'm used to waiting,\n"
+	.string "and the view's not bad.$"
 
 Route11_EastEntrance_2F_Text_AideThanks:
 	.string "{STR_VAR_3} kinds! Oh, that's splendid!\p"

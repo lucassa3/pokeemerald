@@ -24,9 +24,14 @@ year." She is. You're aboard.
 3. **No bigger threat than Groudon and Kyogre.** You already saved the world. Mewtwo puts one city in danger, not the world.
    Magma and Aqua wanted to change everything. Giovanni only wants back the one partner who left him.
 4. **Giovanni isn't forgiven.** He takes one honest step: he puts the ball down. That's all he has earned.
-5. **Gen 3 voices.** Short lines, plain words, a joke before anything sad. No speeches.
+5. **Gen 3 voices.** People chat, brag, laugh and explain themselves in whole sentences that lead into each other ("so",
+   "but", "because", "you see"), as in Emerald and FireRed. Plain words, no speeches. Never build a line out of clipped
+   fragments ("A hole. For nine days. In shifts."), and don't end every box on a dry punchline or a wise saying. A short
+   sentence is for surprise or shouting. Read a few real lines by the same kind of character before writing new ones.
 6. **Leave Gold and Silver possible.** Three years on, Blue runs Viridian Gym and Rockets still wait for Giovanni.
    Nothing here contradicts that.
+7. **"Last year" is for the scenes that need it:** Oak, the S.S. Anne's Captain, Giovanni, Blaine, Miguel, the tea guards.
+   Everybody else has a life of their own. Give them FireRed's line again if it still fits, or a new one without the year.
 
 ## The shape: FireRed, walked backwards
 
@@ -816,7 +821,22 @@ FireRed's own side quests stay, one year older. New ones send you back to a town
 
 1. **Every town has three things:** something to find, somebody to help, and somebody who remembers last year.
 2. **A reward fits the person who gives it,** and a Champion can still use it. No Super Potions.
+   **Gym Leaders and other important people give something that Emerald doesn't** (or hardly does). Things that lie on the
+   ground, and small favors, may repeat.
 3. **Helping changes something you can see.** Somebody moves, eats, or goes home.
+
+**The Gym Leaders**
+
+| Who | What it is to them | Reward |
+|---|---|---|
+| Brock | Onix won't wear it. It's ticklish | Metal Coat |
+| Misty | She dived for both, and only parts with one, like Capt. Stern | Deep Sea Tooth or Deep Sea Scale |
+| Lt. Surge | It belonged to a Pikachu that outranked him | Light Ball |
+| Erika | From her own garden, to be planted | Ganlon, Salac, Petaya and Apicot Berries |
+| Sabrina | It was straight when she was six | TwistedSpoon |
+| Koga | His father handed it to him. There was no smoke | Poison Barb |
+| Blaine | "Not even ashes remain!" He lied | Sacred Ash |
+| Giovanni | The last honest thing he made, and a bone that was never his | TM26 and a Thick Club |
 
 **Celadon and Route 16**
 
@@ -828,13 +848,13 @@ FireRed's own side quests stay, one year older. New ones send you back to a town
 | The man in Lavender's Mart | He's been told to try Celadon for a year. Bring him an X Attack | PP Max |
 | Route 8's cleaners | They swept up a crate of coins nobody will claim | 200 coins |
 | The programmer at GAME FREAK | Everyone else moved to a motel in Hoenn (they did: Lilycove). Show him a Porygon | 3 Rare Candies |
-| Poliwrath's friend | "It turns out there was another way" | King's Rock |
+| Poliwrath's friend | "It turns out there was another way" | Black Belt, Poliwrath's old one |
 | The roof room | Red took one ball. There were two on the table | Eevee |
 | The tea lady | Sit down, have a cup | A healed team, every time |
 | The thirsty girl | A drink from the machine, three times | TM16, TM20, TM33 |
 | The man in the diner | He quit the slots for good this time | Coin Case, or 50 coins |
 | Game Corner | Slots and prizes | Dratini, Scyther, Porygon, Abra, Clefairy, five TMs |
-| Prof. Oak's aide | 100 species | Amulet Coin |
+| Prof. Oak's aide | 100 species | Liechi Berry |
 | The house on Route 16 | She taught Red to fly. You already can | Sharp Beak |
 | Two tutors | | Counter, Softboiled |
 
@@ -873,9 +893,9 @@ FireRed's own side quests stay, one year older. New ones send you back to a town
 |---|---|---|
 | The fossil doctor | "It's the first thing they ask about. The sea" | Omanyte, Kabuto and Aerodactyl, Lv. 50 |
 | Three people in the lab | One is cold, one has vines in the machines, one has a very punctual Electrode | Seel for a Ponyta, Tangela for a Venonat, Electrode for a Raichu |
-| The gentleman in the Center | Three questions that Blaine threw away | Charcoal |
+| The gentleman in the Center | Three questions that Blaine threw away | Fire Stone |
 | The finger wagger | | Metronome, as often as you like |
-| The Mansion | Burglars who never found the way out, and one who sweeps | TM14, TM22 and vitamins |
+| The Mansion | Burglars who never found the way out, and one who sweeps | TM04, TM22 and vitamins |
 | The Seafoam Islands | Four boulders, two currents and a song | Articuno, Lv. 60 |
 
 **Pallet Town and Route 1**
@@ -925,9 +945,40 @@ takeover; Blaine and Fuji's reunion; Giovanni's return and his visit to the grav
 Master Rank stays as it is, as a separate Hoenn challenge. A save that has already beaten Blue still gets the letter
 scene, because Red is still on the mountain.
 
-## Left for later
+## After the League: the Sevii Islands
+
+The third region. It opens once the Cerulean Cave is settled and Bill has something else on his mind.
+
+1. **Sea Cottage.** Bill gives the Rainbow Pass. Celio was joining Johto to the network and now only writes "There is a noise."
+2. **One Island.** Celio plays the noise. Somebody sends it from close by, and it hurts the POKéMON.
+3. **Icefall Cave.** Lorelei, with her Lapras, which has stopped singing. She cleared out the Rocket Warehouse with Red, went back
+   to the League and never came to look. She gives both passwords.
+4. **The Warehouse.** Gideon lost his gem and his buyer to Red, so he found something nobody can put in a pocket: radio waves. His
+   customer in Johto is building "a proper tower" (Gold and Silver). To pay for the transmitter he sold directions to two stones that
+   had long been carried off: the red one to Team Aqua, the blue one to Team Magma. The receipts lie by his computer.
+5. **One Island.** The noise is gone, but Celio doesn't dare to start his machine: strangers with shovels ask about a red stone and
+   a blue one, and both are inside it.
+6. **Mt. Ember and the Dotted Hole**, in either order. Shelly and Team Aqua dig for the red stone, Tabitha and Team Magma for the
+   blue one. Each finds an empty hole, loses, gives up what they dug up (Dragon Fang, Soul Dew) and remembers the machine.
+7. **One Island.** Both teams want to pull the gems out. Maxie and Archie walk in together, say why they never came back, and disband
+   both teams. No battle. Then the line to Johto opens, on Professor Elm ordering noodles. Three things run along it: Entei,
+   Suicune, Raikou. They can be traced on the Network Machine. They run twice and stand the third time.
+8. **The harbor.** Maxie and Archie ask for one battle with nothing at stake, both at once; it can be put off. Their teams' POOCHYENA
+   had a golden puppy, which is neither team's color, so they give it to the player. Everybody sails home.
+9. **Four Island.** Lorelei gives the League one more year, so that Gold and Silver still hold.
+
+**The wrong stones.** In Emerald both leaders brought the Orbs back to Mt. Pyre by their own will, so neither wants a stone now. Only
+their followers do: nobody told them why the leaders left, and they hope a better stone will bring them back. (Team Magma used the
+Blue Orb on Groudon and Team Aqua the Red Orb on Kyogre, so Magma wants the Sapphire and Aqua the Ruby.) What holds the islands
+together is people who left and must come back to look: Lorelei and her cave, the Rockets who read on a poster that they were
+disbanded, Maxie and Archie. The gems themselves are for reaching each other, as the wall of the Dotted Hole says: two friends
+sharing their power open a window to a new world. Celio quotes it after the leaders leave.
+
+Two stay behind: a Magma grunt on Mt. Ember who only ever liked volcanoes, and an Aqua grunt on the Water Path who can't swim.
+Saves in which the line to Johto was already open get the same story, while Elm calls every evening.
+
+On the side: Celebi in the Berry Forest shows Lostelle's rescue a year ago, with Red in it. The old woman of Seven Island asks for
+seven wishes, one from each island and one of your own, and Jirachi comes to read them. Moltres is on Mt. Ember's summit. Selphy
+wants to see seven POKéMON. The man in the Water Labyrinth has a Togepi's Egg. All 386 can now be found without trading outside.
 
 Zapdos (Power Plant) and Articuno (Seafoam Islands) are there to be found on the way, with no part in the plot.
-
-The Sevii Islands (Lorelei's home, Celio, Moltres), the roaming beasts, and Celebi and Jirachi.
-Each deserves its own small story, and none is needed to finish this one.

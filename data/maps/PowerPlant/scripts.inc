@@ -111,8 +111,8 @@ PowerPlant_EventScript_ItemMaxPotion::
 	finditem ITEM_MAX_POTION
 	end
 
-PowerPlant_EventScript_ItemTM17::
-	finditem ITEM_TM17
+PowerPlant_EventScript_ItemMagnet::
+	finditem ITEM_MAGNET
 	end
 
 PowerPlant_EventScript_ItemTM25::

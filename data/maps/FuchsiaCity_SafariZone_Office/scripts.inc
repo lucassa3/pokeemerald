@@ -31,8 +31,8 @@ FuchsiaCity_SafariZone_Office_Text_Worker2:
 	.string "The WARDEN's had to stay at home\n"
 	.string "again. He sneezed out by the tall grass,\l"
 	.string "in the west.\p"
-	.string "We've put up a notice. It's last\n"
-	.string "year's notice. We'd kept it.$"
+	.string "We've put up a notice. It's the old\n"
+	.string "notice. We'd kept it.$"
 
 FuchsiaCity_SafariZone_Office_Text_Worker2Later:
 	.string "We took the notice down.\p"
@@ -53,12 +53,10 @@ FuchsiaCity_SafariZone_Office_EventScript_Worker2Later::
 	end
 
 FuchsiaCity_SafariZone_Office_Text_Worker3:
-	.string "A year ago a boy walked all the way to\n"
-	.string "the SECRET HOUSE. He was the first one\l"
-	.string "ever.\p"
-	.string "They built it to be found. Then for\n"
-	.string "years nobody did. Can you imagine?\l"
-	.string "Dusting it, every morning?$"
+	.string "They built the SECRET HOUSE to be\n"
+	.string "found. Then for years nobody did.\p"
+	.string "Can you imagine? Dusting it, every\n"
+	.string "morning?$"
 
 FuchsiaCity_SafariZone_Office_EventScript_Worker3::
 	msgbox FuchsiaCity_SafariZone_Office_Text_Worker3, MSGBOX_NPC

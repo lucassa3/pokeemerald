@@ -42,11 +42,10 @@ LavenderTown_PokemonCenter_1F_Text_CubonesMotherKilledByRockets:
 	.string "nap in the sun.$"
 
 LavenderTown_PokemonCenter_1F_Text_PeoplePayForCuboneSkulls:
-	.string "CUBONE wear skulls, right? People used\n"
-	.string "to pay a lot for one.\p"
-	.string "Last year, I would have told you how\n"
-	.string "much.\p"
-	.string "I'm not proud of that.$"
+	.string "You know how CUBONE wear skulls, right?\p"
+	.string "People used to pay a lot for one.\p"
+	.string "I know exactly how much. I'm not proud\n"
+	.string "of that.$"
 
 LavenderTown_PokemonCenter_1F_EventScript_BaldingMan::
 	msgbox LavenderTown_PokemonCenter_1F_Text_BaldingMan, MSGBOX_NPC

@@ -165,4 +165,39 @@ static const struct CityMapEntry sPokenavCityMaps[NUM_CITY_MAPS] =
         .index = 0,
         .tilemap = gPokenavCityMap_IndigoPlateau_0,
     },
+    {
+        .mapSecId = MAPSEC_ONE_ISLAND,
+        .index = 0,
+        .tilemap = gPokenavCityMap_OneIsland_0,
+    },
+    {
+        .mapSecId = MAPSEC_TWO_ISLAND,
+        .index = 0,
+        .tilemap = gPokenavCityMap_TwoIsland_0,
+    },
+    {
+        .mapSecId = MAPSEC_THREE_ISLAND,
+        .index = 0,
+        .tilemap = gPokenavCityMap_ThreeIsland_0,
+    },
+    {
+        .mapSecId = MAPSEC_FOUR_ISLAND,
+        .index = 0,
+        .tilemap = gPokenavCityMap_FourIsland_0,
+    },
+    {
+        .mapSecId = MAPSEC_FIVE_ISLAND,
+        .index = 0,
+        .tilemap = gPokenavCityMap_FiveIsland_0,
+    },
+    {
+        .mapSecId = MAPSEC_SIX_ISLAND,
+        .index = 0,
+        .tilemap = gPokenavCityMap_SixIsland_0,
+    },
+    {
+        .mapSecId = MAPSEC_SEVEN_ISLAND,
+        .index = 0,
+        .tilemap = gPokenavCityMap_SevenIsland_0,
+    },
 };

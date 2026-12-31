@@ -28,7 +28,7 @@ FuchsiaCity_Mart_Items::
 FuchsiaCity_Mart_Text_Gentleman:
 	.string "They have SAFARI ZONE pennants now!\n"
 	.string "And paper lanterns! And calendars!\p"
-	.string "I asked for those for a whole year.\n"
+	.string "I've been asking for those forever.\n"
 	.string "I've got nothing to say in here\l"
 	.string "anymore.$"
 

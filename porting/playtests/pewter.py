@@ -39,7 +39,7 @@ def walk(g):
 
 def gym(g):
     """Brock after his battle: the TM and the laugh. The battle itself is not played."""
-    g.set_flag('FLAG_RECEIVED_TM39_FROM_BROCK', False)
+    g.set_flag('FLAG_RECEIVED_GIFT_FROM_BROCK', False)
     for t in ('TRAINER_LEADER_BROCK', 'TRAINER_CAMPER_LIAM'):
         g.call('SetTrainerFlag', g.const(t))
     g.warp('MAP_PEWTER_CITY_GYM', 6, 6)
@@ -47,7 +47,7 @@ def gym(g):
     g.face('up')
     g.screenshot('brock.png')
     said = g.talk()
-    check(g.flag('FLAG_RECEIVED_TM39_FROM_BROCK'), "Brock's TM: %r" % said[-1:])
+    check(g.flag('FLAG_RECEIVED_GIFT_FROM_BROCK'), "Brock's TM: %r" % said[-1:])
     check('fine' in ' '.join(g.talk()), 'Brock later')
 
 

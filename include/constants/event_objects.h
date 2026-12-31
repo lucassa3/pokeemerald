@@ -263,7 +263,7 @@
 #define OBJ_EVENT_GFX_FRLG_YOUNGSTER                 6
 #define OBJ_EVENT_GFX_FRLG_BOY                       7
 #define OBJ_EVENT_GFX_FRLG_BUG_CATCHER               8
-#define OBJ_EVENT_GFX_FRLG_SITTING_BOY               9
+#define OBJ_EVENT_GFX_FRLG_ARCHIE                    9
 #define OBJ_EVENT_GFX_FRLG_LASS                      10
 #define OBJ_EVENT_GFX_FRLG_WOMAN_1                   11
 #define OBJ_EVENT_GFX_FRLG_CRUSH_GIRL                12
@@ -308,8 +308,8 @@
 #define OBJ_EVENT_GFX_FRLG_CAPTAIN                   51
 #define OBJ_EVENT_GFX_FRLG_NURSE                     52
 #define OBJ_EVENT_GFX_FRLG_CABLE_CLUB_RECEPTIONIST   53
-#define OBJ_EVENT_GFX_FRLG_UNION_ROOM_RECEPTIONIST   54
-#define OBJ_EVENT_GFX_FRLG_UNUSED_MALE_RECEPTIONIST  55
+#define OBJ_EVENT_GFX_FRLG_AQUA_MEMBER_M             54
+#define OBJ_EVENT_GFX_FRLG_AQUA_MEMBER_F             55
 #define OBJ_EVENT_GFX_FRLG_CLERK                     56
 #define OBJ_EVENT_GFX_FRLG_MG_DELIVERYMAN            57
 #define OBJ_EVENT_GFX_FRLG_TRAINER_TOWER_DUDE        58
@@ -317,11 +317,11 @@
 #define OBJ_EVENT_GFX_FRLG_BLUE                      114
 #define OBJ_EVENT_GFX_FRLG_BILL                      115
 #define OBJ_EVENT_GFX_FRLG_LANCE                     116
-#define OBJ_EVENT_GFX_FRLG_AGATHA                    117
+#define OBJ_EVENT_GFX_FRLG_MAGMA_MEMBER_F            117
 #define OBJ_EVENT_GFX_FRLG_DAISY                     118
 #define OBJ_EVENT_GFX_FRLG_LORELEI                   119
 #define OBJ_EVENT_GFX_FRLG_MR_FUJI                   120
-#define OBJ_EVENT_GFX_FRLG_BRUNO                     139
+#define OBJ_EVENT_GFX_FRLG_MAXIE                     139
 #define OBJ_EVENT_GFX_FRLG_BROCK                     140
 #define OBJ_EVENT_GFX_FRLG_MISTY                     141
 #define OBJ_EVENT_GFX_FRLG_LT_SURGE                  142
@@ -332,7 +332,7 @@
 #define OBJ_EVENT_GFX_FRLG_GIOVANNI                  147
 #define OBJ_EVENT_GFX_FRLG_MOM                       148
 #define OBJ_EVENT_GFX_FRLG_CELIO                     149
-#define OBJ_EVENT_GFX_FRLG_TEACHY_TV_HOST            150
+#define OBJ_EVENT_GFX_FRLG_MAGMA_MEMBER_M            150
 #define OBJ_EVENT_GFX_FRLG_GYM_GUY                   151
 #define OBJ_EVENT_GFX_FRLG_TOWN_MAP                  152
 #define OBJ_EVENT_GFX_FRLG_POKEDEX                   153
@@ -390,6 +390,7 @@
 #define OBJ_EVENT_GFX_FRLG_DEOXYS_A                  209
 #define OBJ_EVENT_GFX_FRLG_DEOXYS_N                  210
 #define OBJ_EVENT_GFX_FRLG_SS_ANNE                   211
+#define OBJ_EVENT_GFX_JIRACHI                        212 // Drawn from its icon
 // END FRLG SPRITES
 
 // These are dynamic object gfx ids.

@@ -19,11 +19,10 @@ CeruleanCity_House2_EventScript_Hiker::
 	end
 
 CeruleanCity_House2_Text_Lass:
-	.string "It's been a year, and Dad still won't\n"
-	.string "tidy up.\p"
+	.string "Dad still won't tidy up that wall.\p"
 	.string "He says it's evidence.\p"
 	.string "I think he's hoping somebody will come\n"
-	.string "back through that wall.$"
+	.string "back through it.$"
 
 CeruleanCity_House2_EventScript_Lass::
 	msgbox CeruleanCity_House2_Text_Lass, MSGBOX_NPC

@@ -64,10 +64,10 @@ ViridianForest_EventScript_Charlie::
 	end
 
 ViridianForest_Text_FriendsItchingToBattle:
-	.string "I come here with my friends to catch\n"
-	.string "BUG POKéMON!\p"
-	.string "Last year, all our CATERPIE were this\n"
-	.string "big. Now I have to look UP at mine!$"
+	.string "I came here with some friends to catch\n"
+	.string "us some BUG POKéMON!\p"
+	.string "Our CATERPIE were all this big. Now I\n"
+	.string "have to look UP at mine!$"
 
 ViridianForest_Text_RickIntro:
 	.string "Hey! You have POKéMON!\n"

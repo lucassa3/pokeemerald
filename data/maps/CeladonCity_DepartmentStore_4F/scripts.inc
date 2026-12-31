@@ -50,6 +50,7 @@ CeladonCity_DepartmentStore_4F_Items::
 	pokemartlistend
 
 CeladonCity_DepartmentStore_4F_Text_Man:
-	.string "I'm getting a present for my wife. Last\n"
-	.string "year she was my girlfriend.\p"
-	.string "It was a POKé DOLL that did it.$"
+	.string "I'm getting a present for my wife.\p"
+	.string "It was a POKé DOLL that made her say\n"
+	.string "yes. I don't like to change a winning\l"
+	.string "team.$"

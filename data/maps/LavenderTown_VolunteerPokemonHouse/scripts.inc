@@ -150,9 +150,8 @@ LavenderTown_VolunteerPokemonHouse_EventScript_HideCubone::
 LavenderTown_VolunteerPokemonHouse_Text_MrFujiFlute:
 	.string "MR. FUJI: You've been to CELADON. Then\n"
 	.string "you've seen who's asleep on ROUTE 16.\p"
-	.string "It went home to the mountains last\n"
-	.string "year. I suppose that it missed the\l"
-	.string "noise.\p"
+	.string "It had gone home to the mountains. I\n"
+	.string "suppose that it missed the noise.\p"
 	.string "RED brought this back to me before he\n"
 	.string "left. He'd polished it.\p"
 	.string "A thing like that shouldn't lie in a\n"

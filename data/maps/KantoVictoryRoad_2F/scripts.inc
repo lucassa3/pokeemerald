@@ -160,9 +160,9 @@ KantoVictoryRoad_2F_EventScript_ItemTM37::
 KantoVictoryRoad_2F_Text_DoubleEdgeTutorAsk:
 	.string "You should be proud of yourself, having\n"
 	.string "made it this far!\p"
-	.string "I've been in here for a year. I lost to\n"
-	.string "the same boy twice, and I decided to be\l"
-	.string "better before I came out.\p"
+	.string "I lost to the same boy twice in here,\n"
+	.string "and I decided to be better before I\l"
+	.string "came out. My mail must be piling up.\p"
 	.string "I've perfected DOUBLE-EDGE. It hurts\n"
 	.string "you as well. I find that honest.\p"
 	.string "Shall I teach it to a POKéMON?$"
